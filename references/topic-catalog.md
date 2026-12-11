@@ -16,5 +16,5 @@ The generator scans `catalogs/*.md`, checks each jurisdiction pack spine, valida
 
 | Jurisdiction | Catalog | Topics | 专题级 | 导航级 | 未覆盖 | Pack |
 |---|---|---:|---:|---:|---:|---|
-| NY | [`catalogs/ny.md`](catalogs/ny.md) | 130 | 1 | 121 | 8 | [`states/ny/`](states/ny/) |
-| **Total** | 1 jurisdictions | 130 | 1 | 121 | 8 | — |
+| NY | [`catalogs/ny.md`](catalogs/ny.md) | 132 | 1 | 123 | 8 | [`states/ny/`](states/ny/) |
+| **Total** | 1 jurisdictions | 132 | 1 | 123 | 8 | — |

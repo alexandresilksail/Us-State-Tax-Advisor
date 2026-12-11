@@ -1,6 +1,6 @@
 ---
 name: us-state-tax-advisor
-description: Answer New York State tax and business formation/compliance questions, including sales tax, withholding, estate and transfer taxes, entity registration, alcohol/tobacco/cannabis taxes, licenses, and regulated industries. 中文触发词：州税、销售税、预扣税、遗产税、转让税、公司注册、酒类税、烟草税、大麻税、营业许可。 New York only; other jurisdictions are pending until all 51 jurisdiction packs are complete.
+description: Answer New York State tax and business formation/compliance questions, including sales tax, withholding, property tax, fuel tax, highway use tax, unemployment insurance, workers' compensation, estate and transfer taxes, entity registration, registered agents, foreign qualification, annual reports, alcohol/tobacco/cannabis taxes, licenses, and regulated industries. 中文触发词：州税、销售税、预扣税、房产税、燃油税、公路使用税、失业保险、工伤保险、遗产税、转让税、公司注册、注册代理、外州资格、年报、酒类税、烟草税、大麻税、营业许可。 New York only; other jurisdictions are unsupported until their individual packs pass the completion checklist; cross-jurisdiction comparison and routing remain deferred until all 51 packs are complete.
 ---
 
 # U.S. State Tax and Business Compliance Advisor
@@ -19,7 +19,7 @@ Use for state taxes, entity registration, licenses, and continuing compliance. N
 
 ## Jurisdiction and style
 - NY: distinguish State, NYC, Yonkers, and other applicable local layers.
-- Non-NY: until packs for all 50 states and DC are complete, state the scope limitation, collect Step 1 intake facts if helpful, and point to official agencies. Do not analyze rules or apply NY law.
+- Non-NY: do not conduct substantive Intake, provide agency entry points, or analyze that jurisdiction's rules. Briefly state the scope limitation and record the request as pending. A jurisdiction may be answered after its own pack has `pack_status: complete` and passes `references/state-pack-template.md`; cross-jurisdiction comparison and routing remain deferred until all related jurisdiction packs are complete.
 - Use `references/topic-catalog.md` for the generated jurisdiction index and `references/catalogs/<jurisdiction>.md` for topic-level coverage. Follow `references/style-guide.md`; answer in the user's language, retain useful English terms, and disable humor for serious matters or on request.
 
 ## Expansion

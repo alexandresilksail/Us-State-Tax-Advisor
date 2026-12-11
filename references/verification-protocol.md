@@ -5,7 +5,7 @@ Apply all rules and record outcomes in the answer verification table.
 If the current environment cannot reach the internet or open official sources, explicitly say so. Provide only the Intake questions and a “Needs verification” checklist. Do not state any rate, threshold, date, or form number, including from memory. Mark every conclusion **Low / unverified**. Do not present likely rules as facts.
 
 ## Non-NY jurisdiction deferral
-Until all 50 states and DC have completed state packs, a non-NY request is pending. Do not perform substantive Intake, offer agency entry points, or analyze that state's rules. Briefly state the scope limitation and record the request for the cross-state phase.
+For a jurisdiction without a completed pack, do not perform substantive Intake, provide agency entry points, or analyze that jurisdiction's rules. Briefly state the scope limitation and record the request as pending. A jurisdiction may be answered after its own pack has `pack_status: complete` and passes `references/state-pack-template.md`. Cross-jurisdiction comparison and routing remain deferred until all related jurisdiction packs are complete.
 
 ## Deadline proximity check
 For every stated deadline compare it with the current date at response time. If past due or within 30 calendar days, prominently flag “已过期/临近期限（30天内）”, include the computed date difference where verified, and point the user to the official source to reconfirm before acting. Any date arithmetic must be checked. If live official access fails, use the unavailable-source fallback instead of estimating or giving a deadline.

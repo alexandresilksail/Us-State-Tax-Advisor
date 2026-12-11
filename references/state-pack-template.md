@@ -51,4 +51,5 @@ file_variants:
 - [ ] Current numbers and forms are verified live; no static current rate, threshold, or deadline is asserted.
 - [ ] Unsupported topics stay guidance-only; no cross-jurisdiction rule leakage.
 - [ ] Index generation succeeds and reports topic counts by coverage state.
-- [ ] Cross-jurisdiction comparison and routing remain deferred until all 51 jurisdiction packs are complete.
+- [ ] Set `pack_status: complete` only after every applicable item in this checklist passes; otherwise retain `research`.
+- [ ] This jurisdiction may be served once its own pack is complete. Cross-jurisdiction comparison and routing remain deferred until all related jurisdiction packs are complete.

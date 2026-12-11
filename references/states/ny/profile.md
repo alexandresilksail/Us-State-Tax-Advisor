@@ -1,5 +1,6 @@
 ---
 jurisdiction: NY
+pack_status: research
 local_layer_type: city-income-tax
 state_specific_laws:
   - New York LLC Transparency Act (LLCTA)

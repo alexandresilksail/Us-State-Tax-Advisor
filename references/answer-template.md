@@ -25,3 +25,8 @@ Title — agency — jurisdiction — publication/update date — access date �
 Record red-team checks: jurisdiction, year, entity, federal/state/local separation, sourced figures/forms, exceptions, and user-provided claims.
 ## 7. Still to verify
 Missing facts, ambiguity, recent changes, conflicts, CPA/EA/attorney items. State: general information only, not legal or tax advice, no professional relationship. Recommend licensed help for audits, penalties, criminal risk, complex multistate/international matters, or major transactions.
+
+
+## 可选幽默位置
+- 开场或收尾：可各放轻度原创幽默；过渡句可选。笑点最多一至两个，且须遵守 `style-guide.md`。
+- 严肃模式、用户要求正经或无法确认语境时，开场/收尾留空。结论、规则、日期、金额、表格、来源和风险段不得含笑点。

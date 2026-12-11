@@ -31,11 +31,20 @@ Coverage describes NY reference depth, not whether a legal obligation exists. **
 | Tax—sales/use | Use tax, consumer purchases, vendor credit/refund | DTF | `states/ny/sales-use-tax.md` | 导航级 |
 | Tax—payroll | Employer withholding and reconciliations | DTF | `states/ny/employer-payroll.md` | 导航级 |
 | Tax—payroll | UI registration, contributions, wage reporting | DOL | `states/ny/employer-payroll.md` | 导航级 |
-| Tax—payroll | PFL and DBL coverage/premiums | DFS/WCB | `states/ny/employer-payroll.md` | 导航级 |
-| Tax—payroll | Workers' compensation insurance | WCB | `states/ny/employer-payroll.md` | 导航级 |
+| Tax—payroll | Employer insurance: PFL/DBL and workers’ compensation coverage (cross-reference Compliance/WCB; count as one catalog topic) | DFS/WCB | `states/ny/employer-payroll.md` | 导航级 |
 | Tax—payroll | MCTMT, NYC/local payroll and commuter taxes | DTF/locality | `states/ny/employer-payroll.md`, `states/ny/local-nyc.md` | 导航级 |
 | Tax—payroll | New-hire reports, worker classification, PEO | DOL/DTF/WCB | `states/ny/employer-payroll.md` | 导航级 |
 | Tax—payroll | Multistate/remote employees and wage-hour duties | DOL/DTF | `states/ny/employer-payroll.md` | 导航级 |
+| Labor standards | Minimum wage, regional/industry schedules and lookup | DOL | `states/ny/employer-payroll.md` | 导航级 |
+| Labor standards | Wage payment frequency, deductions, final pay and payroll records | DOL | `states/ny/employer-payroll.md` | 导航级 |
+| Labor standards | Wage theft, unpaid wages and wage-supplement claims | DOL | `states/ny/employer-payroll.md` | 导航级 |
+| Labor standards | Paid sick leave and employer leave-policy notice | DOL | `states/ny/employer-payroll.md` | 导航级 |
+| Labor standards | Meal periods, hours of work and day-of-rest rules | DOL | `states/ny/employer-payroll.md` | 导航级 |
+| Labor standards | Employment of minors and child labor protections | DOL | `states/ny/employer-payroll.md` | 导航级 |
+| Labor standards | Employer labor-law posting requirements | DOL | `states/ny/employer-payroll.md` | 导航级 |
+| Labor standards | Retaliation, labor complaints and enforcement | DOL | `states/ny/employer-payroll.md` | 导航级 |
+| Labor standards | Industry-specific protections (farm, apparel, home care, nail salon) | DOL | `states/ny/employer-payroll.md` | 导航级 |
+| Labor standards | Professional Employer Organization (PEO) regulation | DOL | `states/ny/employer-payroll.md` | 导航级 |
 | Tax—property | Assessment, classification, assessment roll | Local assessor | `states/ny/property-tax.md` | 导航级 |
 | Tax—property | STAR and local exemptions/relief | DTF/local assessor | `states/ny/property-tax.md` | 导航级 |
 | Tax—property | Grievance, appeal, delinquency and tax bills | Local assessor/tribunal | `states/ny/property-tax.md` | 导航级 |
@@ -79,36 +88,29 @@ Coverage describes NY reference depth, not whether a legal obligation exists. **
 | Licensing | Food, restaurant, health, lodging and premises | Health/Ag&M/NYC | `states/ny/licenses-permits.md` | 导航级 |
 | Licensing | Liquor, tobacco, cannabis and fuel | SLA/DTF/OCM | `states/ny/licenses-permits.md`, `states/ny/special-taxes.md` | 导航级 |
 | Licensing | Lending, money transmission, insurance, real estate brokerage | DFS/DOS | `states/ny/licenses-permits.md` | 导航级 |
-| Licensing | Charity solicitation, securities/blue-sky notices | AG/SEC/DFS | `states/ny/licenses-permits.md`, `states/ny/other-compliance.md` | 导航级 |
+| Licensing | Charity solicitation, securities/blue-sky notices | NY Attorney General — Investor Protection Bureau (real-estate securities: Real Estate Finance Bureau); SEC (Federal) | `states/ny/licenses-permits.md`, `states/ny/other-compliance.md` | 导航级 |
 | Licensing | Zoning, occupancy, fire, signage, local approvals | NYC/local departments | `states/ny/licenses-permits.md`, `states/ny/local-nyc.md` | 导航级 |
 | Licensing | MWBE, procurement and vendor registration | ESD/NYC | `states/ny/licenses-permits.md`, `states/ny/other-compliance.md` | 导航级 |
 | Compliance | Unclaimed property/escheat and holder duties | NY Comptroller | `states/ny/other-compliance.md` | 导航级 |
 | Compliance | Records, address/contact updates, compliance calendar | DOS/DTF | `states/ny/other-compliance.md` | 导航级 |
 | Compliance | Charity registration, annual reporting, exemptions | AG/DTF/local assessor | `states/ny/other-compliance.md` | 导航级 |
-| Compliance | Workers' comp, disability/PFL insurance | WCB/DFS | `states/ny/employer-payroll.md` | 导航级 |
-| Commercial services | Registered-agent/service address, mail handling | DOS/private provider | `states/ny/entity-registration.md` | 导航级 |
-| Commercial services | Formation filing, document retrieval, certificates | DOS/private provider | `states/ny/entity-registration.md` | 导航级 |
-| Commercial services | Bookkeeping, tax preparation, payroll processing | DTF/DOL/private provider | `states/ny/employer-payroll.md` | 导航级 |
-| Commercial services | Annual compliance reminders, foreign qualification monitoring | DOS/DTF/private provider | `states/ny/entity-registration.md` | 导航级 |
-| Commercial services | License application support, tax/account representation | Regulator/private provider | `states/ny/licenses-permits.md` | 导航级 |
-| Commercial services | Registered-agent service and service-of-process address | DOS / commercial providers | `states/ny/entity-registration.md` | 导航级 |
-| Commercial services | Entity formation, foreign qualification, amendments and dissolution filing | DOS / commercial providers | `states/ny/entity-registration.md` | 导航级 |
-| Commercial services | EIN application assistance and federal election filing support | IRS / commercial providers | `states/ny/entity-registration.md` | 导航级 |
+| Commercial services | Registered agent and service-of-process address | DOS / commercial providers | `states/ny/entity-registration.md` | 导航级 |
+| Commercial services | Formation, amendment, foreign qualification, dissolution filing | DOS / commercial providers | `states/ny/entity-registration.md` | 导航级 |
+| Commercial services | EIN application assistance | IRS / commercial providers | `states/ny/entity-registration.md` | 导航级 |
 | Commercial services | Operating agreements, bylaws, minutes and corporate records | DOS / commercial providers | `states/ny/entity-registration.md` | 导航级 |
 | Commercial services | Tax preparation, bookkeeping, accounting and advisory | DTF / commercial providers | `states/ny/business-tax.md`, `states/ny/income-tax.md` | 导航级 |
 | Commercial services | Payroll administration, HR, PEO and benefits administration | DOL/WCB/DFS / commercial providers | `states/ny/employer-payroll.md` | 导航级 |
-| Commercial services | Sales-tax registration, filings and certificate management | DTF / commercial providers | `states/ny/sales-use-tax.md` | 导航级 |
+| Commercial services | Sales tax registration and filing | DTF / commercial providers | `states/ny/sales-use-tax.md` | 导航级 |
 | Commercial services | Permit and license research/application support | Business Express / commercial providers | `states/ny/licenses-permits.md` | 导航级 |
 | Commercial services | Registered office, virtual office, mail receipt and forwarding | DOS / commercial providers | `states/ny/entity-registration.md` | 导航级 |
 | Commercial services | Apostille, authentication, certified copies and document retrieval | DOS / commercial providers | `states/ny/entity-registration.md`, `states/ny/other-compliance.md` | 导航级 |
-| Commercial services | Compliance calendar, annual report and entity monitoring | DOS / commercial providers | `states/ny/entity-registration.md` | 导航级 |
+| Commercial services | Compliance calendar and entity monitoring | DOS / commercial providers | `states/ny/entity-registration.md` | 导航级 |
 | Commercial services | Tax controversy, audit representation and resolution | DTF / licensed professionals | `states/ny/tax-administration.md` | 导航级 |
-| Commercial services | Business insurance brokerage and workers' compensation coverage | DFS/WCB / commercial providers | `states/ny/employer-payroll.md`, `states/ny/other-compliance.md` | 导航级 |
+| Commercial services | Business insurance brokerage and workers’ compensation coverage | DFS/WCB / commercial providers | `states/ny/employer-payroll.md`, `states/ny/other-compliance.md` | 导航级 |
 | Commercial services | Trademark search/filing and intellectual-property legal services | DOS/USPTO / commercial providers | `states/ny/other-compliance.md` | 导航级 |
 | Entity—NY state transparency | NY LLC Transparency Act (LLCTA): foreign-country-formed LLCs authorized in NY; distinguish NY/domestic U.S.-state LLC exclusions; disclosures, exemptions, timing and enforcement | NY DOS / NY LLC Law | `states/ny/entity-registration.md`, `states/ny/verification-notes.md` | 专题级 |
 | Entity—federal transparency | Corporate Transparency Act / FinCEN Beneficial Ownership Information (BOI): federal scope, exemptions, deadlines, status | FinCEN | `states/ny/entity-registration.md` | 导航级 |
-| DOS—business filings | Domestic and foreign corporation/LLC formation, authority, annual/biennial filings, certificates, copies and expedited service | NY DOS Division of Corporations | `states/ny/entity-registration.md` | 导航级 |
-| DOS—entity maintenance | Amendments, mergers, conversions, dissolution, surrender, termination, status and service of process | NY DOS Division of Corporations | `states/ny/entity-registration.md` | 导航级 |
+| DOS—corporation services | DOS filing-service inventory: formation/authority, maintenance, records, statements, certificates, service of process and UCC; user-facing lifecycle topics are mapped separately under Entity | NY DOS Division of Corporations, State Records and UCC | `states/ny/entity-registration.md` | 导航级 |
 | DOS—UCC | Financing statements, amendments, continuations, searches and UCC information | NY DOS UCC | `states/ny/entity-registration.md` | 导航级 |
 | DOS—state records | State records access, certified records and filing/document retrieval | NY DOS State Records | `states/ny/other-compliance.md` | 导航级 |
 | DOS—marks and licensing | NY trademarks/service marks and DOS-administered licenses/programs | NY DOS | `states/ny/entity-registration.md`, `states/ny/licenses-permits.md` | 导航级 |
@@ -128,7 +130,7 @@ Coverage describes NY reference depth, not whether a legal obligation exists. **
 | NYC tax—other | E-911 Surcharge for Telecommunications Services; Horse Race Admission Tax; Hotel Room Occupancy Tax; Annual Report of Fire Premiums Tax Upon Foreign and Alien Insurers | NYC DOF | `states/ny/local-nyc.md`, `states/ny/special-taxes.md` | 导航级 |
 | NY Business Express—industries | Food/restaurant, professional, construction, financial, liquor, cannabis, fuel/transport, environmental and local-premises permit discovery | Business Express / program regulator / local agency | `states/ny/licenses-permits.md`, `states/ny/special-taxes.md` | 导航级 |
 | DOL business services | Employer and workforce-service entry points, recruitment assistance, labor standards and UI routes | NY DOL | `states/ny/employer-payroll.md` | 导航级 |
-| WCB employer services | Coverage requirements, insurance/self-insurance, coverage search and compliance routes | NY Workers' Compensation Board | `states/ny/employer-payroll.md` | 导航级 |
+| WCB employer services | Coverage exemptions/self-insurance administration and coverage search; workers’ compensation insurance duty is cross-referenced to Tax—payroll and is not counted again | NY Workers' Compensation Board | `states/ny/employer-payroll.md` | 导航级 |
 | State Liquor Authority services | Retail license application, renewal, modification, temporary permit and licensee guidance | NY SLA | `states/ny/licenses-permits.md`, `states/ny/special-taxes.md` | 导航级 |
 | Office of Cannabis Management services | License application and lifecycle, program guidance, local government resources and compliance | NY OCM | `states/ny/licenses-permits.md`, `states/ny/special-taxes.md` | 导航级 |
 | Charities Bureau services | Charity registration, annual financial reports, exemptions, fundraising and organization search | NY Attorney General Charities Bureau | `states/ny/other-compliance.md` | 导航级 |

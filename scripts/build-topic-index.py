@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import re
 import sys
+import unicodedata
+from urllib.parse import urlparse
 from collections import Counter
 from pathlib import Path
 
@@ -14,6 +16,11 @@ STATUSES = ("专题级", "导航级", "未覆盖")
 
 def split_row(line: str) -> list[str]:
     return [cell.strip() for cell in line.strip().strip("|").split("|")]
+
+
+def normalize_topic(value: str) -> str:
+    value = unicodedata.normalize("NFKD", value).casefold()
+    return re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", value)
 
 
 def inspect_catalog(path: Path) -> tuple[int, Counter[str], list[str]]:
@@ -44,7 +51,13 @@ def inspect_catalog(path: Path) -> tuple[int, Counter[str], list[str]]:
     if not table_started:
         issues.append(f"{path.name}: no table with a Coverage column")
     counts = Counter()
+    seen_topics = {}
     for line_number, cells in rows:
+        normalized = normalize_topic(cells[1])
+        if normalized in seen_topics:
+            issues.append(f"{path.name}:{line_number}: duplicate topic {cells[1]!r}; first seen on line {seen_topics[normalized]}")
+        else:
+            seen_topics[normalized] = line_number
         status = cells[-1]
         if status not in STATUSES:
             issues.append(f"{path.name}:{line_number}: invalid coverage status {status!r}")
@@ -59,6 +72,47 @@ def inspect_catalog(path: Path) -> tuple[int, Counter[str], list[str]]:
                 continue
             if not target.is_file():
                 issues.append(f"{path.name}:{line_number}: missing reference {reference}")
+    source_text = (pack_root / "sources.md").read_text(encoding="utf-8")
+    allowed_domains = set(re.findall(r"`([a-z0-9.-]+\.(?:gov|ny\.gov|org|com))`", source_text, re.I))
+    federal_domains = {"irs.gov", "uscode.house.gov", "ecfr.gov", "fincen.gov", "govinfo.gov", "dol.gov"}
+    inventory_text = (pack_root / "inventory-log.md").read_text(encoding="utf-8")
+    for markdown_file in sorted(pack_root.glob("*.md")):
+        if markdown_file.name in {"commercial-services-inventory.md", "inventory-log.md"}:
+            continue
+        for url in re.findall(r"https?://[^\s)\]>]+", markdown_file.read_text(encoding="utf-8")):
+            host = (urlparse(url.rstrip(".,;" )).hostname or "").lower()
+            host = host.removeprefix("www.")
+            if host and not any(host == domain.lower().removeprefix("www.") or host.endswith("." + domain.lower().removeprefix("www.")) for domain in allowed_domains | federal_domains):
+                issues.append(f"{markdown_file.relative_to(ROOT)}: URL host {host!r} is not in the NY or federal source allowlist")
+    commercial_file = pack_root / "commercial-services-inventory.md"
+    commercial_text = commercial_file.read_text(encoding="utf-8")
+    census_rows = re.findall(r"^\| ([^|]+) \| (\d+) evidenced \| ([^|]+) \| ([^|]+) \|$", commercial_text, re.M)
+    evidence_section = commercial_text.split("## Provider evidence log", 1)[-1]
+    evidence_rows = [line for line in evidence_section.splitlines() if line.startswith("| ") and "---" not in line and "No provider pages" not in line]
+    for category, reported, status, reference in census_rows:
+        evidence_count = sum(1 for line in evidence_rows if line.startswith("| " + category + " |"))
+        if evidence_count != int(reported):
+            issues.append(f"{commercial_file.relative_to(ROOT)}: {category!r} reports {reported} providers but has {evidence_count} evidence rows")
+    logged_link_dates = {}
+    for line in inventory_text.splitlines():
+        for url in re.findall(r"https?://[^\s)\]>]+", line):
+            logged_link_dates[url.rstrip(".,;")] = bool(re.search(r"20\d{2}-\d{2}-\d{2}", line))
+    for topic_file in sorted(pack_root.glob("*.md")):
+        if topic_file.name in {"profile.md", "sources.md", "inventory-log.md", "commercial-services-inventory.md", "verification-notes.md"}:
+            continue
+        text = topic_file.read_text(encoding="utf-8")
+        if "Known pitfalls" not in text:
+            issues.append(f"{topic_file.relative_to(ROOT)}: missing Known pitfalls")
+        if "Recommended second-source" not in text:
+            issues.append(f"{topic_file.relative_to(ROOT)}: missing Recommended second-source type")
+        for line_number, line in enumerate(text.splitlines(), start=1):
+            if re.search(r"(?:\$\s?\d|\b\d+(?:\.\d+)?%|\b20\d{2}-\d{2}-\d{2}\b|\b\d+\s+(?:calendar\s+)?days?\b)", line, re.I) and not re.search(r"观察值|访问日期|accessed|verified|tax-year|current-year|示例，须核对当年数据", line):
+                issues.append(f"{topic_file.relative_to(ROOT)}:{line_number}: possible hard-coded changing value; mark as an observation or remove")
+        if any(cells[-1] == "专题级" and topic_file.name in cells[3] for _, cells in rows):
+            chapter_urls = set(re.findall(r"https?://[^\s)\]>]+", text))
+            opened = sum(1 for url in chapter_urls if logged_link_dates.get(url.rstrip(".,;")))
+            if opened < 3:
+                issues.append(f"{topic_file.relative_to(ROOT)}: 专题级 requires 3 dated official deep links in inventory-log.md")
     return len(rows), counts, issues
 
 

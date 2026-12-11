@@ -1,6 +1,6 @@
 # U.S. State Tax Advisor Codex Skill
 
-This is an installable Codex Skill. `SKILL.md` is the entry point; shared procedures and jurisdiction data live in `references/`. New York is the only populated jurisdiction. Other jurisdictions are intentionally not pre-populated.
+This is an installable Codex Skill. `SKILL.md` is the entry point; shared procedures and jurisdiction data live in `references/`. New York is the only populated jurisdiction. Other jurisdictions are intentionally not pre-populated. A jurisdiction can be served once its own pack passes the completion checklist; cross-jurisdiction comparison and routing wait until all related packs are complete.
 
 ## Install
 
