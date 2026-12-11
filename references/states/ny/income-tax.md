@@ -1,0 +1,10 @@
+# Individual Income Tax
+**Authorities:** NY DTF; NYC DOF; Yonkers/local authorities as applicable; IRS for federal layer.
+**Topics:** resident/nonresident/part-year returns, domicile, statutory residency, NYC/Yonkers, remote work/convenience rule, retirement, crypto, gambling, estimates, sourcing, credits, withholding.
+**Official entry points:** [DTF](https://www.tax.ny.gov/); [NYC DOF](https://www.nyc.gov/site/finance/index.page); [NY statutes](https://www.nysenate.gov/legislation/laws/TAX).
+**Forms:** Confirm current form and tax year from DTF's official forms directory before naming.
+**Search terms:** NY resident/nonresident income tax; domicile; statutory residency; convenience of employer; Yonkers nonresident earnings tax.
+## Known pitfalls
+NYC/Yonkers local status is separate from NY State; domicile differs from statutory residency; day counts and abode facts are year-specific; remote-work sourcing may differ from where work was physically done. Federal treatment does not automatically equal NY treatment.
+## Recommended second-source type
+Tax Law/NYCRR plus current DTF instructions; local tax claim also needs the locality's official code or DOF guidance.
