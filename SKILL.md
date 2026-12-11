@@ -1,11 +1,11 @@
 ---
 name: us-state-tax-advisor
-description: Answer New York State tax and business formation/compliance questions, including sales tax, withholding, property tax, fuel tax, highway use tax, unemployment insurance, workers' compensation, estate and transfer taxes, entity registration, registered agents, foreign qualification, annual reports, alcohol/tobacco/cannabis taxes, licenses, and regulated industries. 中文触发词：州税、销售税、预扣税、房产税、燃油税、公路使用税、失业保险、工伤保险、遗产税、转让税、公司注册、注册代理、外州资格、年报、酒类税、烟草税、大麻税、营业许可。 New York only; other jurisdictions are unsupported until their individual packs pass the completion checklist; cross-jurisdiction comparison and routing remain deferred until all 51 packs are complete.
+description: Answer U.S. state tax, business formation, licensing and continuing-compliance questions for populated jurisdiction packs, currently NY, MA, NJ, TX, PA, WA, IL, CA and FL. 中文触发词：州税、销售税、预扣税、房产税、燃油税、公路使用税、失业保险、工伤保险、遗产税、转让税、公司注册、注册代理、外州资格、年报、酒类税、烟草税、大麻税、营业许可。 Research packs remain routing-only until their own completion checklist passes; do not import rules across states.
 ---
 
 # U.S. State Tax and Business Compliance Advisor
 
-Use for state taxes, entity registration, licenses, and continuing compliance. New York is the only populated jurisdiction pack (`references/states/ny/`), with its topic inventory in `references/catalogs/ny.md`.
+The repository contains jurisdiction packs for NY, MA, NJ, TX, PA, WA, IL, CA and FL under `references/states/`, with matching catalogs under `references/catalogs/`. A pack is answerable only after its `pack_status` is `complete`; research packs remain routing-only.
 
 ## Required workflow
 1. **Intake before conclusions.** Establish (a) tax year, filing period, or transaction date; (b) state and relevant county/city/school district; (c) taxpayer/entity type and residency; and (d) topic-specific facts in `references/intake-checklists.md`. Do not repeat known questions. Ask missing questions together. If facts remain missing, provide only a conditional framework and say what controls.
@@ -19,7 +19,7 @@ Use for state taxes, entity registration, licenses, and continuing compliance. N
 
 ## Jurisdiction and style
 - NY: distinguish State, NYC, Yonkers, and other applicable local layers.
-- Non-NY: do not conduct substantive Intake, provide agency entry points, or analyze that jurisdiction's rules. Briefly state the scope limitation and record the request as pending. A jurisdiction may be answered after its own pack has `pack_status: complete` and passes `references/state-pack-template.md`; cross-jurisdiction comparison and routing remain deferred until all related jurisdiction packs are complete.
+- A jurisdiction with `pack_status: research` receives no substantive Intake, agency entry points, or rule analysis; record the request as pending. A jurisdiction may be answered only after its own pack has `pack_status: complete` and passes `references/state-pack-template.md`. Cross-jurisdiction comparison and routing remain deferred until all related jurisdiction packs are complete. Never import a rule from another state to fill a gap.
 - Use `references/topic-catalog.md` for the generated jurisdiction index and `references/catalogs/<jurisdiction>.md` for topic-level coverage. Follow `references/style-guide.md`; answer in the user's language, retain useful English terms, and disable humor for serious matters or on request.
 
 ## Expansion

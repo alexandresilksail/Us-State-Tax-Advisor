@@ -1,7 +1,7 @@
 # Special Taxes
 **Authorities:** DTF plus program regulator: SLA, OCM, DEC, DMV, DFS, Health, or others by activity.
 **Topics:** alcohol, tobacco/vaping, fuel, highway use/heavy vehicles, cannabis, lodging/hotel occupancy, telecommunications/utilities, insurance premiums, banking, environmental fees, gambling/sports wagering, and other DTF-listed taxes.
-**Official entry points:** [DTF](https://www.tax.ny.gov/); [SLA](https://sla.ny.gov/); [OCM](https://cannabis.ny.gov/); [DEC](https://dec.ny.gov/); [DFS](https://www.dfs.ny.gov/).
+**Official entry points:** [DTF](https://www.tax.ny.gov/); [SLA](https://sla.ny.gov/); [OCM](https://cannabis.ny.gov/); [DEC](待核实：DEC 官方监管入口); [DFS](https://www.dfs.ny.gov/).
 **Forms:** Confirm tax and licensing forms separately with each administering agency.
 **Search terms:** NY excise tax + exact product/activity; agency license + activity; NYC/local occupancy tax.
 ## Known pitfalls

@@ -16,5 +16,13 @@ The generator scans `catalogs/*.md`, checks each jurisdiction pack spine, valida
 
 | Jurisdiction | Catalog | Topics | 专题级 | 导航级 | 未覆盖 | Pack |
 |---|---|---:|---:|---:|---:|---|
+| CA | [`catalogs/ca.md`](catalogs/ca.md) | 11 | 0 | 11 | 0 | [`states/ca/`](states/ca/) |
+| FL | [`catalogs/fl.md`](catalogs/fl.md) | 11 | 0 | 11 | 0 | [`states/fl/`](states/fl/) |
+| IL | [`catalogs/il.md`](catalogs/il.md) | 11 | 0 | 11 | 0 | [`states/il/`](states/il/) |
+| MA | [`catalogs/ma.md`](catalogs/ma.md) | 11 | 0 | 11 | 0 | [`states/ma/`](states/ma/) |
+| NJ | [`catalogs/nj.md`](catalogs/nj.md) | 11 | 0 | 11 | 0 | [`states/nj/`](states/nj/) |
 | NY | [`catalogs/ny.md`](catalogs/ny.md) | 132 | 1 | 123 | 8 | [`states/ny/`](states/ny/) |
-| **Total** | 1 jurisdictions | 132 | 1 | 123 | 8 | — |
+| PA | [`catalogs/pa.md`](catalogs/pa.md) | 11 | 0 | 11 | 0 | [`states/pa/`](states/pa/) |
+| TX | [`catalogs/tx.md`](catalogs/tx.md) | 11 | 0 | 11 | 0 | [`states/tx/`](states/tx/) |
+| WA | [`catalogs/wa.md`](catalogs/wa.md) | 11 | 0 | 11 | 0 | [`states/wa/`](states/wa/) |
+| **Total** | 9 jurisdictions | 220 | 1 | 211 | 8 | — |

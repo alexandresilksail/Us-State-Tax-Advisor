@@ -73,7 +73,7 @@ def inspect_catalog(path: Path) -> tuple[int, Counter[str], list[str]]:
             if not target.is_file():
                 issues.append(f"{path.name}:{line_number}: missing reference {reference}")
     source_text = (pack_root / "sources.md").read_text(encoding="utf-8")
-    allowed_domains = set(re.findall(r"`([a-z0-9.-]+\.(?:gov|ny\.gov|org|com))`", source_text, re.I))
+    allowed_domains = {(urlparse(url).hostname or "").lower().removeprefix("www.") for url in re.findall(r"https?://[^\s)\]>]+", source_text)}
     federal_domains = {"irs.gov", "uscode.house.gov", "ecfr.gov", "fincen.gov", "govinfo.gov", "dol.gov"}
     inventory_text = (pack_root / "inventory-log.md").read_text(encoding="utf-8")
     for markdown_file in sorted(pack_root.glob("*.md")):
@@ -83,7 +83,7 @@ def inspect_catalog(path: Path) -> tuple[int, Counter[str], list[str]]:
             host = (urlparse(url.rstrip(".,;" )).hostname or "").lower()
             host = host.removeprefix("www.")
             if host and not any(host == domain.lower().removeprefix("www.") or host.endswith("." + domain.lower().removeprefix("www.")) for domain in allowed_domains | federal_domains):
-                issues.append(f"{markdown_file.relative_to(ROOT)}: URL host {host!r} is not in the NY or federal source allowlist")
+                issues.append(f"{markdown_file.relative_to(ROOT)}: URL host {host!r} is not in the jurisdiction or federal source allowlist")
     commercial_file = pack_root / "commercial-services-inventory.md"
     commercial_text = commercial_file.read_text(encoding="utf-8")
     census_rows = re.findall(r"^\| ([^|]+) \| (\d+) evidenced \| ([^|]+) \| ([^|]+) \|$", commercial_text, re.M)
@@ -98,7 +98,7 @@ def inspect_catalog(path: Path) -> tuple[int, Counter[str], list[str]]:
         for url in re.findall(r"https?://[^\s)\]>]+", line):
             logged_link_dates[url.rstrip(".,;")] = bool(re.search(r"20\d{2}-\d{2}-\d{2}", line))
     for topic_file in sorted(pack_root.glob("*.md")):
-        if topic_file.name in {"profile.md", "sources.md", "inventory-log.md", "commercial-services-inventory.md", "verification-notes.md"}:
+        if topic_file.name in {"profile.md", "sources.md", "inventory-log.md", "commercial-services-inventory.md", "verification-notes.md", "overview.md"}:
             continue
         text = topic_file.read_text(encoding="utf-8")
         if "Known pitfalls" not in text:
