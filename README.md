@@ -1,6 +1,6 @@
 # U.S. State Tax Advisor Codex Skill
 
-This is an installable Codex Skill. `SKILL.md` is the entry point; shared procedures and jurisdiction data live in `references/`. Populated packs currently include NY, MA, NJ, TX, PA, WA, IL, CA and FL. Each pack remains research-only until it passes the completion checklist; cross-jurisdiction comparison and routing remain deferred until all related packs are complete.
+This is an installable Codex Skill. `SKILL.md` is the entry point; shared procedures and jurisdiction data live in `references/`. See `references/topic-catalog.md` for currently indexed jurisdiction packs and status counts.
 
 ## Install
 
@@ -18,7 +18,7 @@ Place the `us-state-tax-advisor` folder in a Codex skills directory such as `.ag
 
 - `references/topic-catalog.md`: generated jurisdiction links and coverage statistics.
 - `references/catalogs/<id>.md`: jurisdiction topic inventories and coverage mappings.
-- `references/states/<id>/`: state-specific packs; current packs include NY, MA, NJ, TX, PA, WA, IL, CA and FL.
+- `references/states/<id>/`: state-specific packs discovered through the generated index.
 - `references/state-pack-template.md`: profile-driven expansion process.
 - `evals/ny-test-cases.md`: expected behaviors for NY and cross-jurisdiction handling.
 

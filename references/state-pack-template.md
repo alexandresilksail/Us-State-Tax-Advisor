@@ -1,55 +1,50 @@
 # State Pack Template and Completion Standard
 
-Use only when explicitly asked to add a jurisdiction. Never create unrequested jurisdiction content. The directory layout is consistent; topic-file count and boundaries are evidence-driven and may differ by jurisdiction.
+Use only when explicitly asked to add a jurisdiction. Keep all jurisdiction-specific facts below `references/states/<id>/`; keep catalogs one file per jurisdiction. The generated `topic-catalog.md` is only an index.
+
+## Pack status table — single source of truth
+
+| pack_status | Required evidence | Allowed behavior |
+|---|---|---|
+| scaffold | Required structural skeleton only; no verified official inventory | Do not answer. State that the jurisdiction is not supported yet and record the request as pending. |
+| routing | Official entry pages were actually opened and recorded with title, URL, access date and visible service scope | Intake is allowed and verified agency entry points may be given. Do not analyze rules or state substantive conclusions. |
+| research | Topic research is underway; use only recorded and live-rechecked sources | Answer with all key conclusions capped at Medium confidence and explicitly state “该州资料包未完成”. |
+| complete | Every applicable completion item below passes | Answer normally, subject to live answer-time research and verification. Cross-jurisdiction comparisons require every involved pack to be complete. |
+
+All runtime documents must refer to this table and must not restate status permissions.
 
 ## Required pack spine
 
-Every populated jurisdiction has these files under `references/states/<jurisdiction>/`:
-
-- `profile.md`: jurisdiction ID, local-layer type, state-specific laws, and configured file variants.
-- `overview.md`: agencies and high-level tax/business-service routing.
-- `sources.md`: official-domain whitelist and agency entry points.
-- `inventory-log.md`: official service pages actually opened, with URLs, titles, access dates, and listed services.
-- `commercial-services-inventory.md`: candidate market categories and provider evidence, including below-threshold categories.
-- `verification-notes.md`: jurisdiction-specific pitfalls and recommended second-source types.
-
-Create topic references only for topics present in that jurisdiction's researched catalog. Do not create empty or copied chapters to match another jurisdiction. Create a local-layer file only when `profile.md` declares one in `file_variants`.
+Each pack contains `profile.md`, `overview.md`, `sources.md`, `inventory-log.md`, `commercial-services-inventory.md`, and `verification-notes.md`. Topic references and local-layer files are evidence-driven; do not create empty or copied chapters.
 
 ## Profile schema
 
-Use YAML frontmatter with these fields:
-
 ```yaml
-jurisdiction: XX
-local_layer_type: city-income-tax
+jurisdiction: xx
+jurisdiction_type: state
+pack_status: scaffold
+local_layers: []
 state_specific_laws: []
 file_variants:
   local_layer: null
+  intake_extra: null
+special_regimes: []
 ```
 
-`local_layer_type` describes the jurisdiction's local tax structure; allowed values are `city-income-tax`, `local-surcharge-only`, and `none`. It is not a taxpayer-specific legal conclusion. List state-specific laws by official short name and research them in relevant topic references. `file_variants.local_layer` is null when no dedicated local-layer file is needed.
+For a scaffold only, `local_layers: []` means unresolved; routing or higher must declare at least one verified value. Required fields: `jurisdiction` (lowercase directory ID), `jurisdiction_type` (`state` or `district`), `pack_status`, `local_layers` (list drawn from `city-income-tax`, `county-income-tax`, `local-sales-tax`, `local-business-tax`, `home-rule-admin`, `none`), `state_specific_laws`, `file_variants`, and `special_regimes`. The `special_regimes` list may include items such as `no-personal-income-tax`, `no-general-sales-tax`, and `monopolistic-workers-comp`; it may be empty. Every non-null file variant must exist inside the pack.
 
-## Research sequence
+## Research and completion checklist
 
-1. Inventory official business filing services; tax business and individual services; labor/UI/workers' compensation; industry regulators; charities; business portals; and relevant local government services. Record only pages actually opened in `inventory-log.md`.
-2. Compare public offerings from independent service providers. A service category qualifies as major only after at least 20 independent providers publicly list it. Count a provider once per category per jurisdiction only when evidence shows it offers the service in that jurisdiction; a national provider may count once locally when public materials establish local availability. Deduplicate commonly controlled brands and record provider, page title, URL, access date, and evidence. Do not infer profitability; retain below-threshold categories without calling them major.
-3. Build the official-domain whitelist, separating state, local, and federal sources.
-4. Build `references/catalogs/<jurisdiction>.md` with columns: category, topic/service, lead authority, pack-relative reference files, and coverage. Map rows to actual files in the pack.
-5. Create topic references based on that jurisdiction's actual laws, agency services, and inventory. Each topic reference includes known pitfalls and recommended second-source type. Confirm official forms before listing them.
-6. Check source dates, effective years, two-source support, conflicts, local overlays, and cross-jurisdiction isolation. Do not hard-code current rates, thresholds, deadlines, or unverified form numbers.
-7. Update intake/evaluations only where jurisdiction-specific facts require it. Keep shared workflow and generic evaluation behavior in shared references.
-8. Run `python scripts/build-topic-index.py` to validate catalogs and refresh the generated index.
+1. Inventory official business filing, tax, labor/insurance, industry-regulator, charity, business-portal and relevant local services. Log only pages actually opened, with real page title, URL, access date and visible service list.
+2. Build the jurisdiction's official-domain whitelist from reviewed official sources. Separate federal sources and distinguish legal authority from filing systems.
+3. Build the catalog from actual official inventories. Every row maps to an existing pack reference and has a specific lead authority and honest coverage grade.
+4. Create only topic files justified by that jurisdiction's rules and service inventory. Each topic file has authorities, verified official deep links, forms only when opened and confirmed, search terms, Known pitfalls, and Recommended second-source type.
+5. Commercial services use the shared schema in `commercial-services-inventory.md`. A category is major only after 20 independent provider records, each with a verified public service page and local availability. Deduplicate brands by parent company.
+6. Verify year, effective dates, local overlays, exceptions, cross-jurisdiction isolation, and two-source support. Do not hard-code current values in research guidance.
+7. Run `python scripts/validate.py` and the test suite; regenerate the index only after validation succeeds.
 
-## Completion checklist
+A pack is `complete` only when all applicable official inventories and catalog topics are accounted for, commercial-service categories are accurately classified against the 20-provider evidence threshold, topic references meet their declared coverage, cross-jurisdiction isolation passes, and all machine-checkable validation succeeds. Do not infer completion from file count.
 
-- [ ] Required pack files are present and profile fields are valid.
-- [ ] Official inventories cover business filings, tax, labor/insurance, industry, charities, portals, and relevant local services; evidence reflects pages actually opened.
-- [ ] Each asserted major commercial service category has 20 individually evidenced independent providers in that jurisdiction; national providers count only with local-availability evidence.
-- [ ] Catalog rows point to real pack files and use a valid coverage label.
-- [ ] Topic chapters reflect this jurisdiction; no empty placeholders or copied foreign rules.
-- [ ] Topic files include known pitfalls and recommended second-source types.
-- [ ] Current numbers and forms are verified live; no static current rate, threshold, or deadline is asserted.
-- [ ] Unsupported topics stay guidance-only; no cross-jurisdiction rule leakage.
-- [ ] Index generation succeeds and reports topic counts by coverage state.
-- [ ] Set `pack_status: complete` only after every applicable item in this checklist passes; otherwise retain `research`.
-- [ ] This jurisdiction may be served once its own pack is complete. Cross-jurisdiction comparison and routing remain deferred until all related jurisdiction packs are complete.
+## Scaffold command
+
+`python scripts/scaffold-state.py --state <id>` creates only the required skeleton with `pack_status: scaffold`, “待核实” content and no URLs, providers or dates. It refuses an existing target. Research and catalog rows are added only after official inventory pages have actually been opened and logged.

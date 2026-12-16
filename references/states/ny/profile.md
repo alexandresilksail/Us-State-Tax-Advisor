@@ -1,11 +1,18 @@
 ---
-jurisdiction: NY
+jurisdiction: ny
+jurisdiction_type: state
 pack_status: research
-local_layer_type: city-income-tax
+local_layers:
+  - city-income-tax
+  - local-sales-tax
+  - local-business-tax
+  - home-rule-admin
 state_specific_laws:
   - New York LLC Transparency Act (LLCTA)
 file_variants:
   local_layer: local-nyc.md
+  intake_extra: intake-extra.md
+special_regimes: []
 topic_files: generated-from-jurisdiction-catalog
 ---
 
@@ -13,8 +20,12 @@ topic_files: generated-from-jurisdiction-catalog
 
 This profile selects New York-specific routing and file variants. It does not replace live legal research.
 
+## Why this pack remains research
+
+The commercial-service census is below the 20-independent-provider threshold in every listed category. The catalog still contains navigation-level and uncovered topics, and the official-service inventory is explicitly incomplete. Therefore the pack has not passed the template completion checklist.
+
 - Catalog: `../../catalogs/ny.md`
 - Pack directory: `.`
 - Local layer: New York City and other applicable local tax material in `local-nyc.md`.
 - State-specific law: LLCTA must remain distinct from federal FinCEN BOI reporting.
-- Topic files: retain only topics supported by the New York official inventory and verified research. Do not create empty files to mirror another jurisdiction.
+- Intake additions: `intake-extra.md` contains NY-specific residency and payroll facts.

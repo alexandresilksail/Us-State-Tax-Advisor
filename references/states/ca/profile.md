@@ -1,13 +1,15 @@
 ---
-jurisdiction: CA
-pack_status: research
-local_layer_type: local-surcharge-only
+jurisdiction: ca
+jurisdiction_type: state
+pack_status: scaffold
+local_layers: []
 state_specific_laws: []
 file_variants:
-  local_layer: local-overview.md
-topic_files: generated-from-jurisdiction-catalog
+  local_layer: null
+  intake_extra: null
+special_regimes: []
 ---
 
-# California Jurisdiction Profile
+# Scaffold
 
-This is a state-specific research pack. It is not a substitute for live answer-time verification. Do not import another state's rates, thresholds, forms or deadlines.
+待核实。This pack contains no researched jurisdiction-specific guidance.

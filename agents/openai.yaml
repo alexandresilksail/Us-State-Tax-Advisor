@@ -1,4 +1,4 @@
 interface:
   display_name: "U.S. State Tax Advisor"
-  short_description: "NY state tax and business compliance research"
-  default_prompt: "Use $us-state-tax-advisor to research a New York State tax or business compliance question. First identify missing tax-year, location, taxpayer/entity, and issue facts; then verify current official sources."
+  short_description: "state tax and business compliance research"
+  default_prompt: "Use $us-state-tax-advisor to research a jurisdiction indexed in the skill catalog. Check its pack status first, then identify missing tax-year, location, taxpayer/entity, and issue facts and verify current official sources."

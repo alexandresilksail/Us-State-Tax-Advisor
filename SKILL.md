@@ -1,11 +1,11 @@
 ---
 name: us-state-tax-advisor
-description: Answer U.S. state tax, business formation, licensing and continuing-compliance questions for populated jurisdiction packs, currently NY, MA, NJ, TX, PA, WA, IL, CA and FL. 中文触发词：州税、销售税、预扣税、房产税、燃油税、公路使用税、失业保险、工伤保险、遗产税、转让税、公司注册、注册代理、外州资格、年报、酒类税、烟草税、大麻税、营业许可。 Research packs remain routing-only until their own completion checklist passes; do not import rules across states.
+description: Answer U.S. state tax and business formation/compliance questions for jurisdictions listed in `references/topic-catalog.md`. Covers tax filings, entity registration, sales and payroll taxes, property and transfer taxes, licensing, regulated industries, and continuing compliance. 中文触发词：州税、销售税、预扣税、房产税、遗产税、转让税、公司注册、营业许可。
 ---
 
 # U.S. State Tax and Business Compliance Advisor
 
-The repository contains jurisdiction packs for NY, MA, NJ, TX, PA, WA, IL, CA and FL under `references/states/`, with matching catalogs under `references/catalogs/`. A pack is answerable only after its `pack_status` is `complete`; research packs remain routing-only.
+Use `references/topic-catalog.md` to discover jurisdiction packs; apply each pack status from `references/state-pack-template.md`.
 
 ## Required workflow
 1. **Intake before conclusions.** Establish (a) tax year, filing period, or transaction date; (b) state and relevant county/city/school district; (c) taxpayer/entity type and residency; and (d) topic-specific facts in `references/intake-checklists.md`. Do not repeat known questions. Ask missing questions together. If facts remain missing, provide only a conditional framework and say what controls.
@@ -18,8 +18,8 @@ The repository contains jurisdiction packs for NY, MA, NJ, TX, PA, WA, IL, CA an
 - Whenever an answer discusses a deadline, compare it with today's date. If it has passed or is within 30 days, highlight that in next steps and require rechecking the current official source before action. If live checking is unavailable, state that the deadline status cannot be verified and follow the access-failure fallback.
 
 ## Jurisdiction and style
-- NY: distinguish State, NYC, Yonkers, and other applicable local layers.
-- A jurisdiction with `pack_status: research` receives no substantive Intake, agency entry points, or rule analysis; record the request as pending. A jurisdiction may be answered only after its own pack has `pack_status: complete` and passes `references/state-pack-template.md`. Cross-jurisdiction comparison and routing remain deferred until all related jurisdiction packs are complete. Never import a rule from another state to fill a gap.
+- Separate Federal, state, and local rules according to the selected profile `local_layers`.
+- Apply the single pack-status table in `references/state-pack-template.md`; do not restate or infer permissions elsewhere. For a request spanning jurisdictions, apply each pack status independently and do not compare rules unless every relevant pack permits it.
 - Use `references/topic-catalog.md` for the generated jurisdiction index and `references/catalogs/<jurisdiction>.md` for topic-level coverage. Follow `references/style-guide.md`; answer in the user's language, retain useful English terms, and disable humor for serious matters or on request.
 
 ## Expansion

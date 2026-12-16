@@ -1,0 +1,206 @@
+# Jurisdiction Registry
+jurisdictions:
+  - id: al
+    name: Alabama
+    type: state
+    pack_status: scaffold
+  - id: ak
+    name: Alaska
+    type: state
+    pack_status: scaffold
+  - id: az
+    name: Arizona
+    type: state
+    pack_status: scaffold
+  - id: ar
+    name: Arkansas
+    type: state
+    pack_status: scaffold
+  - id: ca
+    name: California
+    type: state
+    pack_status: scaffold
+  - id: co
+    name: Colorado
+    type: state
+    pack_status: scaffold
+  - id: ct
+    name: Connecticut
+    type: state
+    pack_status: scaffold
+  - id: de
+    name: Delaware
+    type: state
+    pack_status: scaffold
+  - id: fl
+    name: Florida
+    type: state
+    pack_status: scaffold
+  - id: ga
+    name: Georgia
+    type: state
+    pack_status: scaffold
+  - id: hi
+    name: Hawaii
+    type: state
+    pack_status: scaffold
+  - id: id
+    name: Idaho
+    type: state
+    pack_status: scaffold
+  - id: il
+    name: Illinois
+    type: state
+    pack_status: scaffold
+  - id: in
+    name: Indiana
+    type: state
+    pack_status: scaffold
+  - id: ia
+    name: Iowa
+    type: state
+    pack_status: scaffold
+  - id: ks
+    name: Kansas
+    type: state
+    pack_status: scaffold
+  - id: ky
+    name: Kentucky
+    type: state
+    pack_status: scaffold
+  - id: la
+    name: Louisiana
+    type: state
+    pack_status: scaffold
+  - id: me
+    name: Maine
+    type: state
+    pack_status: scaffold
+  - id: md
+    name: Maryland
+    type: state
+    pack_status: scaffold
+  - id: ma
+    name: Massachusetts
+    type: state
+    pack_status: scaffold
+  - id: mi
+    name: Michigan
+    type: state
+    pack_status: scaffold
+  - id: mn
+    name: Minnesota
+    type: state
+    pack_status: scaffold
+  - id: ms
+    name: Mississippi
+    type: state
+    pack_status: scaffold
+  - id: mo
+    name: Missouri
+    type: state
+    pack_status: scaffold
+  - id: mt
+    name: Montana
+    type: state
+    pack_status: scaffold
+  - id: ne
+    name: Nebraska
+    type: state
+    pack_status: scaffold
+  - id: nv
+    name: Nevada
+    type: state
+    pack_status: scaffold
+  - id: nh
+    name: New Hampshire
+    type: state
+    pack_status: scaffold
+  - id: nj
+    name: New Jersey
+    type: state
+    pack_status: scaffold
+  - id: nm
+    name: New Mexico
+    type: state
+    pack_status: scaffold
+  - id: ny
+    name: New York
+    type: state
+    pack_status: research
+  - id: nc
+    name: North Carolina
+    type: state
+    pack_status: scaffold
+  - id: nd
+    name: North Dakota
+    type: state
+    pack_status: scaffold
+  - id: oh
+    name: Ohio
+    type: state
+    pack_status: scaffold
+  - id: ok
+    name: Oklahoma
+    type: state
+    pack_status: scaffold
+  - id: or
+    name: Oregon
+    type: state
+    pack_status: scaffold
+  - id: pa
+    name: Pennsylvania
+    type: state
+    pack_status: scaffold
+  - id: ri
+    name: Rhode Island
+    type: state
+    pack_status: scaffold
+  - id: sc
+    name: South Carolina
+    type: state
+    pack_status: scaffold
+  - id: sd
+    name: South Dakota
+    type: state
+    pack_status: scaffold
+  - id: tn
+    name: Tennessee
+    type: state
+    pack_status: scaffold
+  - id: tx
+    name: Texas
+    type: state
+    pack_status: scaffold
+  - id: ut
+    name: Utah
+    type: state
+    pack_status: scaffold
+  - id: vt
+    name: Vermont
+    type: state
+    pack_status: scaffold
+  - id: va
+    name: Virginia
+    type: state
+    pack_status: scaffold
+  - id: wa
+    name: Washington
+    type: state
+    pack_status: scaffold
+  - id: wv
+    name: West Virginia
+    type: state
+    pack_status: scaffold
+  - id: wi
+    name: Wisconsin
+    type: state
+    pack_status: scaffold
+  - id: wy
+    name: Wyoming
+    type: state
+    pack_status: scaffold
+  - id: dc
+    name: District of Columbia
+    type: district
+    pack_status: scaffold

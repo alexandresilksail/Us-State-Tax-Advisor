@@ -11,9 +11,9 @@ NY questions may involve federal, state, county, city, town, village, and school
 - Charities: AG Charities Bureau; tax exemptions are separate.
 
 ## Official service pages opened
-- [NY DTF Businesses](https://www.tax.ny.gov/bus/) — business tax, registration, filing, payment and resource categories (accessed 2026-12-09; see inventory log).
-- [NY DTF Individuals](https://www.tax.ny.gov/pit/) — personal tax, estate, property/STAR and transaction tax routes (accessed 2026-12-09; see inventory log).
-- [NY DOS Form a Corporation or Business](https://dos.ny.gov/form-corporation-or-business) — entity filing routes and related services (accessed 2026-12-09; see inventory log).
+- [NY DTF Businesses](https://www.tax.ny.gov/bus/) — business tax, registration, filing, payment and resource categories (accessed 访问日期 2026-12-09; see inventory log).
+- [NY DTF Individuals](https://www.tax.ny.gov/pit/) — personal tax, estate, property/STAR and transaction tax routes (accessed 访问日期 2026-12-09; see inventory log).
+- [NY DOS Form a Corporation or Business](https://dos.ny.gov/form-corporation-or-business) — entity filing routes and related services (accessed 访问日期 2026-12-09; see inventory log).
 
 ## Known pitfalls
 - State and local taxes can stack; NYC/Yonkers are distinct layers.

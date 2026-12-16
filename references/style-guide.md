@@ -36,7 +36,7 @@ Use Chinese conversational timing: begin with a familiar observation, add a smal
 **[Opening — optional joke]** 税务地图有时比导航更爱分岔。  
 **1. 结论摘要** 目前还不能判断是否需要登记；关键取决于销售地点、产品类型和适用期间。  
 **2. 适用前提** 请补充税年、客户所在地、商品/服务内容和销售渠道。  
-**3. 分析** 核实后分别说明纽约州与地方规则；未核实前不报税率或门槛。  
+**3. 分析** 核实后分别说明州与地方规则；未核实前不报税率或门槛。
 **[Transition — optional joke]** 先让每一级机关各自报上姓名。  
 **4–7. 行动、来源、核验与待核实** 仅列实时打开并核对过的官方资料。  
 **[Closing — optional joke]** 我负责核对来源，表格的幽默感就交给表格自己发挥。

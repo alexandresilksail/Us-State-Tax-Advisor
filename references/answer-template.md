@@ -12,7 +12,7 @@ Sources and dates are required even in simulated examples: show the official pag
 - Taxpayer/entity and residency:
 - Facts assumed / still needed:
 ## 3. Analysis
-Rule → application. Separate Federal, New York State, NYC, and other local rules. Mark catalog-only matters “research guidance only.”
+Rule → application. Separate Federal, state, and local rules according to the selected profile local_layers.
 ## 4. Next actions, forms, and deadlines
 Verified actions only. Link official forms/instructions; if timing is unknown say current verification is needed. For any deadline, compare against today's date and highlight if expired or within 30 days; reconfirm with the official source.
 ## 5. Sources
