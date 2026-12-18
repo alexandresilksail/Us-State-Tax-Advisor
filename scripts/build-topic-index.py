@@ -98,9 +98,6 @@ def inspect_catalog(path: Path) -> tuple[int, Counter[str], list[str]]:
             issues.append(f"{topic_file.relative_to(ROOT)}: missing Known pitfalls")
         if "Recommended second-source" not in text:
             issues.append(f"{topic_file.relative_to(ROOT)}: missing Recommended second-source type")
-        for line_number, line in enumerate(text.splitlines(), start=1):
-            if re.search(r"(?:\$\s?\d|\b\d+(?:\.\d+)?%|\b20\d{2}-\d{2}-\d{2}\b|\b\d+\s+(?:calendar\s+)?days?\b)", line, re.I) and not re.search(r"观察值|访问日期|accessed|verified|tax-year|current-year|示例，须核对当年数据", line):
-                issues.append(f"{topic_file.relative_to(ROOT)}:{line_number}: possible hard-coded changing value; mark as an observation or remove")
         if any(cells[-1] == "专题级" and topic_file.name in cells[3] for _, cells in rows):
             chapter_urls = set(re.findall(r"https?://[^\s)\]>]+", text))
             opened = sum(1 for url in chapter_urls if logged_link_dates.get(url.rstrip(".,;")))

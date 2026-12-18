@@ -32,10 +32,10 @@ def main(argv=None):
     name = str(entries[sid].get("name", "待核实"))
     jtype = entries[sid].get("type", "state")
     files = {
-        "profile.md": "---\njurisdiction: {}\njurisdiction_type: {}\npack_status: scaffold\nlocal_layers: []\nstate_specific_laws: []\nfile_variants:\n  local_layer: null\n  intake_extra: null\nspecial_regimes: []\n---\n\n# Scaffold\n\n待核实。\n".format(sid, jtype),
+        "profile.md": "---\njurisdiction: {}\njurisdiction_type: {}\npack_status: scaffold\nlocal_layers: []\nstate_specific_laws: []\nfile_variants:\n  local_layer: null\n  intake_extra: null\nspecial_regimes: []\nleak_terms: []\n---\n\n# Scaffold\n\n待核实。\n".format(sid, jtype),
         "overview.md": "# {} Overview\n\n待核实。\n\n## Known pitfalls\n待核实。\n\n## Recommended second-source type\n待核实。\n".format(name),
-        "sources.md": "# {} Sources\n\n待核实。未验证官方来源。\n".format(name),
-        "inventory-log.md": "# {} Official Inventory\n\nStatus: scaffold; no pages recorded.\n\n| Page title | URL | Access date | Services observed | Evidence status |\n|---|---|---|---|---|\n".format(name),
+        "sources.md": "# {} Sources\n\n| Domain | Authority type | Entry URL | Why official |\n|---|---|---|---|\n\n待核实。未验证官方来源。\n".format(name),
+        "inventory-log.md": "# {} Official Inventory\n\nStatus: scaffold; no pages recorded.\n\n| Category | Page title | URL | Access date | Services observed | Evidence status |\n|---|---|---|---|---|---|\n".format(name),
         "commercial-services-inventory.md": "# {} Commercial Services\n\nStatus: scaffold; no provider evidence recorded.\n\n## Category summary\n\n| Category | Verified independent providers | Classification |\n|---|---:|---|\n\n## Provider evidence log\n\n| Category | Provider | Parent | Page title | URL | Access date | Service evidence | Status |\n|---|---|---|---|---|---|---|---|\n".format(name),
         "verification-notes.md": "# {} Verification Notes\n\n## Known pitfalls\n待核实。\n\n## Recommended second-source type\n待核实。\n".format(name),
     }

@@ -1,292 +1,411 @@
 from __future__ import annotations
-
 import argparse
+from datetime import date
 import importlib.util
 import re
-import sys
+import subprocess
 import unicodedata
 from pathlib import Path
 from urllib.parse import urlparse
 
-STATUSES = ("scaffold", "routing", "research", "complete")
-COVERAGE = ("专题级", "导航级", "未覆盖")
-REQUIRED_PACK = ("profile.md", "overview.md", "sources.md", "inventory-log.md", "commercial-services-inventory.md", "verification-notes.md")
-PROFILE_FIELDS = ("jurisdiction", "jurisdiction_type", "pack_status", "local_layers", "state_specific_laws", "file_variants", "special_regimes")
+STATUSES = {"scaffold", "routing", "research", "complete"}
+COVERAGE = {"专题级", "导航级", "未覆盖"}
+REQUIRED_PACK = {"profile.md", "overview.md", "sources.md", "inventory-log.md", "commercial-services-inventory.md", "verification-notes.md"}
+PROFILE_FIELDS = {"jurisdiction", "jurisdiction_type", "pack_status", "local_layers", "state_specific_laws", "file_variants", "special_regimes"}
+SOURCE_HEADER = ("Domain", "Authority type", "Entry URL", "Why official")
+INVENTORY_HEADER = ("Category", "Page title", "URL", "Access date", "Services observed", "Evidence status")
+COMMERCIAL_HEADER = ("Category", "Provider", "Parent", "Page title", "URL", "Access date", "Service evidence", "Status")
+SUMMARY_HEADER = ("Category", "Verified independent providers", "Classification")
+CATALOG_HEADER = ("Category", "Topic/service", "Lead authority", "Reference files", "Coverage")
+INVENTORY_CATEGORIES = {"business filing", "tax", "labor/UI/workers comp", "industry regulator", "charity", "business portal", "local"}
 SHARED_FILES = ("intake-checklists.md", "answer-template.md", "verification-protocol.md", "source-policy.md", "topic-map.md", "style-guide.md")
 FORBIDDEN_SHARED = re.compile(r"\b(?:NYC|NY|MTA|PFL|DBL|MCTMT|Yonkers|New\s+York(?:\s+City)?)\b|纽约", re.I)
-CHANGING_VALUE = re.compile(r"(?:\$\s?\d|\b\d+(?:\.\d+)?\s?%|\b20\d{2}(?:-\d{2}-\d{2})?\b|\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+20\d{2}\b)", re.I)
-FEDERAL = {"irs.gov", "uscode.house.gov", "ecfr.gov", "fincen.gov", "govinfo.gov", "dol.gov"}
+CHANGING_VALUE = re.compile(r"(?:\$\s?\d|\bUSD\s?\d|\b\d{1,2}/\d{1,2}/(?:19|20|21)\d{2}\b|\b\d+(?:\.\d+)?\s?(?:%|percent|per cent)|\b(?:19|20|21)\d{2}(?:[-/]\d{1,2}(?:[-/]\d{1,2})?)?\b|\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+(?:19|20|21)\d{2}\b)", re.I)
+CORE_REFERENCES = {"overview.md", "profile.md", "sources.md", "inventory-log.md", "commercial-services-inventory.md"}
+RESERVED = ("example.com", "example.org", "example.net", "example.invalid", "localhost")
+
+
+def strip_comment(value):
+    quote = None
+    for index, char in enumerate(value):
+        if quote:
+            if char == quote: quote = None
+        elif char in "'\"": quote = char
+        elif char == "#" and (index == 0 or value[index - 1].isspace()): return value[:index].rstrip()
+    return value.rstrip()
+
+
+def split_list(value):
+    out, start, quote = [], 0, None
+    for index, char in enumerate(value):
+        if quote:
+            if char == quote: quote = None
+        elif char in "'\"": quote = char
+        elif char == ",": out.append(value[start:index].strip()); start = index + 1
+    out.append(value[start:].strip())
+    return out
 
 
 def scalar(value):
-    value = value.strip()
+    value = strip_comment(value.strip())
     if value in ("[]", "{}"): return [] if value == "[]" else {}
     if value.lower() in ("null", "~"): return None
     if value.lower() == "true": return True
     if value.lower() == "false": return False
-    if value.startswith("[") and value.endswith("]"):
-        return [scalar(x) for x in value[1:-1].split(",") if x.strip()]
-    if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'": return value[1:-1]
+    if re.fullmatch(r"-?\d+", value): return int(value)
+    if value.startswith("[") and value.endswith("]"): return [scalar(item) for item in split_list(value[1:-1]) if item]
+    if len(value) > 1 and value[0] == value[-1] and value[0] in "'\"": return value[1:-1]
     return value
 
 
+def key_value(value):
+    quote = None
+    for index, char in enumerate(value):
+        if quote:
+            if char == quote: quote = None
+        elif char in "'\"": quote = char
+        elif char == ":" and (index + 1 == len(value) or value[index + 1].isspace()):
+            return value[:index].strip(), value[index + 1:].strip()
+    return None, None
+
+
 def parse_yaml_subset(text):
-    """Parse the mapping/list/scalar YAML subset used by jurisdiction manifests."""
+    """Parse the registry/profile YAML subset, including comments and nested sequences."""
     lines = []
     for number, raw in enumerate(text.splitlines(), 1):
-        if not raw.strip() or raw.lstrip().startswith("#") or raw.strip() in ("---", "..."):
-            continue
+        raw = strip_comment(raw)
+        if not raw.strip() or raw.strip() in ("---", "..."): continue
         indent = len(raw) - len(raw.lstrip(" "))
-        if "\t" in raw[:indent + 1]: raise ValueError("tabs are not valid indentation (line {})".format(number))
+        if "\t" in raw[:indent + 1]: raise ValueError("invalid YAML tab indentation at line {}".format(number))
         lines.append((indent, raw.strip(), number))
-
-    def parse_block(index, indent):
-        if index >= len(lines) or lines[index][0] != indent: return {}, index
-        is_list = lines[index][1].startswith("- ") or lines[index][1] == "-"
+    def parse(index, indent):
+        is_list = lines[index][1] == "-" or lines[index][1].startswith("- ")
         result = [] if is_list else {}
         while index < len(lines) and lines[index][0] == indent:
-            _, content, number = lines[index]
+            content, number = lines[index][1], lines[index][2]
             if is_list:
                 if not (content == "-" or content.startswith("- ")): break
                 item = content[1:].strip(); index += 1
-                if not item:
-                    if index < len(lines) and lines[index][0] > indent:
-                        child, index = parse_block(index, lines[index][0]); result.append(child)
-                    else: result.append(None)
-                elif ":" in item and not item.startswith(("'", '"')):
-                    key, value = item.split(":", 1); record = {key.strip(): scalar(value) if value.strip() else {}}
-                    while index < len(lines) and lines[index][0] > indent:
-                        child_indent = lines[index][0]
-                        if lines[index][1].startswith("- "):
-                            child, index = parse_block(index, child_indent)
-                            if record[key.strip()] == {}: record[key.strip()] = child
-                            else: record[key.strip()] = child
-                            continue
-                        child_line = lines[index][1]
-                        if ":" not in child_line: raise ValueError("expected mapping at line {}".format(lines[index][2]))
-                        child_key, child_value = child_line.split(":", 1); index += 1
-                        if child_value.strip(): record[child_key.strip()] = scalar(child_value)
-                        elif index < len(lines) and lines[index][0] > child_indent:
-                            child, index = parse_block(index, lines[index][0]); record[child_key.strip()] = child
-                        else: record[child_key.strip()] = {}
-                    result.append(record)
-                else: result.append(scalar(item))
+                key, value = key_value(item)
+                if key is None:
+                    result.append(scalar(item)); continue
+                record = {key: scalar(value) if value else {}}
+                while index < len(lines) and lines[index][0] > indent:
+                    child_indent, child, child_number = lines[index]
+                    child_key, child_value = key_value(child)
+                    if child_key is None:
+                        nested, index = parse(index, child_indent)
+                        if record[key] == {}: record[key] = nested
+                        else: raise ValueError("unexpected nested sequence at line {}".format(child_number))
+                    else:
+                        index += 1
+                        if child_key in record: raise ValueError("duplicate key {} at line {}".format(child_key, child_number))
+                        if child_value: record[child_key] = scalar(child_value)
+                        elif index < len(lines) and lines[index][0] > child_indent: record[child_key], index = parse(index, lines[index][0])
+                        else: record[child_key] = {}
+                result.append(record)
             else:
-                if content.startswith("- ") or ":" not in content: raise ValueError("expected key/value at line {}".format(number))
-                key, value = content.split(":", 1); key = key.strip(); index += 1
-                if key in result: raise ValueError("duplicate YAML key {!r} at line {}".format(key, number))
-                if value.strip(): result[key] = scalar(value)
-                elif index < len(lines) and lines[index][0] > indent:
-                    result[key], index = parse_block(index, lines[index][0])
+                key, value = key_value(content)
+                if key is None: raise ValueError("expected mapping at line {}".format(number))
+                index += 1
+                if key in result: raise ValueError("duplicate key {} at line {}".format(key, number))
+                if value: result[key] = scalar(value)
+                elif index < len(lines) and lines[index][0] > indent: result[key], index = parse(index, lines[index][0])
                 else: result[key] = {}
         return result, index
-
-    parsed, index = parse_block(0, lines[0][0] if lines else 0)
-    if index != len(lines): raise ValueError("invalid indentation near line {}".format(lines[index][2]))
-    return parsed
-
-
-def load_profile(path):
-    text = path.read_text(encoding="utf-8")
-    match = re.match(r"\A---\s*\n(.*?)\n---(?:\s|$)", text, re.S)
-    if not match: raise ValueError("missing YAML frontmatter")
-    return parse_yaml_subset(match.group(1))
-
-
-def normalize(value):
-    return re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", unicodedata.normalize("NFKD", value).casefold())
+    if not lines: return {}
+    result, index = parse(0, lines[0][0])
+    if index != len(lines): raise ValueError("invalid YAML structure at line {}".format(lines[index][2]))
+    return result
 
 
 def read_table(text, header):
     lines = text.splitlines()
     for start, line in enumerate(lines):
         if not line.strip().startswith("|"): continue
-        cells = [x.strip() for x in line.strip().strip("|").split("|")]
-        if cells != header: continue
+        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+        if tuple(cells) != tuple(header): continue
         rows = []
         for row_line in lines[start + 1:]:
-            if not row_line.strip().startswith("|"): break
-            row = [x.strip() for x in row_line.strip().strip("|").split("|")]
-            if all(set(x) <= {"-", ":"} for x in row): continue
+            if row_line.lstrip().startswith("<!--"):
+                continue
+            if not row_line.strip().startswith("|"):
+                break
+            row = [cell.strip() for cell in row_line.strip().strip("|").split("|")]
+            if all(set(cell) <= {"-", ":"} for cell in row): continue
             rows.append(row)
         return rows
-    raise ValueError("missing required table: {}".format(" | ".join(header)))
+    raise ValueError("missing table: {}".format(" | ".join(header)))
 
 
-def check_profile(profile, sid, pack, errors):
-    absent = [key for key in PROFILE_FIELDS if key not in profile]
-    if absent: errors.append("{}: profile missing required fields: {}".format(sid, ", ".join(absent)))
-    if str(profile.get("jurisdiction", "")).lower() != sid: errors.append("{}: jurisdiction must match directory name".format(sid))
-    if profile.get("jurisdiction_type") not in ("state", "district"): errors.append("{}: invalid jurisdiction_type".format(sid))
-    if profile.get("pack_status") not in STATUSES: errors.append("{}: invalid pack_status".format(sid))
-    layers = profile.get("local_layers")
-    allowed = {"city-income-tax", "county-income-tax", "local-sales-tax", "local-business-tax", "home-rule-admin", "none"}
-    if not isinstance(layers, list) or (not layers and profile.get("pack_status") != "scaffold"): errors.append("{}: local_layers must be a list; researched packs must declare at least one layer".format(sid))
-    elif any(layer not in allowed for layer in layers): errors.append("{}: invalid local_layers value".format(sid))
-    for field in ("state_specific_laws", "special_regimes"):
-        if not isinstance(profile.get(field), list): errors.append("{}: {} must be a list".format(sid, field))
+def load_profile(path):
+    text = path.read_text(encoding="utf-8-sig")
+    match = re.match(r"\A---\s*\n(.*?)\n---(?:\s|$)", text, re.S)
+    if not match: raise ValueError("missing YAML frontmatter")
+    value = parse_yaml_subset(match.group(1))
+    if not isinstance(value, dict): raise ValueError("profile YAML must be a mapping")
+    return value
+
+
+def norm(value): return re.sub(r"[^\w\u4e00-\u9fff]+", "", unicodedata.normalize("NFKC", value).casefold())
+def domain(host):
+    host = (host or "").lower().rstrip(".")
+    return host[4:] if host.startswith("www.") else host
+
+def is_reserved(host):
+    host = domain(host)
+    return any(host == item or host.endswith("." + item) for item in RESERVED) or host.endswith((".example", ".invalid", ".test"))
+def official_domain(host):
+    host = domain(host)
+    return host.endswith((".gov", ".mil")) or bool(re.search(r"(?:^|\.)[a-z]{2}\.us$", host))
+def in_whitelist(host, whitelist):
+    host = domain(host)
+    return any(host == item or host.endswith("." + item) for item in whitelist)
+def good_date(value): return bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", value.strip()))
+
+
+def validate_sources(pack, status, errors):
+    try: rows = read_table((pack / "sources.md").read_text(encoding="utf-8-sig"), SOURCE_HEADER)
+    except Exception as exc: errors.append("{} sources table invalid: {}".format(pack.name, exc)); return set()
+    if status != "scaffold" and not rows: errors.append("{} non-scaffold requires source whitelist".format(pack.name))
+    whitelist, exception_count = set(), 0
+    for n, row in enumerate(rows, 1):
+        if len(row) != 4: errors.append("{} source row must have four fields".format(pack.name)); continue
+        hosts = [domain(x.strip().strip("`")) for x in re.split(r"[,;\s]+", row[0]) if x.strip()]
+        if row[1] not in {"state-agency", "local-agency", "filing-system", "legal-text", "federal"}: errors.append("{} invalid Authority type".format(pack.name))
+        url = urlparse(row[2])
+        if url.scheme != "https" or not url.hostname or not any(domain(url.hostname) == h or domain(url.hostname).endswith("." + h) for h in hosts): errors.append("{} source Entry URL must be HTTPS and match Domain".format(pack.name))
+        exception = bool(re.search(r"\bexception\b", row[3], re.I))
+        exception_count += int(exception)
+        if exception and len(row[3].split()) < 3: errors.append("{} exception requires an explanation".format(pack.name))
+        if not row[3].strip(): errors.append("{} source Why official is required".format(pack.name))
+        for host in hosts:
+            if is_reserved(host): errors.append("{} source uses reserved example domain".format(pack.name))
+            if not official_domain(host) and not exception: errors.append("{} nonofficial source requires exception rationale".format(pack.name))
+            whitelist.add(host)
+    if rows and exception_count * 2 > len(rows): errors.append("{} exception sources exceed half of rows".format(pack.name))
+    return whitelist
+
+
+def validate_profile(profile, sid, pack, errors):
+    missing = PROFILE_FIELDS - set(profile)
+    if missing: errors.append("{} profile missing fields: {}".format(sid, ", ".join(sorted(missing))))
+    if str(profile.get("jurisdiction", "")).lower() != sid: errors.append("{} jurisdiction mismatch".format(sid))
+    if profile.get("jurisdiction_type") not in ("state", "district"): errors.append("{} invalid jurisdiction_type".format(sid))
+    status = profile.get("pack_status")
+    if status not in STATUSES: errors.append("{} invalid pack_status".format(sid))
+    if not isinstance(profile.get("local_layers"), list): errors.append("{} local_layers must be list".format(sid))
+    elif any(layer not in {"city-income-tax", "county-income-tax", "local-sales-tax", "local-business-tax", "home-rule-admin", "none"} for layer in profile.get("local_layers", [])): errors.append("{} invalid local_layers value".format(sid))
+    for key in ("state_specific_laws", "special_regimes"):
+        if not isinstance(profile.get(key), list): errors.append("{} {} must be list".format(sid, key))
+    if "leak_terms" in profile and not isinstance(profile.get("leak_terms"), list): errors.append("{} leak_terms must be list".format(sid))
     variants = profile.get("file_variants")
-    if not isinstance(variants, dict): errors.append("{}: file_variants must be a mapping".format(sid))
+    if not isinstance(variants, dict): errors.append("{} file_variants must be mapping".format(sid))
     else:
-        for name, filename in variants.items():
-            if filename and not (pack / str(filename)).is_file(): errors.append("{}: declared file_variants.{} missing {}".format(sid, name, filename))
-
-
-def validate(root):
-    errors = []
-    refs = root / "references"; states = refs / "states"; catalogs = refs / "catalogs"
-    if not states.is_dir() or not catalogs.is_dir(): return ["missing references/states or references/catalogs"]
-    state_ids = {p.name.lower() for p in states.iterdir() if p.is_dir()}
-    catalog_ids = {p.stem.lower() for p in catalogs.glob("*.md")}
-    for sid in sorted(catalog_ids - state_ids): errors.append("orphan catalog: {}.md has no pack".format(sid))
-    for sid in sorted(state_ids - catalog_ids): errors.append("orphan pack: {} has no catalog".format(sid))
-    profiles = {}; catalog_rows = {}
-    for sid in sorted(state_ids & catalog_ids):
-        pack = states / sid
-        absent = [name for name in REQUIRED_PACK if not (pack / name).is_file()]
-        if absent:
-            errors.append("{}: missing required pack files: {}".format(sid, ", ".join(absent)))
-            continue
-        try: profile = load_profile(pack / "profile.md")
-        except Exception as exc:
-            errors.append("{}: invalid profile YAML: {}".format(sid, exc)); continue
-        profiles[sid] = profile; check_profile(profile, sid, pack, errors)
-        status = profile.get("pack_status")
-        cat_path = catalogs / (sid + ".md")
-        try:
-            rows = read_table(cat_path.read_text(encoding="utf-8"), ["Category", "Topic/service", "Lead authority", "Reference files", "Coverage"])
-            catalog_rows[sid] = rows
-        except Exception as exc:
-            errors.append("{} catalog parse error: {}".format(sid, exc)); rows = []
-        seen = {}
-        for line_no, row in enumerate(rows, 1):
-            if len(row) != 5: errors.append("{} catalog row {} must have five columns".format(sid, line_no)); continue
-            topic_key = normalize(row[1])
-            if topic_key in seen: errors.append("{} catalog duplicate topic {!r}".format(sid, row[1]))
-            seen[topic_key] = line_no
-            if row[4] not in COVERAGE: errors.append("{} catalog invalid coverage {!r}".format(sid, row[4]))
-            refs_in_row = re.findall(r"`([^`]+\.md)`", row[3])
-            if row[3].strip() and not refs_in_row: errors.append("{} catalog row {} has malformed reference paths".format(sid, line_no))
-            for reference in refs_in_row:
-                target = (refs / reference).resolve()
+        for key, name in variants.items():
+            if name:
+                target=(pack / str(name)).resolve()
                 try: target.relative_to(pack.resolve())
-                except ValueError: errors.append("{} catalog row {} reference escapes pack".format(sid, line_no)); continue
-                if not target.is_file(): errors.append("{} catalog row {} references missing file {}".format(sid, line_no, reference))
-        if status in ("research", "complete") and rows:
-            coverages = {row[4] for row in rows if len(row) == 5}
-            if len(coverages) <= 1: errors.append("{} research catalog is homogeneous placeholder".format(sid))
-            if all("/ applicable agency" in row[2].lower() for row in rows if len(row) == 5): errors.append("{} catalog uses generic authority placeholder throughout".format(sid))
-        if status in STATUSES:
-            try:
-                inv_rows = read_table((pack / "inventory-log.md").read_text(encoding="utf-8"), ["Page title", "URL", "Access date", "Services observed", "Evidence status"])
-                if status == "scaffold" and inv_rows: errors.append("{} scaffold inventory must not claim opened pages".format(sid))
-                if status in ("routing", "research", "complete") and not inv_rows: errors.append("{} inventory has no evidence rows".format(sid))
-                for n, row in enumerate(inv_rows, 1):
-                    if len(row) != 5: errors.append("{} inventory row {} must have five columns".format(sid, n)); continue
-                    if status == "scaffold": errors.append("{} scaffold inventory row {} must be removed until an official page is opened".format(sid, n))
-                    joined = " ".join(row).lower()
-                    if any(token in joined for token in ("待核实", "unverified", "pending", "official agency or business portal entry")):
-                        errors.append("{} inventory row {} contains placeholder evidence".format(sid, n))
-                    if not row[0].strip() or not re.match(r"https://", row[1]) or not re.search(r"20\d{2}-\d{2}-\d{2}", row[2]) or not row[3].strip():
-                        errors.append("{} inventory row {} lacks title, HTTPS URL, access date or observed services".format(sid, n))
-                    if row[4].lower() != "verified": errors.append("{} inventory row {} evidence status must be verified".format(sid, n))
-            except Exception as exc: errors.append("{} inventory parse error: {}".format(sid, exc))
-        for file in pack.glob("*.md"):
-            text = file.read_text(encoding="utf-8")
-            for n, line in enumerate(text.splitlines(), 1):
-                if CHANGING_VALUE.search(line) and not re.search(r"观察值|访问日期|示例，须核对当年数据", line): errors.append("{}:{}:{} possible hard-coded amount/rate/date".format(sid, file.name, n))
-        try:
-            census_text = (pack / "commercial-services-inventory.md").read_text(encoding="utf-8")
-            evidence = read_table(census_text, ["Category", "Provider", "Parent", "Page title", "URL", "Access date", "Service evidence", "Status"])
-            summary = read_table(census_text, ["Category", "Verified independent providers", "Classification"])
-            parents = set(); verified_counts = {}
-            for n, row in enumerate(evidence, 1):
-                if len(row) != 8: errors.append("{} commercial row {} must have eight columns".format(sid, n)); continue
-                if status == "scaffold": errors.append("{} scaffold commercial evidence row {} must be removed until verified".format(sid, n))
-                if row[7].lower() not in ("verified", "unverified", "pending"): errors.append("{} commercial row {} has invalid evidence status".format(sid, n))
-                if not re.fullmatch(r"https?://[^\s]+", row[4]): errors.append("{} commercial row {} URL must be a real link".format(sid, n))
-                if row[7].lower() != "verified": continue
-                if not row[1].strip() or not row[2].strip() or not row[3].strip() or not re.search(r"20\d{2}-\d{2}-\d{2}", row[5]) or not row[6].strip(): errors.append("{} commercial row {} lacks provider, parent, page title, access date or service evidence".format(sid, n))
-                key = (row[0].casefold(), normalize(row[2]))
-                if key in parents: errors.append("{} commercial duplicate parent brand in category: {}".format(sid, row[1]))
-                parents.add(key)
-                if row[7].lower() == "verified": verified_counts[row[0]] = verified_counts.get(row[0], 0) + 1
-            for n, row in enumerate(summary, 1):
-                if len(row) != 3: errors.append("{} commercial summary row {} must have three columns".format(sid, n)); continue
-                try: count = int(row[1])
-                except ValueError: errors.append("{} commercial summary row {} count must be integer".format(sid, n)); continue
-                if count != verified_counts.get(row[0], 0): errors.append("{} commercial count mismatch for {}".format(sid, row[0]))
-                if count < 20 and not re.search(r"below|under|pending|unverified|未达|低于|待核", row[2], re.I) and re.search(r"\bmajor\b|主要服务类别", row[2], re.I): errors.append("{} category below 20 labeled major: {}".format(sid, row[0]))
-                if count >= 20 and "major" not in row[2].lower() and "主要" not in row[2]: errors.append("{} category meets threshold but classification missing major: {}".format(sid, row[0]))
-            if status == "complete":
-                if not summary: errors.append("{} complete pack lacks commercial category census".format(sid))
-                if not rows: errors.append("{} complete pack lacks catalog topics".format(sid))
-                for row in rows:
-                    if len(row) == 5 and row[4] == "未覆盖": errors.append("{} complete pack has uncovered catalog topic: {}".format(sid, row[1]))
-        except Exception as exc: errors.append("{} commercial census parse error: {}".format(sid, exc))
-        for topic_file in pack.glob("*.md"):
-            if topic_file.name in {"profile.md", "sources.md", "inventory-log.md", "commercial-services-inventory.md"}: continue
-            text = topic_file.read_text(encoding="utf-8")
-            if "Known pitfalls" not in text: errors.append("{} missing Known pitfalls in {}".format(sid, topic_file.name))
-            if "Recommended second-source type" not in text and "Recommended second-source types" not in text: errors.append("{} missing Recommended second-source type in {}".format(sid, topic_file.name))
-            if status == "complete" and topic_file.name != "overview.md" and len(re.findall(r"https://", text)) < 3: errors.append("{} complete topic {} needs three official deep links".format(sid, topic_file.name))
-    registry_path = refs / "jurisdictions.yaml"
-    registry_ids = set()
-    jurisdiction_names = []
+                except ValueError: errors.append("{} file_variants escapes pack {}".format(sid,name)); continue
+                if not target.is_file(): errors.append("{} file_variants missing {}".format(sid, name))
+    if status == "complete":
+        att = profile.get("completion_attestation")
+        if not isinstance(att, dict) or any(not str(att.get(key, "")).strip() for key in ("reviewer", "review_date", "evidence_commit")): errors.append("{} complete requires completion_attestation reviewer/review_date/evidence_commit".format(sid))
+        elif not good_date(str(att.get("review_date", ""))): errors.append("{} completion_attestation review_date must be YYYY-MM-DD".format(sid))
+
+
+def validate_hardcoded(pack, errors):
+    for path in pack.rglob("*.md"):
+        try: lines = path.read_text(encoding="utf-8-sig").splitlines()
+        except Exception as exc: errors.append("{} invalid UTF-8: {}".format(path.relative_to(pack), exc)); continue
+        observed = False
+        table_header = None
+        attestation_indent = None
+        for n, line in enumerate(lines, 1):
+            opener = re.search(r"<!--\s*observed(?::(.*?))?\s*-->", line, re.I)
+            if opener:
+                detail = opener.group(1) or ""
+                if not re.search(r"source\s*=\s*https://\S+", detail, re.I) or not re.search(r"access_date\s*=\s*\d{4}-\d{2}-\d{2}", detail, re.I): errors.append("{}:{} observed block header needs source URL and access_date".format(path.relative_to(pack), n))
+                date_match=re.search(r"access_date\s*=\s*(\d{4}-\d{2}-\d{2})",detail,re.I)
+                if date_match:
+                    try: date.fromisoformat(date_match.group(1))
+                    except ValueError: errors.append("{}:{} observed access_date is invalid".format(path.relative_to(pack),n))
+                observed = True; continue
+            if re.search(r"<!--\s*/observed\s*-->", line, re.I): observed = False; continue
+            if observed: continue
+            if line.lstrip().startswith("|"):
+                cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+                if path.name == "inventory-log.md" and tuple(cells) == INVENTORY_HEADER: table_header = INVENTORY_HEADER; continue
+                if path.name == "commercial-services-inventory.md" and tuple(cells) == COMMERCIAL_HEADER: table_header = COMMERCIAL_HEADER; continue
+                if table_header and len(cells) == len(table_header) and not all(set(cell) <= {"-", ":"} for cell in cells):
+                    date_index = table_header.index("Access date")
+                    if date_index < len(cells) and good_date(cells[date_index]):
+                        cells.pop(date_index)
+                    line = " | ".join(cells)
+            else:
+                if line.startswith("## ") or not line.strip(): table_header = None
+                if path.name == "profile.md":
+                    indent=len(line)-len(line.lstrip())
+                    if re.match(r"^\s*completion_attestation:\s*$",line): attestation_indent=indent
+                    elif line.strip() and attestation_indent is not None and indent <= attestation_indent and not line.lstrip().startswith("#"): attestation_indent=None
+                    if attestation_indent is not None and indent > attestation_indent and re.match(r"\s*review_date:\s*\d{4}-\d{2}-\d{2}\s*$",line):
+                        try: date.fromisoformat(line.split(":",1)[1].strip())
+                        except ValueError: errors.append("{}:{} completion_attestation review_date is invalid".format(path.relative_to(pack),n))
+                        else: continue
+            if CHANGING_VALUE.search(line): errors.append("{}:{} hard-coded amount/rate/date".format(path.relative_to(pack), n))
+        if observed: errors.append("{} observed block is unclosed".format(path.relative_to(pack)))
+
+
+def validate(root, previous_ref=None):
+    errors=[]; refs=root/"references"; states=refs/"states"; cats=refs/"catalogs"
+    if not states.is_dir() or not cats.is_dir(): return ["missing state or catalog directory"]
+    state_ids={p.name.lower() for p in states.iterdir() if p.is_dir()}; catalog_ids={p.stem.lower() for p in cats.glob("*.md")}
+    for sid in sorted(catalog_ids-state_ids): errors.append("orphan catalog {}".format(sid))
+    for sid in sorted(state_ids-catalog_ids): errors.append("orphan pack {}".format(sid))
     try:
-        registry = parse_yaml_subset(registry_path.read_text(encoding="utf-8"))
-        entries = registry.get("jurisdictions")
-        if not isinstance(entries, list): raise ValueError("jurisdictions must be a list")
-        for entry in entries:
-            if not isinstance(entry, dict): errors.append("jurisdiction registry entry must be a mapping"); continue
-            jid = str(entry.get("id", "")).lower()
-            jurisdiction_names.append(str(entry.get("name", "")))
-            if jid in registry_ids: errors.append("duplicate jurisdiction registry id: {}".format(jid))
-            registry_ids.add(jid)
-            if not re.fullmatch(r"[a-z]{2}", jid) or not entry.get("name") or entry.get("type") not in ("state", "district") or entry.get("pack_status") not in STATUSES: errors.append("invalid jurisdiction registry entry: {}".format(entry))
-            if jid in profiles and profiles[jid].get("pack_status") != entry.get("pack_status"): errors.append("{} registry/profile pack_status mismatch".format(jid))
-        if len(registry_ids) != 51: errors.append("jurisdiction registry must have 51 unique entries; found {}".format(len(registry_ids)))
-        districts = [entry for entry in entries if isinstance(entry, dict) and entry.get("type") == "district"]
-        if len(districts) != 1 or str(districts[0].get("id", "")).lower() != "dc": errors.append("jurisdiction registry must contain 50 states and DC as the sole district")
-        for sid in sorted((state_ids | catalog_ids) - registry_ids): errors.append("{} is missing from jurisdiction registry".format(sid))
-    except Exception as exc: errors.append("jurisdictions.yaml parse error: {}".format(exc))
-    for filename in SHARED_FILES:
-        path = refs / filename
-        if path.is_file():
-            text = path.read_text(encoding="utf-8")
-            if FORBIDDEN_SHARED.search(text) or any(re.search(r"\b{}\b".format(re.escape(name)), text, re.I) for name in jurisdiction_names if name): errors.append("shared file contains state-specific terms: {}".format(path.relative_to(root)))
-    for filename in ("SKILL.md", "README.md"):
-        path = root / filename
-        if path.is_file():
-            text = path.read_text(encoding="utf-8")
-            if re.search(r"\b(?:NY|MA|NJ|TX|PA|WA|IL|CA|FL|DC)(?:\s*[,/|]\s*(?:NY|MA|NJ|TX|PA|WA|IL|CA|FL|DC))+", text, re.I): errors.append("{} must reference the generated index instead of listing jurisdictions".format(filename))
-            if filename == "SKILL.md":
-                description = re.search(r"^description:.*$", text, re.M)
-                if description and re.search(r"\b(?:NY|MA|NJ|TX|PA|WA|IL|CA|FL|DC)\b", description.group(0), re.I): errors.append("SKILL.md description contains jurisdiction abbreviations")
-    # Reuse the existing index checks only when pack structure exists; exceptions become collected errors.
-    if not any("missing required pack files" in error or error.startswith("orphan") for error in errors):
+        registry=parse_yaml_subset((refs/"jurisdictions.yaml").read_text(encoding="utf-8-sig")); entries=registry.get("jurisdictions")
+        if not isinstance(entries,list): raise ValueError("jurisdictions must be list")
+    except Exception as exc: return ["registry YAML parse error: {}".format(exc)]
+    registry_map={str(e.get("id","")).lower():e for e in entries if isinstance(e,dict)}
+    ids=set(registry_map); names=[str(e.get("name","")) for e in entries if isinstance(e,dict)]
+    if len(ids)!=51: errors.append("registry must have 51 unique entries")
+    districts=[e for e in entries if isinstance(e,dict) and e.get("type")=="district"]
+    if len(districts)!=1 or str(districts[0].get("id","")).lower()!="dc": errors.append("DC must be the unique district")
+    for sid in sorted((state_ids|catalog_ids)-ids): errors.append("{} missing from registry".format(sid))
+    profiles={}; catalogs={}
+    for sid in sorted(state_ids & catalog_ids):
+        pack=states/sid; missing=REQUIRED_PACK-{p.name for p in pack.iterdir() if p.is_file()}
+        if missing: errors.append("{} missing required pack files: {}".format(sid,", ".join(sorted(missing)))); continue
+        try: profile=load_profile(pack/"profile.md")
+        except Exception as exc: errors.append("{} profile YAML error: {}".format(sid,exc)); continue
+        profiles[sid]=profile; validate_profile(profile,sid,pack,errors); status=profile.get("pack_status")
+        reg=registry_map.get(sid,{})
+        if reg.get("pack_status")!=status: errors.append("{} registry/profile pack_status mismatch".format(sid))
+        if reg.get("type")!=profile.get("jurisdiction_type"): errors.append("{} registry/profile type mismatch".format(sid))
+        minimum=reg.get("min_inventory_rows",registry.get("min_inventory_rows",8))
+        if isinstance(minimum,str) and minimum.isdigit(): minimum=int(minimum)
+        if not isinstance(minimum,int) or minimum<1: errors.append("{} min_inventory_rows must be positive integer".format(sid)); minimum=8
+        whitelist=validate_sources(pack,status,errors)
+        try: inv=read_table((pack/"inventory-log.md").read_text(encoding="utf-8-sig"),INVENTORY_HEADER)
+        except Exception as exc: errors.append("{} inventory table invalid: {}".format(sid,exc)); inv=[]
+        if status=="scaffold" and inv: errors.append("{} scaffold inventory must be empty".format(sid))
+        if status in {"routing","research","complete"}:
+            if len(inv)<minimum: errors.append("{} inventory below min_inventory_rows {}".format(sid,minimum))
+            seen_cats=set()
+            for n,row in enumerate(inv,1):
+                if len(row)!=6: errors.append("{} inventory row {} needs Category and five evidence fields".format(sid,n)); continue
+                category,title,url,date,services,evidence=row; seen_cats.add(category); host=urlparse(url).hostname
+                if category not in INVENTORY_CATEGORIES: errors.append("{} inventory row {} invalid Category".format(sid,n))
+                if not title.strip() or not good_date(date) or not services.strip() or evidence.lower()!="verified" or re.search(r"placeholder|official service \d+|todo|待核实", title, re.I): errors.append("{} inventory row {} evidence incomplete or placeholder".format(sid,n))
+                if urlparse(url).scheme!="https" or not host or not in_whitelist(host,whitelist): errors.append("{} inventory URL host not whitelisted".format(sid))
+            if seen_cats!=INVENTORY_CATEGORIES: errors.append("{} inventory missing required category coverage".format(sid))
         try:
-            spec = importlib.util.spec_from_file_location("build_topic_index", root / "scripts" / "build-topic-index.py")
-            module = importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
-            module.ROOT = root; module.REFERENCES = refs; module.CATALOGS = catalogs; module.OUTPUT = refs / "topic-catalog.md"
-            for catalog in sorted(catalogs.glob("*.md")):
-                _, _, found = module.inspect_catalog(catalog); errors.extend(found)
-        except Exception as exc: errors.append("existing catalog checks failed: {}".format(exc))
+            body=(pack/"commercial-services-inventory.md").read_text(encoding="utf-8-sig")
+            evidence_rows=read_table(body,COMMERCIAL_HEADER); summary=read_table(body,SUMMARY_HEADER); verified={}; parents=set()
+            for n,row in enumerate(evidence_rows,1):
+                if len(row)!=8: errors.append("{} commercial evidence row malformed".format(sid)); continue
+                category,provider,parent,title,url,date,service,state=row; host=urlparse(url).hostname
+                if state.lower() not in {"verified","unverified","pending"}: errors.append("{} commercial evidence status invalid".format(sid))
+                if urlparse(url).scheme!="https" or not host or is_reserved(host): errors.append("{} commercial provider URL must be real HTTPS".format(sid))
+                if host and in_whitelist(host,whitelist): errors.append("{} commercial provider URL mixes with agency whitelist".format(sid))
+                if status=="scaffold": errors.append("{} scaffold commercial evidence must be empty".format(sid))
+                if state.lower()=="verified":
+                    if not provider.strip() or not parent.strip() or not title.strip() or not good_date(date) or not service.strip(): errors.append("{} verified provider evidence incomplete".format(sid))
+                    key=(category.casefold(),norm(parent))
+                    if key in parents: errors.append("{} duplicate parent brand".format(sid))
+                    parents.add(key); verified[category]=verified.get(category,0)+1
+            if status=="complete" and not summary: errors.append("{} complete commercial census needs classified categories".format(sid))
+            summary_categories={row[0] for row in summary if len(row)==3}
+            for row in evidence_rows:
+                if len(row)==8 and row[0] not in summary_categories: errors.append("{} commercial evidence category missing from summary".format(sid))
+            for row in summary:
+                if len(row)!=3: errors.append("{} commercial summary row malformed".format(sid)); continue
+                category,count_text,classification=row
+                try: count=int(count_text)
+                except ValueError: errors.append("{} commercial count must be integer".format(sid)); continue
+                if count!=verified.get(category,0): errors.append("{} commercial verified count mismatch".format(sid))
+                if status in {"research","complete"} and not re.fullmatch(r"major|below-threshold-with-count:\s*\d+",classification,re.I): errors.append("{} commercial category needs explicit major or below-threshold-with-count".format(sid))
+                if count<20 and re.search(r"\bmajor\b",classification,re.I): errors.append("{} category below 20 cannot be major".format(sid))
+                if count>=20 and not re.match(r"major\b",classification,re.I): errors.append("{} category at 20 must be major".format(sid))
+        except Exception as exc: errors.append("{} commercial inventory schema error: {}".format(sid,exc)); summary=[]
+        try: rows=read_table((cats/(sid+".md")).read_text(encoding="utf-8-sig"),CATALOG_HEADER); catalogs[sid]=rows
+        except Exception as exc: errors.append("{} catalog table invalid: {}".format(sid,exc)); rows=[]
+        topic_names=set()
+        for n,row in enumerate(rows,1):
+            if len(row)!=5: errors.append("{} catalog row malformed".format(sid)); continue
+            if norm(row[1]) in topic_names: errors.append("{} duplicate catalog topic".format(sid))
+            topic_names.add(norm(row[1]))
+            if row[4] not in COVERAGE: errors.append("{} invalid catalog coverage".format(sid))
+            refs_in_row=re.findall(r"`([^`]+\.md)`",row[3])
+            if status in {"research","complete"} and not refs_in_row: errors.append("{} research catalog requires topic references".format(sid))
+            if row[3].strip() and not refs_in_row: errors.append("{} catalog reference syntax malformed".format(sid))
+            for reference in refs_in_row:
+                target=(refs/reference).resolve()
+                try: target.relative_to(pack.resolve())
+                except ValueError: errors.append("{} catalog reference escapes own pack".format(sid)); continue
+                if not target.is_file(): errors.append("{} catalog reference missing {}".format(sid,reference)); continue
+                if target.name in CORE_REFERENCES: errors.append("{} catalog reference cannot use core file {}".format(sid,target.name))
+        if status in {"research","complete"}:
+            if not rows: errors.append("{} research catalog requires topic rows".format(sid))
+            if rows and len({r[4] for r in rows if len(r)==5})<2: errors.append("{} catalog all rows same coverage placeholder".format(sid))
+            if rows and all("/ applicable agency" in r[2].lower() for r in rows if len(r)==5): errors.append("{} catalog all authorities generic placeholder".format(sid))
+        if status=="complete" and any(len(r)==5 and r[4]=="未覆盖" for r in rows): errors.append("{} complete catalog has uncovered topics".format(sid))
+        for topic in pack.rglob("*.md"):
+            if topic.name in {"profile.md","sources.md","inventory-log.md","commercial-services-inventory.md"}: continue
+            text=topic.read_text(encoding="utf-8-sig")
+            if "Known pitfalls" not in text: errors.append("{} topic missing Known pitfalls: {}".format(sid,topic.relative_to(pack)))
+            if "Recommended second-source type" not in text and "Recommended second-source types" not in text: errors.append("{} topic missing Recommended second-source type: {}".format(sid,topic.relative_to(pack)))
+            urls=list(dict.fromkeys(re.findall(r"https://[^\s)\]>]+",text)))
+            official=[u.rstrip(".,;") for u in urls if in_whitelist(urlparse(u.rstrip(".,;")).hostname,whitelist)]
+            is_topic=any(len(row)==5 and topic.name in row[3] for row in rows)
+            if status in {"research","complete"} and is_topic and len(official)<3 and any(row[4]=="专题级" and topic.name in row[3] for row in rows if len(row)==5): errors.append("{}专题级 topic requires three distinct whitelisted links: {}".format(sid,topic.name))
+            if status=="complete" and is_topic and (len(text)<600 or len(re.findall(r"(?m)^#{2,3} ",text))<4 or len(official)<3): errors.append("{} complete topic below content/chapter/link minimum: {}".format(sid,topic.name))
+        eval_file=root/"evals"/"states"/(sid+".md")
+        if status!="scaffold" and not eval_file.is_file(): errors.append("{} non-scaffold needs evals file".format(sid))
+        if status=="scaffold" and eval_file.exists(): errors.append("{} scaffold must not have evals file".format(sid))
+        validate_hardcoded(pack,errors)
+    leak_terms={str(term) for profile in profiles.values() for term in profile.get("leak_terms",[]) if isinstance(term,str) and term}
+    blocklist=leak_terms|{name for name in names if name}
+    for filename in SHARED_FILES+("SKILL.md","README.md"):
+        path=refs/filename if filename in SHARED_FILES else root/filename
+        if not path.is_file(): continue
+        text=path.read_text(encoding="utf-8-sig")
+        if FORBIDDEN_SHARED.search(text): errors.append("{} contains reserved NY leak terms".format(path.relative_to(root)))
+        for term in blocklist:
+            if re.search(r"(?<!\w){}(?!\w)".format(re.escape(term)),text,re.I): errors.append("{} contains jurisdiction leak term {}".format(path.relative_to(root),term))
+    if previous_ref:
+        for sid,profile in profiles.items():
+            if profile.get("pack_status")!="complete": continue
+            rel="references/states/{}/profile.md".format(sid)
+            try:
+                old=subprocess.run(["git","show","{}:{}".format(previous_ref,rel)],cwd=root,capture_output=True,text=True,check=True).stdout
+                old_profile=load_profile_text(old)
+                if old_profile.get("pack_status")!="complete" and old_profile.get("completion_attestation")==profile.get("completion_attestation"): errors.append("{} complete transition must change completion_attestation".format(sid))
+            except Exception as exc: errors.append("{} previous profile comparison failed: {}".format(sid,exc))
+    if not any(error.startswith("orphan") or "missing required pack files" in error for error in errors):
+        try:
+            spec=importlib.util.spec_from_file_location("topic_index",root/"scripts"/"build-topic-index.py"); module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
+            module.ROOT=root; module.REFERENCES=refs; module.CATALOGS=cats; module.OUTPUT=refs/"topic-catalog.md"
+            for path in sorted(cats.glob("*.md")): errors.extend(module.inspect_catalog(path)[2])
+        except Exception as exc: errors.append("topic index validation error: {}".format(exc))
     return errors
 
 
+def load_profile_text(text):
+    match=re.match(r"\A---\s*\n(.*?)\n---(?:\s|$)",text,re.S)
+    if not match: raise ValueError("missing profile frontmatter")
+    return parse_yaml_subset(match.group(1))
+
+
 def main(argv=None):
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
-    args = parser.parse_args(argv)
-    try: errors = validate(args.root.resolve())
-    except Exception as exc: errors = ["validator internal error: {}".format(exc)]
+    parser=argparse.ArgumentParser(); parser.add_argument("--root",type=Path,default=Path(__file__).resolve().parents[1]); parser.add_argument("--previous-ref")
+    args=parser.parse_args(argv)
+    try: errors=validate(args.root.resolve(),args.previous_ref)
+    except Exception as exc: errors=["validator internal error: {}".format(exc)]
     if errors:
         print("Validation failed ({} errors):".format(len(errors)))
-        for error in errors: print("- " + error)
+        for error in errors: print("- "+error)
         return 1
-    print("Validation passed.")
-    return 0
+    print("Validation passed."); return 0
 
-if __name__ == "__main__":
-    raise SystemExit(main())
+if __name__=="__main__": raise SystemExit(main())

@@ -1,3 +1,6 @@
-# IL Sources
+# IL Official Source Whitelist
 
-待核实。No official source domains have been verified.
+Status: scaffold; no official sources verified.
+
+| Domain | Authority type | Entry URL | Why official |
+|---|---|---|---|

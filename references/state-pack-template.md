@@ -8,7 +8,7 @@ Use only when explicitly asked to add a jurisdiction. Keep all jurisdiction-spec
 |---|---|---|
 | scaffold | Required structural skeleton only; no verified official inventory | Do not answer. State that the jurisdiction is not supported yet and record the request as pending. |
 | routing | Official entry pages were actually opened and recorded with title, URL, access date and visible service scope | Intake is allowed and verified agency entry points may be given. Do not analyze rules or state substantive conclusions. |
-| research | Topic research is underway; use only recorded and live-rechecked sources | Answer with all key conclusions capped at Medium confidence and explicitly state “该州资料包未完成”. |
+| research | Topic research is underway; use only recorded and live-rechecked sources | Answer with all key conclusions capped at Medium confidence and state in the user's language (Chinese: “该州资料包未完成”; English: “This jurisdiction pack is incomplete.”). |
 | complete | Every applicable completion item below passes | Answer normally, subject to live answer-time research and verification. Cross-jurisdiction comparisons require every involved pack to be complete. |
 
 All runtime documents must refer to this table and must not restate status permissions.
@@ -29,9 +29,10 @@ file_variants:
   local_layer: null
   intake_extra: null
 special_regimes: []
+leak_terms: []
 ```
 
-For a scaffold only, `local_layers: []` means unresolved; routing or higher must declare at least one verified value. Required fields: `jurisdiction` (lowercase directory ID), `jurisdiction_type` (`state` or `district`), `pack_status`, `local_layers` (list drawn from `city-income-tax`, `county-income-tax`, `local-sales-tax`, `local-business-tax`, `home-rule-admin`, `none`), `state_specific_laws`, `file_variants`, and `special_regimes`. The `special_regimes` list may include items such as `no-personal-income-tax`, `no-general-sales-tax`, and `monopolistic-workers-comp`; it may be empty. Every non-null file variant must exist inside the pack.
+For a scaffold only, `local_layers: []` means unresolved; routing or higher must declare at least one verified value. Optional fields: `completion_attestation` (required for complete: `reviewer`, `review_date`, `evidence_commit`) and `leak_terms` (state-specific terms forbidden in shared documents). Required fields: `jurisdiction` (lowercase directory ID), `jurisdiction_type` (`state` or `district`), `pack_status`, `local_layers` (list drawn from `city-income-tax`, `county-income-tax`, `local-sales-tax`, `local-business-tax`, `home-rule-admin`, `none`), `state_specific_laws`, `file_variants`, and `special_regimes`. The `special_regimes` list may include items such as `no-personal-income-tax`, `no-general-sales-tax`, and `monopolistic-workers-comp`; it may be empty. Every non-null file variant must exist inside the pack.
 
 ## Research and completion checklist
 
@@ -43,7 +44,7 @@ For a scaffold only, `local_layers: []` means unresolved; routing or higher must
 6. Verify year, effective dates, local overlays, exceptions, cross-jurisdiction isolation, and two-source support. Do not hard-code current values in research guidance.
 7. Run `python scripts/validate.py` and the test suite; regenerate the index only after validation succeeds.
 
-A pack is `complete` only when all applicable official inventories and catalog topics are accounted for, commercial-service categories are accurately classified against the 20-provider evidence threshold, topic references meet their declared coverage, cross-jurisdiction isolation passes, and all machine-checkable validation succeeds. Do not infer completion from file count.
+A pack is `complete` only when all applicable official inventories and catalog topics are accounted for, commercial-service categories are accurately classified against the 20-provider evidence threshold, topic references meet their declared coverage, cross-jurisdiction isolation passes, and all machine-checkable validation succeeds. For each catalog-referenced topic file, the machine-checkable minimum is 600 characters, four H2/H3 headings, and three distinct official links on the whitelist. The profile must include a reviewer, ISO review date, and evidence commit. Do not infer completion from file count.
 
 ## Scaffold command
 

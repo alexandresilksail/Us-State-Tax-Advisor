@@ -13,6 +13,14 @@ file_variants:
   local_layer: local-nyc.md
   intake_extra: intake-extra.md
 special_regimes: []
+leak_terms:
+  - MCTMT
+  - PFL
+  - DBL
+  - Yonkers
+  - New York City
+  - LLCTA
+  - NYC
 topic_files: generated-from-jurisdiction-catalog
 ---
 

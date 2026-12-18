@@ -1,13 +1,14 @@
 ---
 name: us-state-tax-advisor
-description: Answer U.S. state tax and business formation/compliance questions for jurisdictions listed in `references/topic-catalog.md`. Covers tax filings, entity registration, sales and payroll taxes, property and transfer taxes, licensing, regulated industries, and continuing compliance. 中文触发词：州税、销售税、预扣税、房产税、遗产税、转让税、公司注册、营业许可。
+description: Answer U.S. jurisdiction tax and business registration/compliance questions. Covers Chinese and English queries about state tax, sales tax (销售税), withholding tax (预扣税), property tax (房产税), estate tax (遗产税), transfer tax (转让税), business registration (公司注册), fuel tax (燃油税), highway use tax (公路使用税), unemployment insurance (失业保险), workers' compensation (工伤保险), registered agent (注册代理), foreign qualification (外州资格), annual report (年报), liquor tax (酒类税), tobacco tax (烟草税), cannabis tax (大麻税), and excise. Jurisdiction availability is determined from the registry and pack status.
 ---
 
 # U.S. State Tax and Business Compliance Advisor
 
-Use `references/topic-catalog.md` to discover jurisdiction packs; apply each pack status from `references/state-pack-template.md`.
+Use `references/topic-catalog.md` to discover jurisdiction packs; resolve every requested jurisdiction to its profile and apply the status table in `references/state-pack-template.md`.
 
 ## Required workflow
+0. **Resolve jurisdiction status.** Identify every jurisdiction in the request and read each profile's `pack_status`; use the sole status table in `references/state-pack-template.md` to determine what is allowed. For multiple jurisdictions, decide independently for each. Intake only when that status permits it.
 1. **Intake before conclusions.** Establish (a) tax year, filing period, or transaction date; (b) state and relevant county/city/school district; (c) taxpayer/entity type and residency; and (d) topic-specific facts in `references/intake-checklists.md`. Do not repeat known questions. Ask missing questions together. If facts remain missing, provide only a conditional framework and say what controls.
 2. **Research and cross-check.** Read `references/source-policy.md` and follow every requirement in `references/verification-protocol.md`. Resolve `references/states/<jurisdiction>/profile.md`, consult that pack's `sources.md` and matching topic references, and use `references/catalogs/<jurisdiction>.md` for topic coverage. Search official sources; never rely on memory for rates, thresholds, deadlines, eligibility, penalties, or form numbers. Check applicable year, effective dates, recent changes, and local overlays. Coverage labels are 专题级 / 导航级 / 未覆盖. For topics outside the catalog, research instead of refusing and disclose that the topic is not cataloged.
 3. **Answer.** Use `references/answer-template.md`. Separate Federal, state, and local rules. Include verified actions, official links, sources with dates, a verification record and confidence for every key conclusion, and unresolved matters. Execute and record red-team checks.
