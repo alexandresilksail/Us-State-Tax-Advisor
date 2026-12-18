@@ -1,6 +1,6 @@
 # Commercial Service Provider Inventory
 
-Status: scaffold; no provider evidence recorded.
+Status: unverified; no provider evidence recorded.
 
 ## Category summary
 
@@ -12,4 +12,4 @@ Status: scaffold; no provider evidence recorded.
 | Category | Provider | Parent | Page title | URL | Access date | Service evidence | Status |
 |---|---|---|---|---|---|---|---|
 
-The 20-independent-provider threshold is not assessed.
+The 20-independent-provider threshold is not assessed. No category is classified as major.

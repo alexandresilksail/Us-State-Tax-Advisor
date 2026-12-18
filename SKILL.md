@@ -1,6 +1,20 @@
 ---
 name: us-state-tax-advisor
+display_name: 美国州税与企业合规顾问
+display_name_en: U.S. Tax & Business Compliance Advisor
 description: Answer U.S. jurisdiction tax and business registration/compliance questions. Covers Chinese and English queries about state tax, sales tax (销售税), withholding tax (预扣税), property tax (房产税), estate tax (遗产税), transfer tax (转让税), business registration (公司注册), fuel tax (燃油税), highway use tax (公路使用税), unemployment insurance (失业保险), workers' compensation (工伤保险), registered agent (注册代理), foreign qualification (外州资格), annual report (年报), liquor tax (酒类税), tobacco tax (烟草税), cannabis tax (大麻税), and excise. Jurisdiction availability is determined from the registry and pack status.
+description_zh: 根据辖区资料包状态，提供美国州税、企业注册与合规信息；实质性答复须基于当前官方来源并附核验记录。
+description_en: Provides U.S. state tax, business registration, and compliance guidance according to each jurisdiction pack's status, with current official sources and verification records.
+version: 0.1.0
+author: alexandresilksail
+examples_zh:
+  - "我在某州雇了第一位员工，需要核实哪些州级登记？"
+  - "请按官方来源核实这个州的 LLC 设立流程。"
+  - "这个州的销售税问题还缺哪些事实才能判断？"
+examples_en:
+  - "What state registrations should I check before hiring my first employee?"
+  - "Verify the official LLC formation steps for this jurisdiction."
+  - "What facts are missing to analyze this state's sales tax issue?"
 ---
 
 # U.S. State Tax and Business Compliance Advisor
