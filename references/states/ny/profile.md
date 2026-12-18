@@ -13,6 +13,15 @@ file_variants:
   local_layer: local-nyc.md
   intake_extra: intake-extra.md
 special_regimes: []
+local_layers_evidence:
+  - layer: city-income-tax
+    evidence_url: https://www.nyc.gov/site/finance/taxes/business-forms/business-forms.page
+  - layer: local-sales-tax
+    evidence_url: https://www.tax.ny.gov/bus/
+  - layer: local-business-tax
+    evidence_url: https://www.nyc.gov/site/finance/taxes/business-forms/business-forms.page
+  - layer: home-rule-admin
+    evidence_url: https://www.nyc.gov/site/dca/businesses/licenses.page
 leak_terms:
   - MCTMT
   - PFL

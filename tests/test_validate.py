@@ -29,7 +29,7 @@ def make_root(base, status="scaffold"):
     pack = refs / "states" / "dc"
     for filename in SHARED:
         write(refs / filename, "# Generic shared guidance\n")
-    write(root / "SKILL.md", "---\nname: fixture\ndescription: Research tax by jurisdiction.\n---\n")
+    write(root / "SKILL.md", "---\nname: fixture\ndescription: Research tax by jurisdiction.\nmetadata:\n  version: 0.1.0\n  author: Fixture\n  display_name_zh: Fixture\n  display_name_en: Fixture\n---\n")
     write(root / "README.md", "See generated jurisdiction index.\n")
     (root / "scripts").mkdir(parents=True)
     src = VALIDATOR.parent
@@ -37,7 +37,8 @@ def make_root(base, status="scaffold"):
         write(root / "scripts" / filename, (src / filename).read_text(encoding="utf-8"))
     write(refs / "jurisdictions.yaml", registry(dc_status=status))
     attestation = "" if status != "complete" else "completion_attestation:\n  reviewer: Reviewer\n  review_date: 2026-12-18\n  evidence_commit: abc123\n"
-    profile = "---\njurisdiction: dc\njurisdiction_type: district\npack_status: {}\nlocal_layers:\n  - none\nstate_specific_laws: []\nfile_variants:\n  local_layer: null\n  intake_extra: null\nspecial_regimes: []\nleak_terms: []\n{}---\n".format(status, attestation)
+    evidence = "local_layers_evidence:\n  - layer: none\n    evidence_url: https://agency.gov/page0\n"
+    profile = "---\njurisdiction: dc\njurisdiction_type: district\npack_status: {}\nlocal_layers:\n  - none\nstate_specific_laws: []\nfile_variants:\n  local_layer: null\n  intake_extra: null\nspecial_regimes: []\n{}leak_terms: []\n{}---\n".format(status, evidence, attestation)
     write(pack / "profile.md", profile)
     write(pack / "overview.md", "# Overview\n\n待核实。\n\n## Known pitfalls\n待核实。\n\n## Recommended second-source type\n待核实。\n")
     write(pack / "sources.md", "| Domain | Authority type | Entry URL | Why official |\n|---|---|---|---|\n")
@@ -61,7 +62,7 @@ def promote_to_routing(root):
     lines = ["| Category | Page title | URL | Access date | Services observed | Evidence status |", "|---|---|---|---|---|---|"]
     for n in range(8):
         category = categories[n % len(categories)]
-        lines.append("| {} | Agency department page {} | https://agency.gov/page{} | 2026-12-18 | Listed service {} | verified |".format(category, n, n, n))
+        lines.append("| {} | Agency department page {} | https://agency.gov/page{} | 2026-12-18 | Listed service {}; single-service | verified |".format(category, n, n, n))
     write(pack / "inventory-log.md", "\n".join(lines) + "\n")
     census = pack / "commercial-services-inventory.md"
     census.write_text(census.read_text(encoding="utf-8").replace("| Category | Verified independent providers | Classification |\n|---|---:|---|", "| Category | Verified independent providers | Classification |\n|---|---:|---|\n| Tax | 0 | below-threshold-with-count: 0 |"), encoding="utf-8")
@@ -109,7 +110,7 @@ class ValidatorTests(unittest.TestCase):
     def test_orphan_pack_error(self): (self.root/"references/states/zz").mkdir(); self.assert_error("orphan pack")
     def test_orphan_catalog_error(self): write(self.root/"references/catalogs/zz.md","orphan\n"); self.assert_error("orphan catalog")
     def test_missing_catalog_pack_error(self):
-        import shutil; shutil.rmtree(self.root/"references/states/dc"); self.assert_error("orphan catalog")
+        promote_to_routing(self.root); import shutil; shutil.rmtree(self.root/"references/states/dc"); self.assert_error("non-scaffold pack")
 
     def test_profile_missing_variant_error(self):
         p=self.root/"references/states/dc/profile.md"; p.write_text(p.read_text(encoding="utf-8").replace("local_layer: null","local_layer: absent.md")); self.assert_error("file_variants missing")
@@ -143,14 +144,14 @@ class ValidatorTests(unittest.TestCase):
 
     def test_valid_complete_pack_positive(self):
         pack=self.root/"references/states/dc"; prof=pack/"profile.md"; profile=prof.read_text(encoding="utf-8").replace("pack_status: scaffold","pack_status: complete").replace("special_regimes: []","special_regimes: []\ncompletion_attestation:\n  reviewer: Independent reviewer\n  review_date: 2026-12-18\n  evidence_commit: fixture123"); prof.write_text(profile,encoding="utf-8")
-        reg=self.root/"references/jurisdictions.yaml"; reg.write_text(reg.read_text(encoding="utf-8").replace("pack_status: scaffold","pack_status: complete"),encoding="utf-8")
+        reg=self.root/"references/jurisdictions.yaml"; reg_text=reg.read_text(encoding="utf-8").replace("id: dc\n    name: FixtureDC\n    type: district\n    pack_status: scaffold","id: dc\n    name: FixtureDC\n    type: district\n    pack_status: complete"); reg.write_text(reg_text,encoding="utf-8")
         src="| Domain | Authority type | Entry URL | Why official |\n|---|---|---|---|\n| agency.gov | district-agency | https://agency.gov/ | Official government agency portal. |\n".replace("district-agency","local-agency")
         (pack/"sources.md").write_text(src,encoding="utf-8")
         categories=["business filing","tax","labor/UI/workers comp","industry regulator","charity","business portal","local"]
         rows=["| Category | Page title | URL | Access date | Services observed | Evidence status |","|---|---|---|---|---|---|"]
         for n,category in enumerate(categories+['tax']):
-            path=['a','b','c'][n] if n<3 else 'page{}'.format(n)
-            rows.append("| {} | Verified agency page {} | https://agency.gov/{} | 2026-12-18 | Public service directory entry. | verified |".format(category,n,path))
+            path=['page0','b','c'][n] if n<3 else 'page{}'.format(n)
+            rows.append("| {} | Verified agency page {} | https://agency.gov/{} | 2026-12-18 | Public service directory entry.; single-service | verified |".format(category,n,path))
         (pack/"inventory-log.md").write_text("\n".join(rows)+"\n",encoding="utf-8")
         (pack/"commercial-services-inventory.md").write_text("## Category summary\n\n| Category | Verified independent providers | Classification |\n|---|---:|---|\n| Tax | 0 | below-threshold-with-count: 0 |\n\n## Provider evidence log\n\n| Category | Provider | Parent | Page title | URL | Access date | Service evidence | Status |\n|---|---|---|---|---|---|---|---|\n",encoding="utf-8")
         topic="# Verified Topic\n\n## Authorities\nAgency.\n\n## Scope\n"+"Verified process guidance. "*14+"\n\n## Official deep links\nhttps://agency.gov/a https://agency.gov/b https://agency.gov/c\n\n## Forms\nRefer to current official pages.\n\n## Search terms\nService guidance.\n\n## Known pitfalls\nCheck applicable facts.\n\n## Recommended second-source type\nStatute and official agency instructions.\n"

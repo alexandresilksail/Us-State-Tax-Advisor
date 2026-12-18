@@ -22,7 +22,7 @@ Pages with individual dates below were opened and inspected. The service lists b
 | business filing | Beneficial Owner Disclosure — NY DOS | https://dos.ny.gov/beneficial-owner-disclosure | 2026-12-11 | Page states that, effective January 1, 2026, non-exempt LLCs formed under foreign-country law and authorized to do business in NY must file initial and annual statements; identifies ownership/control disclosures; links exemptions, an online portal, FAQ, and LLC Law §§1106–1108. | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.nysenate.gov/legislation/laws/LLC/1106; access_date=2026-12-09 -->
-| business filing | NY LLC Law §1106 — NY Senate | https://www.nysenate.gov/legislation/laws/LLC/1106 | 2026-12-09 | Statutory definitions, reporting-company scope, beneficial owner concepts, exemptions and disclosure content. Page indicates latest revision September 4, 2026. | verified |
+| business filing | NY LLC Law §1106 — NY Senate | https://www.nysenate.gov/legislation/laws/LLC/1106 | 2026-12-09 | Statutory definitions, reporting-company scope, beneficial owner concepts, exemptions and disclosure content. Page indicates latest revision September 4, 2026.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.nysenate.gov/legislation/laws/LLC/1106; access_date=2026-12-11 -->
 | business filing | NY LLC Law §1106 — NY Senate | https://www.nysenate.gov/legislation/laws/LLC/1106 | 2026-12-11 | Reopened; statutory definition incorporates the federal reporting-company definition and its regulations; reporting scope, exemptions and disclosure requirements. Page shows revision September 4, 2026. Interpret with current incorporated federal rules and DOS administration; do not paraphrase the section as an independent categorical exclusion of all U.S.-formed entities. | verified |
@@ -40,7 +40,7 @@ Pages with individual dates below were opened and inspected. The service lists b
 | tax | Beneficial Ownership Information Reporting Requirement Revision — U.S. Government Publishing Office / Federal Register | https://www.govinfo.gov/content/pkg/FR-2026-08-14/html/2026-16576.htm | 2026-12-11 | Federal final rule and revised BOI regulation; domestic entities created under U.S. law are exempt from federal BOI reporting, while foreign entities registered to do business in the U.S. remain within the federal reporting framework subject to exemptions. Rule effective August 14, 2026. This federal regulation is relevant because NY LLC Law §1106 incorporates the federal definition and regulations. | verified |
 <!-- /observed -->
 <!-- observed: source=https://dos.ny.gov/subject-matter-list; access_date=2026-12-09 -->
-| business filing | Subject Matter List — NY DOS | https://dos.ny.gov/subject-matter-list | 2026-12-09 | DOS subject index including corporations and business entities, state records, UCC, licensing, notary, consumer protection, local government, games of chance, cemeteries, athletic commission, and other DOS program areas. This index is not a complete transaction-level Division of Corporations catalog. | verified |
+| business filing | Subject Matter List — NY DOS | https://dos.ny.gov/subject-matter-list | 2026-12-09 | DOS subject index including corporations and business entities, state records, UCC, licensing, notary, consumer protection, local government, games of chance, cemeteries, athletic commission, and other DOS program areas. This index is not a complete transaction-level Division of Corporations catalog.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://dos.ny.gov/form-corporation-or-business; access_date=2026-12-09 -->
 | business filing | Form a Corporation or Business — NY DOS | https://dos.ny.gov/form-corporation-or-business | 2026-12-09 | Domestic/foreign corporation and LLC filing routes; entity FAQs; certificates/copies; status; biennial statements; expedited handling; filing requirements; legal resources and contact routes. | verified |
@@ -49,37 +49,37 @@ Pages with individual dates below were opened and inspected. The service lists b
 | business filing | FAQs: Corporations & Business Entities — NY DOS | https://dos.ny.gov/node/35461 | 2026-12-09 | Biennial statements; status certificates; dissolutions/surrenders/terminations; paper and online filing routes; corporation/LLC lifecycle questions. | verified |
 <!-- /observed -->
 <!-- observed: source=https://dos.ny.gov/uniform-commercial-code; access_date=2026-12-09 -->
-| business filing | Uniform Commercial Code — NY DOS | https://dos.ny.gov/uniform-commercial-code | 2026-12-09 | UCC financing statement filing, search and information routes (use page for its full current service list). | verified |
+| business filing | Uniform Commercial Code — NY DOS | https://dos.ny.gov/uniform-commercial-code | 2026-12-09 | UCC financing statement filing, search and information routes (use page for its full current service list).; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.tax.ny.gov/bus/; access_date=2026-12-09 -->
 | tax | Businesses — NY DTF | https://www.tax.ny.gov/bus/ | 2026-12-09 | Business entry categories: corporation tax, sales tax, withholding tax, other taxes/reporting; business income tax; MCTMT; mortgage recording tax; online services, payments, sales-tax registration, e-file, business incentives/resources. | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.tax.ny.gov/pit/; access_date=2026-12-09 -->
-| tax | Individuals — NY DTF | https://www.tax.ny.gov/pit/ | 2026-12-09 | Individual entry categories include personal income tax, estate tax, mortgage recording tax, real estate transfer tax, MCTMT, property-owner/STAR resources, filing/payment and personal tax resources. | verified |
+| tax | Individuals — NY DTF | https://www.tax.ny.gov/pit/ | 2026-12-09 | Individual entry categories include personal income tax, estate tax, mortgage recording tax, real estate transfer tax, MCTMT, property-owner/STAR resources, filing/payment and personal tax resources.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://dol.ny.gov/services-businesses; access_date=2026-12-11 -->
 | labor/UI/workers comp | Services for Businesses — NY DOL | https://dol.ny.gov/services-businesses | 2026-12-11 | Employer and business-service routes, including workforce/recruitment assistance, unemployment insurance, labor standards and business support. This is an entry directory; program-specific eligibility must be checked on each child page. | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.wcb.ny.gov/content/main/coverage-requirements-wc/index.jsp; access_date=2026-12-11 -->
-| labor/UI/workers comp | Workers' Compensation Coverage Requirements — NY WCB | https://www.wcb.ny.gov/content/main/coverage-requirements-wc/index.jsp | 2026-12-11 | Employer coverage requirements, exemptions, insurance/self-insurance routes, coverage searches and compliance resources. | verified |
+| labor/UI/workers comp | Workers' Compensation Coverage Requirements — NY WCB | https://www.wcb.ny.gov/content/main/coverage-requirements-wc/index.jsp | 2026-12-11 | Employer coverage requirements, exemptions, insurance/self-insurance routes, coverage searches and compliance resources.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://sla.ny.gov/what-you-need-know-become-licensed-retailer; access_date=2026-12-11 -->
-| industry regulator | What You Need to Know to Become a Licensed Retailer — NY State Liquor Authority | https://sla.ny.gov/what-you-need-know-become-licensed-retailer | 2026-12-11 | Retail application process, eligibility, location requirements, temporary operating permits, fingerprinting, application review, existing-licensee guidance and links to renewals/modifications. | verified |
+| industry regulator | What You Need to Know to Become a Licensed Retailer — NY State Liquor Authority | https://sla.ny.gov/what-you-need-know-become-licensed-retailer | 2026-12-11 | Retail application process, eligibility, location requirements, temporary operating permits, fingerprinting, application review, existing-licensee guidance and links to renewals/modifications.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://cannabis.ny.gov/licensing; access_date=2026-12-11 -->
-| industry regulator | Licensing — NY Office of Cannabis Management | https://cannabis.ny.gov/licensing | 2026-12-11 | License application/management routes across cannabis programs, application guidance, amendments, location and local-government resources, and compliance resources. Programs and windows are time-sensitive. | verified |
+| industry regulator | Licensing — NY Office of Cannabis Management | https://cannabis.ny.gov/licensing | 2026-12-11 | License application/management routes across cannabis programs, application guidance, amendments, location and local-government resources, and compliance resources. Programs and windows are time-sensitive.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://ag.ny.gov/resources/government-organizations/charities-nonprofits-fundraisers; access_date=2026-12-11 -->
-| charity | Charities, Nonprofits & Fundraisers — NY Attorney General | https://ag.ny.gov/resources/government-organizations/charities-nonprofits-fundraisers | 2026-12-11 | Charitable organization registration, annual financial reporting, exemptions, fundraising guidance, transactions, trusts and search/lookup resources. | verified |
+| charity | Charities, Nonprofits & Fundraisers — NY Attorney General | https://ag.ny.gov/resources/government-organizations/charities-nonprofits-fundraisers | 2026-12-11 | Charitable organization registration, annual financial reporting, exemptions, fundraising guidance, transactions, trusts and search/lookup resources.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.nyc.gov/site/dca/businesses/licenses.page; access_date=2026-12-11 -->
-| local | Business Licenses — NYC Department of Consumer and Worker Protection | https://www.nyc.gov/site/dca/businesses/licenses.page | 2026-12-11 | NYC license applications, renewals, ownership changes, information updates, replacements, industry guidance and online service routes. The directory covers DCWP-administered licenses only. | verified |
+| local | Business Licenses — NYC Department of Consumer and Worker Protection | https://www.nyc.gov/site/dca/businesses/licenses.page | 2026-12-11 | NYC license applications, renewals, ownership changes, information updates, replacements, industry guidance and online service routes. The directory covers DCWP-administered licenses only.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.nyc.gov/site/bic/industries/trade-waste-forms.page; access_date=2026-12-11 -->
-| local | Trade Waste Forms — NYC Business Integrity Commission | https://www.nyc.gov/site/bic/industries/trade-waste-forms.page | 2026-12-11 | Trade-waste license/registration applications and renewals, disclosures, broker and self-hauler routes, construction/debris and commercial recycling forms, and business restructuring notices. | verified |
+| local | Trade Waste Forms — NYC Business Integrity Commission | https://www.nyc.gov/site/bic/industries/trade-waste-forms.page | 2026-12-11 | Trade-waste license/registration applications and renewals, disclosures, broker and self-hauler routes, construction/debris and commercial recycling forms, and business restructuring notices.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.nyc.gov/site/bic/index.page; access_date=2026-12-11 -->
-| local | NYC Business Integrity Commission — BIC | https://www.nyc.gov/site/bic/index.page | 2026-12-11 | Agency responsibilities and licensing/registration routes for trade-waste businesses and public wholesale markets. | verified |
+| local | NYC Business Integrity Commission — BIC | https://www.nyc.gov/site/bic/index.page | 2026-12-11 | Agency responsibilities and licensing/registration routes for trade-waste businesses and public wholesale markets.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.tax.ny.gov/online/ind.htm; access_date=2026-12-09 -->
 | tax | Online Services for individuals — NY DTF | https://www.tax.ny.gov/online/ind.htm | 2026-12-09 | Payments; estimates/extensions/return payments; 1099-G; extension; refund status; notices; installment plans; address changes; offer in compromise; preparer registration; POA; STAR and property-tax tools; warrants and calculators. | verified |
@@ -91,16 +91,16 @@ Pages with individual dates below were opened and inspected. The service lists b
 | tax | Do I Need to Register for Sales Tax? — NY DTF | https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/do_i_need_to_register_for_sales_tax.htm | 2026-12-11 | Registration conditions; taxable property/services; marketplace provider/seller rules; out-of-state sellers; selected exceptions. Tax Bulletin ST-175 displays issue date July 9, 2021; recheck subsequent legal changes. | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.tax.ny.gov/bus/st/register.htm; access_date=2026-12-11 -->
-| tax | Register as a sales tax vendor — NY DTF | https://www.tax.ny.gov/bus/st/register.htm | 2026-12-11 | Registration overview, Certificate of Authority route, NY.gov Business account and linked registration guidance. | verified |
+| tax | Register as a sales tax vendor — NY DTF | https://www.tax.ny.gov/bus/st/register.htm | 2026-12-11 | Registration overview, Certificate of Authority route, NY.gov Business account and linked registration guidance.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.tax.ny.gov/bus/st/subject.htm; access_date=2026-12-11 -->
-| tax | Products, services, and transactions subject to sales tax — NY DTF | https://www.tax.ny.gov/bus/st/subject.htm | 2026-12-11 | Taxable/exempt product and service categories, transactions, exemptions and related bulletins. | verified |
+| tax | Products, services, and transactions subject to sales tax — NY DTF | https://www.tax.ny.gov/bus/st/subject.htm | 2026-12-11 | Taxable/exempt product and service categories, transactions, exemptions and related bulletins.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.tax.ny.gov/pit/property/; access_date=2026-12-11 -->
 | tax | Real property — NY DTF | https://www.tax.ny.gov/pit/property/ | 2026-12-11 | Property owner/local official resources; assessment and relief routes; STAR credit lookup and municipal data portal. | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.tax.ny.gov/star/faqs.htm; access_date=2026-12-11 -->
-| tax | STAR FAQs — NY DTF | https://www.tax.ny.gov/star/faqs.htm | 2026-12-11 | STAR credit/exemption distinctions, homeowner benefit portal, eligibility navigation and common program questions. | verified |
+| tax | STAR FAQs — NY DTF | https://www.tax.ny.gov/star/faqs.htm | 2026-12-11 | STAR credit/exemption distinctions, homeowner benefit portal, eligibility navigation and common program questions.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.tax.ny.gov/pit/property/star/eligibility.htm; access_date=2026-12-11 -->
 | tax | STAR eligibility — NY DTF | https://www.tax.ny.gov/pit/property/star/eligibility.htm | 2026-12-11 | Ownership, primary residence, age/income, property type, trust/life-estate and other eligibility topics. Page includes year-specific values; none copied into static topic guidance. | verified |
@@ -116,10 +116,10 @@ Prior session notes report an A–Z result count, but the exact listing URL was 
 | local | Commercial Rent Tax — NYC DOF | https://www.nyc.gov/site/finance/business/business-forms-commercial-rent.page | 2026-12-09 | NYC CRT forms, annual return and official guidance route. This page contains year-specific content; verify year before using any criteria. | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.nyc.gov/site/finance/business/business-general-corporation-tax-gct.page; access_date=2026-12-09 -->
-| local | General Corporation Tax — NYC DOF | https://www.nyc.gov/site/finance/business/business-general-corporation-tax-gct.page | 2026-12-09 | GCT filing and related forms, activity report, credits and guidance routes. | verified |
+| local | General Corporation Tax — NYC DOF | https://www.nyc.gov/site/finance/business/business-general-corporation-tax-gct.page | 2026-12-09 | GCT filing and related forms, activity report, credits and guidance routes.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://www.nyc.gov/site/finance/business/business-corporation-tax.page; access_date=2026-12-09 -->
-| local | Business Corporation Tax — NYC DOF | https://www.nyc.gov/site/finance/business/business-corporation-tax.page | 2026-12-09 | NYC BCT filing scope, forms and related guidance. | verified |
+| local | Business Corporation Tax — NYC DOF | https://www.nyc.gov/site/finance/business/business-corporation-tax.page | 2026-12-09 | NYC BCT filing scope, forms and related guidance.; single-service | verified |
 <!-- /observed -->
 <!-- observed: source=https://developers.openai.com/codex/skills; access_date=2026-12-09 -->
 | business portal | Codex Skills documentation — OpenAI Developers | https://developers.openai.com/codex/skills | 2026-12-09 | Official skill layout and instructions; page was opened but did not expose all product-specific `agents/openai.yaml` field details. The installed official skill-creator reference was also reviewed for the `interface.default_prompt` convention. | verified |

@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Create an empty, non-answerable jurisdiction scaffold.")
+    parser = argparse.ArgumentParser(description="Create an empty jurisdiction scaffold only when preparing it to enter routing.")
     parser.add_argument("--state", required=True, help="lowercase jurisdiction id from references/jurisdictions.yaml")
     args = parser.parse_args(argv)
     sid = args.state.lower()
@@ -46,7 +46,7 @@ def main(argv=None):
         catalog.write_text("# {} Topic Catalog\n\n| Category | Topic/service | Lead authority | Reference files | Coverage |\n|---|---|---|---|---|\n".format(name), encoding="utf-8")
     except Exception as exc:
         print("Scaffold creation failed: {}".format(exc)); return 1
-    print("Created scaffold for {} with no URLs, providers, dates, or topic rows.".format(sid))
+    print("Created scaffold for {}. Add evidence only after opening official inventory pages; this scaffold is not answerable.".format(sid))
     return 0
 
 if __name__ == "__main__":

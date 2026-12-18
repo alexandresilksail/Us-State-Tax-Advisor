@@ -19,7 +19,7 @@ jurisdictions:
   - id: ca
     name: California
     type: state
-    pack_status: routing
+    pack_status: scaffold
   - id: co
     name: Colorado
     type: state

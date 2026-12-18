@@ -12,6 +12,7 @@ STATUSES = {"scaffold", "routing", "research", "complete"}
 COVERAGE = {"专题级", "导航级", "未覆盖"}
 REQUIRED_PACK = {"profile.md", "overview.md", "sources.md", "inventory-log.md", "commercial-services-inventory.md", "verification-notes.md"}
 PROFILE_FIELDS = {"jurisdiction", "jurisdiction_type", "pack_status", "local_layers", "state_specific_laws", "file_variants", "special_regimes"}
+LOCAL_LAYERS = {"city-income-tax", "county-income-tax", "local-sales-tax", "local-business-tax", "home-rule-admin", "none"}
 SOURCE_HEADER = ("Domain", "Authority type", "Entry URL", "Why official")
 INVENTORY_HEADER = ("Category", "Page title", "URL", "Access date", "Services observed", "Evidence status")
 COMMERCIAL_HEADER = ("Category", "Provider", "Parent", "Page title", "URL", "Access date", "Service evidence", "Status")
@@ -23,6 +24,8 @@ FORBIDDEN_SHARED = re.compile(r"\b(?:NYC|NY|MTA|PFL|DBL|MCTMT|Yonkers|New\s+York
 CHANGING_VALUE = re.compile(r"(?:\$\s?\d|\bUSD\s?\d|\b\d{1,2}/\d{1,2}/(?:19|20|21)\d{2}\b|\b\d+(?:\.\d+)?\s?(?:%|percent|per cent)|\b(?:19|20|21)\d{2}(?:[-/]\d{1,2}(?:[-/]\d{1,2})?)?\b|\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+(?:19|20|21)\d{2}\b)", re.I)
 CORE_REFERENCES = {"overview.md", "profile.md", "sources.md", "inventory-log.md", "commercial-services-inventory.md"}
 RESERVED = ("example.com", "example.org", "example.net", "example.invalid", "localhost")
+SKILL_TOP_LEVEL = {"name", "description", "license", "compatibility", "metadata"}
+SEMVER = re.compile(r"(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$")
 
 
 def strip_comment(value):
@@ -195,10 +198,28 @@ def validate_profile(profile, sid, pack, errors):
     status = profile.get("pack_status")
     if status not in STATUSES: errors.append("{} invalid pack_status".format(sid))
     if not isinstance(profile.get("local_layers"), list): errors.append("{} local_layers must be list".format(sid))
-    elif any(layer not in {"city-income-tax", "county-income-tax", "local-sales-tax", "local-business-tax", "home-rule-admin", "none"} for layer in profile.get("local_layers", [])): errors.append("{} invalid local_layers value".format(sid))
+    elif any(layer not in LOCAL_LAYERS for layer in profile.get("local_layers", [])): errors.append("{} invalid local_layers value".format(sid))
     for key in ("state_specific_laws", "special_regimes"):
         if not isinstance(profile.get(key), list): errors.append("{} {} must be list".format(sid, key))
     if "leak_terms" in profile and not isinstance(profile.get("leak_terms"), list): errors.append("{} leak_terms must be list".format(sid))
+    status = profile.get("pack_status")
+    if status in {"routing", "research", "complete"}:
+        evidence = profile.get("local_layers_evidence")
+        if not isinstance(evidence, list):
+            errors.append("{} non-scaffold requires local_layers_evidence".format(sid))
+        else:
+            layers = {item.get("layer") for item in evidence if isinstance(item, dict)}
+            for layer in profile.get("local_layers", []):
+                if layer not in layers: errors.append("{} local layer lacks evidence: {}".format(sid, layer))
+            try:
+                inventory = (pack / "inventory-log.md").read_text(encoding="utf-8-sig")
+                logged_urls = {url.rstrip(".,;") for url in re.findall(r"https://[^\s)\]>]+", inventory)}
+                for item in evidence:
+                    if not isinstance(item, dict) or item.get("layer") not in LOCAL_LAYERS or not item.get("evidence_url"):
+                        errors.append("{} invalid local_layers_evidence item".format(sid)); continue
+                    if item.get("evidence_url").rstrip(".,;") not in logged_urls:
+                        errors.append("{} local layer evidence URL not in inventory".format(sid))
+            except OSError as exc: errors.append("{} local layer evidence inventory unreadable: {}".format(sid, exc))
     variants = profile.get("file_variants")
     if not isinstance(variants, dict): errors.append("{} file_variants must be mapping".format(sid))
     else:
@@ -259,9 +280,8 @@ def validate_hardcoded(pack, errors):
 def validate(root, previous_ref=None):
     errors=[]; refs=root/"references"; states=refs/"states"; cats=refs/"catalogs"
     if not states.is_dir() or not cats.is_dir(): return ["missing state or catalog directory"]
+    validate_skill_metadata(root, errors)
     state_ids={p.name.lower() for p in states.iterdir() if p.is_dir()}; catalog_ids={p.stem.lower() for p in cats.glob("*.md")}
-    for sid in sorted(catalog_ids-state_ids): errors.append("orphan catalog {}".format(sid))
-    for sid in sorted(state_ids-catalog_ids): errors.append("orphan pack {}".format(sid))
     try:
         registry=parse_yaml_subset((refs/"jurisdictions.yaml").read_text(encoding="utf-8-sig")); entries=registry.get("jurisdictions")
         if not isinstance(entries,list): raise ValueError("jurisdictions must be list")
@@ -272,6 +292,11 @@ def validate(root, previous_ref=None):
     districts=[e for e in entries if isinstance(e,dict) and e.get("type")=="district"]
     if len(districts)!=1 or str(districts[0].get("id","")).lower()!="dc": errors.append("DC must be the unique district")
     for sid in sorted((state_ids|catalog_ids)-ids): errors.append("{} missing from registry".format(sid))
+    for sid in sorted(catalog_ids-state_ids): errors.append("orphan catalog {}".format(sid))
+    for sid in sorted(state_ids-catalog_ids): errors.append("orphan pack {}".format(sid))
+    for sid, entry in sorted(registry_map.items()):
+        if entry.get("pack_status") != "scaffold" and (sid not in state_ids or sid not in catalog_ids):
+            errors.append("{} non-scaffold pack and catalog are both required".format(sid))
     profiles={}; catalogs={}
     for sid in sorted(state_ids & catalog_ids):
         pack=states/sid; missing=REQUIRED_PACK-{p.name for p in pack.iterdir() if p.is_file()}
@@ -297,6 +322,7 @@ def validate(root, previous_ref=None):
                 category,title,url,date,services,evidence=row; seen_cats.add(category); host=urlparse(url).hostname
                 if category not in INVENTORY_CATEGORIES: errors.append("{} inventory row {} invalid Category".format(sid,n))
                 if not title.strip() or not good_date(date) or not services.strip() or evidence.lower()!="verified" or re.search(r"placeholder|official service \d+|todo|待核实", title, re.I): errors.append("{} inventory row {} evidence incomplete or placeholder".format(sid,n))
+                if "single-service" not in services.lower() and len([item for item in services.split(";") if item.strip()]) < 2: errors.append("{} inventory row {} Services observed needs two semicolon-separated items or single-service".format(sid,n))
                 if urlparse(url).scheme!="https" or not host or not in_whitelist(host,whitelist): errors.append("{} inventory URL host not whitelisted".format(sid))
             if seen_cats!=INVENTORY_CATEGORIES: errors.append("{} inventory missing required category coverage".format(sid))
         try:
@@ -358,7 +384,7 @@ def validate(root, previous_ref=None):
             urls=list(dict.fromkeys(re.findall(r"https://[^\s)\]>]+",text)))
             official=[u.rstrip(".,;") for u in urls if in_whitelist(urlparse(u.rstrip(".,;")).hostname,whitelist)]
             is_topic=any(len(row)==5 and topic.name in row[3] for row in rows)
-            if status in {"research","complete"} and is_topic and len(official)<3 and any(row[4]=="专题级" and topic.name in row[3] for row in rows if len(row)==5): errors.append("{}专题级 topic requires three distinct whitelisted links: {}".format(sid,topic.name))
+            if status in {"routing","research","complete"} and is_topic and len(official)<3 and any(row[4]=="专题级" and topic.name in row[3] for row in rows if len(row)==5): errors.append("{}专题级 topic requires three distinct whitelisted links: {}".format(sid,topic.name))
             if status=="complete" and is_topic and (len(text)<600 or len(re.findall(r"(?m)^#{2,3} ",text))<4 or len(official)<3): errors.append("{} complete topic below content/chapter/link minimum: {}".format(sid,topic.name))
         eval_file=root/"evals"/"states"/(sid+".md")
         if status!="scaffold" and not eval_file.is_file(): errors.append("{} non-scaffold needs evals file".format(sid))
@@ -395,6 +421,29 @@ def load_profile_text(text):
     match=re.match(r"\A---\s*\n(.*?)\n---(?:\s|$)",text,re.S)
     if not match: raise ValueError("missing profile frontmatter")
     return parse_yaml_subset(match.group(1))
+
+
+def validate_skill_metadata(root, errors):
+    path = root / "SKILL.md"
+    if not path.is_file():
+        errors.append("SKILL.md missing")
+        return
+    try:
+        data = load_profile_text(path.read_text(encoding="utf-8-sig"))
+    except Exception as exc:
+        errors.append("SKILL.md frontmatter error: {}".format(exc))
+        return
+    extras = set(data) - SKILL_TOP_LEVEL
+    if extras: errors.append("SKILL.md frontmatter has disallowed keys: {}".format(", ".join(sorted(extras))))
+    name = data.get("name", "")
+    if not isinstance(name, str) or not 3 <= len(name) <= 64 or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", name): errors.append("SKILL.md name invalid")
+    description = data.get("description", "")
+    if not isinstance(description, str) or not 1 <= len(description) <= 1024: errors.append("SKILL.md description must be 1-1024 characters")
+    metadata = data.get("metadata")
+    required = {"version", "author", "display_name_zh", "display_name_en"}
+    if not isinstance(metadata, dict) or set(metadata) != required: errors.append("SKILL.md metadata keys incomplete")
+    elif any(not isinstance(value, str) for value in metadata.values()): errors.append("SKILL.md metadata values must be strings")
+    elif not SEMVER.fullmatch(metadata.get("version", "")): errors.append("SKILL.md metadata.version must be SemVer")
 
 
 def main(argv=None):
