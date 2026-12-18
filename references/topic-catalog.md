@@ -16,13 +16,55 @@ The generator scans `catalogs/*.md`, checks each jurisdiction pack spine, valida
 
 | Jurisdiction | Catalog | Topics | 专题级 | 导航级 | 未覆盖 | Pack |
 |---|---|---:|---:|---:|---:|---|
+| AK | [`catalogs/ak.md`](catalogs/ak.md) | 0 | 0 | 0 | 0 | [`states/ak/`](states/ak/) |
+| AL | [`catalogs/al.md`](catalogs/al.md) | 0 | 0 | 0 | 0 | [`states/al/`](states/al/) |
+| AR | [`catalogs/ar.md`](catalogs/ar.md) | 0 | 0 | 0 | 0 | [`states/ar/`](states/ar/) |
+| AZ | [`catalogs/az.md`](catalogs/az.md) | 0 | 0 | 0 | 0 | [`states/az/`](states/az/) |
 | CA | [`catalogs/ca.md`](catalogs/ca.md) | 0 | 0 | 0 | 0 | [`states/ca/`](states/ca/) |
+| CO | [`catalogs/co.md`](catalogs/co.md) | 0 | 0 | 0 | 0 | [`states/co/`](states/co/) |
+| CT | [`catalogs/ct.md`](catalogs/ct.md) | 0 | 0 | 0 | 0 | [`states/ct/`](states/ct/) |
+| DC | [`catalogs/dc.md`](catalogs/dc.md) | 0 | 0 | 0 | 0 | [`states/dc/`](states/dc/) |
+| DE | [`catalogs/de.md`](catalogs/de.md) | 0 | 0 | 0 | 0 | [`states/de/`](states/de/) |
 | FL | [`catalogs/fl.md`](catalogs/fl.md) | 0 | 0 | 0 | 0 | [`states/fl/`](states/fl/) |
+| GA | [`catalogs/ga.md`](catalogs/ga.md) | 0 | 0 | 0 | 0 | [`states/ga/`](states/ga/) |
+| HI | [`catalogs/hi.md`](catalogs/hi.md) | 0 | 0 | 0 | 0 | [`states/hi/`](states/hi/) |
+| IA | [`catalogs/ia.md`](catalogs/ia.md) | 0 | 0 | 0 | 0 | [`states/ia/`](states/ia/) |
+| ID | [`catalogs/id.md`](catalogs/id.md) | 0 | 0 | 0 | 0 | [`states/id/`](states/id/) |
 | IL | [`catalogs/il.md`](catalogs/il.md) | 0 | 0 | 0 | 0 | [`states/il/`](states/il/) |
+| IN | [`catalogs/in.md`](catalogs/in.md) | 0 | 0 | 0 | 0 | [`states/in/`](states/in/) |
+| KS | [`catalogs/ks.md`](catalogs/ks.md) | 0 | 0 | 0 | 0 | [`states/ks/`](states/ks/) |
+| KY | [`catalogs/ky.md`](catalogs/ky.md) | 0 | 0 | 0 | 0 | [`states/ky/`](states/ky/) |
+| LA | [`catalogs/la.md`](catalogs/la.md) | 0 | 0 | 0 | 0 | [`states/la/`](states/la/) |
 | MA | [`catalogs/ma.md`](catalogs/ma.md) | 0 | 0 | 0 | 0 | [`states/ma/`](states/ma/) |
+| MD | [`catalogs/md.md`](catalogs/md.md) | 0 | 0 | 0 | 0 | [`states/md/`](states/md/) |
+| ME | [`catalogs/me.md`](catalogs/me.md) | 0 | 0 | 0 | 0 | [`states/me/`](states/me/) |
+| MI | [`catalogs/mi.md`](catalogs/mi.md) | 0 | 0 | 0 | 0 | [`states/mi/`](states/mi/) |
+| MN | [`catalogs/mn.md`](catalogs/mn.md) | 0 | 0 | 0 | 0 | [`states/mn/`](states/mn/) |
+| MO | [`catalogs/mo.md`](catalogs/mo.md) | 0 | 0 | 0 | 0 | [`states/mo/`](states/mo/) |
+| MS | [`catalogs/ms.md`](catalogs/ms.md) | 0 | 0 | 0 | 0 | [`states/ms/`](states/ms/) |
+| MT | [`catalogs/mt.md`](catalogs/mt.md) | 0 | 0 | 0 | 0 | [`states/mt/`](states/mt/) |
+| NC | [`catalogs/nc.md`](catalogs/nc.md) | 0 | 0 | 0 | 0 | [`states/nc/`](states/nc/) |
+| ND | [`catalogs/nd.md`](catalogs/nd.md) | 0 | 0 | 0 | 0 | [`states/nd/`](states/nd/) |
+| NE | [`catalogs/ne.md`](catalogs/ne.md) | 0 | 0 | 0 | 0 | [`states/ne/`](states/ne/) |
+| NH | [`catalogs/nh.md`](catalogs/nh.md) | 0 | 0 | 0 | 0 | [`states/nh/`](states/nh/) |
 | NJ | [`catalogs/nj.md`](catalogs/nj.md) | 0 | 0 | 0 | 0 | [`states/nj/`](states/nj/) |
+| NM | [`catalogs/nm.md`](catalogs/nm.md) | 0 | 0 | 0 | 0 | [`states/nm/`](states/nm/) |
+| NV | [`catalogs/nv.md`](catalogs/nv.md) | 0 | 0 | 0 | 0 | [`states/nv/`](states/nv/) |
 | NY | [`catalogs/ny.md`](catalogs/ny.md) | 132 | 1 | 123 | 8 | [`states/ny/`](states/ny/) |
+| OH | [`catalogs/oh.md`](catalogs/oh.md) | 0 | 0 | 0 | 0 | [`states/oh/`](states/oh/) |
+| OK | [`catalogs/ok.md`](catalogs/ok.md) | 0 | 0 | 0 | 0 | [`states/ok/`](states/ok/) |
+| OR | [`catalogs/or.md`](catalogs/or.md) | 0 | 0 | 0 | 0 | [`states/or/`](states/or/) |
 | PA | [`catalogs/pa.md`](catalogs/pa.md) | 0 | 0 | 0 | 0 | [`states/pa/`](states/pa/) |
+| RI | [`catalogs/ri.md`](catalogs/ri.md) | 0 | 0 | 0 | 0 | [`states/ri/`](states/ri/) |
+| SC | [`catalogs/sc.md`](catalogs/sc.md) | 0 | 0 | 0 | 0 | [`states/sc/`](states/sc/) |
+| SD | [`catalogs/sd.md`](catalogs/sd.md) | 0 | 0 | 0 | 0 | [`states/sd/`](states/sd/) |
+| TN | [`catalogs/tn.md`](catalogs/tn.md) | 0 | 0 | 0 | 0 | [`states/tn/`](states/tn/) |
 | TX | [`catalogs/tx.md`](catalogs/tx.md) | 0 | 0 | 0 | 0 | [`states/tx/`](states/tx/) |
+| UT | [`catalogs/ut.md`](catalogs/ut.md) | 0 | 0 | 0 | 0 | [`states/ut/`](states/ut/) |
+| VA | [`catalogs/va.md`](catalogs/va.md) | 0 | 0 | 0 | 0 | [`states/va/`](states/va/) |
+| VT | [`catalogs/vt.md`](catalogs/vt.md) | 0 | 0 | 0 | 0 | [`states/vt/`](states/vt/) |
 | WA | [`catalogs/wa.md`](catalogs/wa.md) | 0 | 0 | 0 | 0 | [`states/wa/`](states/wa/) |
-| **Total** | 9 jurisdictions | 132 | 1 | 123 | 8 | — |
+| WI | [`catalogs/wi.md`](catalogs/wi.md) | 0 | 0 | 0 | 0 | [`states/wi/`](states/wi/) |
+| WV | [`catalogs/wv.md`](catalogs/wv.md) | 0 | 0 | 0 | 0 | [`states/wv/`](states/wv/) |
+| WY | [`catalogs/wy.md`](catalogs/wy.md) | 0 | 0 | 0 | 0 | [`states/wy/`](states/wy/) |
+| **Total** | 51 jurisdictions | 132 | 1 | 123 | 8 | — |
