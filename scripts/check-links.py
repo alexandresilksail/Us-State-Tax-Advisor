@@ -69,6 +69,7 @@ def main():
             report.append(f"{log.parent.name}\tERROR\tfound=0\tchecked=0\tno parseable evidence table")
             failures += 1
             continue
+        state_errors = 0
         for row in rows:
             url = row.get("URL", "").strip()
             if not url.startswith("https://"):
@@ -90,10 +91,13 @@ def main():
                 status = f"ERROR:{type(exc).__name__}"
             if status.startswith("ERROR") or "TITLE-MISMATCH" in status:
                 failures += 1
-            report.append(f"{log.parent.name}\t{status}\tfound={found}\tchecked={checked}\texpected={expected}\tactual={actual}\t{url}")
+                state_errors += 1
+            report.append(f"{log.parent.name}\t{status}\texpected={expected}\tactual={actual}\t{url}")
         if found != checked:
             failures += 1
-            report.append(f"{log.parent.name}\tERROR\tfound={found}\tchecked={checked}\trow-count mismatch")
+            state_errors += 1
+            report.append(f"{log.parent.name}\tERROR\trow-count mismatch")
+        report.append(f"{log.parent.name}\tSUMMARY\tfound={found}\tchecked={checked}\tfailures={state_errors}")
     print("jurisdiction\tstatus\tfound\tchecked\tdetail")
     print("\n".join(report) if report else "No non-scaffold inventory links recorded.")
     print(f"FAILURES={failures}")
