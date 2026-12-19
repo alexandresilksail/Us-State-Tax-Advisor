@@ -5,10 +5,18 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+import importlib.util
 
 
 ROOT = Path(__file__).resolve().parents[1]
 PYTHON = sys.executable
+
+
+def skill_version():
+    spec = importlib.util.spec_from_file_location("validate_for_package_tests", ROOT / "scripts" / "validate.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module.load_profile_text((ROOT / "SKILL.md").read_text(encoding="utf-8-sig"))["metadata"]["version"]
 
 
 class PackageTests(unittest.TestCase):
@@ -18,10 +26,13 @@ class PackageTests(unittest.TestCase):
     def test_build_package_has_root_skill_and_compiled_ny(self):
         result = subprocess.run([PYTHON, str(ROOT / "scripts" / "build-package.py")], cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-        archive = ROOT / "dist" / "us-state-tax-advisor-0.2.0.zip"
+        version = skill_version()
+        archive = ROOT / "dist" / f"us-state-tax-advisor-{version}.zip"
         with zipfile.ZipFile(archive) as bundle:
             names = set(bundle.namelist())
             topics = bundle.read("references/states/ny-topics.md").decode("utf-8")
+            runtime_text = "\n".join(bundle.read(name).decode("utf-8") for name in names if name.endswith(".md"))
+            ny_core = bundle.read("references/states/ny.md").decode("utf-8")
         self.assertIn("SKILL.md", names)
         self.assertEqual({name for name in names if name.startswith("references/states/ny")}, {"references/states/ny.md", "references/states/ny-topics.md", "references/states/ny-evidence.md"})
         self.assertIn("## Topic catalog", topics)
@@ -31,6 +42,9 @@ class PackageTests(unittest.TestCase):
         self.assertIn("导航级", topics)
         self.assertIn("未覆盖", topics)
         self.assertNotIn("tests/test_validate.py", names)
+        self.assertNotIn("evidence_schema_version", ny_core)
+        self.assertNotIn("evidence/raw/", runtime_text)
+        self.assertFalse(any("capture-evidence.py" in name or "ingest-captures.py" in name for name in names))
 
     def test_mixed_51_jurisdiction_fixture_stays_within_package_limit(self):
         ids = "al ak az ar ca co ct de fl ga hi id il in ia ks ky la me md ma mi mn ms mo mt ne nv nh nj nm ny nc nd oh ok or pa ri sc sd tn tx ut vt va wa wv wi wy dc".split()
@@ -41,8 +55,9 @@ class PackageTests(unittest.TestCase):
             (root / "references" / "catalogs").mkdir(parents=True)
             shutil.copy(ROOT / "scripts" / "build-package.py", root / "scripts" / "build-package.py")
             shutil.copy(ROOT / "scripts" / "validate.py", root / "scripts" / "validate.py")
+            fixture_version = skill_version()
             (root / "SKILL.md").write_text(
-                "---\nname: us-state-tax-advisor\ndescription: Route jurisdiction tax questions.\nmetadata:\n  version: 0.4.0\n  author: Fixture\n  display_name_zh: Fixture\n  display_name_en: Fixture\n---\nExample.\n",
+                "---\nname: us-state-tax-advisor\ndescription: Route jurisdiction tax questions.\nmetadata:\n  version: {}\n  author: Fixture\n  display_name_zh: Fixture\n  display_name_en: Fixture\n---\nExample.\n".format(fixture_version),
                 encoding="utf-8",
             )
             registry = ["jurisdictions:"]
@@ -68,7 +83,7 @@ class PackageTests(unittest.TestCase):
                 (root / "references" / filename).write_text(f"# {filename}\n", encoding="utf-8")
             result = subprocess.run([PYTHON, str(root / "scripts" / "build-package.py"), "--output-dir", str(root / "dist")], cwd=root, capture_output=True, text=True, encoding="utf-8", errors="replace")
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-            archive = root / "dist" / "us-state-tax-advisor-0.4.0.zip"
+            archive = root / "dist" / "us-state-tax-advisor-{}.zip".format(fixture_version)
             with zipfile.ZipFile(archive) as bundle:
                 names = bundle.namelist()
                 self.assertLessEqual(len(names), 300)
@@ -106,6 +121,16 @@ class PackageTests(unittest.TestCase):
             self.assertNotEqual(result.returncode, 0)
             self.assertIn("binary or unsupported extension", result.stdout)
             self.assertIn("broken package reference", result.stdout)
+
+    def test_package_checker_rejects_evidence_paths(self):
+        with tempfile.TemporaryDirectory() as temp:
+            archive = Path(temp) / "evidence.zip"
+            with zipfile.ZipFile(archive, "w") as bundle:
+                bundle.writestr("SKILL.md", "---\nname: valid-skill\ndescription: valid\nmetadata:\n  version: 0.1.0\n  author: test\n  display_name_zh: test\n  display_name_en: test\n---\n")
+                bundle.writestr("references/evidence/raw/ca/page.json", "{}")
+            result = self.run_checker(archive)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("evidence/", result.stdout)
 
 
 if __name__ == "__main__":

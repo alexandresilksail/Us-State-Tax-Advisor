@@ -2,6 +2,8 @@
 jurisdiction: ny
 jurisdiction_type: state
 pack_status: research
+evidence_schema_version: 1
+evidence_provenance: legacy-manual
 local_layers:
   - city-income-tax
   - local-sales-tax

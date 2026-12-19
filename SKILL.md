@@ -3,7 +3,7 @@ name: us-state-tax-advisor
 description: Provide source-checked U.S. jurisdiction tax, business registration, and compliance guidance for Chinese or English requests, including income, sales, withholding, property, estate, transfer, fuel, highway use, unemployment insurance, workers compensation, registered agent, foreign qualification, annual report, liquor, tobacco, cannabis, excise, permits, licenses, and tax administration topics. Resolve each jurisdiction through references/jurisdictions.yaml and follow its pack status; do not invent rates, thresholds, deadlines, or form numbers. If a pack is scaffold, explain that it is not supported; if routing, provide intake and recorded official entry points only; if research, answer with the required incomplete-pack notice and Medium confidence ceiling; if complete, answer normally.
 compatibility: Requires web access to official government sources.
 metadata:
-  version: 0.4.0
+  version: 0.3.0
   author: alexandresilksail
   display_name_zh: 美国州税与企业合规顾问
   display_name_en: U.S. Tax & Business Compliance Advisor

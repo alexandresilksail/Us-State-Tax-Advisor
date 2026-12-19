@@ -59,11 +59,14 @@ def markdown_rows(path):
 def main():
     report = []
     failures = 0
+    urls_found = 0
+    urls_checked = 0
     for log in sorted((ROOT / "references" / "states").glob("*/inventory-log.md")):
         text = log.read_text(encoding="utf-8-sig")
         if "Status: scaffold" in text:
             continue
         rows, found = markdown_rows(log)
+        urls_found += sum(1 for row in rows if row.get("URL", "").strip())
         checked = 0
         if not rows:
             report.append(f"{log.parent.name}\tERROR\tfound=0\tchecked=0\tno parseable evidence table")
@@ -75,6 +78,7 @@ def main():
             if not url.startswith("https://"):
                 continue
             checked += 1
+            urls_checked += 1
             expected = row.get("Page title", "").strip()
             status = "error"
             actual = ""
@@ -101,6 +105,7 @@ def main():
     print("jurisdiction\tstatus\tfound\tchecked\tdetail")
     print("\n".join(report) if report else "No non-scaffold inventory links recorded.")
     print(f"FAILURES={failures}")
+    print(f"URL_COUNTS={urls_found}/{urls_checked}/{failures}")
     return 0
 
 

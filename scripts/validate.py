@@ -1,7 +1,9 @@
 from __future__ import annotations
 import argparse
 from datetime import date
+from datetime import datetime, timezone
 import importlib.util
+import json
 import re
 import subprocess
 import unicodedata
@@ -11,10 +13,11 @@ from urllib.parse import urlparse
 STATUSES = {"scaffold", "routing", "research", "complete"}
 COVERAGE = {"专题级", "导航级", "未覆盖"}
 REQUIRED_PACK = {"profile.md", "overview.md", "sources.md", "inventory-log.md", "commercial-services-inventory.md", "verification-notes.md"}
-PROFILE_FIELDS = {"jurisdiction", "jurisdiction_type", "pack_status", "local_layers", "state_specific_laws", "file_variants", "special_regimes"}
+PROFILE_FIELDS = {"jurisdiction", "jurisdiction_type", "pack_status", "evidence_schema_version", "local_layers", "state_specific_laws", "file_variants", "special_regimes"}
 LOCAL_LAYERS = {"city-income-tax", "county-income-tax", "local-sales-tax", "local-business-tax", "home-rule-admin", "none"}
 SOURCE_HEADER = ("Domain", "Authority type", "Entry URL", "Why official")
-INVENTORY_HEADER = ("Category", "Page title", "URL", "Access date", "Services observed", "Evidence status")
+INVENTORY_HEADER_V1 = ("Category", "Page title", "URL", "Access date", "Services observed", "Evidence status")
+INVENTORY_HEADER_V2 = ("Category", "Page title", "URL", "Access date", "Services observed", "Evidence status", "Capture ID")
 COMMERCIAL_HEADER = ("Category", "Provider", "Parent", "Page title", "URL", "Access date", "Service evidence", "Status")
 SUMMARY_HEADER = ("Category", "Verified independent providers", "Classification")
 CATALOG_HEADER = ("Category", "Topic/service", "Lead authority", "Reference files", "Coverage")
@@ -167,6 +170,60 @@ def in_whitelist(host, whitelist):
 def good_date(value): return bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", value.strip()))
 
 
+def capture_services(capture):
+    items = [item.get("text", "") for item in capture.get("links", []) if isinstance(item, dict)]
+    items += [item.get("text", "") for item in capture.get("headings", []) if isinstance(item, dict)]
+    items += [capture.get("h1", ""), capture.get("page_title", "")]
+    return [norm(item) for item in items if item]
+
+
+def validate_capture_row(root, sid, row, number, errors):
+    _, title, url, access_date, services, evidence_status, capture_id = row
+    if not capture_id or ".." in Path(capture_id).parts or "\\" in capture_id:
+        errors.append("{} inventory row {} has invalid capture_id".format(sid, number)); return
+    expected_prefix = "evidence/raw/{}/".format(sid)
+    if not capture_id.startswith(expected_prefix):
+        errors.append("{} inventory row {} capture_id must point into {}".format(sid, number, expected_prefix)); return
+    capture_path = (root / Path(capture_id)).resolve()
+    raw_root = (root / "evidence" / "raw" / sid).resolve()
+    try: capture_path.relative_to(raw_root)
+    except ValueError:
+        errors.append("{} inventory row {} capture_id escapes evidence directory".format(sid, number)); return
+    if not capture_path.is_file():
+        errors.append("{} inventory row {} capture file missing".format(sid, number)); return
+    try:
+        capture = json.loads(capture_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        errors.append("{} inventory row {} capture JSON invalid: {}".format(sid, number, exc)); return
+    if capture.get("capture_status") == "blocked" and evidence_status.lower() == "verified":
+        errors.append("{} inventory row {} blocked capture cannot be verified".format(sid, number))
+    if capture.get("jurisdiction") != sid or capture.get("category") != row[0]:
+        errors.append("{} inventory row {} capture jurisdiction/category mismatch".format(sid, number))
+    if evidence_status.lower() == "verified" and capture.get("capture_status") != "captured":
+        errors.append("{} inventory row {} verified evidence requires captured status".format(sid, number))
+    if not re.fullmatch(r"[0-9a-f]{64}", str(capture.get("response_sha256", "")), re.I):
+        errors.append("{} inventory row {} capture response SHA-256 missing or invalid".format(sid, number))
+    urls = {capture.get("final_url", "")}
+    for hop in capture.get("redirect_chain", []):
+        if isinstance(hop, dict): urls.update((hop.get("from", ""), hop.get("to", "")))
+    if url not in urls:
+        errors.append("{} inventory row {} URL does not match capture final URL or redirect chain".format(sid, number))
+    if norm(title) != norm(str(capture.get("page_title", ""))):
+        errors.append("{} inventory row {} page title does not match capture".format(sid, number))
+    try:
+        captured = datetime.fromisoformat(str(capture.get("captured_at_utc", "")).replace("Z", "+00:00"))
+        if captured.tzinfo is None: raise ValueError("missing timezone")
+        captured_date = captured.astimezone(timezone.utc).date().isoformat()
+        if access_date != captured_date: errors.append("{} inventory row {} access date differs from capture UTC date".format(sid, number))
+    except Exception:
+        errors.append("{} inventory row {} capture UTC timestamp invalid".format(sid, number))
+    captured_terms = capture_services(capture)
+    selected = [item.strip() for item in services.split(";") if item.strip() and item.strip().lower() != "single-service"]
+    for service in selected:
+        if not any(norm(service) in term for term in captured_terms):
+            errors.append("{} inventory row {} service item not present in capture: {}".format(sid, number, service))
+
+
 def validate_sources(pack, status, errors):
     try: rows = read_table((pack / "sources.md").read_text(encoding="utf-8-sig"), SOURCE_HEADER)
     except Exception as exc: errors.append("{} sources table invalid: {}".format(pack.name, exc)); return set()
@@ -196,6 +253,13 @@ def validate_profile(profile, sid, pack, errors):
     if str(profile.get("jurisdiction", "")).lower() != sid: errors.append("{} jurisdiction mismatch".format(sid))
     if profile.get("jurisdiction_type") not in ("state", "district"): errors.append("{} invalid jurisdiction_type".format(sid))
     status = profile.get("pack_status")
+    schema = profile.get("evidence_schema_version")
+    if schema not in (1, 2): errors.append("{} evidence_schema_version must be 1 or 2".format(sid))
+    if schema == 1:
+        if sid != "ny" or profile.get("evidence_provenance") != "legacy-manual": errors.append("{} schema 1 is reserved for NY legacy-manual evidence".format(sid))
+        if status == "complete": errors.append("{} legacy-manual evidence cannot be complete; recapture before upgrade".format(sid))
+    elif schema == 2 and profile.get("evidence_provenance") == "legacy-manual":
+        errors.append("{} schema 2 cannot be marked legacy-manual".format(sid))
     if status not in STATUSES: errors.append("{} invalid pack_status".format(sid))
     if not isinstance(profile.get("local_layers"), list): errors.append("{} local_layers must be list".format(sid))
     elif any(layer not in LOCAL_LAYERS for layer in profile.get("local_layers", [])): errors.append("{} invalid local_layers value".format(sid))
@@ -256,7 +320,7 @@ def validate_hardcoded(pack, errors):
             if observed: continue
             if line.lstrip().startswith("|"):
                 cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
-                if path.name == "inventory-log.md" and tuple(cells) == INVENTORY_HEADER: table_header = INVENTORY_HEADER; continue
+                if path.name == "inventory-log.md" and tuple(cells) in {INVENTORY_HEADER_V1, INVENTORY_HEADER_V2}: table_header = tuple(cells); continue
                 if path.name == "commercial-services-inventory.md" and tuple(cells) == COMMERCIAL_HEADER: table_header = COMMERCIAL_HEADER; continue
                 if table_header and len(cells) == len(table_header) and not all(set(cell) <= {"-", ":"} for cell in cells):
                     date_index = table_header.index("Access date")
@@ -311,15 +375,22 @@ def validate(root, previous_ref=None):
         if isinstance(minimum,str) and minimum.isdigit(): minimum=int(minimum)
         if not isinstance(minimum,int) or minimum<1: errors.append("{} min_inventory_rows must be positive integer".format(sid)); minimum=8
         whitelist=validate_sources(pack,status,errors)
-        try: inv=read_table((pack/"inventory-log.md").read_text(encoding="utf-8-sig"),INVENTORY_HEADER)
+        inventory_header = INVENTORY_HEADER_V2 if profile.get("evidence_schema_version") == 2 else INVENTORY_HEADER_V1
+        try: inv=read_table((pack/"inventory-log.md").read_text(encoding="utf-8-sig"),inventory_header)
         except Exception as exc: errors.append("{} inventory table invalid: {}".format(sid,exc)); inv=[]
         if status=="scaffold" and inv: errors.append("{} scaffold inventory must be empty".format(sid))
         if status in {"routing","research","complete"}:
             if len(inv)<minimum: errors.append("{} inventory below min_inventory_rows {}".format(sid,minimum))
             seen_cats=set()
             for n,row in enumerate(inv,1):
-                if len(row)!=6: errors.append("{} inventory row {} needs Category and five evidence fields".format(sid,n)); continue
-                category,title,url,date,services,evidence=row; seen_cats.add(category); host=urlparse(url).hostname
+                expected_fields = 7 if profile.get("evidence_schema_version") == 2 else 6
+                if len(row)!=expected_fields: errors.append("{} inventory row {} needs {} evidence fields for schema {}".format(sid,n,expected_fields,profile.get("evidence_schema_version"))); continue
+                if expected_fields == 7:
+                    category,title,url,date,services,evidence,capture_id=row
+                    validate_capture_row(root,sid,row,n,errors)
+                else:
+                    category,title,url,date,services,evidence=row
+                seen_cats.add(category); host=urlparse(url).hostname
                 if category not in INVENTORY_CATEGORIES: errors.append("{} inventory row {} invalid Category".format(sid,n))
                 if not title.strip() or not good_date(date) or not services.strip() or evidence.lower()!="verified" or re.search(r"placeholder|official service \d+|todo|待核实", title, re.I): errors.append("{} inventory row {} evidence incomplete or placeholder".format(sid,n))
                 if "single-service" not in services.lower() and len([item for item in services.split(";") if item.strip()]) < 2: errors.append("{} inventory row {} Services observed needs two semicolon-separated items or single-service".format(sid,n))

@@ -30,6 +30,24 @@ def rewrite(text, sid=""):
 def strip_dev_only(text):
     return re.sub(r"<!--\s*dev-only\s*-->.*?<!--\s*/dev-only\s*-->\s*", "", text, flags=re.S | re.I)
 
+def strip_capture_columns(text):
+    output = []
+    capture_index = None
+    for line in text.splitlines():
+        if line.lstrip().startswith("|"):
+            cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+            if "Capture ID" in cells:
+                capture_index = cells.index("Capture ID")
+                cells.pop(capture_index)
+                line = "| " + " | ".join(cells) + " |"
+            elif capture_index is not None and len(cells) > capture_index:
+                cells.pop(capture_index)
+                line = "| " + " | ".join(cells) + " |"
+        else:
+            capture_index = None
+        output.append(line)
+    return "\n".join(output)
+
 def rewrite_reference(text, sid, kind):
     text = strip_dev_only(text)
     core = {"profile.md", "overview.md", "sources.md"}
@@ -64,9 +82,23 @@ def compile_pack(sid, pack, out):
     topics = [path for path in files if path.name not in core | evidence]
     catalog = ROOT / "references" / "catalogs" / f"{sid}.md"
     catalog_text = catalog.read_text(encoding="utf-8-sig") if catalog.is_file() else ""
-    core_text = "\n\n".join(rewrite_reference(path.read_text(encoding="utf-8-sig"), sid, "core") for path in files if path.name in core)
+    core_parts = []
+    for path in files:
+        if path.name not in core: continue
+        content = path.read_text(encoding="utf-8-sig")
+        if path.name == "profile.md":
+            content = re.sub(r"(?m)^evidence_(?:schema_version|provenance):.*\n", "", content)
+        core_parts.append(rewrite_reference(content, sid, "core"))
+    core_text = "\n\n".join(core_parts)
     topic_text = f"## Topic catalog\n\n{rewrite_reference(catalog_text, sid, 'topic')}\n\n" + "\n\n".join(f"## Topic: {path.stem}\n\n{rewrite_reference(path.read_text(encoding='utf-8-sig'), sid, 'topic')}" for path in topics)
-    evidence_text = "\n\n".join(rewrite_reference((pack / name).read_text(encoding="utf-8-sig"), sid, "evidence") for name in sorted(evidence) if (pack / name).is_file())
+    evidence_parts = []
+    for name in sorted(evidence):
+        source = pack / name
+        if not source.is_file(): continue
+        content = source.read_text(encoding="utf-8-sig")
+        if name == "inventory-log.md": content = strip_capture_columns(content)
+        evidence_parts.append(rewrite_reference(content, sid, "evidence"))
+    evidence_text = "\n\n".join(evidence_parts)
     (out / f"{sid}.md").write_text(core_text + "\n", encoding="utf-8")
     (out / f"{sid}-topics.md").write_text(topic_text + "\n", encoding="utf-8")
     (out / f"{sid}-evidence.md").write_text(evidence_text + "\n", encoding="utf-8")

@@ -34,6 +34,7 @@ def main(argv=None):
     try:
         with zipfile.ZipFile(args.zip) as archive:
             infos = archive.infolist(); names = [info.filename for info in infos]
+            if any("evidence/" in name.lower() or name.lower().startswith("evidence/") for name in names): errors.append("package must not contain evidence/ paths")
             if len(infos) > MAX_FILES: errors.append("file count exceeds 300")
             if sum(info.file_size for info in infos) > MAX_BYTES: errors.append("uncompressed size exceeds 10MB")
             if names.count("SKILL.md") != 1 or sum(Path(name).name == "SKILL.md" for name in names) != 1: errors.append("ZIP must contain exactly one root SKILL.md")
@@ -52,6 +53,7 @@ def main(argv=None):
             for name in names:
                 if Path(name).suffix.lower() in TEXT_EXTENSIONS:
                     text = archive.read(name).decode("utf-8")
+                    if re.search(r"(?:^|[\\s(])evidence/", text, re.I): errors.append(f"package contains evidence/ path in {name}")
                     for target in re.findall(r"\]\(([^)\s]+)", text):
                         if target.startswith(("http://", "https://", "#")): continue
                         if target.endswith("/"): continue

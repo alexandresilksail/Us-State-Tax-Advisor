@@ -1,5 +1,6 @@
 import subprocess
 import os
+import json
 import sys
 import tempfile
 import unittest
@@ -47,11 +48,11 @@ def make_root(base, status="scaffold"):
     write(refs / "jurisdictions.yaml", registry(dc_status=status))
     attestation = "" if status != "complete" else "completion_attestation:\n  reviewer: Reviewer\n  review_date: 2026-12-18\n  evidence_commit: abc123\n"
     evidence = "local_layers_evidence:\n  - layer: none\n    evidence_url: https://agency.gov/page0\n"
-    profile = "---\njurisdiction: dc\njurisdiction_type: district\npack_status: {}\nlocal_layers:\n  - none\nstate_specific_laws: []\nfile_variants:\n  local_layer: null\n  intake_extra: null\nspecial_regimes: []\n{}leak_terms: []\n{}---\n".format(status, evidence, attestation)
+    profile = "---\njurisdiction: dc\njurisdiction_type: district\npack_status: {}\nevidence_schema_version: 2\nlocal_layers:\n  - none\nstate_specific_laws: []\nfile_variants:\n  local_layer: null\n  intake_extra: null\nspecial_regimes: []\n{}leak_terms: []\n{}---\n".format(status, evidence, attestation)
     write(pack / "profile.md", profile)
     write(pack / "overview.md", "# Overview\n\n待核实。\n\n## Known pitfalls\n待核实。\n\n## Recommended second-source type\n待核实。\n")
     write(pack / "sources.md", "| Domain | Authority type | Entry URL | Why official |\n|---|---|---|---|\n")
-    write(pack / "inventory-log.md", "| Category | Page title | URL | Access date | Services observed | Evidence status |\n|---|---|---|---|---|---|\n")
+    write(pack / "inventory-log.md", "| Category | Page title | URL | Access date | Services observed | Evidence status | Capture ID |\n|---|---|---|---|---|---|---|\n")
     write(pack / "commercial-services-inventory.md", "## Category summary\n\n| Category | Verified independent providers | Classification |\n|---|---:|---|\n\n## Provider evidence log\n\n| Category | Provider | Parent | Page title | URL | Access date | Service evidence | Status |\n|---|---|---|---|---|---|---|---|\n")
     write(pack / "verification-notes.md", "## Known pitfalls\n待核实。\n\n## Recommended second-source type\n待核实。\n")
     write(refs / "catalogs" / "dc.md", "| Category | Topic/service | Lead authority | Reference files | Coverage |\n|---|---|---|---|---|\n")
@@ -68,10 +69,19 @@ def promote_to_routing(root):
     reg.write_text(reg.read_text().replace("pack_status: scaffold\n    min_inventory_rows", "pack_status: routing\n    min_inventory_rows"), encoding="utf-8")
     write(pack / "sources.md", "| Domain | Authority type | Entry URL | Why official |\n|---|---|---|---|\n| agency.gov | state-agency | https://agency.gov/ | Official government agency domain. |\n")
     categories = ["business filing", "tax", "labor/UI/workers comp", "industry regulator", "charity", "business portal", "local"]
-    lines = ["| Category | Page title | URL | Access date | Services observed | Evidence status |", "|---|---|---|---|---|---|"]
+    lines = ["| Category | Page title | URL | Access date | Services observed | Evidence status | Capture ID |", "|---|---|---|---|---|---|---|"]
     for n in range(8):
         category = categories[n % len(categories)]
-        lines.append("| {} | Agency department page {} | https://agency.gov/page{} | 2026-12-18 | Listed service {}; single-service | verified |".format(category, n, n, n))
+        capture_id = "evidence/raw/dc/page{}.json".format(n)
+        capture_path = root / capture_id
+        write(capture_path, json.dumps({
+            "jurisdiction": "dc", "category": category, "requested_url": "https://agency.gov/page{}".format(n),
+            "final_url": "https://agency.gov/page{}".format(n), "redirect_chain": [], "http_status": 200,
+            "page_title": "Agency department page {}".format(n), "h1": "Agency page {}".format(n),
+            "links": [{"text": "Listed service {}".format(n), "url": "/service{}".format(n)}], "response_sha256": "a" * 64,
+            "headings": [], "captured_at_utc": "2026-12-18T12:00:00Z", "capture_status": "captured",
+        }))
+        lines.append("| {} | Agency department page {} | https://agency.gov/page{} | 2026-12-18 | Listed service {}; single-service | verified | {} |".format(category, n, n, n, capture_id))
     write(pack / "inventory-log.md", "\n".join(lines) + "\n")
     census = pack / "commercial-services-inventory.md"
     census.write_text(census.read_text(encoding="utf-8").replace("| Category | Verified independent providers | Classification |\n|---|---:|---|", "| Category | Verified independent providers | Classification |\n|---|---:|---|\n| Tax | 0 | below-threshold-with-count: 0 |"), encoding="utf-8")
@@ -99,6 +109,59 @@ class ValidatorTests(unittest.TestCase):
         self.assertIn(keyword.lower(), output.lower())
 
     def test_minimal_scaffold_positive(self): self.assertEqual(self.run_validation()[0], 0, self.run_validation()[1])
+
+    def test_schema2_capture_positive(self):
+        promote_to_routing(self.root)
+        self.assertEqual(self.run_validation()[0], 0, self.run_validation()[1])
+
+    def test_blocked_capture_cannot_be_verified(self):
+        promote_to_routing(self.root)
+        capture_path = self.root / "evidence/raw/dc/page0.json"
+        data = json.loads(capture_path.read_text(encoding="utf-8"))
+        data["capture_status"] = "blocked"
+        capture_path.write_text(json.dumps(data), encoding="utf-8")
+        self.assert_error("blocked capture cannot be verified")
+
+    def test_capture_title_mismatch_rejected(self):
+        promote_to_routing(self.root)
+        capture_path = self.root / "evidence/raw/dc/page0.json"
+        data = json.loads(capture_path.read_text(encoding="utf-8"))
+        data["page_title"] = "Different page title"
+        capture_path.write_text(json.dumps(data), encoding="utf-8")
+        self.assert_error("page title does not match capture")
+
+    def test_capture_service_must_be_observed(self):
+        promote_to_routing(self.root)
+        inventory = self.root / "references/states/dc/inventory-log.md"
+        inventory.write_text(inventory.read_text(encoding="utf-8").replace("Listed service 0", "Invented service"), encoding="utf-8")
+        self.assert_error("service item not present in capture")
+
+    def test_capture_date_mismatch_rejected(self):
+        promote_to_routing(self.root)
+        inventory = self.root / "references/states/dc/inventory-log.md"
+        inventory.write_text(inventory.read_text(encoding="utf-8").replace("2026-12-18", "2026-12-19", 1), encoding="utf-8")
+        self.assert_error("access date differs from capture UTC date")
+
+    def test_capture_file_missing_rejected(self):
+        promote_to_routing(self.root)
+        (self.root / "evidence/raw/dc/page0.json").unlink()
+        self.assert_error("capture file missing")
+
+    def test_ny_legacy_manual_scaffold_passes(self):
+        refs = self.root / "references"
+        (refs / "states/dc").rename(refs / "states/ny")
+        (refs / "catalogs/dc.md").rename(refs / "catalogs/ny.md")
+        profile = refs / "states/ny/profile.md"
+        text = profile.read_text(encoding="utf-8").replace("jurisdiction: dc", "jurisdiction: ny").replace("jurisdiction_type: district", "jurisdiction_type: state").replace("evidence_schema_version: 2", "evidence_schema_version: 1\nevidence_provenance: legacy-manual")
+        profile.write_text(text, encoding="utf-8")
+        inventory = refs / "states/ny/inventory-log.md"
+        inventory.write_text(inventory.read_text(encoding="utf-8").replace(" | Capture ID |", " |").replace("|---|---|---|---|---|---|---|", "|---|---|---|---|---|---|"), encoding="utf-8")
+        self.assertEqual(self.run_validation()[0], 0, self.run_validation()[1])
+
+    def test_legacy_manual_cannot_be_complete(self):
+        p = self.root / "references/states/dc/profile.md"
+        p.write_text(p.read_text(encoding="utf-8").replace("evidence_schema_version: 2", "evidence_schema_version: 1\nevidence_provenance: legacy-manual").replace("pack_status: scaffold", "pack_status: complete"), encoding="utf-8")
+        self.assert_error("legacy-manual evidence cannot be complete")
 
     def test_invalid_status_error_text(self):
         p=self.root/"references/states/dc/profile.md"; p.write_text(p.read_text(encoding="utf-8").replace("pack_status: scaffold","pack_status: invalid")); self.assert_error("invalid pack_status")
@@ -157,10 +220,12 @@ class ValidatorTests(unittest.TestCase):
         src="| Domain | Authority type | Entry URL | Why official |\n|---|---|---|---|\n| agency.gov | district-agency | https://agency.gov/ | Official government agency portal. |\n".replace("district-agency","local-agency")
         (pack/"sources.md").write_text(src,encoding="utf-8")
         categories=["business filing","tax","labor/UI/workers comp","industry regulator","charity","business portal","local"]
-        rows=["| Category | Page title | URL | Access date | Services observed | Evidence status |","|---|---|---|---|---|---|"]
+        rows=["| Category | Page title | URL | Access date | Services observed | Evidence status | Capture ID |","|---|---|---|---|---|---|---|"]
         for n,category in enumerate(categories+['tax']):
             path=['page0','b','c'][n] if n<3 else 'page{}'.format(n)
-            rows.append("| {} | Verified agency page {} | https://agency.gov/{} | 2026-12-18 | Public service directory entry.; single-service | verified |".format(category,n,path))
+            capture_id="evidence/raw/dc/complete{}.json".format(n)
+            write(self.root/capture_id,json.dumps({"jurisdiction":"dc","category":category,"requested_url":"https://agency.gov/{}".format(path),"final_url":"https://agency.gov/{}".format(path),"redirect_chain":[],"http_status":200,"page_title":"Verified agency page {}".format(n),"h1":"Verified page {}".format(n),"links":[{"text":"Public service directory entry","url":"/service"}],"headings":[],"captured_at_utc":"2026-12-18T12:00:00Z","capture_status":"captured","response_sha256":"a"*64}))
+            rows.append("| {} | Verified agency page {} | https://agency.gov/{} | 2026-12-18 | Public service directory entry.; single-service | verified | {} |".format(category,n,path,capture_id))
         (pack/"inventory-log.md").write_text("\n".join(rows)+"\n",encoding="utf-8")
         (pack/"commercial-services-inventory.md").write_text("## Category summary\n\n| Category | Verified independent providers | Classification |\n|---|---:|---|\n| Tax | 0 | below-threshold-with-count: 0 |\n\n## Provider evidence log\n\n| Category | Provider | Parent | Page title | URL | Access date | Service evidence | Status |\n|---|---|---|---|---|---|---|---|\n",encoding="utf-8")
         topic="# Verified Topic\n\n## Authorities\nAgency.\n\n## Scope\n"+"Verified process guidance. "*14+"\n\n## Official deep links\nhttps://agency.gov/a https://agency.gov/b https://agency.gov/c\n\n## Forms\nRefer to current official pages.\n\n## Search terms\nService guidance.\n\n## Known pitfalls\nCheck applicable facts.\n\n## Recommended second-source type\nStatute and official agency instructions.\n"

@@ -23,6 +23,7 @@ Each pack contains `profile.md`, `overview.md`, `sources.md`, `inventory-log.md`
 jurisdiction: xx
 jurisdiction_type: state
 pack_status: scaffold
+evidence_schema_version: 2
 local_layers: []
 state_specific_laws: []
 file_variants:
@@ -32,7 +33,7 @@ special_regimes: []
 leak_terms: []
 ```
 
-For a scaffold only, `local_layers: []` means unresolved; routing or higher must declare at least one verified value. Optional fields: `completion_attestation` (required for complete: `reviewer`, `review_date`, `evidence_commit`) and `leak_terms` (state-specific terms forbidden in shared documents). Required fields: `jurisdiction` (lowercase directory ID), `jurisdiction_type` (`state` or `district`), `pack_status`, `local_layers` (list drawn from `city-income-tax`, `county-income-tax`, `local-sales-tax`, `local-business-tax`, `home-rule-admin`, `none`), `state_specific_laws`, `file_variants`, and `special_regimes`. The `special_regimes` list may include items such as `no-personal-income-tax`, `no-general-sales-tax`, and `monopolistic-workers-comp`; it may be empty. Every non-null file variant must exist inside the pack.
+For a scaffold only, `local_layers: []` means unresolved; routing or higher must declare at least one verified value. New packs use `evidence_schema_version: 2` and inventory rows include a `Capture ID` linked to a captured JSON file. New York retains schema 1 with `evidence_provenance: legacy-manual`; it cannot reach complete until its pages are recaptured under schema 2. Optional fields: `completion_attestation` (required for complete: `reviewer`, `review_date`, `evidence_commit`) and `leak_terms` (state-specific terms forbidden in shared documents). Required fields: `jurisdiction` (lowercase directory ID), `jurisdiction_type` (`state` or `district`), `pack_status`, `evidence_schema_version`, `local_layers` (list drawn from `city-income-tax`, `county-income-tax`, `local-sales-tax`, `local-business-tax`, `home-rule-admin`, `none`), `state_specific_laws`, `file_variants`, and `special_regimes`. The `special_regimes` list may include items such as `no-personal-income-tax`, `no-general-sales-tax`, and `monopolistic-workers-comp`; it may be empty. Every non-null file variant must exist inside the pack.
 
 ## Research and completion checklist
 

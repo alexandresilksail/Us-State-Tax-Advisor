@@ -27,6 +27,9 @@ jobs:
           REF="$BEFORE_SHA"
           if [ -z "$REF" ] || [ "$REF" = "0000000000000000000000000000000000000000" ]; then REF="$BASE_SHA"; fi
           if [ -n "$REF" ]; then python scripts/validate.py --previous-ref "$REF"; else python scripts/validate.py; fi
+      - name: Validate capture provenance for schema 2 packs
+        run: |
+          if grep -R -q 'evidence_schema_version: 2' references/states; then python scripts/validate.py; else echo "No schema 2 packs to validate"; fi
       - name: Run validator fixtures
         run: python -m unittest discover -s tests -v
       - name: Build runtime package
