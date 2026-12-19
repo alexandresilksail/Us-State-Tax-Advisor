@@ -1,4 +1,5 @@
 import subprocess
+import shutil
 import sys
 import tempfile
 import unittest
@@ -30,6 +31,60 @@ class PackageTests(unittest.TestCase):
         self.assertIn("导航级", topics)
         self.assertIn("未覆盖", topics)
         self.assertNotIn("tests/test_validate.py", names)
+
+    def test_mixed_51_jurisdiction_fixture_stays_within_package_limit(self):
+        ids = "al ak az ar ca co ct de fl ga hi id il in ia ks ky la me md ma mi mn ms mo mt ne nv nh nj nm ny nc nd oh ok or pa ri sc sd tn tx ut vt va wa wv wi wy dc".split()
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "scripts").mkdir()
+            (root / "references" / "states").mkdir(parents=True)
+            (root / "references" / "catalogs").mkdir(parents=True)
+            shutil.copy(ROOT / "scripts" / "build-package.py", root / "scripts" / "build-package.py")
+            shutil.copy(ROOT / "scripts" / "validate.py", root / "scripts" / "validate.py")
+            (root / "SKILL.md").write_text(
+                "---\nname: us-state-tax-advisor\ndescription: Route jurisdiction tax questions.\nmetadata:\n  version: 0.4.0\n  author: Fixture\n  display_name_zh: Fixture\n  display_name_en: Fixture\n---\nExample.\n",
+                encoding="utf-8",
+            )
+            registry = ["jurisdictions:"]
+            for index, sid in enumerate(ids):
+                status = "scaffold" if index % 4 == 0 else ("routing", "research", "complete")[index % 3]
+                if sid == "ny":
+                    status = "research"
+                jtype = "district" if sid == "dc" else "state"
+                registry.extend([f"  - id: {sid}", f"    name: Fixture {sid.upper()}", f"    type: {jtype}", f"    pack_status: {status}"])
+                if status == "scaffold":
+                    continue
+                pack = root / "references" / "states" / sid
+                pack.mkdir()
+                for filename in ("profile.md", "overview.md", "sources.md", "inventory-log.md", "commercial-services-inventory.md", "verification-notes.md"):
+                    (pack / filename).write_text(f"# {sid} {filename}\n", encoding="utf-8")
+                (root / "references" / "catalogs" / f"{sid}.md").write_text(
+                    "| Category | Topic/service | Lead authority | Reference files | Coverage |\n|---|---|---|---|---|\n"
+                    f"| Filing | Fixture {sid.upper()} topic | Agency | `states/{sid}/topic.md` | 导航级 |\n",
+                    encoding="utf-8",
+                )
+            (root / "references" / "jurisdictions.yaml").write_text("\n".join(registry) + "\n", encoding="utf-8")
+            for filename in ("intake-checklists.md", "answer-template.md", "source-policy.md", "verification-protocol.md", "style-guide.md", "topic-map.md", "state-pack-template.md", "topic-catalog.md"):
+                (root / "references" / filename).write_text(f"# {filename}\n", encoding="utf-8")
+            result = subprocess.run([PYTHON, str(root / "scripts" / "build-package.py"), "--output-dir", str(root / "dist")], cwd=root, capture_output=True, text=True, encoding="utf-8", errors="replace")
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            archive = root / "dist" / "us-state-tax-advisor-0.4.0.zip"
+            with zipfile.ZipFile(archive) as bundle:
+                names = bundle.namelist()
+                self.assertLessEqual(len(names), 300)
+                ny_files = {name for name in names if name.startswith("references/states/ny")}
+                self.assertEqual(ny_files, {"references/states/ny.md", "references/states/ny-topics.md", "references/states/ny-evidence.md"})
+                ny_topics = bundle.read("references/states/ny-topics.md").decode("utf-8")
+                self.assertIn("| Fixture NY topic |", ny_topics)
+
+    def test_package_checker_rejects_unlinked_residual_state_path(self):
+        with tempfile.TemporaryDirectory() as temp:
+            archive = Path(temp) / "bad-path.zip"
+            with zipfile.ZipFile(archive, "w") as bundle:
+                bundle.writestr("SKILL.md", "---\nname: valid-skill\ndescription: valid\nmetadata:\n  version: 0.1.0\n  author: test\n  display_name_zh: test\n  display_name_en: test\n---\nResidual reference states/ca/unpacked.md\n")
+            result = self.run_checker(archive)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("broken package path", result.stdout)
 
     def test_package_checker_rejects_multiple_skill_files(self):
         with tempfile.TemporaryDirectory() as temp:
