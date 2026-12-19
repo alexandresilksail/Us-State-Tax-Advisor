@@ -4,7 +4,7 @@
 
 | Category | Verified independent providers | Classification |
 |---|---:|---|
-| Registered agent and service-of-process address | 2 | below-threshold-with-count: 2 |
+| Registered agent and service-of-process address | 4 | below-threshold-with-count: 4 |
 | Formation, amendment, foreign qualification, dissolution filing | 3 | below-threshold-with-count: 3 |
 | EIN application assistance | 0 | below-threshold-with-count: 0 |
 | Operating agreements, bylaws, minutes and corporate records | 0 | below-threshold-with-count: 0 |
@@ -38,6 +38,11 @@
 <!-- observed: source=https://www.incnow.com/foreign-qualification/new-york-qualification/; access_date=2026-12-11 -->
 | Formation, amendment, foreign qualification, dissolution filing | Agents and Corporations, Inc. | Agents and Corporations, Inc. | New York Foreign Qualification | https://www.incnow.com/foreign-qualification/new-york-qualification/ | 2026-12-11 | NY-specific page says team prepares and files Application for Authority for out-of-state entities. | verified |
 <!-- /observed -->
+<!-- observed: source=https://www.incorp.com/registered-agent-services/new-york; access_date=2026-12-15 -->
+| Registered agent and service-of-process address | InCorp Services, Inc. | InCorp Services, Inc. | New York Registered Agent - $129/yr Flat Rate | https://www.incorp.com/registered-agent-services/new-york | 2026-12-15 | NY-specific page offers statutory registered-agent service, same-day electronic service-of-process handling, compliance calendar, EntityWatch monitoring, and agent-change assistance. Page identifies InCorp Services, Inc. as the provider. | verified |
+<!-- /observed -->
+<!-- observed: source=https://www.newyorkregisteredagent.com/; access_date=2026-12-15 -->
+| Registered agent and service-of-process address | New York Registered Agent LLC | New York Registered Agent LLC | Your Local NY Registered Agent | https://www.newyorkregisteredagent.com/ | 2026-12-15 | New York-specific provider page offers registered-agent service, legal-notice scanning and delivery, and a New York business address. The page also describes filing support and business formation services. | verified |
 <!-- observed: source=https://www.avalara.com/us/en/products/business-licenses/sales-tax-registration.html; access_date=2026-12-11 -->
 | Sales tax registration and filing | Avalara, Inc. | Avalara, Inc. | Sales Tax Registration | https://www.avalara.com/us/en/products/business-licenses/sales-tax-registration.html | 2026-12-11 | Provider describes preparing and filing requested state sales-tax registrations; separate product pages describe returns preparation/filing. | verified |
 <!-- /observed -->
@@ -53,9 +58,10 @@ The verified independent-provider counts are recorded in the standardized tables
 
 ## Provider leads not counted pending independent-parent verification
 
-<!-- observed: source=https://www.newyorkregisteredagent.com/order/; access_date=2026-12-11 -->
-- **Registered-agent service:** New York Registered Agent LLC — its New York order page advertises registered-agent service, but the controlling parent was not independently established in this review; do not count toward independent-provider totals until verified. URL: https://www.newyorkregisteredagent.com/order/ (accessed 2026-12-11).
+<!-- observed: source=https://www.legalzoom.com/business/business-operations/registered-agent-overview.html; access_date=2026-12-15 -->
+- **Registered-agent service:** LegalZoom's opened service page advertises registered-agent appointment, legal-mail alerts, document scanning, annual-report reminders, and agent-change paperwork. The page is a general service page and the opened page did not establish New York-specific availability, so it is not included in the New York count yet. URL: https://www.legalzoom.com/business/business-operations/registered-agent-overview.html (accessed 2026-12-15).
 <!-- /observed -->
+
 <!-- observed: source=https://support.taxcloud.com/en-us/articles/how-to-request-taxcloud-to-begin-filing-sales-tax-returns-160HqY1Wes; access_date=2026-12-11 -->
 - **Sales-tax registration and filing:** TaxCloud — its opened support page lists New York as a direct-filing state and its certified provider entry describes registration/filing services, but ultimate control was not established for this census. Keep as an uncounted lead pending parent verification. URLs: https://support.taxcloud.com/en-us/articles/how-to-request-taxcloud-to-begin-filing-sales-tax-returns-160HqY1Wes and https://www.streamlinedsalestax.org/for-businesses/sales-tax-registration-sstrs/taxcloud (accessed 2026-12-11).
 <!-- /observed -->
