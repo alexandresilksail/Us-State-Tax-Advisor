@@ -6,6 +6,15 @@ import unittest
 from pathlib import Path
 
 VALIDATOR = Path(__file__).resolve().parents[1] / "scripts" / "validate.py"
+_PATH_WRITE_TEXT = Path.write_text
+
+
+def _write_text_utf8(path, data, encoding=None, errors=None, newline=None):
+    return _PATH_WRITE_TEXT(path, data, encoding=encoding or "utf-8", errors=errors, newline=newline)
+
+
+Path.write_text = _write_text_utf8
+
 CODES = "al ak az ar ca co ct de fl ga hi id il in ia ks ky la me md ma mi mn ms mo mt ne nv nh nj nm ny nc nd oh ok or pa ri sc sd tn tx ut vt va wa wv wi wy dc".split()
 SHARED = ("intake-checklists.md", "answer-template.md", "verification-protocol.md", "source-policy.md", "topic-map.md", "style-guide.md")
 
@@ -79,7 +88,7 @@ class ValidatorTests(unittest.TestCase):
     def tearDown(self): self.tmp.cleanup()
 
     def run_validation(self):
-        result = subprocess.run([sys.executable, str(VALIDATOR), "--root", str(self.root)], capture_output=True, text=True, env={**os.environ, "PYTHONUTF8": "1"})
+        result = subprocess.run([sys.executable, str(VALIDATOR), "--root", str(self.root)], capture_output=True, text=True, encoding="utf-8", errors="replace", env={**os.environ, "PYTHONUTF8": "1"})
         output = result.stdout + result.stderr
         self.assertNotIn("Traceback", output)
         return result.returncode, output

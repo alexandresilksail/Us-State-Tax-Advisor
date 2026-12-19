@@ -15,4 +15,17 @@ jobs:
         with:
           python-version: '3.12'
       - name: Check inventory links and titles
-        run: python scripts/check-links.py
+        run: python scripts/check-links.py | tee link-check-report.tsv
+      - name: Publish report
+        if: always()
+        run: |
+          failures=$(grep -o 'FAILURES=[0-9]*' link-check-report.tsv | cut -d= -f2 || true)
+          echo "### Link check" >> "$GITHUB_STEP_SUMMARY"
+          echo "Failures: ${failures:-unknown}" >> "$GITHUB_STEP_SUMMARY"
+          cat link-check-report.tsv >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-check-report
+          path: link-check-report.tsv

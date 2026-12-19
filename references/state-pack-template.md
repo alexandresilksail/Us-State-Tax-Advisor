@@ -42,10 +42,12 @@ For a scaffold only, `local_layers: []` means unresolved; routing or higher must
 4. Create only topic files justified by that jurisdiction's rules and service inventory. Each topic file has authorities, verified official deep links, forms only when opened and confirmed, search terms, Known pitfalls, and Recommended second-source type.
 5. Commercial services use the shared schema in `commercial-services-inventory.md`. A category is major only after 20 independent provider records, each with a verified public service page and local availability. Deduplicate brands by parent company.
 6. Verify year, effective dates, local overlays, exceptions, cross-jurisdiction isolation, and two-source support. Do not hard-code current values in research guidance.
-7. Run `python scripts/validate.py` and the test suite; regenerate the index only after validation succeeds.
+7. Run the repository validators and test suite; regenerate the index only after validation succeeds.
 
 A pack is `complete` only when all applicable official inventories and catalog topics are accounted for, commercial-service categories are accurately classified against the 20-provider evidence threshold, topic references meet their declared coverage, cross-jurisdiction isolation passes, and all machine-checkable validation succeeds. For each catalog-referenced topic file, the machine-checkable minimum is 600 characters, four H2/H3 headings, and three distinct official links on the whitelist. The profile must include a reviewer, ISO review date, and evidence commit. Do not infer completion from file count.
 
+<!-- dev-only -->
 ## Scaffold command
 
 `python scripts/scaffold-state.py --state <id>` creates only the required skeleton with `pack_status: scaffold`, “待核实” content and no URLs, providers or dates. It refuses an existing target. Research and catalog rows are added only after official inventory pages have actually been opened and logged.
+<!-- /dev-only -->

@@ -1,7 +1,7 @@
 ---
 name: us-state-tax-advisor
 description: Provide source-checked U.S. jurisdiction tax, business registration, and compliance guidance for Chinese or English requests, including income, sales, withholding, property, estate, transfer, fuel, highway use, unemployment insurance, workers compensation, registered agent, foreign qualification, annual report, liquor, tobacco, cannabis, excise, permits, licenses, and tax administration topics. Resolve each jurisdiction through references/jurisdictions.yaml and follow its pack status; do not invent rates, thresholds, deadlines, or form numbers. If a pack is scaffold, explain that it is not supported; if routing, provide intake and recorded official entry points only; if research, answer with the required incomplete-pack notice and Medium confidence ceiling; if complete, answer normally.
-compatibility: Codex Skill runtime
+compatibility: Requires web access to official government sources.
 metadata:
   version: 0.2.0
   author: alexandresilksail
@@ -31,7 +31,11 @@ Follow `references/style-guide.md`. Answer in the user's language, retain useful
 
 ## Expansion
 
-Expand by `references/jurisdictions.yaml` and the batch plan. Before a jurisdiction enters routing, run `python scripts/scaffold-state.py --state <id>`. Follow `references/state-pack-template.md`; create only topic files justified by that jurisdiction's actual official inventory and profile. Run the index and validators after changes.
+Expand by `references/jurisdictions.yaml` and the batch plan. Follow `references/state-pack-template.md`; create only topic files justified by that jurisdiction's actual official inventory and profile.
+
+<!-- dev-only -->
+Before a jurisdiction enters routing, run `python scripts/scaffold-state.py --state <id>`. Run the index and validators after changes.
+<!-- /dev-only -->
 
 ## Example requests
 

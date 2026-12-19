@@ -27,14 +27,49 @@ def rewrite(text, sid=""):
     text = re.sub(r"states/[a-z]{2}/", "states/", text)
     return text
 
+def strip_dev_only(text):
+    return re.sub(r"<!--\s*dev-only\s*-->.*?<!--\s*/dev-only\s*-->\s*", "", text, flags=re.S | re.I)
+
+def rewrite_reference(text, sid, kind):
+    text = strip_dev_only(text)
+    core = {"profile.md", "overview.md", "sources.md"}
+    evidence = {"inventory-log.md", "commercial-services-inventory.md", "verification-notes.md"}
+
+    def target_for(filename):
+        filename = filename.lower()
+        if filename in core:
+            return f"references/states/{sid}.md"
+        if filename in evidence:
+            return f"references/states/{sid}-evidence.md"
+        return f"references/states/{sid}-topics.md"
+
+    def replace_state(match):
+        return target_for(match.group("file"))
+
+    state_pattern = rf"(?:references/)?states/{re.escape(sid)}/(?P<file>[^)`\s]+)"
+    text = re.sub(state_pattern, replace_state, text)
+    text = re.sub(rf"(?:references/)?catalogs/{re.escape(sid)}\.md", "references/topic-catalog.md", text)
+    text = re.sub(r"references/states/<jurisdiction>/profile\.md", "references/states/<id>.md", text)
+    text = re.sub(r"references/states/<jurisdiction>/[^)`\s]+", "references/states/<id>-topics.md", text)
+    text = re.sub(r"references/catalogs/<jurisdiction>\.md", "references/topic-catalog.md", text)
+    text = re.sub(r"`states/<jurisdiction>/`", "`states/`", text)
+    text = re.sub(r"catalogs/[a-z]{2}\.md", "topic-catalog.md", text)
+    text = re.sub(r"states/[a-z]{2}/", "states/", text)
+    return text
+
 def compile_pack(sid, pack, out):
     core = {"profile.md", "overview.md", "sources.md"}
     evidence = {"inventory-log.md", "commercial-services-inventory.md", "verification-notes.md"}
     files = sorted(pack.glob("*.md"))
     topics = [path for path in files if path.name not in core | evidence]
-    (out / f"{sid}.md").write_text("\n\n".join(rewrite(path.read_text(encoding="utf-8-sig"), sid) for path in files if path.name in core) + "\n", encoding="utf-8")
-    (out / f"{sid}-topics.md").write_text("\n\n".join(f"# Topic: {path.stem}\n\n{rewrite(path.read_text(encoding='utf-8-sig'), sid)}" for path in topics) + "\n", encoding="utf-8")
-    (out / f"{sid}-evidence.md").write_text("\n\n".join(rewrite((pack / name).read_text(encoding="utf-8-sig"), sid) for name in sorted(evidence) if (pack / name).is_file()) + "\n", encoding="utf-8")
+    catalog = ROOT / "references" / "catalogs" / f"{sid}.md"
+    catalog_text = catalog.read_text(encoding="utf-8-sig") if catalog.is_file() else ""
+    core_text = "\n\n".join(rewrite_reference(path.read_text(encoding="utf-8-sig"), sid, "core") for path in files if path.name in core)
+    topic_text = f"## Topic catalog\n\n{rewrite_reference(catalog_text, sid, 'topic')}\n\n" + "\n\n".join(f"## Topic: {path.stem}\n\n{rewrite_reference(path.read_text(encoding='utf-8-sig'), sid, 'topic')}" for path in topics)
+    evidence_text = "\n\n".join(rewrite_reference((pack / name).read_text(encoding="utf-8-sig"), sid, "evidence") for name in sorted(evidence) if (pack / name).is_file())
+    (out / f"{sid}.md").write_text(core_text + "\n", encoding="utf-8")
+    (out / f"{sid}-topics.md").write_text(topic_text + "\n", encoding="utf-8")
+    (out / f"{sid}-evidence.md").write_text(evidence_text + "\n", encoding="utf-8")
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Build the runtime ZIP for the skill.")
@@ -53,12 +88,12 @@ def main(argv=None):
     zip_path = args.output_dir / f"us-state-tax-advisor-{version}.zip"
     with tempfile.TemporaryDirectory() as temp:
         staging = Path(temp)
-        (staging / "SKILL.md").write_text(rewrite(skill), encoding="utf-8")
+        (staging / "SKILL.md").write_text(strip_dev_only(rewrite(skill)), encoding="utf-8")
         runtime = staging / "references"; runtime.mkdir()
         names = ("intake-checklists.md", "answer-template.md", "source-policy.md", "verification-protocol.md", "style-guide.md", "topic-map.md", "state-pack-template.md", "jurisdictions.yaml", "topic-catalog.md")
         for name in names:
             source = refs / name
-            if source.is_file(): (runtime / name).write_text(rewrite(source.read_text(encoding="utf-8-sig")), encoding="utf-8")
+            if source.is_file(): (runtime / name).write_text(strip_dev_only(rewrite(source.read_text(encoding="utf-8-sig"))), encoding="utf-8")
         states = runtime / "states"; states.mkdir()
         for sid, status in statuses.items():
             if status != "scaffold":

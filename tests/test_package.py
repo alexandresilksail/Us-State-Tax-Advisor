@@ -20,8 +20,15 @@ class PackageTests(unittest.TestCase):
         archive = ROOT / "dist" / "us-state-tax-advisor-0.2.0.zip"
         with zipfile.ZipFile(archive) as bundle:
             names = set(bundle.namelist())
+            topics = bundle.read("references/states/ny-topics.md").decode("utf-8")
         self.assertIn("SKILL.md", names)
         self.assertEqual({name for name in names if name.startswith("references/states/ny")}, {"references/states/ny.md", "references/states/ny-topics.md", "references/states/ny-evidence.md"})
+        self.assertIn("## Topic catalog", topics)
+        self.assertIn("| Tax—individual |", topics)
+        self.assertEqual(sum(1 for line in topics.splitlines() if line.startswith("| ") and "|---" not in line and "| Topic/service |" not in line), 132)
+        self.assertIn("专题级", topics)
+        self.assertIn("导航级", topics)
+        self.assertIn("未覆盖", topics)
         self.assertNotIn("tests/test_validate.py", names)
 
     def test_package_checker_rejects_multiple_skill_files(self):

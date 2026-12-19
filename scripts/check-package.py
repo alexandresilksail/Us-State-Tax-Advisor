@@ -9,6 +9,7 @@ MAX_FILES = 300
 MAX_BYTES = 10 * 1024 * 1024
 SEMVER = re.compile(r"(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$")
 TEXT_EXTENSIONS = {".md", ".yaml", ".yml", ".txt", ".json"}
+PATH_REFERENCE = re.compile(r"(?<![A-Za-z0-9_])(?:references|states|scripts|evals)/[^\s)`\],;]+")
 
 def parse_frontmatter(text):
     match = re.match(r"\A---\s*\n(.*?)\n---(?:\s|$)", text, re.S)
@@ -56,6 +57,11 @@ def main(argv=None):
                         if target.endswith("/"): continue
                         clean = target.lstrip("./")
                         if clean and ("/" in clean or clean.endswith(".md")) and not any(candidate == clean or candidate.endswith("/" + clean) for candidate in names): errors.append(f"broken package reference in {name}: {target}")
+                    for target in PATH_REFERENCE.findall(text):
+                        clean = target.rstrip(".,;:)")
+                        if "<" in clean or ">" in clean or "[" in clean or "]" in clean:
+                            continue
+                        if clean not in names and not any(candidate.endswith("/" + clean) for candidate in names): errors.append(f"broken package path in {name}: {clean}")
     except (OSError, zipfile.BadZipFile, UnicodeDecodeError, ValueError, KeyError) as exc: errors.append(str(exc))
     if errors:
         print("Package check failed:"); [print(f"- {error}") for error in errors]; return 1
