@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "mi",
+  "category": "business filing",
+  "requested_url": "https://mibusinessregistry.lara.state.mi.us/",
+  "final_url": "https://mibusinessregistry.lara.state.mi.us/",
+  "redirect_chain": [],
+  "http_status": 403,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "4f63297f65e8892b6aefa65f8e2b38f128b987b220f02defd7f0e24f54580ef6",
+  "captured_at_utc": "2026-12-20T02:06:41Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "HTTP 403",
+  "capture_id": "evidence/raw/mi/20261220T020641-4f63297f.json"
+}

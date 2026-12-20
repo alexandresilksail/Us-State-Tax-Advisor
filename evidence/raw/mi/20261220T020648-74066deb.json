@@ -1,0 +1,754 @@
+{
+  "jurisdiction": "mi",
+  "category": "tax",
+  "requested_url": "https://www.michigan.gov/taxes/business-taxes/clearance",
+  "final_url": "https://www.michigan.gov/taxes/business-taxes/clearance",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Tax Clearance",
+  "h1": "Tax Clearance",
+  "meta_description": "Tax Clearance",
+  "links": [
+    {
+      "text": "Reports and Legal",
+      "url": "https://www.michigan.gov/treasury/reference"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.michigan.gov/treasury/contact-us"
+    },
+    {
+      "text": "Back",
+      "url": "#"
+    },
+    {
+      "text": "Individual Income Tax",
+      "url": "/taxes/iit"
+    },
+    {
+      "text": "News",
+      "url": "/taxes/iit/news"
+    },
+    {
+      "text": "Tips",
+      "url": "/taxes/iit/tips"
+    },
+    {
+      "text": "Access Your Tax Records",
+      "url": "/taxes/iit/access"
+    },
+    {
+      "text": "Communicate with Treasury",
+      "url": "/taxes/iit/communicate"
+    },
+    {
+      "text": "Estimators and Calculators",
+      "url": "/taxes/iit/taxtools"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/taxes/iit/contact-us"
+    },
+    {
+      "text": "Michigan Treasury eServices",
+      "url": "/taxes/mitreasuryeservices"
+    },
+    {
+      "text": "Forms and Instructions",
+      "url": "/taxes/iit-forms"
+    },
+    {
+      "text": "Tax Professionals: Resources",
+      "url": "/taxes/professionals"
+    },
+    {
+      "text": "Disclosure Requests",
+      "url": "/taxes/disclosure"
+    },
+    {
+      "text": "File a Return",
+      "url": "/taxes/iit/file-your-income-taxes"
+    },
+    {
+      "text": "Determine If You Are Required to File a Michigan Individual Income Tax Return",
+      "url": "/taxes/iit/file-your-income-taxes/filingdetermination"
+    },
+    {
+      "text": "Am I Required to File?",
+      "url": "/taxes/iit/file-your-income-taxes/am-i-required-to-file"
+    },
+    {
+      "text": "Amended Returns",
+      "url": "/taxes/iit/file-your-income-taxes/amended-returns"
+    },
+    {
+      "text": "1099-G",
+      "url": "/taxes/iit/file-your-income-taxes/1099-g"
+    },
+    {
+      "text": "E-File",
+      "url": "/taxes/iit/file-your-income-taxes/e-file"
+    },
+    {
+      "text": "General Income Tax Questions",
+      "url": "/taxes/iit/file-your-income-taxes/general-income-tax-questions"
+    },
+    {
+      "text": "Resident and Non/Resident Income FAQs",
+      "url": "/taxes/iit/file-your-income-taxes/resident-and-non-resident-income-faqs"
+    },
+    {
+      "text": "Make a Payment",
+      "url": "/taxes/iit/iitpayments"
+    },
+    {
+      "text": "Direct Deposit FAQ",
+      "url": "/taxes/iit/iitpayments/direct-deposit-faq"
+    },
+    {
+      "text": "Estimated Payments FAQ",
+      "url": "/taxes/iit/iitpayments/estimated-payments-faq"
+    },
+    {
+      "text": "Where's My Refund?",
+      "url": "/taxes/iit/refund"
+    },
+    {
+      "text": "Status Explanations",
+      "url": "/taxes/iit/refund/status-explanations"
+    },
+    {
+      "text": "Guidance",
+      "url": "/taxes/iit/tax-guidance"
+    },
+    {
+      "text": "Taxable Income FAQs",
+      "url": "/taxes/iit/tax-guidance/taxable-income-faqs"
+    },
+    {
+      "text": "Total Household Resources",
+      "url": "/taxes/iit/tax-guidance/total-household-resources"
+    },
+    {
+      "text": "IIT Credits, Exemptions, and Subtractions",
+      "url": "/taxes/iit/tax-guidance/credits-exemptions"
+    },
+    {
+      "text": "Situations",
+      "url": "/taxes/iit/tax-guidance/tax-situations"
+    },
+    {
+      "text": "Tax Year Information",
+      "url": "/taxes/iit/tax-guidance/tax-year-info"
+    },
+    {
+      "text": "Resolve an Issue",
+      "url": "/taxes/iit/resolveissue"
+    },
+    {
+      "text": "Penalties and Interest",
+      "url": "/taxes/iit/resolveissue/penalties-and-interest"
+    },
+    {
+      "text": "Copies of Returns",
+      "url": "/taxes/iit/resolveissue/copies-of-returns"
+    },
+    {
+      "text": "Garnishment",
+      "url": "/taxes/iit/resolveissue/garnishment"
+    },
+    {
+      "text": "Taxpayer Resources and Help",
+      "url": "/taxes/iit/taxpayer-resources"
+    },
+    {
+      "text": "IIT Tax Preparation Help",
+      "url": "/taxes/iit/taxpayer-resources/iit-tax-preparation-help"
+    },
+    {
+      "text": "Business Taxes",
+      "url": "/taxes/business-taxes"
+    },
+    {
+      "text": "Heavy Equipment Owners Excise Tax",
+      "url": "/taxes/business-taxes/heavy-equipment"
+    },
+    {
+      "text": "Taxpayer Advocate",
+      "url": "/taxes/taxpayer-advocate"
+    },
+    {
+      "text": "Wholesale Marijuana Tax",
+      "url": "/taxes/business-taxes/wholesale-marijuana-tax"
+    },
+    {
+      "text": "Average Wholesale Prices",
+      "url": "/taxes/business-taxes/wholesale-marijuana-tax/average-wholesale-prices"
+    },
+    {
+      "text": "Contact Wholesale Marijuana Tax",
+      "url": "/taxes/business-taxes/wholesale-marijuana-tax/contact-wholesale-marijuana-tax"
+    },
+    {
+      "text": "Definitions",
+      "url": "/taxes/business-taxes/wholesale-marijuana-tax/definitions"
+    },
+    {
+      "text": "FAQ",
+      "url": "/taxes/business-taxes/wholesale-marijuana-tax/faq"
+    },
+    {
+      "text": "Legal Resources",
+      "url": "/taxes/business-taxes/wholesale-marijuana-tax/legal-resources"
+    },
+    {
+      "text": "Corporate Income Tax",
+      "url": "/taxes/business-taxes/cit"
+    },
+    {
+      "text": "CIT Due Dates",
+      "url": "/taxes/business-taxes/cit/cit-due-dates"
+    },
+    {
+      "text": "2026 Corporate Income Tax (CIT) Forms and Instructions",
+      "url": "/taxes/business-taxes/cit/2026-cit-forms-and-instructions"
+    },
+    {
+      "text": "Flow-Through Entity Tax",
+      "url": "/taxes/business-taxes/flowthrough-entity-tax"
+    },
+    {
+      "text": "Ask A Question",
+      "url": "/taxes/business-taxes/flowthrough-entity-tax/ask-a-question"
+    },
+    {
+      "text": "Figures Needed for FTE Reporting",
+      "url": "/taxes/business-taxes/flowthrough-entity-tax/figures-needed-for-fte-reporting"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/taxes/business-taxes/flowthrough-entity-tax/frequently-asked-questions"
+    },
+    {
+      "text": "Report and Pay FTE",
+      "url": "/taxes/business-taxes/flowthrough-entity-tax/report-and-pay-fte"
+    },
+    {
+      "text": "IFTA Tax",
+      "url": "/taxes/business-taxes/ifta"
+    },
+    {
+      "text": "IPC Resources",
+      "url": "/taxes/business-taxes/ifta/ipc-resources"
+    },
+    {
+      "text": "Michigan Wisconsin Fuel Tax Reciprocity Agreement",
+      "url": "/taxes/business-taxes/ifta/michigan-wisconsin-fuel-tax-reciprocity-agreement"
+    },
+    {
+      "text": "Marijuana Retailers Excise (MRE) Tax",
+      "url": "/taxes/business-taxes/mret"
+    },
+    {
+      "text": "MRE Tax Transition",
+      "url": "/taxes/business-taxes/mret/transition"
+    },
+    {
+      "text": "Michigan Business Tax",
+      "url": "/taxes/business-taxes/mbt"
+    },
+    {
+      "text": "2019 MBT Forms",
+      "url": "/taxes/business-taxes/mbt/2019-mbt-forms"
+    },
+    {
+      "text": "2020 MBT Forms",
+      "url": "/taxes/business-taxes/mbt/2020-mbt-forms"
+    },
+    {
+      "text": "2021 Michigan Business Tax Forms",
+      "url": "/taxes/business-taxes/mbt/2021-michigan-business-tax-forms"
+    },
+    {
+      "text": "2022 Michigan Business Tax Forms",
+      "url": "/taxes/business-taxes/mbt/2022-michigan-business-tax-forms"
+    },
+    {
+      "text": "2023 Michigan Business Tax Forms",
+      "url": "/taxes/business-taxes/mbt/2023-michigan-business-tax-forms"
+    },
+    {
+      "text": "2024 Michigan Business Tax Forms",
+      "url": "/taxes/business-taxes/mbt/2024-michigan-business-tax-forms"
+    },
+    {
+      "text": "2025 Michigan Business Tax Forms",
+      "url": "/taxes/business-taxes/mbt/2025-michigan-business-tax-forms"
+    },
+    {
+      "text": "2026 Michigan Business Tax Forms",
+      "url": "/taxes/business-taxes/mbt/2026-michigan-business-tax-forms"
+    },
+    {
+      "text": "Motor Fuel Tax",
+      "url": "/taxes/business-taxes/motor-fuel"
+    },
+    {
+      "text": "Fuel Tax Changes",
+      "url": "/taxes/business-taxes/motor-fuel/changes"
+    },
+    {
+      "text": "Tax Rates",
+      "url": "/taxes/business-taxes/motor-fuel/current-tax-rates-for-motor-fuel-and-alternative-fuel"
+    },
+    {
+      "text": "Michigan Terminal Control Numbers",
+      "url": "/taxes/business-taxes/motor-fuel/michigan-terminal-control-numbers"
+    },
+    {
+      "text": "Partnership Audit Adjustment",
+      "url": "/taxes/business-taxes/partnership-audit-adjustment"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/taxes/business-taxes/partnership-audit-adjustment/contact"
+    },
+    {
+      "text": "Report and Pay PAA",
+      "url": "/taxes/business-taxes/partnership-audit-adjustment/report-and-pay-paa"
+    },
+    {
+      "text": "Sales and Use Taxes",
+      "url": "/taxes/business-taxes/sales-use-tax"
+    },
+    {
+      "text": "Register for Sales Tax",
+      "url": "/taxes/business-taxes/new-biz"
+    },
+    {
+      "text": "Michigan Treasury Online",
+      "url": "https://mto.treasury.michigan.gov/"
+    },
+    {
+      "text": "Forms and Instructions",
+      "url": "/taxes/business-taxes/sales-use-tax/2026-sales-and-use-tax-forms"
+    },
+    {
+      "text": "Electronic Payments",
+      "url": "/taxes/business-taxes/withholding/sales-use-and-withholding-tax-payment-options"
+    },
+    {
+      "text": "2027 Sales and Use Tax Forms",
+      "url": "/taxes/business-taxes/sales-use-tax/2027-sales-and-use-tax-forms"
+    },
+    {
+      "text": "Guidance and FAQs",
+      "url": "/taxes/business-taxes/sales-use-tax/information"
+    },
+    {
+      "text": "Ask SUW a Question",
+      "url": "/taxes/business-taxes/sales-use-tax/ask-suw"
+    },
+    {
+      "text": "Tobacco Tax",
+      "url": "/taxes/business-taxes/tobacco"
+    },
+    {
+      "text": "Cigarette Schedules",
+      "url": "/taxes/business-taxes/tobacco/cigarette-schedules"
+    },
+    {
+      "text": "Cigarette Schedules",
+      "url": "/taxes/business-taxes/tobacco/otp-schedules"
+    },
+    {
+      "text": "Modified Risk Products",
+      "url": "/taxes/business-taxes/tobacco/modified-risk-products"
+    },
+    {
+      "text": "NPM Directory",
+      "url": "/taxes/business-taxes/tobacco/npm-directory"
+    },
+    {
+      "text": "Stamping",
+      "url": "/taxes/business-taxes/tobacco/stamping"
+    },
+    {
+      "text": "Withholding Tax",
+      "url": "/taxes/business-taxes/withholding"
+    },
+    {
+      "text": "Register for Withholding Tax",
+      "url": "/taxes/business-taxes/new-biz"
+    },
+    {
+      "text": "Information and Forms by Calendar Year",
+      "url": "/taxes/business-taxes/withholding/calendar-year-tax-information"
+    },
+    {
+      "text": "W-2s and 1099s",
+      "url": "/taxes/business-taxes/withholding/news/w2-and-1099-filing-requirements"
+    },
+    {
+      "text": "Payroll Service Providers",
+      "url": "/taxes/business-taxes/payroll-service-providers"
+    },
+    {
+      "text": "Pension Administrators",
+      "url": "/taxes/business-taxes/withholding/withholding-for-pension-administrators"
+    },
+    {
+      "text": "Pension Recipients",
+      "url": "/taxes/business-taxes/withholding/retirees"
+    },
+    {
+      "text": "Withholding Tax FAQs",
+      "url": "/taxes/business-taxes/withholding/withholding-tax-faqs"
+    },
+    {
+      "text": "Miscellaneous Taxes and Fees",
+      "url": "/taxes/business-taxes/misc"
+    },
+    {
+      "text": "Bottle Deposit",
+      "url": "/taxes/business-taxes/misc/bottle-deposit"
+    },
+    {
+      "text": "Severance Tax",
+      "url": "/taxes/business-taxes/misc/severance"
+    },
+    {
+      "text": "Convention Facility Development",
+      "url": "/taxes/business-taxes/misc/convention-facility-development"
+    },
+    {
+      "text": "Michigan Treasury Online",
+      "url": "/taxes/business-taxes/mto"
+    },
+    {
+      "text": "Michigan Treasury Online - Ask a Question",
+      "url": "/taxes/business-taxes/mto/michigan-treasury-online-ask-a-question"
+    },
+    {
+      "text": "MTO Electronic Payments",
+      "url": "/taxes/business-taxes/mto/mto-payments"
+    },
+    {
+      "text": "MTO Tutorials",
+      "url": "/taxes/business-taxes/mto/help"
+    },
+    {
+      "text": "New Business Registration",
+      "url": "/taxes/business-taxes/new-biz"
+    },
+    {
+      "text": "About the Streamlined Sales and Use Tax Project",
+      "url": "/taxes/business-taxes/new-biz/about-the-streamlined-sales-and-use-tax-project"
+    },
+    {
+      "text": "Online Business Registration",
+      "url": "/taxes/business-taxes/new-biz/online-business-registration"
+    },
+    {
+      "text": "City Taxes",
+      "url": "/taxes/citytax"
+    },
+    {
+      "text": "Detroit Taxes",
+      "url": "/taxes/citytax/detroit"
+    },
+    {
+      "text": "Business",
+      "url": "/taxes/citytax/detroit/business"
+    },
+    {
+      "text": "Individual",
+      "url": "/taxes/citytax/detroit/individual"
+    },
+    {
+      "text": "Key Changes",
+      "url": "/taxes/citytax/detroit/key-changes"
+    },
+    {
+      "text": "Contact Business",
+      "url": "/taxes/citytax/detroit/contact-business"
+    },
+    {
+      "text": "Contact Individual",
+      "url": "/taxes/citytax/detroit/contact-individual"
+    },
+    {
+      "text": "Bulk Filing Transition",
+      "url": "/taxes/citytax/detroit/bulk-filing-transition"
+    },
+    {
+      "text": "Flint Taxes",
+      "url": "/taxes/citytax/flint"
+    },
+    {
+      "text": "Business Taxes",
+      "url": "/taxes/citytax/flint/business"
+    },
+    {
+      "text": "Individual",
+      "url": "/taxes/citytax/flint/individual"
+    },
+    {
+      "text": "Contact Business",
+      "url": "/taxes/citytax/flint/contact-business"
+    },
+    {
+      "text": "Contact Individual",
+      "url": "/taxes/citytax/flint/contact-individual"
+    },
+    {
+      "text": "Key Changes",
+      "url": "/taxes/citytax/flint/key-changes"
+    },
+    {
+      "text": "Forms and Instructions",
+      "url": "/taxes/citytax/forms"
+    },
+    {
+      "text": "Corporate Income Tax",
+      "url": "/taxes/citytax/forms/corporate"
+    },
+    {
+      "text": "Fiduciary Income Tax",
+      "url": "/taxes/citytax/forms/fiduciary"
+    },
+    {
+      "text": "Individual Income Tax",
+      "url": "/taxes/citytax/forms/individual"
+    },
+    {
+      "text": "Partnership Tax",
+      "url": "/taxes/citytax/forms/partnership"
+    },
+    {
+      "text": "Employer Withholding Tax",
+      "url": "/taxes/citytax/forms/withholding"
+    },
+    {
+      "text": "Shared Forms",
+      "url": "/taxes/citytax/forms/shared-forms"
+    },
+    {
+      "text": "Collections/Audits/Appeals",
+      "url": "/taxes/coll-audit"
+    },
+    {
+      "text": "Audit",
+      "url": "/taxes/coll-audit/audit"
+    },
+    {
+      "text": "Discovery",
+      "url": "/taxes/coll-audit/discovery"
+    },
+    {
+      "text": "Voluntary Disclosure",
+      "url": "/taxes/coll-audit/voluntary-disclosure"
+    },
+    {
+      "text": "Collections",
+      "url": "/taxes/collections"
+    },
+    {
+      "text": "Hearings and Appeals",
+      "url": "/taxes/coll-audit/hearings"
+    },
+    {
+      "text": "ADR Guidelines",
+      "url": "/taxes/coll-audit/hearings/guidelines-for-alternative-dispute-resolution-process"
+    },
+    {
+      "text": "State Tax Hearings and Appeals",
+      "url": "/taxes/coll-audit/hearings/state-tax-hearings-and-appeals"
+    },
+    {
+      "text": "Taxpayer Portal Instructions",
+      "url": "/taxes/coll-audit/hearings/taxpayer-portal-instructions"
+    },
+    {
+      "text": "Property Tax",
+      "url": "/taxes/property"
+    },
+    {
+      "text": "Principal Residence Exemption",
+      "url": "/taxes/property/principal"
+    },
+    {
+      "text": "Property Tax Estimator",
+      "url": "/taxes/property/estimator"
+    },
+    {
+      "text": "State Education Tax",
+      "url": "/taxes/property/state-ed-tax"
+    },
+    {
+      "text": "Property Tax Deferment",
+      "url": "/taxes/property/deferment"
+    },
+    {
+      "text": "Property Tax Forfeiture and Foreclosure",
+      "url": "/taxes/property/forfeiture-foreclosure"
+    },
+    {
+      "text": "Property Tax Exemption Programs",
+      "url": "/taxes/property/exemptions"
+    },
+    {
+      "text": "Community Development",
+      "url": "/taxes/property/exemptions/community-development"
+    },
+    {
+      "text": "Personal Property Tax",
+      "url": "/taxes/property/ppt"
+    },
+    {
+      "text": "Essential Services Assessment",
+      "url": "/taxes/property/ppt/esa"
+    },
+    {
+      "text": "Personal Property Tax Exemptions",
+      "url": "/taxes/property/ppt/personal-property-tax-exemptions"
+    },
+    {
+      "text": "Personal Property Tax Forms",
+      "url": "/taxes/property/ppt/personal-property-tax-forms"
+    },
+    {
+      "text": "Personal Property Tax Reimbursements",
+      "url": "/taxes/property/ppt/reimburse"
+    },
+    {
+      "text": "Small Business Taxpayer Exemption Reimbursements",
+      "url": "/taxes/property/ppt/sbte"
+    },
+    {
+      "text": "Languages",
+      "url": "/taxes/language-services"
+    },
+    {
+      "text": "Language Access Request Form",
+      "url": "/taxes/language-services/languagerequest"
+    },
+    {
+      "text": "አማርኛ / Amharic",
+      "url": "/taxes/language-services/amharic"
+    },
+    {
+      "text": "العربية / Arabic",
+      "url": "/taxes/language-services/arabic"
+    },
+    {
+      "text": "বাংলা / Bengali",
+      "url": "/taxes/language-services/bengali"
+    },
+    {
+      "text": "普通话 / Chinese Mandarin",
+      "url": "/taxes/language-services/chinese"
+    },
+    {
+      "text": "Français / French",
+      "url": "/taxes/language-services/french"
+    },
+    {
+      "text": "한국어 / Korean",
+      "url": "/taxes/language-services/korean"
+    },
+    {
+      "text": "русский / Russian",
+      "url": "/taxes/language-services/russian"
+    },
+    {
+      "text": "Soomaali / Somali",
+      "url": "/taxes/language-services/somali"
+    },
+    {
+      "text": "Español / Spanish",
+      "url": "/taxes/language-services/spanish"
+    },
+    {
+      "text": "Kiswahili / Swahili",
+      "url": "/taxes/language-services/swahili"
+    },
+    {
+      "text": "Tiếng Việt / Vietnamese",
+      "url": "/taxes/language-services/vietnamese"
+    },
+    {
+      "text": "Google Chrome",
+      "url": "https://www.google.com/chrome/?brand=FHFK&gclid=Cj0KCQiAk53-BRD0ARIsAJuNhptcTc4l_Kn-u3t6asbRCm-d_Uk2smxuQk1Vt_2ZS6cGVaUNkX29yREaAu8xEALw_wcB&gclsrc=aw.ds"
+    },
+    {
+      "text": "Safari",
+      "url": "https://www.apple.com/safari/"
+    },
+    {
+      "text": "Microsoft Edge",
+      "url": "https://www.microsoft.com/en-us/edge"
+    },
+    {
+      "text": "Firefox",
+      "url": "https://www.mozilla.org/en-US/firefox/new/"
+    },
+    {
+      "text": "Tax Clearance",
+      "url": ""
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/taxes/business-taxes/clearance/questions/tax-clearance-frequently-asked-questions"
+    },
+    {
+      "text": "Forms and Instructions",
+      "url": "/taxes/business-taxes/clearance/forms/tax-clearance-forms"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/taxes/business-taxes/clearance/contact/contact-tax-clearance"
+    },
+    {
+      "text": "Establishing a New Business",
+      "url": "/taxes/business-taxes/clearance/accordion/tax-related/establishing-a-new-business"
+    },
+    {
+      "text": "Selling or Closing Your Business",
+      "url": "/taxes/business-taxes/clearance/accordion/tax-related/selling-or-closing-your-business"
+    },
+    {
+      "text": "Resources for Establishing, Selling or Purchasing a Business",
+      "url": "/taxes/business-taxes/clearance/accordion/tax-related/resources-for-establishing-selling-or-purchasing-a-business"
+    },
+    {
+      "text": "Purchasing a Business - Successor Liability",
+      "url": "/taxes/business-taxes/clearance/accordion/tax-related/purchasing-a-business-successor-liability"
+    },
+    {
+      "text": "5156, Request for Tax Clearance Certificate or Tax Status Letter",
+      "url": "/taxes/-/media/Project/Websites/treasury/Forms/Misc/5156.pdf?rev=c86b1c7a8503442b89da9cda6e3b5d36&hash=F5A108FDC6B46E87AC3F62C6B539F389"
+    },
+    {
+      "text": "163, Notice of Change or Discontinuance (PDF)",
+      "url": "/taxes/-/media/Project/Websites/taxes/Forms/CIT/163.pdf?rev=28f4367a4eab4a5eb1e1f0bacc9678f7&hash=E820487591391D83206FACF440438B8B"
+    },
+    {
+      "text": "Unemployment Insurance Agency",
+      "url": "https://www.michigan.gov/leo/bureaus-agencies/uia"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Tax Clearance"
+    }
+  ],
+  "response_sha256": "74066deb91e2c08cf221b96201aede42b61e240b4c5810ff9639e5d9bce856eb",
+  "captured_at_utc": "2026-12-20T02:06:48Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mi/20261220T020648-74066deb.json"
+}

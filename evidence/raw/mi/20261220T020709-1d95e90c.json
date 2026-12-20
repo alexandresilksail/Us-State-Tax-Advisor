@@ -1,0 +1,150 @@
+{
+  "jurisdiction": "mi",
+  "category": "tax",
+  "requested_url": "https://www.michigan.gov/taxtrib/tribunal-information",
+  "final_url": "https://www.michigan.gov/taxtrib/tribunal-information",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "About the Tribunal",
+  "h1": "About the Tribunal",
+  "meta_description": "About the Tribunal",
+  "links": [
+    {
+      "text": "Hearings Calendar",
+      "url": "/taxtrib/calendar"
+    },
+    {
+      "text": "Docket Search",
+      "url": "https://taxdocketlookup.apps.lara.state.mi.us/Search.aspx"
+    },
+    {
+      "text": "eFiling",
+      "url": "https://community.apps.lara.state.mi.us/tax/community/"
+    },
+    {
+      "text": "Contact the Tribunal",
+      "url": "/taxtrib/contact-the-tribunal"
+    },
+    {
+      "text": "Back",
+      "url": "#"
+    },
+    {
+      "text": "About the Tribunal",
+      "url": "/taxtrib/tribunal-information"
+    },
+    {
+      "text": "Tribunal Members",
+      "url": "/taxtrib/accordion/about-us/tribunal-members"
+    },
+    {
+      "text": "Executive Staff",
+      "url": "/taxtrib/accordion/contact-us/tribunal-executive-staff"
+    },
+    {
+      "text": "Tribunal History",
+      "url": "/taxtrib/tribunal-information/list/tribunal-history"
+    },
+    {
+      "text": "Driving and Parking Directions",
+      "url": "https://www.michigan.gov/taxtrib/-/media/Project/Websites/taxtrib/Folder14/Map_and_directions.pdf?rev=9f39e43a4c694f85b93ac66e1ea20d16"
+    },
+    {
+      "text": "MTT Newsletter",
+      "url": "/taxtrib/tribunal-information/listserve"
+    },
+    {
+      "text": "Law Clerk Program",
+      "url": "/taxtrib/tribunal-information/law-clerk-program"
+    },
+    {
+      "text": "Small Claims",
+      "url": "/taxtrib/small-claims"
+    },
+    {
+      "text": "SC Filing Fees",
+      "url": "/taxtrib/fees"
+    },
+    {
+      "text": "SC Forms",
+      "url": "https://www.michigan.gov/taxtrib/small-claims#scforms"
+    },
+    {
+      "text": "SC Jurisdictional Limits",
+      "url": "https://www.michigan.gov/taxtrib/faq/filing-and-serving-papers-faq#sclimit"
+    },
+    {
+      "text": "Proof of Service",
+      "url": "/taxtrib/proof-of-service"
+    },
+    {
+      "text": "Tax Tribunal Rules",
+      "url": "/taxtrib/entire-tribunal/assets/tax-tribunal-rules"
+    },
+    {
+      "text": "Glossary of Terms",
+      "url": "/taxtrib/faq/glossary-of-terms"
+    },
+    {
+      "text": "Entire Tribunal",
+      "url": "/taxtrib/entire-tribunal"
+    },
+    {
+      "text": "Prehearing General Calls",
+      "url": "/taxtrib/entire-tribunal/prehearing-general-calls"
+    },
+    {
+      "text": "ET Forms",
+      "url": "https://www.michigan.gov/taxtrib/entire-tribunal#etforms"
+    },
+    {
+      "text": "ET Filing Fees",
+      "url": "https://www.michigan.gov/taxtrib/fees"
+    },
+    {
+      "text": "ET Decisions",
+      "url": "/taxtrib/entire-tribunal/decisions"
+    },
+    {
+      "text": "ET Remote Witness Instructions",
+      "url": "https://www.michigan.gov/taxtrib/-/media/Project/Websites/taxtrib/ET-Sample-Petitions-and-Forms/MTT-Remote-Witness-Instructions_Nov-2023.pdf?rev=a9148a4712324f61a02a1b4dad5430da&hash=54FA145E81A284EAEE88498933C0AFF5"
+    },
+    {
+      "text": "Case Resolution",
+      "url": "/taxtrib/case-resolution"
+    },
+    {
+      "text": "Mediation",
+      "url": "/taxtrib/case-resolution/mediation"
+    },
+    {
+      "text": "Google Chrome",
+      "url": "https://www.google.com/chrome/?brand=FHFK&gclid=Cj0KCQiAk53-BRD0ARIsAJuNhptcTc4l_Kn-u3t6asbRCm-d_Uk2smxuQk1Vt_2ZS6cGVaUNkX29yREaAu8xEALw_wcB&gclsrc=aw.ds"
+    },
+    {
+      "text": "Safari",
+      "url": "https://www.apple.com/safari/"
+    },
+    {
+      "text": "Microsoft Edge",
+      "url": "https://www.microsoft.com/en-us/edge"
+    },
+    {
+      "text": "Firefox",
+      "url": "https://www.mozilla.org/en-US/firefox/new/"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "About the Tribunal"
+    }
+  ],
+  "response_sha256": "1d95e90cdd940a9d319ecf4c033c0d1d8b1b17f23c042db773d89281473990e3",
+  "captured_at_utc": "2026-12-20T02:07:09Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mi/20261220T020709-1d95e90c.json"
+}

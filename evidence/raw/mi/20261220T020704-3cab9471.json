@@ -1,0 +1,1378 @@
+{
+  "jurisdiction": "mi",
+  "category": "business portal",
+  "requested_url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/michigan-business-roadmap",
+  "final_url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/michigan-business-roadmap",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Michigan Business Roadmap",
+  "h1": "Michigan Business Roadmap Michigan Business Roadmap",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "LARA Jobs",
+      "url": "/lara/about/careers"
+    },
+    {
+      "text": "Back",
+      "url": "#"
+    },
+    {
+      "text": "About Us",
+      "url": "/lara/about"
+    },
+    {
+      "text": "Careers",
+      "url": "/lara/about/careers"
+    },
+    {
+      "text": "Boards & Commissions",
+      "url": "/lara/about#boardsAndCommissions"
+    },
+    {
+      "text": "Board Vacancies",
+      "url": "/lara/about/board-vacancies"
+    },
+    {
+      "text": "Data & Reports",
+      "url": "/lara/about/reports-data-sets"
+    },
+    {
+      "text": "Licensing Resources for Veterans",
+      "url": "/lara/about/veterans"
+    },
+    {
+      "text": "Policy & Legislative Affairs",
+      "url": "/lara/about/opla"
+    },
+    {
+      "text": "Leadership",
+      "url": "/lara/about/leadership"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/lara/about/contact-us"
+    },
+    {
+      "text": "Legislative Reports",
+      "url": "/lara/about/legis-report"
+    },
+    {
+      "text": "Boilerplate Required Reports",
+      "url": "/lara/about/legis-report/boilerplate"
+    },
+    {
+      "text": "Statutory Required Reports",
+      "url": "/lara/about/legis-report/statutory-req"
+    },
+    {
+      "text": "Strategic Plan",
+      "url": "/lara/about/strategic-plan"
+    },
+    {
+      "text": "State of Michigan Strategic Plan",
+      "url": "https://www.michigan.gov/budget/-/media/Project/Websites/budget/Fiscal/Executive-Budget/FY27-Exec-Rec/Executive-Budget-Supporting-Documents/FY2731-Strategic-Plan-for-the-State-09JAN26.pdf?rev=b153a1501fb2422c9738f92b19c2b49a&hash=1DBDEA34BCA75D63976D6743B8A8C4FF"
+    },
+    {
+      "text": "LARA Strategic Plan",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/about/Policy/LARA-FY27-31-Strategic-Plan.pdf?rev=3c184a632653454ba3ec8a4f87e03294&hash=E491602FD3B09F9E996917A860116F79"
+    },
+    {
+      "text": "Bureaus",
+      "url": "/lara/bureau-list"
+    },
+    {
+      "text": "Medical Marijuana Facilities",
+      "url": "https://www.michigan.gov/cra/sections/mmfl"
+    },
+    {
+      "text": "Adult-Use Marijuana Establishments",
+      "url": "https://www.michigan.gov/cra/sections/adult-use"
+    },
+    {
+      "text": "Medical Marijuana Program (MMMP) Patients & Caregivers",
+      "url": "https://www.michigan.gov/cra/sections/mmp"
+    },
+    {
+      "text": "Social Equity Program",
+      "url": "https://www.michigan.gov/cra/sections/social-equity-program"
+    },
+    {
+      "text": "Hemp Processing",
+      "url": "https://www.michigan.gov/cra/sections/hemp-processing"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "https://www.michigan.gov/cra/faq"
+    },
+    {
+      "text": "Bureau News",
+      "url": "https://www.michigan.gov/cra/news-releases"
+    },
+    {
+      "text": "Bureau Bulletins",
+      "url": "https://www.michigan.gov/cra/bulletins"
+    },
+    {
+      "text": "Bureau Events",
+      "url": "https://www.michigan.gov/cra/resources/agency-event-page"
+    },
+    {
+      "text": "CRA Video Library",
+      "url": "https://www.michigan.gov/cra/resources/video-library"
+    },
+    {
+      "text": "Learn About CRA Rules, Laws & Regulations",
+      "url": "https://www.michigan.gov/cra/laws-rules-other"
+    },
+    {
+      "text": "Apply for / Renew a CRA License",
+      "url": "https://aca-prod.accela.com/MIMM/Default.aspx"
+    },
+    {
+      "text": "Find / Verify a CRA Licensed Professional or Business",
+      "url": "https://aca-prod.accela.com/MIMM/Cap/CapHome.aspx?module=Licenses&TabName=Licenses&TabList=Home%7C0%7CLicenses%7C1%7CAdult_Use%7C2%7CEnforcement%7C3%7CRegistryCards%7C4%7CCurrentTabIndex%7C1"
+    },
+    {
+      "text": "Make a Complaint About a CRA Licensed Professional or Business",
+      "url": "https://aca-prod.accela.com/MIMM/Cap/CapHome.aspx?SearchType=None&module=Enforcement&TabName=Enforcement&TabList=Home%7C0%7CLicenses%7C1%7CAdult_Use%7C2%7CEnforcement%7C3%7CRegistryCards%7C4%7CCurrentTabIndex%7C3"
+    },
+    {
+      "text": "Track Marijuana Inventory - Statewide Marijuana Monitoring System (Metrc)",
+      "url": "https://www.michigan.gov/cra/resources/statewide-monitoring-system-information-metrc"
+    },
+    {
+      "text": "Find Panel, Public Hearing & Workgroup Information",
+      "url": "https://www.michigan.gov/cra/public-hearing"
+    },
+    {
+      "text": "Find a Disciplinary Action Report or Document",
+      "url": "https://www.michigan.gov/cra/disciplinary-actions"
+    },
+    {
+      "text": "Find a Licensing Report",
+      "url": "https://www.michigan.gov/cra/resources/cannabis-regulatory-agency-licensing-reports"
+    },
+    {
+      "text": "Book an In-Person Payment Appointment",
+      "url": "https://www.michigan.gov/cra/in-person-payments"
+    },
+    {
+      "text": "Learn About Cannabis Grants",
+      "url": "https://www.michigan.gov/cra/grants"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.michigan.gov/cra/contact-us"
+    },
+    {
+      "text": "Construction Codes",
+      "url": "/lara/bureau-list/bcc"
+    },
+    {
+      "text": "Local Enforcing Agency Complaints",
+      "url": "/lara/bureau-list/bcc/local-enforcing-agency-complaints"
+    },
+    {
+      "text": "School Delegation",
+      "url": "/lara/bureau-list/bcc/school-delegation"
+    },
+    {
+      "text": "About BCC",
+      "url": "/lara/bureau-list/bcc/bcc---full-description"
+    },
+    {
+      "text": "Boards & Commissions",
+      "url": "/lara/bureau-list/bcc/boards-commissions"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/lara/bureau-list/bcc/faq"
+    },
+    {
+      "text": "Bureau News",
+      "url": "https://www.michigan.gov/lara/news-releases#newscategory=f94fa044ff03455a870f228ce8925aca%20Construction%20Codes"
+    },
+    {
+      "text": "Learn About BCC Licensing",
+      "url": "/lara/bureau-list/bcc/sections/licensing-section"
+    },
+    {
+      "text": "Learn About BCC Plan Review & Permits",
+      "url": "/lara/bureau-list/bcc/plan-review-permits"
+    },
+    {
+      "text": "Apply for / Renew a BCC License or Permit",
+      "url": "https://aca-prod.accela.com/LARA/Default.aspx"
+    },
+    {
+      "text": "Find / Verify a BCC Licensed Professional or Business",
+      "url": "https://aca-prod.accela.com/LARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    },
+    {
+      "text": "Make a Complaint About a BCC Licensed Professional or Business",
+      "url": "/lara/bureau-list/bcc/sections/enforcement-section"
+    },
+    {
+      "text": "Construction Code Appeals",
+      "url": "/lara/bureau-list/bcc/boards-commissions/construction-code-commission_including-appeal-review-panel"
+    },
+    {
+      "text": "Submit a Product Approval",
+      "url": "/lara/bureau-list/bcc/sections/operations-section/boards-commissions/product-approvals"
+    },
+    {
+      "text": "Look Up Remonumentation Data",
+      "url": "https://aca-prod.accela.com/LARA/Cap/CapHome.aspx?module=OLSR&TabName=OLSR&TabList=Home%7C0%7CLicenses%7C1%7CBuilding%7C2%7CPlanReview%7C3%7CFireServices%7C4%7COLSR%7C5%7CServiceRequest%7C6%7CCurrentTabIndex%7C5"
+    },
+    {
+      "text": "Look Up Subdivision Plats",
+      "url": "https://aca-prod.accela.com/LARA/Cap/CapHome.aspx?module=OLSR&TabName=OLSR&TabList=Home%7C0%7CLicenses%7C1%7CBuilding%7C2%7CPlanReview%7C3%7CFireServices%7C4%7COLSR%7C5%7CServiceRequest%7C6%7CCurrentTabIndex%7C5"
+    },
+    {
+      "text": "State Boundary Petitions",
+      "url": "/lara/bureau-list/bcc/boards-commissions/state-boundary-commission"
+    },
+    {
+      "text": "Find a Construction Code Publication",
+      "url": "/lara/bureau-list/bcc#bccPublications"
+    },
+    {
+      "text": "Learn About Examinations & Continuing Education",
+      "url": "/lara/bureau-list/bcc/sections/licensing-section#examLicensingContinuingEd"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/lara/bureau-list/bcc/sections"
+    },
+    {
+      "text": "Community and Health Systems",
+      "url": "/lara/bureau-list/bchs"
+    },
+    {
+      "text": "Long Term Care",
+      "url": "/lara/bureau-list/bchs/long-term-care"
+    },
+    {
+      "text": "Non Long Term Care",
+      "url": "/lara/bureau-list/bchs/non-long-term-care"
+    },
+    {
+      "text": "State Licensing Consultative Section",
+      "url": "/lara/bureau-list/bchs/state-licensing-consultative-section"
+    },
+    {
+      "text": "BCHS Currently Open Administrative Rules",
+      "url": "/lara/bureau-list/bchs/bchs-currently-open-administrative-rules"
+    },
+    {
+      "text": "Permitted Nurse Aide and Medication Aide Trainers and Training Programs",
+      "url": "/lara/bureau-list/bchs/permitted-nurse-aide-and-medication-aide-trainers-and-training-programs"
+    },
+    {
+      "text": "About BCHS",
+      "url": "/lara/bureau-list/bchs/about-the-bureau-of-community-and-health-systems"
+    },
+    {
+      "text": "Certified Medication Aides",
+      "url": "/lara/bureau-list/bchs/certified-medication-aides"
+    },
+    {
+      "text": "Nurse and Medication Aide Certification",
+      "url": "/lara/bureau-list/bchs/nurse-and-medication-aide-certification"
+    },
+    {
+      "text": "Health Care Providers",
+      "url": "/lara/bureau-list/bchs/providers"
+    },
+    {
+      "text": "Adult Foster Care",
+      "url": "/lara/bureau-list/bchs/adult"
+    },
+    {
+      "text": "Nurse Aide Registry",
+      "url": "/lara/bureau-list/bchs/nurse-aide-registry"
+    },
+    {
+      "text": "Nurse Aide Trainers and Training Programs",
+      "url": "/lara/bureau-list/bchs/nurse-aide-trainers-and-training-programs"
+    },
+    {
+      "text": "Qualified Interpreters",
+      "url": "/lara/bureau-list/bchs/qualified-interpreter"
+    },
+    {
+      "text": "Bureau News",
+      "url": "https://www.michigan.gov/lara/news-releases#newscategory=ffc9236c7910406b8eb9af9af656dd68%20Community%20and%20Health%20Systems"
+    },
+    {
+      "text": "Patient, Resident, and Family Resources",
+      "url": "/lara/bureau-list/bchs/resources"
+    },
+    {
+      "text": "Provider Map & Directories",
+      "url": "/lara/bureau-list/bchs/directory"
+    },
+    {
+      "text": "Workforce Background Check",
+      "url": "/lara/bureau-list/bchs/workforce-back"
+    },
+    {
+      "text": "Learn About BCHS Licensing",
+      "url": "/lara/bureau-list/bchs/lic-app-packet"
+    },
+    {
+      "text": "Apply for / Renew a BCHS License",
+      "url": "/lara/bureau-list/bchs/lic-app-packet"
+    },
+    {
+      "text": "Find / Verify a BCHS Licensed Professional or Business",
+      "url": "/lara/bureau-list/bchs/verify-lic"
+    },
+    {
+      "text": "Make a Complaint About a BCHS Licensed Professional or Business",
+      "url": "/lara/bureau-list/bchs/file-complaint"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/lara/bureau-list/bchs/contact-us"
+    },
+    {
+      "text": "Corporations, Securities & Commercial Licensing",
+      "url": "/lara/bureau-list/cscl"
+    },
+    {
+      "text": "Corporations Division",
+      "url": "/lara/bureau-list/cscl/corps"
+    },
+    {
+      "text": "Licensing Division",
+      "url": "/lara/bureau-list/cscl/licensing"
+    },
+    {
+      "text": "Regulatory Compliance Division",
+      "url": "/lara/bureau-list/cscl/reg-compliance"
+    },
+    {
+      "text": "Securities",
+      "url": "/lara/bureau-list/cscl/securities"
+    },
+    {
+      "text": "Limited Liability Companies",
+      "url": "/lara/bureau-list/cscl/corps/limited-liability-co"
+    },
+    {
+      "text": "Bureau News",
+      "url": "https://www.michigan.gov/lara/news-releases#newscategory=0d43319247d3461fbf5cae9c2f7eb74c%20Commercial%20Licensing|%7C3c340e789fe24c5a9254b0d8aaad15bc%20Corporations%20and%20Securities"
+    },
+    {
+      "text": "Learn About CSCL Licensing",
+      "url": "/lara/bureau-list/cscl/licensing"
+    },
+    {
+      "text": "Apply for / Renew a CSCL License",
+      "url": "https://aca-prod.accela.com/MICLEAR/Default.aspx"
+    },
+    {
+      "text": "Find / Verify a CSCL Licensed Professional or Business",
+      "url": "https://aca-prod.accela.com/MICLEAR/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    },
+    {
+      "text": "Make a Complaint About a CSCL Licensed Professional or Business",
+      "url": "/lara/bureau-list/cscl/complaints/file-a-complaint-miclear"
+    },
+    {
+      "text": "CSCL Forms & Publications",
+      "url": "/lara/bureau-list/cscl/forms"
+    },
+    {
+      "text": "CSCL Online Services",
+      "url": "/lara/bureau-list/cscl/online-serv"
+    },
+    {
+      "text": "Testing & Education",
+      "url": "/lara/bureau-list/cscl/testing"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/lara/bureau-list/cscl/other/contact-the-corporations-securities-commercial-licensing-bureau"
+    },
+    {
+      "text": "Fire Services",
+      "url": "/lara/bureau-list/bfs"
+    },
+    {
+      "text": "BFS Contact Page",
+      "url": "/lara/bureau-list/bfs/bfs-contact-page"
+    },
+    {
+      "text": "BFS Phone List",
+      "url": "/lara/bureau-list/bfs/bfs-phone-list"
+    },
+    {
+      "text": "About",
+      "url": "/lara/bureau-list/bfs/about"
+    },
+    {
+      "text": "State Fire Marshal",
+      "url": "/lara/bureau-list/bfs/state-fire-marshal"
+    },
+    {
+      "text": "Fireworks",
+      "url": "/lara/bureau-list/bfs/fireworks"
+    },
+    {
+      "text": "Fire Fighter Training Division",
+      "url": "/lara/bureau-list/bfs/fire-fighter-training-div"
+    },
+    {
+      "text": "Fire Fighters Training Council",
+      "url": "/lara/bureau-list/bfs/fftc"
+    },
+    {
+      "text": "Plan Review",
+      "url": "/lara/bureau-list/bfs/plan-review"
+    },
+    {
+      "text": "Storage Tanks",
+      "url": "/lara/bureau-list/bfs/storage-tanks"
+    },
+    {
+      "text": "Field Services",
+      "url": "/lara/bureau-list/bfs/field-services"
+    },
+    {
+      "text": "NFIRS",
+      "url": "/lara/bureau-list/bfs/neris"
+    },
+    {
+      "text": "Forms and Publications",
+      "url": "/lara/bureau-list/bfs/forms-and-pub"
+    },
+    {
+      "text": "NERIS",
+      "url": "/lara/bureau-list/bfs/neris-program"
+    },
+    {
+      "text": "BFS GovDelivery Announcements",
+      "url": "/lara/bureau-list/bfs/govdelivery"
+    },
+    {
+      "text": "MI Prevention",
+      "url": "/lara/bureau-list/bfs/miprevention"
+    },
+    {
+      "text": "Marijuana Plan Reviews/Inspections",
+      "url": "/lara/bureau-list/bfs/mmpr-inspections"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/lara/bureau-list/bfs/contact-bfs"
+    },
+    {
+      "text": "Liquor Control Commission",
+      "url": "/lara/bureau-list/lcc"
+    },
+    {
+      "text": "Commission Meeting Schedule",
+      "url": "/lara/bureau-list/lcc/commission-meeting-schedule"
+    },
+    {
+      "text": "Contact the Michigan Liquor Control Commission",
+      "url": "/lara/bureau-list/lcc/contact-mlcc"
+    },
+    {
+      "text": "Sales Inventory Purchase System (SIPS+)",
+      "url": "/lara/bureau-list/lcc/sips"
+    },
+    {
+      "text": "Spirits Price Book Information",
+      "url": "/lara/bureau-list/lcc/spirits-price-book-info"
+    },
+    {
+      "text": "Online Spirits Ordering",
+      "url": "/lara/bureau-list/lcc/online-spirits-ordering"
+    },
+    {
+      "text": "Renewal",
+      "url": "/lara/bureau-list/lcc/renewal"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/lara/bureau-list/lcc/faq"
+    },
+    {
+      "text": "Commission Forms",
+      "url": "/lara/bureau-list/lcc/commission-forms"
+    },
+    {
+      "text": "Local Government & Law Enforcement Resources",
+      "url": "/lara/bureau-list/lcc/local-gov-law-enforce"
+    },
+    {
+      "text": "Michigan Office of Administrative Hearings and Rules",
+      "url": "/lara/bureau-list/moahr"
+    },
+    {
+      "text": "About MOAHR",
+      "url": "/lara/bureau-list/moahr/about-moahr"
+    },
+    {
+      "text": "Administrative Rules",
+      "url": "/lara/bureau-list/moahr/admin-rules"
+    },
+    {
+      "text": "Employment Hearings",
+      "url": "/lara/bureau-list/moahr/employment"
+    },
+    {
+      "text": "Benefit Services Hearings",
+      "url": "/lara/bureau-list/moahr/benefit-services"
+    },
+    {
+      "text": "Licensing Hearings",
+      "url": "/lara/bureau-list/moahr/licensing"
+    },
+    {
+      "text": "Regulatory Hearings",
+      "url": "/lara/bureau-list/moahr/regulatory"
+    },
+    {
+      "text": "Corrections Hearings",
+      "url": "/lara/bureau-list/moahr/corrections"
+    },
+    {
+      "text": "Administrative Hearings Frequently Asked Questions",
+      "url": "/lara/bureau-list/moahr/administrative-hearings-frequently-asked-questions"
+    },
+    {
+      "text": "Request to Attend a Hearing (for Media Professionals)",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/moahr/Folder1/Media_Policy.pdf?rev=26754c5237b2452f9d18a2fbb1ea8183&hash=9FC7F20F188E66D9EE9F0AB1BBE6F7AA"
+    },
+    {
+      "text": "Contact / Locate Us",
+      "url": "/lara/bureau-list/moahr/contact"
+    },
+    {
+      "text": "About MIDC",
+      "url": "https://michiganidc.gov/michigan-indigent-defense-commission/"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "https://michiganidc.gov/faq/"
+    },
+    {
+      "text": "Bureau News & Bulletins",
+      "url": "https://michiganidc.gov/michigan-indigenct-defense-commission-news-updates/"
+    },
+    {
+      "text": "Bureau Events",
+      "url": "https://michiganidc.gov/calendar/"
+    },
+    {
+      "text": "Learn About MIDC Standards",
+      "url": "https://michiganidc.gov/standards/"
+    },
+    {
+      "text": "Learn About MIDC Grants",
+      "url": "https://michiganidc.gov/grants/"
+    },
+    {
+      "text": "Learn About Continuing Legal Education (CLE)",
+      "url": "https://michiganidc.gov/cle/"
+    },
+    {
+      "text": "Find a Policy or Report",
+      "url": "https://michiganidc.gov/policies-and-reports/"
+    },
+    {
+      "text": "Find a Publication",
+      "url": "https://michiganidc.gov/resources/#tab-id-1"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://michiganidc.gov/contact/"
+    },
+    {
+      "text": "About MPSC",
+      "url": "https://www.michigan.gov/mpsc/about"
+    },
+    {
+      "text": "Commission News",
+      "url": "https://www.michigan.gov/mpsc/commission/news-releases"
+    },
+    {
+      "text": "Commission Events",
+      "url": "https://www.michigan.gov/mpsc/commission/events"
+    },
+    {
+      "text": "Find a Utility Provider",
+      "url": "https://www.michigan.gov/mpsc/consumer/utility-program-portal"
+    },
+    {
+      "text": "Make a Complaint or Inquiry About a Utility Provider",
+      "url": "https://www.michigan.gov/mpsc/consumer/complaints"
+    },
+    {
+      "text": "View Utilities Tips for Consumers",
+      "url": "https://www.michigan.gov/mpsc/consumer/be-informed"
+    },
+    {
+      "text": "View Utilities Tips for Businesses",
+      "url": "https://www.michigan.gov/mpsc/consumer/be-informed/tips"
+    },
+    {
+      "text": "Learn About Energy Assistance",
+      "url": "https://www.michigan.gov/mpsc/consumer/energy-assistance"
+    },
+    {
+      "text": "Compare Natural Gas Utilities Options (MI Gas Choice)",
+      "url": "https://gaschoice.apps.lara.state.mi.us/"
+    },
+    {
+      "text": "Submit an Underground Utilities Locate Request (MISS DIG 811)",
+      "url": "https://www.missdig811.org/"
+    },
+    {
+      "text": "Learn About MI Power Grid Initiative",
+      "url": "https://www.michigan.gov/mpsc/commission/workgroups/mi-power-grid"
+    },
+    {
+      "text": "Learn About Broadband Information",
+      "url": "https://www.michigan.gov/mpsc/consumer/utility-program-portal"
+    },
+    {
+      "text": "Learn About Natural Gas & Pipeline Providers",
+      "url": "https://www.michigan.gov/mpsc/consumer/natural-gas"
+    },
+    {
+      "text": "Learn About Electricity Providers",
+      "url": "https://www.michigan.gov/mpsc/consumer/electricity"
+    },
+    {
+      "text": "Learn About Telecommunications Providers",
+      "url": "https://www.michigan.gov/mpsc/consumer/telecommunications"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.michigan.gov/mpsc/about/contact-us"
+    },
+    {
+      "text": "About MTT",
+      "url": "https://www.michigan.gov/taxtrib/tribunal-information"
+    },
+    {
+      "text": "Entire Tribunal",
+      "url": "https://www.michigan.gov/taxtrib/entire-tribunal"
+    },
+    {
+      "text": "Small Claims",
+      "url": "https://www.michigan.gov/taxtrib/small-claims"
+    },
+    {
+      "text": "Law Clerk Program",
+      "url": "https://www.michigan.gov/taxtrib/tribunal-information/law-clerk-program"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "https://www.michigan.gov/taxtrib/faq"
+    },
+    {
+      "text": "Glossary of Terms",
+      "url": "https://www.michigan.gov/taxtrib/faq/glossary-of-terms"
+    },
+    {
+      "text": "File a Small Claims Appeal",
+      "url": "https://www.michigan.gov/taxtrib/small-claims"
+    },
+    {
+      "text": "Find a Tribunal Decision",
+      "url": "https://www.michigan.gov/taxtrib/entire-tribunal/decisions"
+    },
+    {
+      "text": "Look Up a Hearing",
+      "url": "https://www.michigan.gov/taxtrib/calendar"
+    },
+    {
+      "text": "Find a Docket (Docket Search)",
+      "url": "https://taxdocketlookup.apps.lara.state.mi.us/Search.aspx"
+    },
+    {
+      "text": "Find a Tribunal Location",
+      "url": "https://www.michigan.gov/taxtrib/-/media/Project/Websites/taxtrib/Folder14/Map_and_directions.pdf"
+    },
+    {
+      "text": "Learn About Filing Fees",
+      "url": "https://www.michigan.gov/taxtrib/fees"
+    },
+    {
+      "text": "Learn About eFiling",
+      "url": "https://community.apps.lara.state.mi.us/tax/community/"
+    },
+    {
+      "text": "Learn About Rules of Practice and Procedure",
+      "url": "https://www.michigan.gov/taxtrib/entire-tribunal/assets/tax-tribunal-rules"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.michigan.gov/taxtrib/contact-the-tribunal"
+    },
+    {
+      "text": "Professional Licensing",
+      "url": "/lara/bureau-list/bpl"
+    },
+    {
+      "text": "Enforcement Division",
+      "url": "/lara/bureau-list/bpl/enforcement-division"
+    },
+    {
+      "text": "Reinstatement and Reclassification Information",
+      "url": "/lara/bureau-list/bpl/reinstatement-and-reclassification-information"
+    },
+    {
+      "text": "About BPL",
+      "url": "/lara/bureau-list/bpl#aboutBPL"
+    },
+    {
+      "text": "Bureau News",
+      "url": "/lara/bureau-list/bpl/bpl-news"
+    },
+    {
+      "text": "Laws, Rules & Other Resources",
+      "url": "/lara/bureau-list/bpl/resources"
+    },
+    {
+      "text": "Occupational Licensing",
+      "url": "/lara/bureau-list/bpl/occ"
+    },
+    {
+      "text": "Health Professional Licensing",
+      "url": "/lara/bureau-list/bpl/health"
+    },
+    {
+      "text": "Find / Verify a BPL Licensed Professional or Business",
+      "url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    },
+    {
+      "text": "Certified License Verification",
+      "url": "/lara/bureau-list/bpl/cert-lic"
+    },
+    {
+      "text": "Make a Complaint About a BPL Licensed Professional or Business",
+      "url": "/lara/bureau-list/bpl/complaint"
+    },
+    {
+      "text": "Michigan Automated Prescription System (MAPS)",
+      "url": "/lara/bureau-list/bpl/health/maps"
+    },
+    {
+      "text": "'Don't Get Scammed' Resources",
+      "url": "/lara/bureau-list/bpl/identity-protection"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/lara/bureau-list/bpl/resources/contact-the-bureau-of-professional-licensing"
+    },
+    {
+      "text": "Survey & Certification",
+      "url": "/lara/bureau-list/bsc"
+    },
+    {
+      "text": "Acute and Continuing Care and Support Division",
+      "url": "/lara/bureau-list/bsc/accs-division"
+    },
+    {
+      "text": "Administrator/Leadership Change Form",
+      "url": "/lara/bureau-list/bsc/admin-leadership-change-form"
+    },
+    {
+      "text": "Webinars",
+      "url": "/lara/bureau-list/bsc/webinars"
+    },
+    {
+      "text": "Who We Are",
+      "url": "/lara/bureau-list/bsc/who-we-are"
+    },
+    {
+      "text": "Long Term Care Division",
+      "url": "/lara/bureau-list/bsc/long-term-care-division"
+    },
+    {
+      "text": "Contact BSC",
+      "url": "/lara/bureau-list/bsc/contact-bsc"
+    },
+    {
+      "text": "Unarmed Combat Commission",
+      "url": "/lara/bureau-list/ucc"
+    },
+    {
+      "text": "About the UCC",
+      "url": "/lara/bureau-list/ucc/commission"
+    },
+    {
+      "text": "Commission Information",
+      "url": "/lara/bureau-list/ucc/commission"
+    },
+    {
+      "text": "Bureau News",
+      "url": "https://www.michigan.gov/lara/news-releases#newscategory=00d2519a4e0f4344ae13dd4dbcea9018%20Unarmed%20Combat%20Commission"
+    },
+    {
+      "text": "Forms",
+      "url": "/lara/bureau-list/ucc/ucc-forms"
+    },
+    {
+      "text": "Events",
+      "url": "/lara/bureau-list/ucc/unarmed-combat-commission-events"
+    },
+    {
+      "text": "Apply for / Renew a UCC License",
+      "url": "https://aca-prod.accela.com/MICLEAR/Default.aspx"
+    },
+    {
+      "text": "Find / Verify a UCC Licensed Professional or Business",
+      "url": "https://aca-prod.accela.com/MICLEAR/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    },
+    {
+      "text": "Make a Complaint About a UCC Licensed Professional or Business",
+      "url": "https://aca-prod.accela.com/MICLEAR/Cap/CapHome.aspx?module=Enforcement&TabName=Enforcement&TabList=Home%7C0%7CLicenses%7C1%7CEnforcement%7C2%7CCurrentTabIndex%7C2"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/lara/bureau-list/ucc/contact-ucc"
+    },
+    {
+      "text": "I Need to...",
+      "url": "/lara/i-need-to"
+    },
+    {
+      "text": "Start a Business, File Annual Reports, or Lookup a Business",
+      "url": "/lara/bureau-list/cscl/corps"
+    },
+    {
+      "text": "Restore an LLC",
+      "url": "/lara/bureau-list/cscl/corps/how-do-i/renewals/restore-my-llc"
+    },
+    {
+      "text": "Look Up Underground Storage Tank Information",
+      "url": "/lara/bureau-list/bfs/storage-tanks/underground"
+    },
+    {
+      "text": "Look Up a Controlled Substance (MAPS)",
+      "url": "/mimapsinfo"
+    },
+    {
+      "text": "Compare Natural Gas Services",
+      "url": "https://www.michigan.gov/mpsc/consumer/natural-gas"
+    },
+    {
+      "text": "Access the Online Liquor Ordering (OLO) System",
+      "url": "/lara/bureau-list/lcc/online-spirits-ordering"
+    },
+    {
+      "text": "Report a Liquor Code Violation",
+      "url": "https://customers.mlcc.michigan.gov/SoM_PublicDirector?flowIndex=4"
+    },
+    {
+      "text": "Submit a Request for Information (FOIA)",
+      "url": "/lara/foia-request"
+    },
+    {
+      "text": "See More...",
+      "url": "/lara/i-need-to"
+    },
+    {
+      "text": "Apply for / Renew a License or Permit",
+      "url": "/lara/i-need-to/apply-for-or-renew-a-license-or-permit"
+    },
+    {
+      "text": "Nurse",
+      "url": "/lara/bureau-list/bpl/miplus-assistant"
+    },
+    {
+      "text": "Residential Builders",
+      "url": "https://aca3.accela.com/LARA/Default.aspx"
+    },
+    {
+      "text": "Transportation Company",
+      "url": "https://aca-prod.accela.com/MICLEAR/Default.aspx"
+    },
+    {
+      "text": "Cosmetologists",
+      "url": "/lara/bureau-list/bpl/miplus-assistant"
+    },
+    {
+      "text": "Barbers",
+      "url": "/lara/bureau-list/bpl/miplus-assistant"
+    },
+    {
+      "text": "Adult Foster Care Homes",
+      "url": "/lara/bureau-list/bchs/lic-app-packet"
+    },
+    {
+      "text": "Electricians",
+      "url": "https://aca-prod.accela.com/LARA/Default.aspx"
+    },
+    {
+      "text": "See More...",
+      "url": "/lara/i-need-to/apply-for-or-renew-a-license-or-permit"
+    },
+    {
+      "text": "Find / Verify a Licensed Professional or Business",
+      "url": "/lara/i-need-to/find-or-verify-a-licensed-professional-or-business"
+    },
+    {
+      "text": "Nurse",
+      "url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    },
+    {
+      "text": "Residential Builders",
+      "url": "https://aca-prod.accela.com/LARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    },
+    {
+      "text": "Transportation Company",
+      "url": "https://aca-prod.accela.com/MICLEAR/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    },
+    {
+      "text": "Child Care Providers",
+      "url": "https://cclb.my.site.com/micchirp/s/"
+    },
+    {
+      "text": "Cosmetologists",
+      "url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    },
+    {
+      "text": "Barbers",
+      "url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    },
+    {
+      "text": "Electricians",
+      "url": "https://aca-prod.accela.com/LARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    },
+    {
+      "text": "Adult Foster Care Homes",
+      "url": "https://adultfostercare.apps.lara.state.mi.us/"
+    },
+    {
+      "text": "See More...",
+      "url": "/lara/i-need-to/find-or-verify-a-licensed-professional-or-business"
+    },
+    {
+      "text": "Make a Complaint About a Licensed Professional or Business",
+      "url": "/lara/i-need-to/make-a-complaint-about-a-licensed-professional-or-business"
+    },
+    {
+      "text": "Nurse",
+      "url": "/lara/bureau-list/bpl/complaint"
+    },
+    {
+      "text": "Residential Builders",
+      "url": "/lara/bureau-list/bcc/sections/enforcement-section"
+    },
+    {
+      "text": "Transportation Company",
+      "url": "/lara/bureau-list/cscl/complaints/file-a-complaint-miclear"
+    },
+    {
+      "text": "Cosmetologists",
+      "url": "/lara/bureau-list/bpl/complaint"
+    },
+    {
+      "text": "Barbers",
+      "url": "/lara/bureau-list/bpl/complaint"
+    },
+    {
+      "text": "Electricians",
+      "url": "/lara/bureau-list/bcc/sections/enforcement-section"
+    },
+    {
+      "text": "Adult Foster Care Homes",
+      "url": "/lara/bureau-list/bchs/adult/complaint"
+    },
+    {
+      "text": "See More...",
+      "url": "/lara/i-need-to/make-a-complaint-about-a-licensed-professional-or-business"
+    },
+    {
+      "text": "Look Up a Disciplinary Action Report",
+      "url": "/lara/i-need-to/look-up-a-disciplinary-action-report"
+    },
+    {
+      "text": "Child Care Providers",
+      "url": "https://www.michigan.gov/mileap/early-childhood-education/cclb/public-resources/child-care-providers-closed-or-suspended-due-to-disciplinary-action"
+    },
+    {
+      "text": "Commercial Licenses",
+      "url": "/lara/bureau-list/cscl/complaints/disciplinary/licensing-disciplinary-action-report"
+    },
+    {
+      "text": "Health Licenses",
+      "url": "/lara/bureau-list/bpl/health/dar-reports-health/health-license-disciplinary-action-reports"
+    },
+    {
+      "text": "Occupational Licenses",
+      "url": "/lara/bureau-list/bpl/occ/dar-reports-occ/occupational-license-disciplinary-action-reports"
+    },
+    {
+      "text": "Securities",
+      "url": "/lara/bureau-list/cscl/complaints/disciplinary/securities"
+    },
+    {
+      "text": "Skilled Trades & Residential Builders",
+      "url": "/lara/bureau-list/bcc/sections/enforcement-section/reports/disciplinary-action-reports"
+    },
+    {
+      "text": "Learn About...",
+      "url": "/lara/learn-about"
+    },
+    {
+      "text": "Administrative Hearings & Rules",
+      "url": "/lara/bureau-list/moahr"
+    },
+    {
+      "text": "Corporations",
+      "url": "/lara/bureau-list/cscl/corps"
+    },
+    {
+      "text": "Requesting Information from LARA (FOIA)",
+      "url": "/lara/foia-request"
+    },
+    {
+      "text": "Health Professional Licenses",
+      "url": "/lara/bureau-list/bpl/health"
+    },
+    {
+      "text": "Resources for Veterans & Military Families",
+      "url": "/lara/about/veterans"
+    },
+    {
+      "text": "Underground Storage Tanks",
+      "url": "/lara/bureau-list/bfs/storage-tanks/underground"
+    },
+    {
+      "text": "See More...",
+      "url": "/lara/learn-about"
+    },
+    {
+      "text": "Licensing & Permits",
+      "url": "/lara/learn-about/license-permits"
+    },
+    {
+      "text": "Child Care Providers",
+      "url": "https://www.michigan.gov/mileap/early-childhood-education/cclb"
+    },
+    {
+      "text": "Nurse",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/nursing"
+    },
+    {
+      "text": "Cosmetologists",
+      "url": "/lara/bureau-list/bpl/occ/prof/cosmetology"
+    },
+    {
+      "text": "Medicine",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/medical"
+    },
+    {
+      "text": "Pharmacists",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/pharmacy"
+    },
+    {
+      "text": "Barbers",
+      "url": "/lara/bureau-list/bpl/occ/prof/barbers"
+    },
+    {
+      "text": "Funeral (Mortuary Science)",
+      "url": "/lara/bureau-list/cscl/licensing/prof/mortuary"
+    },
+    {
+      "text": "Construction Permits",
+      "url": "/lara/bureau-list/bcc/sections/permit-section"
+    },
+    {
+      "text": "See More...",
+      "url": "/lara/learn-about/license-permits"
+    },
+    {
+      "text": "Regulated Products, Professions, & Businesses Activities",
+      "url": "/lara/learn-about/products-professions-businesses-activities"
+    },
+    {
+      "text": "Adult & Senior Care",
+      "url": "/lara/bureau-list/bchs/adult"
+    },
+    {
+      "text": "Boxing & Mixed Martial Arts (MMA)",
+      "url": "/lara/bureau-list/ucc"
+    },
+    {
+      "text": "Cannabis / Marijuana",
+      "url": "https://www.michigan.gov/cra"
+    },
+    {
+      "text": "Child Care",
+      "url": "https://www.michigan.gov/mileap/early-childhood-education/cclb"
+    },
+    {
+      "text": "Construction & Building",
+      "url": "/lara/bureau-list/bcc"
+    },
+    {
+      "text": "Fire Fighting",
+      "url": "/lara/bureau-list/bfs/fire-fighter-training-div"
+    },
+    {
+      "text": "Funeral & Mortuary Science",
+      "url": "/lara/bureau-list/cscl/licensing/prof/mortuary"
+    },
+    {
+      "text": "Health Care Providers / Facilities",
+      "url": "/lara/bureau-list/bchs"
+    },
+    {
+      "text": "Liquor",
+      "url": "/lara/bureau-list/lcc"
+    },
+    {
+      "text": "Prescription Drugs",
+      "url": "https://www.michigan.gov/mimapsinfo"
+    },
+    {
+      "text": "Telecommunication Services",
+      "url": "https://www.michigan.gov/mpsc/consumer/telecommunications"
+    },
+    {
+      "text": "Transportation Companies",
+      "url": "/lara/bureau-list/cscl/licensing/prof/tnc"
+    },
+    {
+      "text": "See More...",
+      "url": "/lara/learn-about/products-professions-businesses-activities"
+    },
+    {
+      "text": "News, Events & Meetings",
+      "url": "/lara/news-events-and-meetings"
+    },
+    {
+      "text": "News Releases",
+      "url": "/lara/news-releases"
+    },
+    {
+      "text": "Boards & Commissions Meetings",
+      "url": "/lara/news-events-and-meetings/boards-and-commissions-meetings"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/lara/contact-us"
+    },
+    {
+      "text": "Contact Information",
+      "url": "/lara/about/contact-us"
+    },
+    {
+      "text": "Submit a LARA Help Ticket",
+      "url": "https://techsupport.apps.lara.state.mi.us/"
+    },
+    {
+      "text": "Google Chrome",
+      "url": "https://www.google.com/chrome/?brand=FHFK&gclid=Cj0KCQiAk53-BRD0ARIsAJuNhptcTc4l_Kn-u3t6asbRCm-d_Uk2smxuQk1Vt_2ZS6cGVaUNkX29yREaAu8xEALw_wcB&gclsrc=aw.ds"
+    },
+    {
+      "text": "Safari",
+      "url": "https://www.apple.com/safari/"
+    },
+    {
+      "text": "Microsoft Edge",
+      "url": "https://www.microsoft.com/en-us/edge"
+    },
+    {
+      "text": "Firefox",
+      "url": "https://www.mozilla.org/en-US/firefox/new/"
+    },
+    {
+      "text": "Michigan Business Roadmap",
+      "url": ""
+    },
+    {
+      "text": "START NOW",
+      "url": "/lara/bureau-list/cscl/corps/michigan-business-roadmap/start-a-business"
+    },
+    {
+      "text": "Michigan Small Business Development Center",
+      "url": "https://michigansbdc.org/"
+    },
+    {
+      "text": "Small Business Association of Michigan",
+      "url": "https://www.sbam.org/"
+    },
+    {
+      "text": "Michigan Economic Development Corporation",
+      "url": "https://www.michiganbusiness.org/"
+    },
+    {
+      "text": "contact the IRS",
+      "url": "https://www.irs.gov/"
+    },
+    {
+      "text": "APPLY NOW",
+      "url": "https://www.irs.gov/charities-non-profits/applying-for-tax-exempt-status"
+    },
+    {
+      "text": "here",
+      "url": "https://www.michigan.gov/taxes/business-taxes/sales-use-tax/information/exemptions-faq"
+    },
+    {
+      "text": "Get Certified Copies or Certificates",
+      "url": "https://mibusinessregistry.lara.state.mi.us/verifycertificate"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "https://www.michigan.gov/taxes/business-taxes"
+    },
+    {
+      "text": "City Tax Forms",
+      "url": "https://www.michigan.gov/taxes/citytax/what-cities-impose-an-income-tax"
+    },
+    {
+      "text": "REGISTER NOW",
+      "url": "https://miwam.unemployment.state.mi.us/mip/ereg/_/"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "https://www.michigan.gov/leo/bureaus-agencies/wdca"
+    },
+    {
+      "text": "LEARN",
+      "url": "https://unclaimedproperty.michigan.gov/app/reporting-guidelines"
+    },
+    {
+      "text": "MORE",
+      "url": "https://unclaimedproperty.michigan.gov/app/reporting-guidelines"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "https://www.michigan.gov/lara/bureau-list/bpl"
+    },
+    {
+      "text": "www.michigan.gov/lara/bureau-list/bpl",
+      "url": "https://www.michigan.gov/lara/bureau-list/bpl"
+    },
+    {
+      "text": "www.michigan.gov/lara/bureau-list/bpl/miplus-assistant",
+      "url": "https://www.michigan.gov/lara/bureau-list/bpl/miplus-assistant"
+    },
+    {
+      "text": "Accela Citizen Access",
+      "url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO"
+    },
+    {
+      "text": "www.michigan.gov/som/government/state-license-search",
+      "url": "https://www.michigan.gov/som/government/state-license-search"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "https://www.michigan.gov/leo/workplace-and-labor"
+    },
+    {
+      "text": "(click here)",
+      "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.michigan.gov%2Fleo%2Fbureaus-agencies%2FMIOSHA%2F&data=05%7C02%7CRakowskiS%40michigan.gov%7Cbe6f8e22d126412673f208dc39fa6a3e%7Cd5fb7087377742ad966a892ef47225d1%7C0%7C0%7C638448994887233701%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=nNUN83%2BxUgGmxuCmNCzBJkbpgttd61g39UZPtE9Rcew%3D&reserved=0"
+    },
+    {
+      "text": "Click here to request Consultative Assistance.",
+      "url": "https://www.michigan.gov/leo/bureaus-agencies/miosha/cet/consultative-services"
+    },
+    {
+      "text": "(click here)",
+      "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.michigan.gov%2Fleo%2Fbureaus-agencies%2Fber%2FWage-and-Hour&data=05%7C02%7CRakowskiS%40michigan.gov%7Cbe6f8e22d126412673f208dc39fa6a3e%7Cd5fb7087377742ad966a892ef47225d1%7C0%7C0%7C638448994887251793%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=b6K71bj0JrmTYZasG4b%2BbuNdfo%2Fvt5bnkgGwtLt%2BO2E%3D&reserved=0"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "/lara/bureau-list/cscl/corps/michigan-business-roadmap/annual-reports-and-annual-statements"
+    },
+    {
+      "text": "Report/Statement Due Dates",
+      "url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/michigan-business-roadmap/annual-reports-and-annual-statements"
+    },
+    {
+      "text": "I'm Ready to File the Annual Report or Annual Statement",
+      "url": "https://mibusinessregistry.lara.state.mi.us/"
+    },
+    {
+      "text": "michigansbdc.org/get-started/business-consulting/request/#03",
+      "url": "https://michigansbdc.org/get-started/business-consulting/request/#03"
+    },
+    {
+      "text": "www.sbam.org",
+      "url": "http://www.sbam.org/"
+    },
+    {
+      "text": "michiganbusiness.org",
+      "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.michiganbusiness.org%2F&data=05%7C01%7CBrightJ1%40michigan.gov%7C95f5382e2ba04e3f5b5308dbc450f1d7%7Cd5fb7087377742ad966a892ef47225d1%7C0%7C0%7C638319624149716601%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=IIPukm8ygtS%2B6LiP2Mdeed6FhU7C57nbi1IAvjh1kJY%3D&reserved=0"
+    },
+    {
+      "text": "www.sba.gov",
+      "url": "http://www.sba.gov/"
+    },
+    {
+      "text": "www.michigan.gov/lara/bureau-list/cscl/corps/forms/corporations-division-publications",
+      "url": "http://www.michigan.gov/lara/bureau-list/cscl/corps/forms/corporations-division-publications"
+    },
+    {
+      "text": "www.michigan.gov/treasury",
+      "url": "http://www.michigan.gov/treasury"
+    },
+    {
+      "text": "www.irs.gov",
+      "url": "http://www.irs.gov/"
+    },
+    {
+      "text": "www.michigan.gov/uia",
+      "url": "http://www.michigan.gov/uia"
+    },
+    {
+      "text": "www.michigan.gov/wca",
+      "url": "http://www.michigan.gov/wca"
+    },
+    {
+      "text": "www.bid4michigan.com",
+      "url": "http://www.bid4michigan.com/"
+    },
+    {
+      "text": "www.michigan.gov/statelicensesearch",
+      "url": "http://www.michigan.gov/statelicensesearch"
+    },
+    {
+      "text": "www.michiganadvantage.org",
+      "url": "https://www.michiganbusiness.org/"
+    },
+    {
+      "text": "www.michigan.gov/corporations",
+      "url": "http://www.michigan.gov/corporations"
+    },
+    {
+      "text": "www.uspto.gov",
+      "url": "http://www.uspto.gov/"
+    },
+    {
+      "text": "here",
+      "url": "https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/poster-wage-and-hour-posting-requirements-for-employers"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "https://www.cisa.gov/cyber-guidance-small-businesses"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Michigan Business Roadmap"
+    }
+  ],
+  "response_sha256": "3cab94715986ca452dd1463acec997fbf11819a3d46800453c30a9d2cead3942",
+  "captured_at_utc": "2026-12-20T02:07:04Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mi/20261220T020704-3cab9471.json"
+}

@@ -1,0 +1,306 @@
+{
+  "jurisdiction": "mi",
+  "category": "industry regulator",
+  "requested_url": "https://www.michigan.gov/cra",
+  "final_url": "https://www.michigan.gov/cra",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Cannabis Regulatory Agency",
+  "h1": "Cannabis Regulatory Agency Cannabis Regulatory Agency",
+  "meta_description": "Marijuana Regulatory Agency",
+  "links": [
+    {
+      "text": "File a Complaint",
+      "url": "/cra/file-a-complaint"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/cra/contact-us"
+    },
+    {
+      "text": "Back",
+      "url": "#"
+    },
+    {
+      "text": "Sections",
+      "url": "/cra/sections"
+    },
+    {
+      "text": "Medical Facilities",
+      "url": "/cra/sections/mmfl"
+    },
+    {
+      "text": "Adult-Use Establishments",
+      "url": "/cra/sections/adult-use"
+    },
+    {
+      "text": "MMMP Patients & Caregivers",
+      "url": "/cra/sections/mmp"
+    },
+    {
+      "text": "Social Equity Program",
+      "url": "/cra/sections/social-equity-program"
+    },
+    {
+      "text": "Hemp Processing",
+      "url": "/cra/sections/hemp-processing"
+    },
+    {
+      "text": "Enforcement Division",
+      "url": "/cra/sections/enforcement-division"
+    },
+    {
+      "text": "Resources",
+      "url": "/cra/resources"
+    },
+    {
+      "text": "Applications and Forms",
+      "url": "/cra/resources/applications"
+    },
+    {
+      "text": "Statewide Marijuana Monitoring System Information - Metrc",
+      "url": "/cra/resources/statewide-monitoring-system-information-metrc"
+    },
+    {
+      "text": "Calendar of Events",
+      "url": "/cra/resources/agency-event-page"
+    },
+    {
+      "text": "Video Library",
+      "url": "/cra/resources/video-library"
+    },
+    {
+      "text": "Consumer Connection",
+      "url": "/cra/resources/consumer-connection"
+    },
+    {
+      "text": "MDARD: Cannabis and Pesticide Use",
+      "url": "https://www.michigan.gov/mdard/licensing/pesticide/cannabis-and-pesticide-use"
+    },
+    {
+      "text": "MIOSHA - Cannabis State Emphasis Program",
+      "url": "https://www.michigan.gov/leo/bureaus-agencies/miosha/about-miosha/strategic-plan-and-emphasis-programs/cannabis"
+    },
+    {
+      "text": "Media Inquiries",
+      "url": "/cra/laws-rules-other/media-inquiries"
+    },
+    {
+      "text": "News Releases",
+      "url": "/cra/news-releases"
+    },
+    {
+      "text": "Cannabis Curriculum Offered by Michigan Colleges and Universities",
+      "url": "/cra/cannabis-curriculum-offered-by-michigan-colleges-and-universities"
+    },
+    {
+      "text": "Cannabis Regulatory Agency Licensing & Statistical Reports",
+      "url": "/cra/resources/cannabis-regulatory-agency-licensing-reports"
+    },
+    {
+      "text": "Quarterly Public Meeting Reports",
+      "url": "/cra/resources/cannabis-regulatory-agency-licensing-reports/quarterly-public-meeting-reports"
+    },
+    {
+      "text": "Veterans Resources",
+      "url": "/cra/resources/veterans-resources"
+    },
+    {
+      "text": "Veteran Recognition Program",
+      "url": "/cra/resources/veterans-resources/veteran-recognition-program"
+    },
+    {
+      "text": "Task Force 1620",
+      "url": "/cra/resources/veterans-resources/task-force-1620"
+    },
+    {
+      "text": "I Need To",
+      "url": "/cra/i-need-to"
+    },
+    {
+      "text": "Apply, amend, renew an adult-use establishment license",
+      "url": "/cra/sections/adult-use"
+    },
+    {
+      "text": "Apply, amend, renew a medical marihuana facility license",
+      "url": "/cra/sections/mmfl"
+    },
+    {
+      "text": "Apply, amend, renew a patient or caregiver medical marijuana card",
+      "url": "/cra/sections/mmp"
+    },
+    {
+      "text": "Apply to be a hemp processor-handler",
+      "url": "/cra/sections/hemp-processing"
+    },
+    {
+      "text": "Apply for or renew a Social Equity application",
+      "url": "/cra/sections/social-equity-program"
+    },
+    {
+      "text": "Close a marijuana business license",
+      "url": "/cra/closing-a-licensed-marijuana-business"
+    },
+    {
+      "text": "File a complaint against a licensee",
+      "url": "/cra/file-a-complaint"
+    },
+    {
+      "text": "File an annual financial statement",
+      "url": "/cra/sections/annual-financial-statements"
+    },
+    {
+      "text": "Notify the agency of a material change",
+      "url": "/cra/resources/applications/mmfl/au-and-mmfl-amendments"
+    },
+    {
+      "text": "File a petition for the medical marijuana review panel",
+      "url": "/cra/public-hearing/petition-process-for-additional-medical-conditions"
+    },
+    {
+      "text": "Report an Adverse Consumer Reaction",
+      "url": "https://www.michigan.gov/cra/-/media/Project/Websites/cra/Operational-Support-Section/Adverse-Consumer-Reaction-Form-FINAL.pdf?rev=838d714638e54fcf9c760639eee7dc91&hash=CCE8E20A20EF069A7DB069E29EFB4A75"
+    },
+    {
+      "text": "I Want To Learn About",
+      "url": "/cra/learn-about"
+    },
+    {
+      "text": "Active marijuana businesses in the state",
+      "url": "/cra/verify-a-license-1"
+    },
+    {
+      "text": "Approved grants and the grant approval process",
+      "url": "/cra/grants"
+    },
+    {
+      "text": "Frequently asked questions",
+      "url": "/cra/faq"
+    },
+    {
+      "text": "Laws, rules, and regulations",
+      "url": "/cra/laws-rules-other"
+    },
+    {
+      "text": "Licensees that have had disciplinary actions taken against them",
+      "url": "/cra/disciplinary-actions"
+    },
+    {
+      "text": "Tips for licensees, technical or advisory bulletins",
+      "url": "/cra/bulletins"
+    },
+    {
+      "text": "The number of previously approved applications or licenses",
+      "url": "/cra/resources/cannabis-regulatory-agency-licensing-reports"
+    },
+    {
+      "text": "Google Chrome",
+      "url": "https://www.google.com/chrome/?brand=FHFK&gclid=Cj0KCQiAk53-BRD0ARIsAJuNhptcTc4l_Kn-u3t6asbRCm-d_Uk2smxuQk1Vt_2ZS6cGVaUNkX29yREaAu8xEALw_wcB&gclsrc=aw.ds"
+    },
+    {
+      "text": "Safari",
+      "url": "https://www.apple.com/safari/"
+    },
+    {
+      "text": "Microsoft Edge",
+      "url": "https://www.microsoft.com/en-us/edge"
+    },
+    {
+      "text": "Firefox",
+      "url": "https://www.mozilla.org/en-US/firefox/new/"
+    },
+    {
+      "text": "MEDICAL MARIJUANA FACILITIES LICENSING",
+      "url": "/cra/sections/mmfl"
+    },
+    {
+      "text": "ADULT-USE MARIJUANA",
+      "url": "/cra/sections/adult-use"
+    },
+    {
+      "text": "MEDICAL MARIJUANA PROGRAM (PATIENTS/CAREGIVERS)",
+      "url": "/cra/sections/mmp"
+    },
+    {
+      "text": "SOCIAL EQUITY PROGRAM",
+      "url": "/cra/sections/social-equity-program"
+    },
+    {
+      "text": "HEMP PROCESSING",
+      "url": "/cra/sections/hemp-processing"
+    },
+    {
+      "text": "ENFORCEMENT DIVISION",
+      "url": "/cra/sections/enforcement-division"
+    },
+    {
+      "text": "LAWS, RULES & OTHER RESOURCES",
+      "url": "/cra/laws-rules-other"
+    },
+    {
+      "text": "TRIBAL STATE AGREEMENTS IN MICHIGAN",
+      "url": "/cra/tribal-state-agreements-in-michigan"
+    },
+    {
+      "text": "VERIFY A LICENSE",
+      "url": "/cra/verify-a-license-1"
+    },
+    {
+      "text": "Applying for an Adult Use License (Start Here)",
+      "url": "/cra/sections/adult-use/adult-use-paper-applications-forms-and-resources"
+    },
+    {
+      "text": "Bulletins",
+      "url": "/cra/bulletins"
+    },
+    {
+      "text": "Grant Information",
+      "url": "/cra/grants"
+    },
+    {
+      "text": "Disciplinary Actions",
+      "url": "/cra/disciplinary-actions"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/cra/faq"
+    },
+    {
+      "text": "Annual Financial Statements",
+      "url": "/cra/sections/annual-financial-statements"
+    },
+    {
+      "text": "Panel, Public Hearing and Workgroup Information",
+      "url": "/cra/public-hearing"
+    },
+    {
+      "text": "Online License Applications",
+      "url": "https://aca-prod.accela.com/MIMM/Login.aspx"
+    },
+    {
+      "text": "In-Person Payments",
+      "url": "/cra/in-person-payments"
+    },
+    {
+      "text": "Licensing & Statistical Reports",
+      "url": "/cra/resources/cannabis-regulatory-agency-licensing-reports"
+    },
+    {
+      "text": "EGLE: Cannabis Environmental Regulatory Information",
+      "url": "https://www.michigan.gov/egle/regulatory-assistance/compliance-assistance/cannabis"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Cannabis Regulatory Agency"
+    }
+  ],
+  "response_sha256": "fb86155f472c67b45f56d6e58cbbfafdc942095c3aaf0e41e39b1e5958473ff1",
+  "captured_at_utc": "2026-12-20T02:06:52Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mi/20261220T020652-fb86155f.json"
+}
