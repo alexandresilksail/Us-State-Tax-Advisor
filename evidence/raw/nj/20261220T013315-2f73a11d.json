@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "nj",
+  "category": "tax",
+  "requested_url": "https://www.nj.gov/treasury/revenue/",
+  "final_url": "https://www.nj.gov/treasury/revenue/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "2f73a11dc041ee8f4799ba0be4efd46c004ff858c61984abfd973fbbd8c60241",
+  "captured_at_utc": "2026-12-20T01:33:15Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "anti-bot marker: imperva",
+  "capture_id": "evidence/raw/nj/20261220T013315-2f73a11d.json"
+}
