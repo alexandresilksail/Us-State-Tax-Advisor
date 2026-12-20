@@ -9,9 +9,9 @@ On 2026-12-15, attempted the Pennsylvania Department of State corporations URL. 
 
 ## Current capture records
 
-# PA current capture attempts
+# PA capture attempts
 
-Generated from actual `evidence/raw` records. Blocked and incomplete pages are retained for audit and are not verified inventory evidence.
+Evidence records are listed from capture JSON. Blocked or incomplete pages are not verified inventory evidence.
 
 Attempt records: 3; statuses: blocked=2, http-error=1
 

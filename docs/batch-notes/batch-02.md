@@ -1,20 +1,36 @@
-# Batch 02 routing attempt
+# Batch 02 routing expansion report
 
-Access date for this attempt: 2026-12-15.
+This batch attempted scaffold-to-routing work for PA, OH, GA, NC, VA, MI, AZ, CO, MD, and TN. No jurisdiction met the routing gate, and no pack status changed. No rule analysis or commercial provider census was performed.
 
-No jurisdiction entered routing. Each selected business-filing URL was requested once as a reachability probe. The output did not reliably separate HTTP status, page title, and visible service items for every response. One page per jurisdiction would remain below the minimum eight official pages in any case. All ten registry entries remain `scaffold`; no pack or catalog rows were added.
+## Earlier failure types and this batch response
 
-| ID | Attempted official entry page | Outcome | Reason |
-|---|---|---|---|
-| PA | https://www.pa.gov/agencies/dos/programs/corporations | scaffold | Output included a 404 page response; no accepted service inventory. |
-| OH | https://www.ohiosos.gov/businesses/ | scaffold | TLS protocol error; page was not verified. |
-| GA | https://sos.ga.gov/corporations | scaffold | Anti-bot challenge; service list unavailable. |
-| NC | https://www.sosnc.gov/divisions/business_registration | scaffold | HTML title was visible as “Business Registration”, but one page does not meet routing evidence coverage. |
-| VA | https://www.scc.virginia.gov/pages/Business-Home | scaffold | Redirect handling failed; page was not verified. |
-| MI | https://www.michigan.gov/corporations | scaffold | HTML returned, but output did not reliably capture the complete title/service list. |
-| AZ | https://azcc.gov/corporations | scaffold | HTML returned, but output did not reliably capture the complete title/service list. |
-| CO | https://www.sos.state.co.us/biz/ | scaffold | Anti-bot challenge; service list unavailable. |
-| MD | https://egov.maryland.gov/BusinessExpress | scaffold | HTML title was visible as “Register Your Business Online \| Maryland.gov”, but one page does not meet routing evidence coverage. |
-| TN | https://sos.tn.gov/business-services | scaffold | Redirect handling failed; page was not verified. |
+| Failure type | Earlier evidence | Response and outcome |
+|---|---|---|
+| Anti-bot, robots denial, or TLS failure | PA, OH, GA, NC, VA, MI, AZ, CO, TN | Retried recorded candidates. Most remained blocked. Michigan and Tennessee source pages later returned capture content. |
+| Empty or incomplete page extraction | MI and MD records | Re-captured and ingested only captured JSON fields. |
+| Limited category coverage | MD portal, MI filing page, TN SOS page | Followed only clearly recorded links in successful captures. Evidence remains short of category breadth. |
+| Clock discrepancy | Newly captured records | Preserved UTC capture timestamps. They show 2026-12-20, later than the trusted client date 2026-12-15, so they are not treated as date-confirmed routing evidence. |
+| Source discovery limitations | Seven jurisdictions lack successful navigation captures | Did not guess URLs. The R11 two-candidate-per-category and sixteen-attempt requirements are not met for those jurisdictions. |
 
-No local-layer values or special regimes were recorded. No eval files were created because no pack entered routing. No commercial-provider census was performed.
+## Results
+
+| ID | Successful captures | Blocked | HTTP errors | Successful categories | Missing categories | Status |
+|---|---:|---:|---:|---|---|---|
+| PA | 0 | 2 | 1 | none | business filing, business portal, charity, industry regulator, labor/UI/workers comp, local, tax | scaffold |
+| OH | 0 | 3 | 0 | none | business filing, business portal, charity, industry regulator, labor/UI/workers comp, local, tax | scaffold |
+| GA | 0 | 3 | 0 | none | business filing, business portal, charity, industry regulator, labor/UI/workers comp, local, tax | scaffold |
+| NC | 0 | 3 | 0 | none | business filing, business portal, charity, industry regulator, labor/UI/workers comp, local, tax | scaffold |
+| VA | 0 | 3 | 0 | none | business filing, business portal, charity, industry regulator, labor/UI/workers comp, local, tax | scaffold |
+| MI | 7 | 4 | 0 | business filing, business portal, industry regulator, local, tax | charity, labor/UI/workers comp | scaffold |
+| AZ | 0 | 3 | 0 | none | business filing, business portal, charity, industry regulator, labor/UI/workers comp, local, tax | scaffold |
+| CO | 0 | 3 | 0 | none | business filing, business portal, charity, industry regulator, labor/UI/workers comp, local, tax | scaffold |
+| MD | 5 | 1 | 0 | business filing, business portal, tax | charity, industry regulator, labor/UI/workers comp, local | scaffold |
+| TN | 5 | 2 | 0 | business filing, business portal, charity, tax | industry regulator, labor/UI/workers comp, local | scaffold |
+
+## Remaining conditions
+
+No jurisdiction entered routing. Successful captures for MI, TN, and MD are incomplete and carry a runtime clock discrepancy. The other jurisdictions have only blocked or insufficient records. The evidence log has not completed R11 minimum attempts for most jurisdictions, so this batch is recorded as incomplete rather than a successful routing batch.
+
+## Blocked URL queue
+
+See `needs-local-capture-batch-02.md`.
