@@ -1,0 +1,77 @@
+{
+  "jurisdiction": "de",
+  "category": "tax",
+  "requested_url": "https://corp.delaware.gov/paytaxes/",
+  "final_url": "https://corp.delaware.gov/paytaxes/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Annual Report and Tax Instructions - Division of Corporations - State of Delaware",
+  "h1": "Annual Report and Tax Instructions",
+  "meta_description": "This application is available daily between 8:00 am and 11:45 pm Eastern Time. Only use the English version of characters when entering data, otherwise it may cause an inaccurate record on your Annual Report.",
+  "links": [
+    {
+      "text": "Delaware State Directory",
+      "url": "https://delaware.gov/topics/agencylist_alpha"
+    },
+    {
+      "text": "Delaware State News",
+      "url": "https://news.delaware.gov"
+    },
+    {
+      "text": "Delaware State Guides",
+      "url": "https://delaware.gov/topics"
+    },
+    {
+      "text": "Delaware State Contact",
+      "url": "https://delaware.gov/help/degov-contact.shtml"
+    },
+    {
+      "text": "Pay Taxes / File Annual Report",
+      "url": "https://icis.corp.delaware.gov/ecorp/logintax.aspx"
+    },
+    {
+      "text": "Troubleshoot errors received while filing your annual report",
+      "url": "https://corpfiles.delaware.gov/ErrorMessagesFT.pdf"
+    },
+    {
+      "text": "Exempt Domestic Corporations",
+      "url": "/exemptcorp/"
+    },
+    {
+      "text": "Large Corporate Filer",
+      "url": "https://corpfiles.delaware.gov/LargeCorporateFiler.pdf"
+    },
+    {
+      "text": "Methods of Calculating Franchise Tax",
+      "url": "/frtaxcalc/"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/faqs/"
+    },
+    {
+      "text": "Examples of deceptive solicitations",
+      "url": "/consumeralert/"
+    },
+    {
+      "text": "complaint form",
+      "url": "https://attorneygeneral.delaware.gov/fraud/cmu/complaint/"
+    },
+    {
+      "text": "Site Help Contacts",
+      "url": "/onlinetaxcont/"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "/privpolicy/"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "855ecb9eb9d033d572754c913474ce41c0611e7a488d5b1b487eee175a70b4f8",
+  "captured_at_utc": "2026-12-20T01:33:57Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261220T013357-855ecb9e.json"
+}

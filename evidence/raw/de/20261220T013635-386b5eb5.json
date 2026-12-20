@@ -1,0 +1,83 @@
+{
+  "jurisdiction": "de",
+  "category": "business portal",
+  "requested_url": "https://www.delaware.gov/",
+  "final_url": "https://delaware.gov/",
+  "redirect_chain": [
+    {
+      "from": "https://www.delaware.gov/",
+      "status": 308,
+      "to": "https://delaware.gov/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Delaware.gov - Official Website of the State of Delaware",
+  "h1": "Welcome to Delaware Delaware's Government",
+  "meta_description": "The official website of the State of Delaware. Find information about state government, programs, and services. The First State is located in the Northeast U.S.",
+  "links": [
+    {
+      "text": "Delaware.gov Home Delaware.gov",
+      "url": "/"
+    },
+    {
+      "text": "Skip to Content",
+      "url": "#readSpeak_test"
+    },
+    {
+      "text": "Skip to Footer",
+      "url": "#footer"
+    },
+    {
+      "text": "Directory",
+      "url": "/state-directory"
+    },
+    {
+      "text": "News",
+      "url": "https://news.delaware.gov"
+    },
+    {
+      "text": "Guides",
+      "url": "https://delaware.gov/guides/"
+    },
+    {
+      "text": "Contact",
+      "url": "https://delaware.gov/contact"
+    },
+    {
+      "text": "Welcome",
+      "url": "#headerVideo"
+    },
+    {
+      "text": "Featured",
+      "url": "#main-cards"
+    },
+    {
+      "text": "State Jobs",
+      "url": "#state-jobs"
+    },
+    {
+      "text": "Guides",
+      "url": "#guides"
+    },
+    {
+      "text": "Trending",
+      "url": "#popular"
+    },
+    {
+      "text": "Open Data",
+      "url": "#data-section"
+    },
+    {
+      "text": "Government",
+      "url": "#your-government"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "386b5eb5969ca2152f7dd20b28834723efe12665602b1205748c99375dc79673",
+  "captured_at_utc": "2026-12-20T01:36:35Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261220T013635-386b5eb5.json"
+}

@@ -1,0 +1,55 @@
+{
+  "jurisdiction": "de",
+  "category": "local",
+  "requested_url": "https://delaware.gov/topics",
+  "final_url": "https://delaware.gov/guides/",
+  "redirect_chain": [
+    {
+      "from": "https://delaware.gov/topics",
+      "status": 301,
+      "to": "https://delaware.gov/guides/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Guides - Guides to Services - State of Delaware",
+  "h1": "Guides to Services Delaware's Government",
+  "meta_description": "View guides to services for working & training, moving to Delaware, driver's service, voter registration & elections, safety & emergency information",
+  "links": [
+    {
+      "text": "Delaware.gov Home Delaware.gov",
+      "url": "/"
+    },
+    {
+      "text": "Skip to Content",
+      "url": "#guides-interior"
+    },
+    {
+      "text": "Skip to Navigation",
+      "url": "#footer"
+    },
+    {
+      "text": "Directory",
+      "url": "/state-directory"
+    },
+    {
+      "text": "News",
+      "url": "https://news.delaware.gov"
+    },
+    {
+      "text": "Guides",
+      "url": "/guides/"
+    },
+    {
+      "text": "Contact",
+      "url": "/contact"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "140ea6eaf9c2468afd9ae76f49f10f7032c9084dbf348c8027570cb11b099207",
+  "captured_at_utc": "2026-12-20T01:36:56Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261220T013656-140ea6ea.json"
+}

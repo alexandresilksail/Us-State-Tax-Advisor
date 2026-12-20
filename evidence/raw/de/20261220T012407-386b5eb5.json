@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "de",
+  "category": "business portal",
+  "requested_url": "https://www.delaware.gov/",
+  "final_url": "https://delaware.gov/",
+  "redirect_chain": [
+    {
+      "from": "https://www.delaware.gov/",
+      "status": 308,
+      "to": "https://delaware.gov/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "386b5eb5969ca2152f7dd20b28834723efe12665602b1205748c99375dc79673",
+  "captured_at_utc": "2026-12-20T01:24:07Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "anti-bot marker: cloudflare",
+  "capture_id": "evidence/raw/de/20261220T012407-386b5eb5.json"
+}

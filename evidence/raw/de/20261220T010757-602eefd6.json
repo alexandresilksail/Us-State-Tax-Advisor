@@ -1,0 +1,73 @@
+{
+  "jurisdiction": "de",
+  "category": "business filing",
+  "requested_url": "https://corp.delaware.gov/operations/",
+  "final_url": "https://corp.delaware.gov/operations/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Important Information Regarding Operations of the Division of Corporations - Division of Corporations - State of Delaware",
+  "h1": "Important Information Regarding Operations of the Division of Corporations",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Delaware State Directory",
+      "url": "https://delaware.gov/topics/agencylist_alpha"
+    },
+    {
+      "text": "Delaware State News",
+      "url": "https://news.delaware.gov"
+    },
+    {
+      "text": "Delaware State Guides",
+      "url": "https://delaware.gov/topics"
+    },
+    {
+      "text": "Delaware State Contact",
+      "url": "https://delaware.gov/help/degov-contact.shtml"
+    },
+    {
+      "text": "here",
+      "url": "https://corp.delaware.gov/contact/"
+    },
+    {
+      "text": "Document Filing and Certificate Request Service",
+      "url": "https://corp.delaware.gov/document-upload-service-information/"
+    },
+    {
+      "text": "Franchise Tax/Annual Report",
+      "url": "https://corp.delaware.gov/paytaxes/"
+    },
+    {
+      "text": "LLC/LP/GP Taxes",
+      "url": "https://corp.delaware.gov/alt-entitytaxinstructions/"
+    },
+    {
+      "text": "Corporate Information",
+      "url": "https://icis.corp.delaware.gov/Ecorp/EntitySearch/NameSearch.aspx"
+    },
+    {
+      "text": "Entity Status",
+      "url": "https://corp.delaware.gov/onlinestatus/"
+    },
+    {
+      "text": "Name Reservations",
+      "url": "https://icis.corp.delaware.gov/Ecorp/EntitySearch/NameSearch.aspx"
+    },
+    {
+      "text": "Corporate Certificate Validation",
+      "url": "https://corp.delaware.gov/authver/"
+    },
+    {
+      "text": "File a UCC",
+      "url": "https://icis.corp.delaware.gov/Ecorp/UCC.aspx"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "602eefd6407d344780c84891a6bd6493011517fcc541d247f4f59a9a0e861713",
+  "captured_at_utc": "2026-12-20T01:07:57Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261220T010757-602eefd6.json"
+}

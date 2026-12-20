@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "de",
+  "category": "local",
+  "requested_url": "https://delaware.gov/topics",
+  "final_url": "https://delaware.gov/guides/",
+  "redirect_chain": [
+    {
+      "from": "https://delaware.gov/topics",
+      "status": 301,
+      "to": "https://delaware.gov/guides/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "140ea6eaf9c2468afd9ae76f49f10f7032c9084dbf348c8027570cb11b099207",
+  "captured_at_utc": "2026-12-20T01:24:19Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "anti-bot marker: cloudflare",
+  "capture_id": "evidence/raw/de/20261220T012419-140ea6ea.json"
+}

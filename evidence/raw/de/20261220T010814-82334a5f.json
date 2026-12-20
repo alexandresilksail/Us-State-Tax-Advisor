@@ -1,0 +1,49 @@
+{
+  "jurisdiction": "de",
+  "category": "business filing",
+  "requested_url": "https://corp.delaware.gov/directweb/",
+  "final_url": "https://corp.delaware.gov/directweb/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Accessing Corporate Information - Division of Corporations - State of Delaware",
+  "h1": "Accessing Corporate Information",
+  "meta_description": "The Division of Corporations has many venues for accessing corporate information. You may choose from the following options listed on this page.",
+  "links": [
+    {
+      "text": "Delaware State Directory",
+      "url": "https://delaware.gov/topics/agencylist_alpha"
+    },
+    {
+      "text": "Delaware State News",
+      "url": "https://news.delaware.gov"
+    },
+    {
+      "text": "Delaware State Guides",
+      "url": "https://delaware.gov/topics"
+    },
+    {
+      "text": "Delaware State Contact",
+      "url": "https://delaware.gov/help/degov-contact.shtml"
+    },
+    {
+      "text": "Check for status on the web.",
+      "url": "https://icis.corp.delaware.gov/Ecorp/EntitySearch/NameSearch.aspx"
+    },
+    {
+      "text": "Document Filing and Certificate Request Service",
+      "url": "https://corp.delaware.gov/document-upload-service-information"
+    },
+    {
+      "text": "Certification Request Memo",
+      "url": "https://corpfiles.delaware.gov/updatedcertmemoandinstructionsOct717.pdf"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "82334a5f9353cd23e457a48f5fbb249274fcc542003658d28e52cad901ab8bcf",
+  "captured_at_utc": "2026-12-20T01:08:14Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261220T010814-82334a5f.json"
+}

@@ -1,0 +1,45 @@
+{
+  "jurisdiction": "de",
+  "category": "business filing",
+  "requested_url": "https://corp.delaware.gov/sop/",
+  "final_url": "https://corp.delaware.gov/sop/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Service of Process - Division of Corporations - State of Delaware",
+  "h1": "Service of Process",
+  "meta_description": "The Delaware Division of Corporations accepts Service of Process on Delaware entities, non-Delaware entities, and out-of-state individuals under certain circumstances. Here are the requirements for serving the Delaware Secretary of State.",
+  "links": [
+    {
+      "text": "Delaware State Directory",
+      "url": "https://delaware.gov/topics/agencylist_alpha"
+    },
+    {
+      "text": "Delaware State News",
+      "url": "https://news.delaware.gov"
+    },
+    {
+      "text": "Delaware State Guides",
+      "url": "https://delaware.gov/topics"
+    },
+    {
+      "text": "Delaware State Contact",
+      "url": "https://delaware.gov/help/degov-contact.shtml"
+    },
+    {
+      "text": "courts.delaware.gov",
+      "url": "https://courts.delaware.gov"
+    },
+    {
+      "text": "courts.delaware.gov",
+      "url": "https://courts.delaware.gov/"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "4597123856f49b02af48a3115e4201149f9e6f30b228a0db794c114a354bd894",
+  "captured_at_utc": "2026-12-20T01:34:24Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261220T013424-45971238.json"
+}

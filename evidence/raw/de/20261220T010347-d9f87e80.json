@@ -1,0 +1,193 @@
+{
+  "jurisdiction": "de",
+  "category": "business filing",
+  "requested_url": "https://corp.delaware.gov/",
+  "final_url": "https://corp.delaware.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Division of Corporations - State of Delaware -",
+  "h1": "Division of Corporations",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Delaware State Directory",
+      "url": "https://delaware.gov/topics/agencylist_alpha"
+    },
+    {
+      "text": "Delaware State News",
+      "url": "https://news.delaware.gov"
+    },
+    {
+      "text": "Delaware State Guides",
+      "url": "https://delaware.gov/topics"
+    },
+    {
+      "text": "Delaware State Contact",
+      "url": "https://delaware.gov/help/degov-contact.shtml"
+    },
+    {
+      "text": "Listen",
+      "url": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=7262&lang=en_us&readid=readSpeak_test&url="
+    },
+    {
+      "text": "Vídeo en español",
+      "url": "/video-en-espanol/"
+    },
+    {
+      "text": "Important Information Regarding Division of Operations",
+      "url": "/operations/"
+    },
+    {
+      "text": "Annual Reports and Taxes",
+      "url": "/paytaxes/"
+    },
+    {
+      "text": "Regulations",
+      "url": "/agency-regulations/"
+    },
+    {
+      "text": "My eCorp Business Services",
+      "url": "https://icis.corp.delaware.gov/ecorp2/"
+    },
+    {
+      "text": "Important Updates",
+      "url": "/important-updates/"
+    },
+    {
+      "text": "Corporate Transparency Act",
+      "url": "https://corp.delaware.gov/corporate-transparency-act/"
+    },
+    {
+      "text": "Pay Quarterly Estimated Taxes",
+      "url": "/quarterly-estimated-tax-instructions/"
+    },
+    {
+      "text": "File a UCC",
+      "url": "/ucc/"
+    },
+    {
+      "text": "Electronic Filing and Certificate Request Service",
+      "url": "https://corp.delaware.gov/document-upload-service-information/"
+    },
+    {
+      "text": "Pay LLC/LP/GP Tax",
+      "url": "/alt-entitytaxinstructions/"
+    },
+    {
+      "text": "Check Entity Status",
+      "url": "/onlinestatus/"
+    },
+    {
+      "text": "Search for a Business Entity",
+      "url": "https://icis.corp.delaware.gov/Ecorp/EntitySearch/NameSearch.aspx"
+    },
+    {
+      "text": "File Annual Franchise Tax Report",
+      "url": "/paytaxes/"
+    },
+    {
+      "text": "Check Entity Name Availability",
+      "url": "https://icis.corp.delaware.gov/Ecorp/NameReserv/NameReservation.aspx"
+    },
+    {
+      "text": "Validate a Certificate",
+      "url": "/authver/"
+    },
+    {
+      "text": "Get Corporate Forms",
+      "url": "/corpforms/"
+    },
+    {
+      "text": "Get Corporate Fees",
+      "url": "/fee/"
+    },
+    {
+      "text": "UCC Forms and Fees",
+      "url": "/ucc/"
+    },
+    {
+      "text": "How to Form a New Business Entity",
+      "url": "/howtoform/"
+    },
+    {
+      "text": "Details on How to Submit an Order",
+      "url": "/regguide/"
+    },
+    {
+      "text": "Find Out How to Expedite Your Order",
+      "url": "/expserv/"
+    },
+    {
+      "text": "Order a Good Standing Certificate",
+      "url": "/directweb/"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/faqs/"
+    },
+    {
+      "text": "Delaware Laws",
+      "url": "/delaw/"
+    },
+    {
+      "text": "Registered Agents",
+      "url": "/agents/"
+    },
+    {
+      "text": "Trademarks & Service Marks",
+      "url": "/trademark/"
+    },
+    {
+      "text": "Certificates & Apostilles",
+      "url": "/apost_info/"
+    },
+    {
+      "text": "Service of Process",
+      "url": "/sop/"
+    },
+    {
+      "text": "Related Websites",
+      "url": "/links/"
+    },
+    {
+      "text": "Adoption of Transparency and Sustainability Standards",
+      "url": "https://corp.delaware.gov/adoption-transparency-sustainability-standards/"
+    },
+    {
+      "text": "corporate laws",
+      "url": "/delaw/"
+    },
+    {
+      "text": "Judiciary",
+      "url": "https://courts.delaware.gov/chancery/"
+    },
+    {
+      "text": "government",
+      "url": "https://www.delaware.gov/"
+    },
+    {
+      "text": "staff",
+      "url": "/contact/"
+    },
+    {
+      "text": "Delaware Corporate Law",
+      "url": "https://corplaw.delaware.gov/"
+    },
+    {
+      "text": "Download the Why Corporations Choose Delaware PDF",
+      "url": "https://corpfiles.delaware.gov/pdfs/whycorporations_english.pdf"
+    },
+    {
+      "text": "Explore the Top Reasons",
+      "url": "http://corplaw.delaware.gov"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "d9f87e80b68811575ccb9756fcbf4a901023ef68bef415e79072cba6dc35fe4d",
+  "captured_at_utc": "2026-12-20T01:03:47Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261220T010347-d9f87e80.json"
+}

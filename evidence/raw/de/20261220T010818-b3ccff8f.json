@@ -1,0 +1,605 @@
+{
+  "jurisdiction": "de",
+  "category": "business filing",
+  "requested_url": "https://corp.delaware.gov/agents/",
+  "final_url": "https://corp.delaware.gov/agents/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "List of Delaware Registered Agents - Division of Corporations - State of Delaware",
+  "h1": "List of Delaware Registered Agents",
+  "meta_description": "This list of Registered Agents is provided solely as a convenience to our website users. The State of Delaware makes no representations or warrantees regarding the agents on this list. Registered Agents are not regulated by the State of Delaware.",
+  "links": [
+    {
+      "text": "Delaware State Directory",
+      "url": "https://delaware.gov/topics/agencylist_alpha"
+    },
+    {
+      "text": "Delaware State News",
+      "url": "https://news.delaware.gov"
+    },
+    {
+      "text": "Delaware State Guides",
+      "url": "https://delaware.gov/topics"
+    },
+    {
+      "text": "Delaware State Contact",
+      "url": "https://delaware.gov/help/degov-contact.shtml"
+    },
+    {
+      "text": "8 Del. C. § 132",
+      "url": "http://delcode.delaware.gov/title8/c001/sc03/index.shtml#P21_1010"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'A'",
+      "url": "#custom-collapse-0-0"
+    },
+    {
+      "text": "A Best Registered Agent LLC",
+      "url": "#custom-modal-0"
+    },
+    {
+      "text": "A Better Registered Agent, Inc.",
+      "url": "#custom-modal-1"
+    },
+    {
+      "text": "A Registered Agent, Inc.",
+      "url": "#custom-modal-2"
+    },
+    {
+      "text": "A-1 Incorporators LLC",
+      "url": "#custom-modal-3"
+    },
+    {
+      "text": "AAA-Self Filer's Incorporation Services, Corp.",
+      "url": "#custom-modal-4"
+    },
+    {
+      "text": "Accumera LLC",
+      "url": "#custom-modal-5"
+    },
+    {
+      "text": "Acme Filings Corp.",
+      "url": "#custom-modal-6"
+    },
+    {
+      "text": "Advance Corporate Service, Inc.",
+      "url": "#custom-modal-7"
+    },
+    {
+      "text": "Advantage Delaware LLC",
+      "url": "#custom-modal-8"
+    },
+    {
+      "text": "Aero Incorporate Inc.",
+      "url": "#custom-modal-9"
+    },
+    {
+      "text": "Agents and Corporations, Inc.",
+      "url": "#custom-modal-10"
+    },
+    {
+      "text": "Agents for Delaware Corporations, Inc.",
+      "url": "#custom-modal-11"
+    },
+    {
+      "text": "Agents of Delaware, Inc.",
+      "url": "#custom-modal-12"
+    },
+    {
+      "text": "American Incorporators Ltd.",
+      "url": "#custom-modal-13"
+    },
+    {
+      "text": "Americhoice Incorporators Ltd.",
+      "url": "#custom-modal-14"
+    },
+    {
+      "text": "Aradel, Inc.",
+      "url": "#custom-modal-15"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'B'",
+      "url": "#custom-collapse-0-1"
+    },
+    {
+      "text": "Best Delaware Registered Agent LLC",
+      "url": "#custom-modal-16"
+    },
+    {
+      "text": "Business Filings Incorporated",
+      "url": "#custom-modal-17"
+    },
+    {
+      "text": "Business Incorporators, Inc.",
+      "url": "#custom-modal-18"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'C'",
+      "url": "#custom-collapse-0-2"
+    },
+    {
+      "text": "Capitol Corporate Services, Inc.",
+      "url": "#custom-modal-19"
+    },
+    {
+      "text": "Capitol Services, Inc.",
+      "url": "#custom-modal-20"
+    },
+    {
+      "text": "Cheapest Delaware Registered Agent LLC",
+      "url": "#custom-modal-21"
+    },
+    {
+      "text": "Cogency Global Inc.",
+      "url": "#custom-modal-22"
+    },
+    {
+      "text": "Cooch & Taylor, A Professional Association",
+      "url": "#custom-modal-23"
+    },
+    {
+      "text": "Corp 2000",
+      "url": "#custom-modal-24"
+    },
+    {
+      "text": "Corp1, Inc.",
+      "url": "#custom-modal-25"
+    },
+    {
+      "text": "CorpAmerica, Inc.",
+      "url": "#custom-modal-26"
+    },
+    {
+      "text": "Corpomax Inc.",
+      "url": "#custom-modal-27"
+    },
+    {
+      "text": "Corporate Consulting Ltd.",
+      "url": "#custom-modal-28"
+    },
+    {
+      "text": "Corporate Creations Network Inc.",
+      "url": "#custom-modal-29"
+    },
+    {
+      "text": "Corporate Filing Solutions LLC",
+      "url": "#custom-modal-30"
+    },
+    {
+      "text": "Corporate Service Bureau, Inc.",
+      "url": "#custom-modal-31"
+    },
+    {
+      "text": "Corporate Systems LLC",
+      "url": "#custom-modal-32"
+    },
+    {
+      "text": "Corporation Guarantee & Trust Company",
+      "url": "#custom-modal-33"
+    },
+    {
+      "text": "Corporation Service Company",
+      "url": "#custom-modal-34"
+    },
+    {
+      "text": "Corporations & Companies, Inc. (CorpCo)",
+      "url": "#custom-modal-35"
+    },
+    {
+      "text": "Corporations USA, LLC",
+      "url": "#custom-modal-36"
+    },
+    {
+      "text": "The Company Corporation",
+      "url": "#custom-modal-37"
+    },
+    {
+      "text": "The Corporation Trust Company",
+      "url": "#custom-modal-38"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'D'",
+      "url": "#custom-collapse-0-3"
+    },
+    {
+      "text": "Dash Incorporators LLC",
+      "url": "#custom-modal-39"
+    },
+    {
+      "text": "DCG Services, Inc.",
+      "url": "#custom-modal-40"
+    },
+    {
+      "text": "Delaware Business Incorporators, Inc.",
+      "url": "#custom-modal-41"
+    },
+    {
+      "text": "Delaware Corporate Agents, Inc.",
+      "url": "#custom-modal-42"
+    },
+    {
+      "text": "Delaware Corporate Headquarters LLC",
+      "url": "#custom-modal-43"
+    },
+    {
+      "text": "Delaware Corporate Registry, Inc.",
+      "url": "#custom-modal-44"
+    },
+    {
+      "text": "Delaware Corporate Services Inc.",
+      "url": "#custom-modal-45"
+    },
+    {
+      "text": "Delaware Corporation Organizers, Inc.",
+      "url": "#custom-modal-46"
+    },
+    {
+      "text": "Delaware Corporations LLC",
+      "url": "#custom-modal-47"
+    },
+    {
+      "text": "Delaware Entity Services LLC",
+      "url": "#custom-modal-48"
+    },
+    {
+      "text": "Delaware Incorporating Agents, Inc.",
+      "url": "#custom-modal-49"
+    },
+    {
+      "text": "Delaware Incorporating Services, Ltd.",
+      "url": "#custom-modal-50"
+    },
+    {
+      "text": "Delaware Registered Agent Service LLC",
+      "url": "#custom-modal-51"
+    },
+    {
+      "text": "Delaware Registered Agents & Incorporators, LLC",
+      "url": "#custom-modal-52"
+    },
+    {
+      "text": "Diamond State Corporate Agents",
+      "url": "#custom-modal-53"
+    },
+    {
+      "text": "Diversified Corporate Services Int'l, Inc.",
+      "url": "#custom-modal-54"
+    },
+    {
+      "text": "The Delaware Corporation Agency, Inc.",
+      "url": "#custom-modal-55"
+    },
+    {
+      "text": "The Delaware Registered Agent Company LLC",
+      "url": "#custom-modal-56"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'E'",
+      "url": "#custom-collapse-0-4"
+    },
+    {
+      "text": "E-Government LLC",
+      "url": "#custom-modal-57"
+    },
+    {
+      "text": "eResidentAgent, Inc.",
+      "url": "#custom-modal-58"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'F'",
+      "url": "#custom-collapse-0-5"
+    },
+    {
+      "text": "First Corporate Solutions, Inc.",
+      "url": "#custom-modal-59"
+    },
+    {
+      "text": "First State Corporate Services, Inc.",
+      "url": "#custom-modal-60"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'G'",
+      "url": "#custom-collapse-0-6"
+    },
+    {
+      "text": "GenPro Consulting (America) Inc.",
+      "url": "#custom-modal-61"
+    },
+    {
+      "text": "GKL Registered Agents of DE, Inc.",
+      "url": "#custom-modal-62"
+    },
+    {
+      "text": "Global Corporate Services, Inc.",
+      "url": "#custom-modal-63"
+    },
+    {
+      "text": "Gold-In (USA) Co., Ltd.",
+      "url": "#custom-modal-64"
+    },
+    {
+      "text": "Gust Delaware, Inc.",
+      "url": "#custom-modal-65"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'H'",
+      "url": "#custom-collapse-0-7"
+    },
+    {
+      "text": "Harvard Business Services, Inc.",
+      "url": "#custom-modal-66"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'I'",
+      "url": "#custom-collapse-0-8"
+    },
+    {
+      "text": "Inc. Plan (USA)",
+      "url": "#custom-modal-67"
+    },
+    {
+      "text": "Incorp Services, Inc.",
+      "url": "#custom-modal-68"
+    },
+    {
+      "text": "Incorporate247, Inc.",
+      "url": "#custom-modal-69"
+    },
+    {
+      "text": "Incorporating Services, Ltd.",
+      "url": "#custom-modal-70"
+    },
+    {
+      "text": "The Incorporating Company LLC",
+      "url": "#custom-modal-71"
+    },
+    {
+      "text": "The Incorporators Ltd.",
+      "url": "#custom-modal-72"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'J'",
+      "url": "#custom-collapse-0-9"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'K'",
+      "url": "#custom-collapse-0-10"
+    },
+    {
+      "text": "Registered Agents beginning with the letter L'",
+      "url": "#custom-collapse-0-11"
+    },
+    {
+      "text": "LegalCorp Solutions, LLC",
+      "url": "#custom-modal-73"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'M'",
+      "url": "#custom-collapse-0-12"
+    },
+    {
+      "text": "Maples Fiduciary Services (Delaware) Inc.",
+      "url": "#custom-modal-74"
+    },
+    {
+      "text": "MK Consulting I, Inc.",
+      "url": "#custom-modal-75"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'N'",
+      "url": "#custom-collapse-0-13"
+    },
+    {
+      "text": "National Registered Agents, Inc.",
+      "url": "#custom-modal-76"
+    },
+    {
+      "text": "Northwest Registered Agent Service, Inc.",
+      "url": "#custom-modal-77"
+    },
+    {
+      "text": "NRAI Services, LLC",
+      "url": "#custom-modal-78"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'O'",
+      "url": "#custom-collapse-0-14"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'P'",
+      "url": "#custom-collapse-0-15"
+    },
+    {
+      "text": "P & P Aviation, Inc.",
+      "url": "#custom-modal-79"
+    },
+    {
+      "text": "Paracorp Incorporated",
+      "url": "#custom-modal-80"
+    },
+    {
+      "text": "Platinum Filings LLC",
+      "url": "#custom-modal-81"
+    },
+    {
+      "text": "Professional Corporation Agents, Inc.",
+      "url": "#custom-modal-82"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'Q'",
+      "url": "#custom-collapse-0-16"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'R'",
+      "url": "#custom-collapse-0-17"
+    },
+    {
+      "text": "L. Vincent Ramunno",
+      "url": "#custom-modal-83"
+    },
+    {
+      "text": "Real-Corp Services, Inc.",
+      "url": "#custom-modal-84"
+    },
+    {
+      "text": "Registered Agent Solutions, Inc.",
+      "url": "#custom-modal-85"
+    },
+    {
+      "text": "Registered Agents Legal Services, LLC",
+      "url": "#custom-modal-86"
+    },
+    {
+      "text": "Registered Agents, Ltd.",
+      "url": "#custom-modal-87"
+    },
+    {
+      "text": "Registered Office Service Company",
+      "url": "#custom-modal-88"
+    },
+    {
+      "text": "Resident Agents Inc.",
+      "url": "#custom-modal-89"
+    },
+    {
+      "text": "RL&F Service Corp.",
+      "url": "#custom-modal-90"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'S'",
+      "url": "#custom-collapse-0-18"
+    },
+    {
+      "text": "Charles Snyderman, P.A.",
+      "url": "#custom-modal-91"
+    },
+    {
+      "text": "Schmittinger & Rodriguez, P.A.",
+      "url": "#custom-modal-92"
+    },
+    {
+      "text": "Sealight (Delaware) Limited",
+      "url": "#custom-modal-93"
+    },
+    {
+      "text": "Stellar Corporate Services LLC",
+      "url": "#custom-modal-94"
+    },
+    {
+      "text": "State Street Corporate LLC",
+      "url": "#custom-modal-95"
+    },
+    {
+      "text": "Social Enterprises LLC",
+      "url": "#custom-modal-96"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'T'",
+      "url": "#custom-collapse-0-19"
+    },
+    {
+      "text": "Telos Legal Corp.",
+      "url": "#custom-modal-97"
+    },
+    {
+      "text": "Tighe & Cottrell, P.A.",
+      "url": "#custom-modal-98"
+    },
+    {
+      "text": "TRAC - The Registered Agent Company",
+      "url": "#custom-modal-99"
+    },
+    {
+      "text": "Tunnell & Raysor, P.A.",
+      "url": "#custom-modal-100"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'U'",
+      "url": "#custom-collapse-0-20"
+    },
+    {
+      "text": "United Agent Group Inc.",
+      "url": "#custom-modal-101"
+    },
+    {
+      "text": "United Corporate Services, Inc.",
+      "url": "#custom-modal-102"
+    },
+    {
+      "text": "Universal Registered Agents, Inc.",
+      "url": "#custom-modal-103"
+    },
+    {
+      "text": "URS Agents, LLC",
+      "url": "#custom-modal-104"
+    },
+    {
+      "text": "USA Corporate Services, Inc.",
+      "url": "#custom-modal-105"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'V'",
+      "url": "#custom-collapse-0-21"
+    },
+    {
+      "text": "VALIS Group Inc.",
+      "url": "#custom-modal-106"
+    },
+    {
+      "text": "Van Buren Financial Group, LLC",
+      "url": "#custom-modal-107"
+    },
+    {
+      "text": "Vcorp Services, LLC",
+      "url": "#custom-modal-108"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'W'",
+      "url": "#custom-collapse-0-22"
+    },
+    {
+      "text": "Raymond R. Williams, III.",
+      "url": "#custom-modal-109"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'X'",
+      "url": "#custom-collapse-0-23"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'Y'",
+      "url": "#custom-collapse-0-24"
+    },
+    {
+      "text": "YCS&T Services LLC",
+      "url": "#custom-modal-110"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'Z'",
+      "url": "#custom-collapse-0-25"
+    },
+    {
+      "text": "Zenbusiness Inc.",
+      "url": "#custom-modal-111"
+    },
+    {
+      "text": "Registered Agents beginning with '0-9'",
+      "url": "#custom-collapse-0-26"
+    },
+    {
+      "text": "8 Del. C.§132(g)",
+      "url": "http://delcode.delaware.gov/title8/c001/sc03/index.shtml#P21_1010"
+    },
+    {
+      "text": "Registered Agent Listing Standards",
+      "url": "https://corpfiles.delaware.gov/agtwebreq.pdf"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "b3ccff8f5e24d24ca3a977a4351267cb703a32d89db9de2fd986815f88d5eff1",
+  "captured_at_utc": "2026-12-20T01:08:18Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261220T010818-b3ccff8f.json"
+}

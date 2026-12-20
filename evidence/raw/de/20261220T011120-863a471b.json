@@ -1,0 +1,69 @@
+{
+  "jurisdiction": "de",
+  "category": "business filing",
+  "requested_url": "https://corp.delaware.gov/ucc/",
+  "final_url": "https://corp.delaware.gov/ucc/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Uniform Commercial Code - Division of Corporations - State of Delaware",
+  "h1": "Uniform Commercial Code",
+  "meta_description": "Detailed information on Delaware Uniform Commercial Code is available by selecting one of the four categories that best suits your needs. For a detailed listing of UCC filing requirements, see Delaware's Uniform Commercial Code Administrative Rules.",
+  "links": [
+    {
+      "text": "Delaware State Directory",
+      "url": "https://delaware.gov/topics/agencylist_alpha"
+    },
+    {
+      "text": "Delaware State News",
+      "url": "https://news.delaware.gov"
+    },
+    {
+      "text": "Delaware State Guides",
+      "url": "https://delaware.gov/topics"
+    },
+    {
+      "text": "Delaware State Contact",
+      "url": "https://delaware.gov/help/degov-contact.shtml"
+    },
+    {
+      "text": "File UCC Online",
+      "url": "https://icis.corp.delaware.gov/Ecorp/UCC.aspx"
+    },
+    {
+      "text": "UCC Administrative Rules",
+      "url": "https://corpfiles.delaware.gov/Administrative Rules  updated 08-2026.pdf"
+    },
+    {
+      "text": "UCC Fees",
+      "url": "/uccfeesSept09/"
+    },
+    {
+      "text": "UCC Forms",
+      "url": "/uccform/"
+    },
+    {
+      "text": "UCC Filing Information",
+      "url": "/uccreq/"
+    },
+    {
+      "text": "UCC Searches",
+      "url": "/uccsearch/"
+    },
+    {
+      "text": "Authorized UCC Filer",
+      "url": "/uccauthfilers/"
+    },
+    {
+      "text": "Authorized UCC Filers",
+      "url": "/uccauthfilers/"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "863a471be6ea4f04cf7db66e697db35a92770991feb27a54dfb09dffd5814297",
+  "captured_at_utc": "2026-12-20T01:11:20Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261220T011120-863a471b.json"
+}

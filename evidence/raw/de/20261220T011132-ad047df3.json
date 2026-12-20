@@ -1,0 +1,41 @@
+{
+  "jurisdiction": "de",
+  "category": "business filing",
+  "requested_url": "https://corp.delaware.gov/apost_info/",
+  "final_url": "https://corp.delaware.gov/apost_info/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Certifications, Apostilles and Authentication of Documents - Division of Corporations - State of Delaware",
+  "h1": "Certifications, Apostilles and Authentication of Documents",
+  "meta_description": "Whenever an apostille is requested for documents that have been filed with the Secretary of State, each document must be certified separately. Documents that have been certified under a one-cover certification are not acceptable for the issuance of the apostille.",
+  "links": [
+    {
+      "text": "Delaware State Directory",
+      "url": "https://delaware.gov/topics/agencylist_alpha"
+    },
+    {
+      "text": "Delaware State News",
+      "url": "https://news.delaware.gov"
+    },
+    {
+      "text": "Delaware State Guides",
+      "url": "https://delaware.gov/topics"
+    },
+    {
+      "text": "Delaware State Contact",
+      "url": "https://delaware.gov/help/degov-contact.shtml"
+    },
+    {
+      "text": "Information for Delaware citizens needing Apostilles or Authentications on document issued by Delaware Public Officials.",
+      "url": "http://corp.delaware.gov/submitting-non-commercial-documents-for-apostille-or-authentication"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "ad047df3bbb7a487979090e09ff4a360ef6a7f057836ce33bd03d2be2a989e4b",
+  "captured_at_utc": "2026-12-20T01:11:32Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261220T011132-ad047df3.json"
+}

@@ -1,0 +1,49 @@
+{
+  "jurisdiction": "de",
+  "category": "industry regulator",
+  "requested_url": "https://corp.delaware.gov/agency-regulations/",
+  "final_url": "https://corp.delaware.gov/agency-regulations/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "AGENCY REGULATIONS - Division of Corporations - State of Delaware",
+  "h1": "AGENCY REGULATIONS",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Delaware State Directory",
+      "url": "https://delaware.gov/topics/agencylist_alpha"
+    },
+    {
+      "text": "Delaware State News",
+      "url": "https://news.delaware.gov"
+    },
+    {
+      "text": "Delaware State Guides",
+      "url": "https://delaware.gov/topics"
+    },
+    {
+      "text": "Delaware State Contact",
+      "url": "https://delaware.gov/help/degov-contact.shtml"
+    },
+    {
+      "text": "Registered Agent Customer Entity Verification Requirements",
+      "url": "https://corpfiles.delaware.gov/22DEReg.519.pdf"
+    },
+    {
+      "text": "More info",
+      "url": "https://corp.delaware.gov/reg519/"
+    },
+    {
+      "text": "Business Entity Name Standards and Process",
+      "url": "http://regulations.delaware.gov/register/october2019/final/23%20DE%20Reg%20323%2010-01-19.htm"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "b30c1caf01f4edefbf7fae6c93fc3555cbd161287ebf49bfad4bd21104a82d2d",
+  "captured_at_utc": "2026-12-20T01:08:06Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261220T010806-b30c1caf.json"
+}
