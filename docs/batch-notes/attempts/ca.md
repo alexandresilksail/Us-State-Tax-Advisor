@@ -35,3 +35,20 @@ Attempt records: 12; statuses: blocked=11, captured=1
 | business filing | https://www.sos.ca.gov/business-programs/business-entities | blocked (200) | 2026-12-20T01:32:21Z |  | `evidence/raw/ca/20261220T013221-e8167e7e.json` |
 | tax | https://www.ftb.ca.gov/file/business/index.html | blocked (200) | 2026-12-20T01:32:24Z |  | `evidence/raw/ca/20261220T013224-99161ebc.json` |
 | tax | https://www.cdtfa.ca.gov/services/ | captured (200) | 2026-12-20T01:32:27Z | Online Services — Overview | `evidence/raw/ca/20261220T013227-2016eb29.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for CA
+
+Total captures: 12
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 4 | 0 | 4 | 0 | 0 | 0 |
+| tax | 8 | 1 | 7 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 0 | 0 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 0 | 0 | 0 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 12 | 1 | 11 | 0 | 0 | 0 |

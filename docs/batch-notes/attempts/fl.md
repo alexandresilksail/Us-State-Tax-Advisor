@@ -58,3 +58,20 @@ Attempt records: 39; statuses: blocked=8, captured=29, http-error=2
 | labor/UI/workers comp | https://www.floridajobs.org/ | captured (200) | 2026-12-20T01:36:18Z | Home | `evidence/raw/fl/20261220T013618-0f36e857.json` |
 | industry regulator | https://www.myfloridalicense.com/dbpr | http-error (404) | 2026-12-20T01:36:23Z | 404 - File or directory not found. | `evidence/raw/fl/20261220T013623-dc1d54da.json` |
 | charity | https://www.myfloridalegal.com/ | captured (200) | 2026-12-20T01:36:30Z | Home \| My Florida Legal | `evidence/raw/fl/20261220T013630-5d8b5fd9.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for FL
+
+Total captures: 39
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 0 | 0 | 0 | 0 | 0 | 0 |
+| tax | 16 | 14 | 2 | 0 | 0 | 0 |
+| labor/UI/workers comp | 2 | 2 | 0 | 0 | 0 | 0 |
+| industry regulator | 8 | 6 | 0 | 2 | 0 | 0 |
+| charity | 2 | 1 | 1 | 0 | 0 | 0 |
+| business portal | 8 | 3 | 5 | 0 | 0 | 0 |
+| local | 3 | 3 | 0 | 0 | 0 | 0 |
+| **Total** | 39 | 29 | 8 | 2 | 0 | 0 |

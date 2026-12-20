@@ -18,3 +18,20 @@ Attempt records: 2; statuses: blocked=2
 |---|---|---|---|---|---|
 | business portal | https://www.nv.gov/ | blocked (robots.txt disallows this path) | 2026-12-20T01:03:51Z |  | `evidence/raw/nv/20261220T010351-6b815dc3.json` |
 | business portal | https://www.nv.gov/ | blocked (robots.txt disallows this path) | 2026-12-20T01:32:47Z |  | `evidence/raw/nv/20261220T013247-06542715.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for NV
+
+Total captures: 2
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 0 | 0 | 0 | 0 | 0 | 0 |
+| tax | 0 | 0 | 0 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 0 | 0 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 2 | 0 | 2 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 2 | 0 | 2 | 0 | 0 | 0 |

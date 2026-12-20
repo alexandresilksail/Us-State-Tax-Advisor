@@ -43,3 +43,14 @@ No jurisdiction entered routing. The strongest partial result was FL, with 29 su
 ## Local capture queue
 
 See `needs-local-capture-batch-01.md` for blocked URLs in capture-batch format.
+
+## Capture totals and local queue count
+
+These totals are calculated from the capture records currently retained for this batch.
+
+- Total captures: 139
+- captured: 101
+- blocked: 36
+- no-content: 0
+- http-error: 2
+- URLs requiring local capture: 16

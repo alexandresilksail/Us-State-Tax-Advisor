@@ -20,3 +20,20 @@ Attempt records: 3; statuses: blocked=2, http-error=1
 | business filing | https://www.pa.gov/agencies/dos/programs/corporations | blocked (robots.txt could not be checked: URLError) | 2026-12-19T15:17:00Z |  | `evidence/raw/pa/20261219T151700-b793372b.json` |
 | business filing | https://www.pa.gov/agencies/dos/programs/corporations | blocked (404) | 2026-12-19T15:20:09Z |  | `evidence/raw/pa/20261219T152009-3548d800.json` |
 | business filing | https://www.pa.gov/agencies/dos/programs/corporations | http-error (404) | 2026-12-20T02:02:25Z | 404 \| Commonwealth of Pennsylvania | `evidence/raw/pa/20261220T020225-3548d800.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for PA
+
+Total captures: 3
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 3 | 0 | 2 | 1 | 0 | 0 |
+| tax | 0 | 0 | 0 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 0 | 0 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 0 | 0 | 0 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 3 | 0 | 2 | 1 | 0 | 0 |

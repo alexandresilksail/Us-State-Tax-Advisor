@@ -28,3 +28,20 @@ Attempt records: 11; statuses: blocked=4, captured=7
 | local | https://www.michigan.gov/lara/bureau-list/lcc/local-gov-law-enforce | captured (200) | 2026-12-20T02:07:00Z | Local Government & Law Enforcement Resources | `evidence/raw/mi/20261220T020700-46cee925.json` |
 | business portal | https://www.michigan.gov/lara/bureau-list/cscl/corps/michigan-business-roadmap | captured (200) | 2026-12-20T02:07:04Z | Michigan Business Roadmap | `evidence/raw/mi/20261220T020704-3cab9471.json` |
 | tax | https://www.michigan.gov/taxtrib/tribunal-information | captured (200) | 2026-12-20T02:07:09Z | About the Tribunal | `evidence/raw/mi/20261220T020709-1d95e90c.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for MI
+
+Total captures: 11
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 5 | 1 | 4 | 0 | 0 | 0 |
+| tax | 2 | 2 | 0 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 2 | 2 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 1 | 1 | 0 | 0 | 0 | 0 |
+| local | 1 | 1 | 0 | 0 | 0 | 0 |
+| **Total** | 11 | 7 | 4 | 0 | 0 | 0 |

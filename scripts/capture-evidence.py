@@ -1,7 +1,9 @@
 from __future__ import annotations
 
 import argparse
+import gzip
 import hashlib
+import io
 import json
 import re
 import ssl
@@ -16,8 +18,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-BLOCKED_STATUS = {403, 429, 503}
-CHALLENGE_MARKERS = ("cloudflare", "imperva", "akamai", "perimeterx", "captcha", "challenge")
+BLOCKED_STATUS = {403, 429}
+MAX_SNAPSHOT_BYTES = 2 * 1024 * 1024
 MAX_RETRIES = 2
 MIN_SITE_INTERVAL = 2.0
 _LAST_REQUEST = {}
@@ -28,79 +30,91 @@ class PageParser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.title_parts = []
-        self.h1_parts = []
         self.meta_description = ""
         self.links = []
         self.headings = []
         self._title = False
-        self._h1 = False
-        self._region_stack = []
+        self._tag_stack = []
+        self._excluded_depth = 0
         self._link = None
         self._heading = None
 
     @property
     def in_content(self):
-        return bool(self._region_stack)
+        return self._scope() is not None and not self._excluded_depth
+
+    def _scope(self):
+        if "nav" in self._tag_stack:
+            return "nav"
+        if "main" in self._tag_stack or "article" in self._tag_stack:
+            return "main"
+        return "body"
 
     def handle_starttag(self, tag, attrs):
         tag = tag.lower()
         attrs = dict(attrs)
-        if tag in ("main", "article", "nav"):
-            self._region_stack.append(tag)
+        excluded = tag in ("head", "header", "footer", "aside", "script", "style")
+        if excluded:
+            self._excluded_depth += 1
+        self._tag_stack.append(tag)
         if tag == "title":
             self._title = True
-        if tag == "h1":
-            self._h1 = True
         if tag == "meta" and attrs.get("name", "").lower() == "description":
             self.meta_description = attrs.get("content", "").strip()
         if self.in_content and tag == "a":
-            self._link = {"text_parts": [], "url": attrs.get("href", "").strip()}
-        if self.in_content and tag == "h1":
-            self._heading = {"level": int(tag[1]), "text_parts": []}
+            self._link = {"text_parts": [], "url": attrs.get("href", "").strip(), "scope": self._scope()}
+        if self.in_content and re.fullmatch(r"h[1-6]", tag):
+            self._heading = {"level": int(tag[1]), "text_parts": [], "scope": self._scope()}
 
     def handle_endtag(self, tag):
         tag = tag.lower()
         if tag == "title":
             self._title = False
-        if tag == "h1":
-            self._h1 = False
         if tag == "a" and self._link is not None:
             text = clean(" ".join(self._link["text_parts"]))
             href = self._link["url"]
             if text:
-                item = {"text": text, "url": href}
+                item = {"text": text, "url": href, "scope": self._link["scope"]}
                 if item not in self.links:
                     self.links.append(item)
             self._link = None
         if re.fullmatch(r"h[1-6]", tag) and self._heading is not None:
             text = clean(" ".join(self._heading["text_parts"]))
-            item = {"level": self._heading["level"], "text": text}
+            item = {"level": self._heading["level"], "text": text, "scope": self._heading["scope"]}
             if text and item not in self.headings:
                 self.headings.append(item)
             self._heading = None
-        if tag in ("main", "article", "nav"):
-            for index in range(len(self._region_stack) - 1, -1, -1):
-                if self._region_stack[index] == tag:
-                    del self._region_stack[index:]
-                    break
+        if tag in self._tag_stack:
+            index = len(self._tag_stack) - 1 - self._tag_stack[::-1].index(tag)
+            removed = self._tag_stack[index:]
+            self._excluded_depth -= sum(1 for name in removed if name in ("head", "header", "footer", "aside", "script", "style"))
+            del self._tag_stack[index:]
 
     def handle_data(self, data):
         if self._title:
             self.title_parts.append(data)
-        if self._h1:
-            self.h1_parts.append(data)
         if self._link is not None:
             self._link["text_parts"].append(data)
         if self._heading is not None:
             self._heading["text_parts"].append(data)
 
     def result(self):
+        semantic_links = [item for item in self.links if item["scope"] in {"main", "nav"}]
+        semantic_headings = [item for item in self.headings if item["scope"] in {"main", "nav"}]
+        use_fallback = not semantic_links and not semantic_headings
+        links = self.links if use_fallback else semantic_links
+        headings = self.headings if use_fallback else semantic_headings
+        links = [{**item, "scope": "body"} for item in links] if use_fallback else links
+        headings = [{**item, "scope": "body"} for item in headings] if use_fallback else headings
+        page_title = clean(" ".join(self.title_parts))
+        h1 = next((item["text"] for item in headings if item["level"] == 1), "")
         return {
-            "page_title": clean(" ".join(self.title_parts)),
-            "h1": clean(" ".join(self.h1_parts)),
+            "page_title": page_title,
+            "h1": h1,
             "meta_description": self.meta_description,
-            "links": self.links,
-            "headings": self.headings,
+            "links": links,
+            "headings": headings,
+            "decoded_charset": getattr(self, "decoded_charset", "utf-8"),
         }
 
 
@@ -159,54 +173,105 @@ def read_response(response):
     return status, headers, body, response.geturl()
 
 
+def response_charset(headers, body):
+    content_type = headers.get("Content-Type", "") if hasattr(headers, "get") else ""
+    match = re.search(r"\bcharset\s*=\s*[\"']?([^;\s\"']+)", content_type, re.I)
+    if match:
+        return match.group(1).strip()
+    prefix = body[:8192].decode("ascii", "ignore")
+    match = re.search(r"<meta\b[^>]*\bcharset\s*=\s*[\"']?([^\s\"'/>;]+)", prefix, re.I)
+    if match:
+        return match.group(1).strip()
+    match = re.search(r"<meta\b[^>]*\bcontent\s*=\s*[\"'][^\"']*charset\s*=\s*([^\s\"';]+)", prefix, re.I)
+    return match.group(1).strip() if match else "utf-8"
+
+
+def parse_page(body, headers):
+    charset = response_charset(headers, body)
+    try:
+        decoded = body.decode(charset, "replace")
+    except LookupError:
+        charset = "utf-8"
+        decoded = body.decode("utf-8", "replace")
+    parser = PageParser()
+    parser.decoded_charset = charset
+    parser.feed(decoded)
+    result = parser.result()
+    return result
+
+
 def robots_allowed(url, timeout, sleep_fn):
     parsed = urllib.parse.urlparse(url)
     robots_url = urllib.parse.urlunparse((parsed.scheme, parsed.netloc, "/robots.txt", "", "", ""))
     cache_key = (parsed.scheme, parsed.netloc)
     if cache_key in _ROBOTS_CACHE:
-        parser = _ROBOTS_CACHE[cache_key]
-        return (True, "robots.txt absent (HTTP 404)") if parser is None else (parser.can_fetch(USER_AGENT, url), "robots.txt cached policy")
+        cached = _ROBOTS_CACHE[cache_key]
+        if cached[0] == "policy":
+            parser = cached[1]
+            return parser.can_fetch(USER_AGENT, url), "robots.txt cached policy"
+        return cached[1], cached[2]
     redirects = RedirectRecorder(timeout, sleep_fn)
     try:
         response = open_once(robots_url, redirects, timeout=timeout, sleep_fn=sleep_fn)
         status, _, body, _ = read_response(response)
-        if status >= 400:
-            return False, "robots.txt unavailable with HTTP {}".format(status)
+        if 400 <= status < 500:
+            note = "robots.txt unrestricted (HTTP {})".format(status)
+            _ROBOTS_CACHE[cache_key] = ("decision", True, note)
+            return True, note
+        if status >= 500:
+            note = "robots.txt unavailable with HTTP {}".format(status)
+            _ROBOTS_CACHE[cache_key] = ("decision", False, note)
+            return False, note
         parser = urllib.robotparser.RobotFileParser()
         parser.set_url(robots_url)
         parser.parse(body.decode("utf-8", "replace").splitlines())
-        _ROBOTS_CACHE[cache_key] = parser
+        _ROBOTS_CACHE[cache_key] = ("policy", parser)
         if not parser.can_fetch(USER_AGENT, url):
             return False, "robots.txt disallows this path"
         return True, "robots.txt permits this path"
     except urllib.error.HTTPError as exc:
-        if exc.code == 404:
-            _ROBOTS_CACHE[cache_key] = None
-            return True, "robots.txt absent (HTTP 404)"
-        return False, "robots.txt unavailable with HTTP {}".format(exc.code)
+        if 400 <= exc.code < 500:
+            note = "robots.txt unrestricted (HTTP {})".format(exc.code)
+            _ROBOTS_CACHE[cache_key] = ("decision", True, note)
+            return True, note
+        note = "robots.txt unavailable with HTTP {}".format(exc.code)
+        _ROBOTS_CACHE[cache_key] = ("decision", False, note)
+        return False, note
     except Exception as exc:
-        return False, "robots.txt could not be checked: {}".format(type(exc).__name__)
+        note = "robots.txt could not be checked: {}".format(type(exc).__name__)
+        _ROBOTS_CACHE[cache_key] = ("decision", False, note)
+        return False, note
 
 
 def challenge_reason(status, headers, body):
     if status in BLOCKED_STATUS:
-        return "HTTP {}".format(status)
-    header_text = " ".join("{} {}".format(key, value) for key, value in headers.items()).lower()
-    raw_text = body.decode("utf-8", "replace")
-    visible_text = re.sub(r"<script\b[^>]*>.*?</script\s*>", " ", raw_text, flags=re.I | re.S)
-    visible_text = re.sub(r"<style\b[^>]*>.*?</style\s*>", " ", visible_text, flags=re.I | re.S)
-    visible_text = re.sub(r"<noscript\b[^>]*>.*?</noscript\s*>", " ", visible_text, flags=re.I | re.S)
-    text = re.sub(r"<[^>]+>", " ", visible_text).lower()
-    for marker in CHALLENGE_MARKERS:
-        if marker in header_text or marker in text:
-            return "anti-bot marker: {}".format(marker)
-    if len(body) < 2048 and re.search(r"captcha|challenge", text, re.I):
-        return "short captcha/challenge page"
-    return ""
+        return ["HTTP {}".format(status)]
+    text = body.decode("utf-8", "replace")
+    signatures = (
+        (r"Just a moment\s*\.\.\.", "Just a moment challenge page"),
+        (r"cf-chl", "cf-chl challenge signature"),
+        (r"_Incapsula_Resource", "_Incapsula_Resource signature"),
+        (r"Request unsuccessful\.?\s*Incapsula", "Incapsula request unsuccessful signature"),
+        (r"px-captcha", "px-captcha signature"),
+        (r"Pardon Our Interruption", "Pardon Our Interruption signature"),
+        (r"Access Denied.{0,100}Reference\s*#", "Access Denied with Reference # signature"),
+    )
+    signals = [label for pattern, label in signatures if re.search(pattern, text, re.I | re.S)]
+    if signals:
+        return signals
+    visible = re.sub(r"<(script|style|noscript)\b[^>]*>.*?</\1\s*>", " ", text, flags=re.I | re.S)
+    visible = re.sub(r"<[^>]+>", " ", visible)
+    if status == 503 and len(body) < 4096 and re.search(r"maintenance|temporarily unavailable|service unavailable|challenge", visible, re.I):
+        return ["short HTTP 503 maintenance/challenge page"]
+    if len(body) < 4096 and re.search(r"captcha|challenge", visible, re.I):
+        parser = PageParser()
+        parser.feed(text)
+        if len(parser.links) < 2:
+            return ["short captcha/challenge page with fewer than two links"]
+    return []
 
 
 def capture(url, sid, category, root, timeout=20, sleep_fn=time.sleep, opener_factory=make_opener):
-    _ROBOTS_CACHE.clear()
     captured_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     base = {
         "jurisdiction": sid,
@@ -220,7 +285,11 @@ def capture(url, sid, category, root, timeout=20, sleep_fn=time.sleep, opener_fa
         "meta_description": "",
         "links": [],
         "headings": [],
+        "decoded_charset": "utf-8",
+        "block_signals": [],
         "response_sha256": "",
+        "response_snapshot": "",
+        "snapshot_note": "",
         "captured_at_utc": captured_at,
         "capture_status": "error",
         "robots_status": "unchecked",
@@ -232,6 +301,7 @@ def capture(url, sid, category, root, timeout=20, sleep_fn=time.sleep, opener_fa
     if not allowed:
         base["capture_status"] = "blocked"
         base["error"] = robots_note
+        base["block_signals"] = ["robots policy: {}".format(robots_note)]
         return save_capture(root, sid, base)
 
     last_error = None
@@ -272,27 +342,50 @@ def capture(url, sid, category, root, timeout=20, sleep_fn=time.sleep, opener_fa
     status, headers, body, final_url = response_data
     base.update({"http_status": status, "final_url": final_url, "response_sha256": hashlib.sha256(body).hexdigest()})
     blocked = challenge_reason(status, headers, body)
+    base["block_signals"] = blocked
     if blocked:
-        base.update({"capture_status": "blocked", "error": blocked})
+        base.update({"capture_status": "blocked", "error": "; ".join(blocked)})
     else:
-        parser = PageParser()
         content_type = headers.get("Content-Type", "") if hasattr(headers, "get") else ""
         if "html" in content_type.lower() or body.lstrip().startswith((b"<!doctype html", b"<html", b"<HTML")):
-            parser.feed(body.decode("utf-8", "replace"))
-            base.update(parser.result())
-        base["capture_status"] = "captured" if 200 <= status < 400 else "http-error"
+            base.update(parse_page(body, headers))
+            has_content = bool(base["links"] or base["headings"] or base["page_title"] or base["h1"])
+            if 200 <= status < 400 and has_content:
+                base["capture_status"] = "captured"
+            elif 200 <= status < 400:
+                base.update({"capture_status": "no-content", "error": "HTML response contained no extractable links or titles; possible JavaScript rendering, empty page, or malformed/nonstandard HTML."})
+            else:
+                base["capture_status"] = "http-error"
+        else:
+            base["capture_status"] = "http-error" if status >= 400 else "no-content"
+            if base["capture_status"] == "no-content":
+                base["error"] = "Response was not extractable HTML; possible JavaScript rendering, non-HTML response, or empty page."
+    if len(body) <= MAX_SNAPSHOT_BYTES:
+        snapshot_name = re.sub(r"\.json$", ".html.gz", save_name(base))
+        snapshot_path = root / "evidence" / "raw" / sid / snapshot_name
+        snapshot_path.parent.mkdir(parents=True, exist_ok=True)
+        with snapshot_path.open("wb") as raw_file:
+            with gzip.GzipFile(fileobj=raw_file, mode="wb", mtime=0) as zipped:
+                zipped.write(body)
+        base["response_snapshot"] = snapshot_path.relative_to(root).as_posix()
+    else:
+        base["snapshot_note"] = "Response body exceeded 2 MiB; snapshot not saved."
     return save_capture(root, sid, base)
 
 
 def save_capture(root, sid, data):
-    digest = data.get("response_sha256") or hashlib.sha256(json.dumps(data, sort_keys=True).encode("utf-8")).hexdigest()
-    timestamp = re.sub(r"[^0-9T]", "", data["captured_at_utc"])
-    filename = "{}-{}.json".format(timestamp, digest[:8])
+    filename = save_name(data)
     path = root / "evidence" / "raw" / sid / filename
     path.parent.mkdir(parents=True, exist_ok=True)
     data["capture_id"] = path.relative_to(root).as_posix()
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return data
+
+
+def save_name(data):
+    digest = data.get("response_sha256") or hashlib.sha256(json.dumps(data, sort_keys=True).encode("utf-8")).hexdigest()
+    timestamp = re.sub(r"[^0-9T]", "", data["captured_at_utc"])
+    return "{}-{}.json".format(timestamp, digest[:8])
 
 
 def parse_batch(path):
@@ -336,7 +429,7 @@ def main(argv=None):
     print("jurisdiction\tcategory\tstatus\thttp\ttitle\tcapture_id")
     for item in results:
         print("{}\t{}\t{}\t{}\t{}\t{}".format(item["jurisdiction"], item["category"], item["capture_status"], item["http_status"] or "", item["page_title"].replace("\t", " "), item["capture_id"]))
-    return 0 if all(item["capture_status"] in {"captured", "blocked", "http-error"} for item in results) else 1
+    return 0 if all(item["capture_status"] in {"captured", "blocked", "http-error", "no-content"} for item in results) else 1
 
 
 if __name__ == "__main__":

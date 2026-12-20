@@ -23,3 +23,20 @@ Attempt records: 6; statuses: blocked=1, captured=5
 | business filing | https://egov.maryland.gov/BusinessExpress/UBD/Create | captured (200) | 2026-12-20T02:07:34Z | Register Your Business Online \| Maryland.gov | `evidence/raw/md/20261220T020734-9605cbaa.json` |
 | tax | https://egov.maryland.gov/BusinessExpress/Home/GoToPPF | captured (200) | 2026-12-20T02:07:39Z | Register Your Business Online \| Maryland.gov | `evidence/raw/md/20261220T020739-96258c11.json` |
 | business portal | https://egov.maryland.gov/BusinessExpress/Home/faq | captured (200) | 2026-12-20T02:07:47Z | Register Your Business Online \| Maryland.gov | `evidence/raw/md/20261220T020747-b2531758.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for MD
+
+Total captures: 6
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 2 | 2 | 0 | 0 | 0 | 0 |
+| tax | 1 | 1 | 0 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 0 | 0 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 3 | 2 | 1 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 6 | 5 | 1 | 0 | 0 | 0 |

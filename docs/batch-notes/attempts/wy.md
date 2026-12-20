@@ -53,3 +53,20 @@ Attempt records: 37; statuses: captured=37
 | industry regulator | https://sos.wyo.gov/Investing/IndustryHome.aspx | captured (200) | 2026-12-20T01:35:25Z | Wyoming Secretary of State | `evidence/raw/wy/20261220T013525-1fbf5f3c.json` |
 | business portal | https://sos.wyo.gov/Services/GeneralInformation.aspx | captured (200) | 2026-12-20T01:35:30Z | Wyoming Secretary of State | `evidence/raw/wy/20261220T013530-d45c8380.json` |
 | business portal | https://sos.wyo.gov/AboutUs/OtherWebsites.aspx | captured (200) | 2026-12-20T01:36:10Z | Wyoming Secretary of State | `evidence/raw/wy/20261220T013610-2d7c3637.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for WY
+
+Total captures: 37
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 26 | 26 | 0 | 0 | 0 | 0 |
+| tax | 0 | 0 | 0 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 3 | 3 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 8 | 8 | 0 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 37 | 37 | 0 | 0 | 0 | 0 |

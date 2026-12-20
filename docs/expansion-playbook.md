@@ -59,3 +59,19 @@ Record blocked URLs in `docs/batch-notes/needs-local-capture-<batch>.md` as tab-
 ## R13
 
 After the user submits locally captured files under `evidence/raw/`, run `ingest-captures.py` before continuing pack work. Keep at least two seconds between requests to a site, use no more than two concurrent requests, obey the applicable `robots.txt`, and stop when rate limited.
+
+## R14
+
+After completing each jurisdiction's capture pass, run `scripts/attempt-report.py --state <id>` and paste the unedited Markdown output into `docs/batch-notes/attempts/<id>.md` under a heading named `attempt-report.py output`. A `Keep <ID> scaffold: <reason>` commit is allowed only when the report and raw records show at least sixteen total captures and at least two captures in each of the seven required categories. The validator checks the pasted report against `evidence/raw/<id>/`.
+
+## R15
+
+When a page returns `no-content`, do not abandon that category. Try another official list page, service directory, or sitemap from the same agency, record the candidate URL, discovery path, result, and capture ID in the jurisdiction's attempts file, and explain the follow-up there. A no-content record cannot be used as verified evidence.
+
+## R16
+
+Each batch summary must report the total captures, counts for `captured`, `blocked`, `no-content`, and `http-error`, and the number of URLs that require local capture. Use the capture records and `needs-local-capture-<batch>.md` as the source for these counts.
+
+## R17
+
+If the user has submitted local capture results under `evidence/raw/`, run `ingest-captures.py` for every affected jurisdiction and re-evaluate its status before starting the next jurisdiction. Do not begin the next jurisdiction while those submitted captures remain un-ingested.

@@ -18,3 +18,20 @@ Attempt records: 2; statuses: blocked=2
 |---|---|---|---|---|---|
 | business filing | https://www.ilsos.gov/departments/business_services/home.html | blocked (robots.txt could not be checked: TimeoutError) | 2026-12-20T01:04:01Z |  | `evidence/raw/il/20261220T010401-896f04cc.json` |
 | business filing | https://www.ilsos.gov/departments/business_services/home.html | blocked (robots.txt could not be checked: RemoteDisconnected) | 2026-12-20T01:32:57Z |  | `evidence/raw/il/20261220T013257-2dc1287e.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for IL
+
+Total captures: 2
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 2 | 0 | 2 | 0 | 0 | 0 |
+| tax | 0 | 0 | 0 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 0 | 0 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 0 | 0 | 0 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 2 | 0 | 2 | 0 | 0 | 0 |

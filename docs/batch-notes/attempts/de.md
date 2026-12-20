@@ -56,3 +56,20 @@ Attempt records: 37; statuses: blocked=6, captured=31
 | business portal | https://delaware.gov/topics/agencylist_alpha | captured (200) | 2026-12-20T01:35:55Z | State Directory - State of Delaware | `evidence/raw/de/20261220T013555-ea2de19d.json` |
 | business portal | https://www.delaware.gov/ | captured (200) | 2026-12-20T01:36:35Z | Delaware.gov - Official Website of the State of Delaware | `evidence/raw/de/20261220T013635-386b5eb5.json` |
 | local | https://delaware.gov/topics | captured (200) | 2026-12-20T01:36:56Z | Guides - Guides to Services - State of Delaware | `evidence/raw/de/20261220T013656-140ea6ea.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for DE
+
+Total captures: 37
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 22 | 21 | 1 | 0 | 0 | 0 |
+| tax | 3 | 3 | 0 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 3 | 3 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 7 | 3 | 4 | 0 | 0 | 0 |
+| local | 2 | 1 | 1 | 0 | 0 | 0 |
+| **Total** | 37 | 31 | 6 | 0 | 0 | 0 |

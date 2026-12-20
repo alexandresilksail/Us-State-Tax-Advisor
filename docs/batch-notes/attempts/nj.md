@@ -18,3 +18,20 @@ Attempt records: 2; statuses: blocked=2
 |---|---|---|---|---|---|
 | tax | https://www.nj.gov/treasury/revenue/ | blocked (200) | 2026-12-20T01:04:24Z |  | `evidence/raw/nj/20261220T010424-0651168b.json` |
 | tax | https://www.nj.gov/treasury/revenue/ | blocked (200) | 2026-12-20T01:33:15Z |  | `evidence/raw/nj/20261220T013315-2f73a11d.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for NJ
+
+Total captures: 2
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 0 | 0 | 0 | 0 | 0 | 0 |
+| tax | 2 | 0 | 2 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 0 | 0 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 0 | 0 | 0 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 2 | 0 | 2 | 0 | 0 | 0 |

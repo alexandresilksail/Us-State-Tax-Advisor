@@ -1,0 +1,28 @@
+name: Recapture verified evidence sample
+
+on:
+  schedule:
+    - cron: "13 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  recapture:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recapture random verified schema-2 URLs
+        run: python scripts/recapture-sample.py --output reports/recapture-sample.md
+      - name: Upload recapture report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: recapture-sample-report
+          path: reports/recapture-sample.md
+          if-no-files-found: warn

@@ -1,4 +1,5 @@
 import importlib.util
+import gzip
 import json
 import subprocess
 import sys
@@ -19,18 +20,41 @@ SPEC.loader.exec_module(capture_module)
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/robots.txt":
+            status = getattr(self.server, "robots_status", 200)
             body = b"User-agent: *\nAllow: /\n"
-            self.send_response(200)
+            self.send_response(status)
             self.send_header("Content-Type", "text/plain")
+        elif self.path == "/cdn-header":
+            body = b'<html><head><title>Normal CDN page</title></head><body><main><h2>Services</h2><a href="/one">Public service directory</a></main></body></html>'
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Server", "cloudflare")
+            self.send_header("Via", "AkamaiGHost")
+        elif self.path == "/challenge-word":
+            body = b'<html><head><title>Challenge response services</title></head><body><div><h2>Challenge a decision</h2><a href="/one">Public service directory</a><a href="/two">Business filing services</a></div></body></html>'
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+        elif self.path == "/div-layout":
+            body = b'<html><head><title>Div layout</title></head><body><header><a href="/header">Header link</a></header><div><h2>Business Services</h2><a href="/service">Public service directory</a></div><footer><a href="/footer">Footer link</a></footer></body></html>'
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+        elif self.path == "/windows-1252":
+            body = '<html><head><meta charset="windows-1252"><title>Café Services</title></head><body><h2>Business Services</h2><a href="/service">Public service directory</a></body></html>'.encode("windows-1252")
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html")
+        elif self.path == "/empty":
+            body = b"<html><head></head><body><div></div></body></html>"
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html")
+        elif self.path == "/blocked":
+            body = b"<html><title>Denied</title><body>Access Denied. Reference # 123</body></html>"
+            self.send_response(403)
+            self.send_header("Content-Type", "text/html")
         elif self.path == "/redirect":
             self.send_response(302)
             self.send_header("Location", "/page")
             self.end_headers()
             return
-        elif self.path == "/blocked":
-            body = b"<html><title>Attention required</title><body>Cloudflare challenge captcha</body></html>"
-            self.send_response(403)
-            self.send_header("Content-Type", "text/html")
         else:
             body = b'<!doctype html><html><head><title>Agency services</title><meta name="description" content="Official service portal"></head><body><main><h1>Services</h1><a href="/tax">Tax registration</a><nav><h2>Business filing</h2><a href="/forms">Business filing</a></nav></main></body></html>'
             self.send_response(200)
@@ -73,6 +97,7 @@ class CaptureEvidenceTests(unittest.TestCase):
 
     def setUp(self):
         capture_module._LAST_REQUEST.clear()
+        capture_module._ROBOTS_CACHE.clear()
         self.interval = capture_module.MIN_SITE_INTERVAL
         capture_module.MIN_SITE_INTERVAL = 0
         self.temp = tempfile.TemporaryDirectory()
@@ -88,9 +113,12 @@ class CaptureEvidenceTests(unittest.TestCase):
         self.assertEqual(item["page_title"], "Agency services")
         self.assertEqual(item["h1"], "Services")
         self.assertEqual(item["meta_description"], "Official service portal")
-        self.assertIn({"text": "Tax registration", "url": "/tax"}, item["links"])
+        self.assertIn({"text": "Tax registration", "url": "/tax", "scope": "main"}, item["links"])
         self.assertEqual(len(item["response_sha256"]), 64)
         self.assertTrue((self.root / item["capture_id"]).is_file())
+        snapshot = self.root / item["response_snapshot"]
+        self.assertEqual(gzip.decompress(snapshot.read_bytes())[:15], b'<!doctype html>')
+        self.assertEqual(item["decoded_charset"], "utf-8")
 
     def test_redirect_chain_is_recorded(self):
         item = capture_module.capture(self.base + "/redirect", "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
@@ -101,6 +129,69 @@ class CaptureEvidenceTests(unittest.TestCase):
         item = capture_module.capture(self.base + "/blocked", "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
         self.assertEqual(item["capture_status"], "blocked")
         self.assertEqual(item["http_status"], 403)
+        self.assertTrue(item["block_signals"])
+
+    def test_cdn_headers_do_not_block_normal_page(self):
+        item = capture_module.capture(self.base + "/cdn-header", "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
+        self.assertEqual(item["capture_status"], "captured")
+
+    def test_generic_challenge_word_does_not_block_normal_page(self):
+        item = capture_module.capture(self.base + "/challenge-word", "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
+        self.assertEqual(item["capture_status"], "captured")
+
+    def test_div_layout_falls_back_and_extracts_h2(self):
+        item = capture_module.capture(self.base + "/div-layout", "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
+        self.assertEqual(item["capture_status"], "captured")
+        self.assertEqual(item["headings"], [{"level": 2, "text": "Business Services", "scope": "body"}])
+        self.assertEqual(item["links"], [{"text": "Public service directory", "url": "/service", "scope": "body"}])
+
+    def test_windows_1252_meta_charset_decodes_title(self):
+        item = capture_module.capture(self.base + "/windows-1252", "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
+        self.assertEqual(item["page_title"], "Café Services")
+        self.assertEqual(item["decoded_charset"], "windows-1252")
+
+    def test_empty_html_is_no_content(self):
+        item = capture_module.capture(self.base + "/empty", "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
+        self.assertEqual(item["capture_status"], "no-content")
+        self.assertIn("JavaScript", item["error"])
+
+    def test_robots_403_is_unrestricted(self):
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        server.robots_status = 403
+        thread = threading.Thread(target=server.serve_forever, daemon=True); thread.start()
+        try:
+            url = "http://127.0.0.1:{}/page".format(server.server_port)
+            item = capture_module.capture(url, "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
+            self.assertEqual(item["capture_status"], "captured")
+            self.assertIn("unrestricted (HTTP 403)", item["robots_status"])
+        finally:
+            server.shutdown(); thread.join(); server.server_close()
+
+    def test_cached_robots_4xx_keeps_observed_status(self):
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        server.robots_status = 403
+        thread = threading.Thread(target=server.serve_forever, daemon=True); thread.start()
+        try:
+            first = "http://127.0.0.1:{}/page".format(server.server_port)
+            second = "http://127.0.0.1:{}/other".format(server.server_port)
+            first_item = capture_module.capture(first, "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
+            second_item = capture_module.capture(second, "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
+            self.assertIn("unrestricted (HTTP 403)", first_item["robots_status"])
+            self.assertIn("unrestricted (HTTP 403)", second_item["robots_status"])
+        finally:
+            server.shutdown(); thread.join(); server.server_close()
+
+    def test_robots_500_blocks_capture(self):
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        server.robots_status = 500
+        thread = threading.Thread(target=server.serve_forever, daemon=True); thread.start()
+        try:
+            url = "http://127.0.0.1:{}/page".format(server.server_port)
+            item = capture_module.capture(url, "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
+            self.assertEqual(item["capture_status"], "blocked")
+            self.assertIn("HTTP 500", item["robots_status"])
+        finally:
+            server.shutdown(); thread.join(); server.server_close()
 
     def test_tls_error_retries_once_with_downgrade_and_keeps_verification(self):
         calls = []

@@ -1,5 +1,7 @@
 from __future__ import annotations
 import argparse
+import gzip
+import hashlib
 from datetime import date
 from datetime import datetime, timezone
 import importlib.util
@@ -174,10 +176,30 @@ def capture_services(capture):
     items = [item.get("text", "") for item in capture.get("links", []) if isinstance(item, dict)]
     items += [item.get("text", "") for item in capture.get("headings", []) if isinstance(item, dict)]
     items += [capture.get("h1", ""), capture.get("page_title", "")]
-    return [norm(item) for item in items if item]
+    return {norm(item) for item in items if item}
 
 
-def validate_capture_row(root, sid, row, number, errors):
+def capture_parser_module(root):
+    path = root / "scripts" / "capture-evidence.py"
+    spec = importlib.util.spec_from_file_location("capture_evidence_for_validation", path)
+    if spec is None or spec.loader is None:
+        raise ValueError("capture parser unavailable")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def attempt_report_module(root):
+    path = root / "scripts" / "attempt-report.py"
+    spec = importlib.util.spec_from_file_location("attempt_report_for_validation", path)
+    if spec is None or spec.loader is None:
+        raise ValueError("attempt report unavailable")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def validate_capture_row(root, sid, row, number, errors, parser_module=None):
     _, title, url, access_date, services, evidence_status, capture_id = row
     if not capture_id or ".." in Path(capture_id).parts or "\\" in capture_id:
         errors.append("{} inventory row {} has invalid capture_id".format(sid, number)); return
@@ -195,12 +217,17 @@ def validate_capture_row(root, sid, row, number, errors):
         capture = json.loads(capture_path.read_text(encoding="utf-8"))
     except Exception as exc:
         errors.append("{} inventory row {} capture JSON invalid: {}".format(sid, number, exc)); return
-    if capture.get("capture_status") == "blocked" and evidence_status.lower() == "verified":
-        errors.append("{} inventory row {} blocked capture cannot be verified".format(sid, number))
+    if evidence_status.lower() == "verified" and capture.get("capture_status") != "captured":
+        if capture.get("capture_status") == "blocked":
+            errors.append("{} inventory row {} blocked capture cannot be verified".format(sid, number))
+        elif capture.get("capture_status") == "no-content":
+            errors.append("{} inventory row {} no-content capture cannot be verified".format(sid, number))
+        else:
+            errors.append("{} inventory row {} verified evidence requires captured status".format(sid, number))
     if capture.get("jurisdiction") != sid or capture.get("category") != row[0]:
         errors.append("{} inventory row {} capture jurisdiction/category mismatch".format(sid, number))
-    if evidence_status.lower() == "verified" and capture.get("capture_status") != "captured":
-        errors.append("{} inventory row {} verified evidence requires captured status".format(sid, number))
+    if evidence_status.lower() == "verified" and not (capture.get("links") or capture.get("headings") or capture.get("page_title") or capture.get("h1")):
+        errors.append("{} inventory row {} verified capture has no extracted links or titles".format(sid, number))
     if not re.fullmatch(r"[0-9a-f]{64}", str(capture.get("response_sha256", "")), re.I):
         errors.append("{} inventory row {} capture response SHA-256 missing or invalid".format(sid, number))
     urls = {capture.get("final_url", "")}
@@ -220,8 +247,36 @@ def validate_capture_row(root, sid, row, number, errors):
     captured_terms = capture_services(capture)
     selected = [item.strip() for item in services.split(";") if item.strip() and item.strip().lower() != "single-service"]
     for service in selected:
-        if not any(norm(service) in term for term in captured_terms):
+        if len(service) < 3:
+            errors.append("{} inventory row {} service item must be at least three characters: {}".format(sid, number, service))
+        elif norm(service) not in captured_terms:
             errors.append("{} inventory row {} service item not present in capture: {}".format(sid, number, service))
+    if evidence_status.lower() == "verified":
+        snapshot_id = capture.get("response_snapshot", "")
+        if not snapshot_id:
+            errors.append("{} inventory row {} verified capture snapshot missing".format(sid, number)); return
+        snapshot_path = (root / Path(snapshot_id)).resolve()
+        try:
+            snapshot_path.relative_to(raw_root)
+        except ValueError:
+            errors.append("{} inventory row {} snapshot escapes evidence directory".format(sid, number)); return
+        if not snapshot_path.is_file():
+            errors.append("{} inventory row {} snapshot file missing".format(sid, number)); return
+        try:
+            response_body = gzip.decompress(snapshot_path.read_bytes())
+        except Exception as exc:
+            errors.append("{} inventory row {} snapshot gzip invalid: {}".format(sid, number, exc)); return
+        digest = hashlib.sha256(response_body).hexdigest()
+        if digest != capture.get("response_sha256"):
+            errors.append("{} inventory row {} snapshot SHA-256 mismatch".format(sid, number))
+        try:
+            parser_module = parser_module or capture_parser_module(root)
+            reparsed = parser_module.parse_page(response_body, {"Content-Type": "text/html; charset={}".format(capture.get("decoded_charset") or "utf-8")})
+            for key in ("page_title", "h1", "links", "headings", "decoded_charset"):
+                if reparsed.get(key) != capture.get(key):
+                    errors.append("{} inventory row {} snapshot reparse {} mismatch".format(sid, number, key))
+        except Exception as exc:
+            errors.append("{} inventory row {} snapshot reparse failed: {}".format(sid, number, exc))
 
 
 def validate_sources(pack, status, errors):
@@ -461,6 +516,57 @@ def validate(root, previous_ref=None):
         if status!="scaffold" and not eval_file.is_file(): errors.append("{} non-scaffold needs evals file".format(sid))
         if status=="scaffold" and eval_file.exists(): errors.append("{} scaffold must not have evals file".format(sid))
         validate_hardcoded(pack,errors)
+    attempts_dir=root/"docs"/"batch-notes"/"attempts"
+    if attempts_dir.is_dir():
+        for attempt_file in sorted(attempts_dir.glob("*.md")):
+            attempt_text = attempt_file.read_text(encoding="utf-8-sig")
+            match=re.search(r"(?im)^#\s+([a-z]{2})\s*:\s*kept scaffold\b",attempt_text)
+            if not match: continue
+            sid=match.group(1).lower()
+            raw=root/"evidence"/"raw"/sid
+            totals={category:0 for category in INVENTORY_CATEGORIES}
+            total=0
+            captures=[]
+            if raw.is_dir():
+                for capture_path in raw.glob("*.json"):
+                    try:
+                        capture=json.loads(capture_path.read_text(encoding="utf-8"))
+                    except Exception as exc:
+                        errors.append("{} attempt capture invalid {}: {}".format(sid,capture_path.name,exc)); continue
+                    total+=1
+                    if capture.get("category") in totals: totals[capture["category"]]+=1
+                    captures.append(capture)
+            if total<16:
+                errors.append("{} kept scaffold requires at least 16 capture attempts; found {}".format(sid,total))
+            for category,count in sorted(totals.items()):
+                if count<2:
+                    errors.append("{} kept scaffold requires at least 2 captures for category {}; found {}".format(sid,category,count))
+            report_marker = "## attempt-report.py output"
+            if report_marker not in attempt_text:
+                errors.append("{} kept scaffold attempts must include pasted attempt-report.py output".format(sid))
+            else:
+                try:
+                    expected_report = attempt_report_module(root).build_report(root, sid).strip()
+                    pasted_report = attempt_text.split(report_marker, 1)[1]
+                    if expected_report not in pasted_report:
+                        errors.append("{} pasted attempt-report.py output does not match evidence/raw".format(sid))
+                except Exception as exc:
+                    errors.append("{} attempt report could not be verified: {}".format(sid, exc))
+            no_content = [capture for capture in captures if capture.get("capture_status") == "no-content"]
+            if no_content:
+                followup = re.search(r"(?ims)^##\s+No-content follow-up\b(.*?)(?=^##\s|\Z)", attempt_text)
+                if not followup:
+                    errors.append("{} no-content pages require a No-content follow-up section".format(sid))
+                for capture in no_content:
+                    source = urlparse(str(capture.get("requested_url", "")))
+                    alternatives = [
+                        other for other in captures
+                        if other.get("category") == capture.get("category")
+                        and other.get("requested_url") != capture.get("requested_url")
+                        and urlparse(str(other.get("requested_url", ""))).hostname == source.hostname
+                    ]
+                    if not alternatives:
+                        errors.append("{} no-content category {} requires another same-agency list or sitemap attempt".format(sid, capture.get("category", "unknown")))
     leak_terms={str(term) for profile in profiles.values() for term in profile.get("leak_terms",[]) if isinstance(term,str) and term}
     blocklist=leak_terms|{name for name in names if name}
     for filename in SHARED_FILES+("SKILL.md","README.md"):

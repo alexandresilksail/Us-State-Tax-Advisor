@@ -18,3 +18,20 @@ Attempt records: 2; statuses: blocked=2
 |---|---|---|---|---|---|
 | business filing | https://www.sos.wa.gov/corporations-charities | blocked (403) | 2026-12-20T01:03:58Z |  | `evidence/raw/wa/20261220T010358-dc7312fd.json` |
 | business filing | https://www.sos.wa.gov/corporations-charities | blocked (403) | 2026-12-20T01:32:53Z |  | `evidence/raw/wa/20261220T013253-0ea2d943.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for WA
+
+Total captures: 2
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 2 | 0 | 2 | 0 | 0 | 0 |
+| tax | 0 | 0 | 0 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 0 | 0 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 0 | 0 | 0 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 2 | 0 | 2 | 0 | 0 | 0 |

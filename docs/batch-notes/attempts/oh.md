@@ -20,3 +20,20 @@ Attempt records: 3; statuses: blocked=3
 | business filing | https://www.ohiosos.gov/businesses/ | blocked (robots.txt could not be checked: URLError) | 2026-12-19T15:17:03Z |  | `evidence/raw/oh/20261219T151703-07c8d069.json` |
 | business filing | https://www.ohiosos.gov/businesses/ | blocked (robots.txt unavailable with HTTP 403) | 2026-12-19T15:20:12Z |  | `evidence/raw/oh/20261219T152012-ee0f4a7a.json` |
 | business filing | https://www.ohiosos.gov/businesses/ | blocked (robots.txt unavailable with HTTP 403) | 2026-12-20T02:02:24Z |  | `evidence/raw/oh/20261220T020224-4807b942.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for OH
+
+Total captures: 3
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 3 | 0 | 3 | 0 | 0 | 0 |
+| tax | 0 | 0 | 0 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 0 | 0 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 0 | 0 | 0 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 3 | 0 | 3 | 0 | 0 | 0 |

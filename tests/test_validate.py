@@ -1,6 +1,8 @@
 import subprocess
 import os
 import json
+import gzip
+import hashlib
 import sys
 import tempfile
 import unittest
@@ -22,7 +24,10 @@ SHARED = ("intake-checklists.md", "answer-template.md", "verification-protocol.m
 
 def write(path, text):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text, encoding="utf-8", newline="\n")
+    if isinstance(text, bytes):
+        path.write_bytes(text)
+    else:
+        path.write_text(text, encoding="utf-8", newline="\n")
 
 
 def registry(status="scaffold", dc_status=None):
@@ -43,7 +48,7 @@ def make_root(base, status="scaffold"):
     write(root / "README.md", "See generated jurisdiction index.\n")
     (root / "scripts").mkdir(parents=True)
     src = VALIDATOR.parent
-    for filename in ("validate.py", "build-topic-index.py", "scaffold-state.py"):
+    for filename in ("validate.py", "build-topic-index.py", "scaffold-state.py", "capture-evidence.py", "attempt-report.py"):
         write(root / "scripts" / filename, (src / filename).read_text(encoding="utf-8"))
     write(refs / "jurisdictions.yaml", registry(dc_status=status))
     attestation = "" if status != "complete" else "completion_attestation:\n  reviewer: Reviewer\n  review_date: 2026-12-18\n  evidence_commit: abc123\n"
@@ -74,12 +79,16 @@ def promote_to_routing(root):
         category = categories[n % len(categories)]
         capture_id = "evidence/raw/dc/page{}.json".format(n)
         capture_path = root / capture_id
+        body = ('<!doctype html><html><head><title>Agency department page {}</title></head><body><main><h1>Agency page {}</h1><a href="/service{}">Listed service {}</a></main></body></html>'.format(n,n,n,n)).encode("utf-8")
+        snapshot_id = "evidence/raw/dc/page{}.html.gz".format(n)
+        write(root / snapshot_id, gzip.compress(body, mtime=0))
         write(capture_path, json.dumps({
             "jurisdiction": "dc", "category": category, "requested_url": "https://agency.gov/page{}".format(n),
             "final_url": "https://agency.gov/page{}".format(n), "redirect_chain": [], "http_status": 200,
             "page_title": "Agency department page {}".format(n), "h1": "Agency page {}".format(n),
-            "links": [{"text": "Listed service {}".format(n), "url": "/service{}".format(n)}], "response_sha256": "a" * 64,
-            "headings": [], "captured_at_utc": "2026-12-18T12:00:00Z", "capture_status": "captured",
+            "links": [{"text": "Listed service {}".format(n), "url": "/service{}".format(n), "scope": "main"}], "response_sha256": hashlib.sha256(body).hexdigest(),
+            "headings": [{"level": 1, "text": "Agency page {}".format(n), "scope": "main"}], "decoded_charset": "utf-8",
+            "response_snapshot": snapshot_id, "block_signals": [], "captured_at_utc": "2026-12-18T12:00:00Z", "capture_status": "captured",
         }))
         lines.append("| {} | Agency department page {} | https://agency.gov/page{} | 2026-12-18 | Listed service {}; single-service | verified | {} |".format(category, n, n, n, capture_id))
     write(pack / "inventory-log.md", "\n".join(lines) + "\n")
@@ -114,6 +123,54 @@ class ValidatorTests(unittest.TestCase):
         promote_to_routing(self.root)
         self.assertEqual(self.run_validation()[0], 0, self.run_validation()[1])
 
+    def test_kept_scaffold_attempt_minimum_enforced(self):
+        write(self.root / "docs/batch-notes/attempts/dc.md", "# DC: kept scaffold\n")
+        self.assert_error("kept scaffold requires at least 16 capture attempts")
+
+    def test_kept_scaffold_attempt_report_positive(self):
+        write(self.root / "docs/batch-notes/attempts/dc.md", "# DC: kept scaffold\n")
+        categories = ["business filing", "tax", "labor/UI/workers comp", "industry regulator", "charity", "business portal", "local"]
+        for index in range(16):
+            category = categories[index % len(categories)]
+            write(self.root / "evidence/raw/dc/attempt{}.json".format(index), json.dumps({"category": category, "capture_status": "blocked"}))
+        report = subprocess.check_output(
+            [sys.executable, str(self.root / "scripts" / "attempt-report.py"), "--state", "dc", "--root", str(self.root)],
+            text=True,
+            encoding="utf-8",
+        )
+        with (self.root / "docs/batch-notes/attempts/dc.md").open("a", encoding="utf-8", newline="\n") as handle:
+            handle.write("\n## attempt-report.py output\n\n" + report)
+        self.assertEqual(self.run_validation()[0], 0, self.run_validation()[1])
+
+    def test_kept_scaffold_attempt_report_required(self):
+        write(self.root / "docs/batch-notes/attempts/dc.md", "# DC: kept scaffold\n")
+        categories = ["business filing", "tax", "labor/UI/workers comp", "industry regulator", "charity", "business portal", "local"]
+        for index in range(16):
+            category = categories[index % len(categories)]
+            write(self.root / "evidence/raw/dc/attempt{}.json".format(index), json.dumps({"category": category, "capture_status": "blocked"}))
+        self.assert_error("pasted attempt-report.py output")
+
+    def test_kept_scaffold_no_content_requires_followup(self):
+        attempt_file = self.root / "docs/batch-notes/attempts/dc.md"
+        write(attempt_file, "# DC: kept scaffold\n")
+        categories = ["business filing", "tax", "labor/UI/workers comp", "industry regulator", "charity", "business portal", "local"]
+        for index in range(16):
+            category = categories[index % len(categories)]
+            status = "no-content" if index == 0 else "blocked"
+            write(self.root / "evidence/raw/dc/attempt{}.json".format(index), json.dumps({
+                "category": category,
+                "capture_status": status,
+                "requested_url": "https://agency.gov/empty" if index == 0 else "https://agency.gov/{}".format(index),
+            }))
+        report = subprocess.check_output(
+            [sys.executable, str(self.root / "scripts" / "attempt-report.py"), "--state", "dc", "--root", str(self.root)],
+            text=True,
+            encoding="utf-8",
+        )
+        with attempt_file.open("a", encoding="utf-8", newline="\n") as handle:
+            handle.write("\n## attempt-report.py output\n\n" + report)
+        self.assert_error("no-content pages require a No-content follow-up section")
+
     def test_blocked_capture_cannot_be_verified(self):
         promote_to_routing(self.root)
         capture_path = self.root / "evidence/raw/dc/page0.json"
@@ -135,6 +192,43 @@ class ValidatorTests(unittest.TestCase):
         inventory = self.root / "references/states/dc/inventory-log.md"
         inventory.write_text(inventory.read_text(encoding="utf-8").replace("Listed service 0", "Invented service"), encoding="utf-8")
         self.assert_error("service item not present in capture")
+
+    def test_fragment_service_item_fails_exact_match(self):
+        promote_to_routing(self.root)
+        inventory = self.root / "references/states/dc/inventory-log.md"
+        inventory.write_text(inventory.read_text(encoding="utf-8").replace("Listed service 0", "ister"), encoding="utf-8")
+        self.assert_error("service item not present in capture")
+
+    def test_verified_capture_without_snapshot_fails(self):
+        promote_to_routing(self.root)
+        capture_path = self.root / "evidence/raw/dc/page0.json"
+        data = json.loads(capture_path.read_text(encoding="utf-8"))
+        (self.root / data["response_snapshot"]).unlink()
+        self.assert_error("snapshot file missing")
+
+    def test_verified_capture_snapshot_hash_mismatch_fails(self):
+        promote_to_routing(self.root)
+        capture_path = self.root / "evidence/raw/dc/page0.json"
+        data = json.loads(capture_path.read_text(encoding="utf-8"))
+        snapshot = self.root / data["response_snapshot"]
+        snapshot.write_bytes(gzip.compress(b"tampered", mtime=0))
+        self.assert_error("snapshot sha-256 mismatch")
+
+    def test_verified_capture_snapshot_reparse_mismatch_fails(self):
+        promote_to_routing(self.root)
+        capture_path = self.root / "evidence/raw/dc/page0.json"
+        data = json.loads(capture_path.read_text(encoding="utf-8"))
+        data["links"] = []
+        capture_path.write_text(json.dumps(data), encoding="utf-8")
+        self.assert_error("snapshot reparse links mismatch")
+
+    def test_no_content_capture_cannot_be_verified(self):
+        promote_to_routing(self.root)
+        capture_path = self.root / "evidence/raw/dc/page0.json"
+        data = json.loads(capture_path.read_text(encoding="utf-8"))
+        data.update({"capture_status": "no-content", "page_title": "", "h1": "", "links": [], "headings": []})
+        capture_path.write_text(json.dumps(data), encoding="utf-8")
+        self.assert_error("no-content capture cannot be verified")
 
     def test_capture_date_mismatch_rejected(self):
         promote_to_routing(self.root)
@@ -224,7 +318,10 @@ class ValidatorTests(unittest.TestCase):
         for n,category in enumerate(categories+['tax']):
             path=['page0','b','c'][n] if n<3 else 'page{}'.format(n)
             capture_id="evidence/raw/dc/complete{}.json".format(n)
-            write(self.root/capture_id,json.dumps({"jurisdiction":"dc","category":category,"requested_url":"https://agency.gov/{}".format(path),"final_url":"https://agency.gov/{}".format(path),"redirect_chain":[],"http_status":200,"page_title":"Verified agency page {}".format(n),"h1":"Verified page {}".format(n),"links":[{"text":"Public service directory entry","url":"/service"}],"headings":[],"captured_at_utc":"2026-12-18T12:00:00Z","capture_status":"captured","response_sha256":"a"*64}))
+            body = ('<html><head><title>Verified agency page {}</title></head><body><main><h1>Verified page {}</h1><a href="/service">Public service directory entry</a></main></body></html>'.format(n,n)).encode("utf-8")
+            snapshot_id = "evidence/raw/dc/complete{}.html.gz".format(n)
+            write(self.root/snapshot_id,gzip.compress(body,mtime=0))
+            write(self.root/capture_id,json.dumps({"jurisdiction":"dc","category":category,"requested_url":"https://agency.gov/{}".format(path),"final_url":"https://agency.gov/{}".format(path),"redirect_chain":[],"http_status":200,"page_title":"Verified agency page {}".format(n),"h1":"Verified page {}".format(n),"links":[{"text":"Public service directory entry","url":"/service","scope":"main"}],"headings":[{"level":1,"text":"Verified page {}".format(n),"scope":"main"}],"decoded_charset":"utf-8","response_snapshot":snapshot_id,"captured_at_utc":"2026-12-18T12:00:00Z","capture_status":"captured","response_sha256":hashlib.sha256(body).hexdigest()}))
             rows.append("| {} | Verified agency page {} | https://agency.gov/{} | 2026-12-18 | Public service directory entry.; single-service | verified | {} |".format(category,n,path,capture_id))
         (pack/"inventory-log.md").write_text("\n".join(rows)+"\n",encoding="utf-8")
         (pack/"commercial-services-inventory.md").write_text("## Category summary\n\n| Category | Verified independent providers | Classification |\n|---|---:|---|\n| Tax | 0 | below-threshold-with-count: 0 |\n\n## Provider evidence log\n\n| Category | Provider | Parent | Page title | URL | Access date | Service evidence | Status |\n|---|---|---|---|---|---|---|---|\n",encoding="utf-8")

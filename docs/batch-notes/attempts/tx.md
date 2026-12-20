@@ -23,3 +23,20 @@ Attempt records: 4; statuses: blocked=3, captured=1
 | tax | https://comptroller.texas.gov/taxes/ | blocked (200) | 2026-12-19T15:19:39Z |  | `evidence/raw/tx/20261219T151939-50752cb4.json` |
 | tax | https://comptroller.texas.gov/taxes/ | blocked (200) | 2026-12-20T01:03:36Z |  | `evidence/raw/tx/20261220T010336-50752cb4.json` |
 | tax | https://comptroller.texas.gov/taxes/ | captured (200) | 2026-12-20T01:32:33Z | Texas Taxes | `evidence/raw/tx/20261220T013233-50752cb4.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for TX
+
+Total captures: 4
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 0 | 0 | 0 | 0 | 0 | 0 |
+| tax | 4 | 1 | 3 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 0 | 0 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 0 | 0 | 0 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 4 | 1 | 3 | 0 | 0 | 0 |

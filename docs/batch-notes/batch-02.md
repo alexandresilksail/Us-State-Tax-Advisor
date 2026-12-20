@@ -34,3 +34,14 @@ No jurisdiction entered routing. Successful captures for MI, TN, and MD are inco
 ## Blocked URL queue
 
 See `needs-local-capture-batch-02.md`.
+
+## Capture totals and local queue count
+
+These totals are calculated from the capture records currently retained for this batch.
+
+- Total captures: 45
+- captured: 17
+- blocked: 27
+- no-content: 0
+- http-error: 1
+- URLs requiring local capture: 12

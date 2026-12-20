@@ -18,3 +18,20 @@ Attempt records: 2; statuses: captured=2
 |---|---|---|---|---|---|
 | business filing | https://www.sec.state.ma.us/divisions/corporations/corporations.htm | captured (200) | 2026-12-20T01:04:21Z |  | `evidence/raw/ma/20261220T010421-4f705e58.json` |
 | business filing | https://www.sec.state.ma.us/divisions/corporations/corporations.htm | captured (200) | 2026-12-20T01:33:12Z |  | `evidence/raw/ma/20261220T013312-d0203228.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for MA
+
+Total captures: 2
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 2 | 2 | 0 | 0 | 0 | 0 |
+| tax | 0 | 0 | 0 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 0 | 0 | 0 | 0 | 0 | 0 |
+| charity | 0 | 0 | 0 | 0 | 0 | 0 |
+| business portal | 0 | 0 | 0 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 2 | 2 | 0 | 0 | 0 | 0 |

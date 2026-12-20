@@ -24,3 +24,20 @@ Attempt records: 7; statuses: blocked=2, captured=5
 | charity | https://sos.tn.gov/charities | captured (200) | 2026-12-20T02:07:15Z | Charities \| Tennessee Secretary of State | `evidence/raw/tn/20261220T020715-8a895488.json` |
 | tax | https://www.comptroller.tn.gov/ | captured (200) | 2026-12-20T02:07:19Z | Comptroller of the Treasury - Comptroller.TN.gov | `evidence/raw/tn/20261220T020719-8a913f92.json` |
 | business portal | https://sos.tn.gov/business-services | captured (200) | 2026-12-20T02:07:22Z | Businesses \| Tennessee Secretary of State | `evidence/raw/tn/20261220T020722-4aeeb07c.json` |
+
+## attempt-report.py output
+
+# Capture attempt report for TN
+
+Total captures: 7
+
+| Category | Total | Captured | Blocked | HTTP error | No content | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| business filing | 4 | 2 | 2 | 0 | 0 | 0 |
+| tax | 1 | 1 | 0 | 0 | 0 | 0 |
+| labor/UI/workers comp | 0 | 0 | 0 | 0 | 0 | 0 |
+| industry regulator | 0 | 0 | 0 | 0 | 0 | 0 |
+| charity | 1 | 1 | 0 | 0 | 0 | 0 |
+| business portal | 1 | 1 | 0 | 0 | 0 | 0 |
+| local | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 7 | 5 | 2 | 0 | 0 | 0 |
