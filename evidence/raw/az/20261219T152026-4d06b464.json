@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "az",
+  "category": "business filing",
+  "requested_url": "https://azcc.gov/corporations",
+  "final_url": "https://azcc.gov/corporations",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "4d06b464ced32cc51623c5f92a8e19a4a17912386de22758560c16f3aae9e495",
+  "captured_at_utc": "2026-12-19T15:20:26Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt absent (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "anti-bot marker: cloudflare",
+  "capture_id": "evidence/raw/az/20261219T152026-4d06b464.json"
+}
