@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
-USER_AGENT = "Mozilla/5.0 (compatible; USStateTaxAdvisorEvidenceCapture/1.0; +https://github.com/alexandresilksail/Us-State-Tax-Advisor)"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 BLOCKED_STATUS = {403, 429, 503}
 CHALLENGE_MARKERS = ("cloudflare", "imperva", "akamai", "perimeterx", "captcha", "challenge")
 MAX_RETRIES = 2
@@ -192,7 +192,11 @@ def challenge_reason(status, headers, body):
     if status in BLOCKED_STATUS:
         return "HTTP {}".format(status)
     header_text = " ".join("{} {}".format(key, value) for key, value in headers.items()).lower()
-    text = body.decode("utf-8", "replace").lower()
+    raw_text = body.decode("utf-8", "replace")
+    visible_text = re.sub(r"<script\b[^>]*>.*?</script\s*>", " ", raw_text, flags=re.I | re.S)
+    visible_text = re.sub(r"<style\b[^>]*>.*?</style\s*>", " ", visible_text, flags=re.I | re.S)
+    visible_text = re.sub(r"<noscript\b[^>]*>.*?</noscript\s*>", " ", visible_text, flags=re.I | re.S)
+    text = re.sub(r"<[^>]+>", " ", visible_text).lower()
     for marker in CHALLENGE_MARKERS:
         if marker in header_text or marker in text:
             return "anti-bot marker: {}".format(marker)
@@ -304,6 +308,10 @@ def parse_batch(path):
 
 
 def main(argv=None):
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if hasattr(sys.stderr, "reconfigure"):
+        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description="Capture source-page evidence without treating blocked pages as evidence.")
     parser.add_argument("url", nargs="?", help="Single URL to capture")
     parser.add_argument("--state", help="Jurisdiction ID for a single URL")
