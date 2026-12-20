@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "co",
+  "category": "business filing",
+  "requested_url": "https://www.sos.state.co.us/biz/",
+  "final_url": "https://www.sos.state.co.us/biz/Welcome.do",
+  "redirect_chain": [
+    {
+      "from": "https://www.sos.state.co.us/biz/",
+      "status": 302,
+      "to": "https://www.sos.state.co.us/biz/Welcome.do"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "970abe5450eff4b0189317b873a5e75b000009d9c24a3b8a7c1594a2f73a9cfc",
+  "captured_at_utc": "2026-12-19T15:20:29Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "anti-bot marker: cloudflare",
+  "capture_id": "evidence/raw/co/20261219T152029-970abe54.json"
+}
