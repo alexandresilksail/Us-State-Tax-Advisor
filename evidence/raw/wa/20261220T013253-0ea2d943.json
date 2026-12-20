@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "wa",
+  "category": "business filing",
+  "requested_url": "https://www.sos.wa.gov/corporations-charities",
+  "final_url": "https://www.sos.wa.gov/corporations-charities",
+  "redirect_chain": [],
+  "http_status": 403,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "0ea2d9437a7f2f3e739f341cc3d1ce55ea5a60380bdb78bed37da8d29fdd59e8",
+  "captured_at_utc": "2026-12-20T01:32:53Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "HTTP 403",
+  "capture_id": "evidence/raw/wa/20261220T013253-0ea2d943.json"
+}
