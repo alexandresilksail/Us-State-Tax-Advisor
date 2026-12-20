@@ -1,0 +1,285 @@
+{
+  "jurisdiction": "wy",
+  "category": "business filing",
+  "requested_url": "https://sos.wyo.gov/Business/UCCEFSBuyerHome.aspx",
+  "final_url": "https://sos.wyo.gov/Business/UCCEFSBuyerHome.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Wyoming Secretary of State",
+  "h1": "Business & UCC",
+  "meta_description": "Wyoming Secretary of State",
+  "links": [
+    {
+      "text": "Home",
+      "url": "https://sos.wyo.gov/default.aspx"
+    },
+    {
+      "text": "About Us",
+      "url": "#"
+    },
+    {
+      "text": "About Us Home",
+      "url": "https://sos.wyo.gov/AboutUs/Default.aspx"
+    },
+    {
+      "text": "Meet the Secretary",
+      "url": "https://sos.wyo.gov/AboutUs/AboutSecretary.aspx"
+    },
+    {
+      "text": "Duties of the Office",
+      "url": "https://sos.wyo.gov/AboutUs/DutiesoftheOffice.aspx"
+    },
+    {
+      "text": "Media Releases",
+      "url": "https://sos.wyo.gov/Media/MediaReleases.aspx"
+    },
+    {
+      "text": "Other Related Websites",
+      "url": "https://sos.wyo.gov/AboutUs/OtherWebsites.aspx"
+    },
+    {
+      "text": "50 States' Information",
+      "url": "https://sos.wyo.gov/AboutUs/SOS50.aspx"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://sos.wyo.gov/faqs.aspx?root=GQ"
+    },
+    {
+      "text": "Business E-Filing",
+      "url": "https://wyobiz.wyo.gov/Business/Default.aspx"
+    },
+    {
+      "text": "Business/UCC",
+      "url": "#"
+    },
+    {
+      "text": "Business & UCC Home",
+      "url": "https://sos.wyo.gov/Business/Default.aspx"
+    },
+    {
+      "text": "Annual Report Online Filing",
+      "url": "https://wyobiz.wyo.gov/Business/AnnualReport.aspx"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://sos.wyo.gov/faqs.aspx?root=BUS"
+    },
+    {
+      "text": "Commercial Registered Agents",
+      "url": "https://sos.wyo.gov/Business/CRAHome.aspx"
+    },
+    {
+      "text": "FinCEN / CTA Information",
+      "url": "https://sos.wyo.gov/FinCEN"
+    },
+    {
+      "text": "Forms",
+      "url": "https://sos.wyo.gov/Forms/Default.aspx?root=Business"
+    },
+    {
+      "text": "Good Standing Certificates Online",
+      "url": "https://wyobiz.wyo.gov/Business/ViewCertificate.aspx"
+    },
+    {
+      "text": "Maintaining Your Business",
+      "url": "https://sos.wyo.gov/Business/MaintainBusiness.aspx"
+    },
+    {
+      "text": "Online Business Services",
+      "url": "https://sos.wyo.gov/Business/OnlineBusinessServices.aspx"
+    },
+    {
+      "text": "Questions and Answers",
+      "url": "https://sos.wyo.gov/Business/QuestionsAndAnswers.aspx"
+    },
+    {
+      "text": "Reinstate Online",
+      "url": "https://wyobiz.wyo.gov/Business/Reinstatement.aspx"
+    },
+    {
+      "text": "Report Business Filing Fraud",
+      "url": "https://sos.wyo.gov/Business/ReportFraud"
+    },
+    {
+      "text": "Start a Business",
+      "url": "https://sos.wyo.gov/Business/StartABusiness.aspx"
+    },
+    {
+      "text": "Search for Business Names/Filings",
+      "url": "https://wyobiz.wyo.gov/Business/FilingSearch.aspx"
+    },
+    {
+      "text": "Statistics",
+      "url": "https://sos.wyo.gov/Business/Statistics.aspx"
+    },
+    {
+      "text": "UCC / EFS / Buyers",
+      "url": "https://sos.wyo.gov/Business/UCCEFSBuyerHome.aspx"
+    },
+    {
+      "text": "Elections",
+      "url": "#"
+    },
+    {
+      "text": "Elections Home",
+      "url": "https://sos.wyo.gov/Elections/Default.aspx"
+    },
+    {
+      "text": "2026 Election",
+      "url": "https://sos.wyo.gov/Elections/2026ElectionInformation.aspx"
+    },
+    {
+      "text": "Administration",
+      "url": "https://sos.wyo.gov/Elections/ElectionAdministration.aspx"
+    },
+    {
+      "text": "Campaign Finance",
+      "url": "https://www.wycampaignfinance.gov"
+    },
+    {
+      "text": "Candidate Committees",
+      "url": "https://www.wycampaignfinance.gov/WYCFWebApplication/Reports/ResearchToolsAndLists.aspx"
+    },
+    {
+      "text": "Candidate Information",
+      "url": "https://sos.wyo.gov/Elections/CandidateInformation.aspx"
+    },
+    {
+      "text": "Election History",
+      "url": "https://sos.wyo.gov/Elections/ElectionHistory.aspx"
+    },
+    {
+      "text": "Election Information",
+      "url": "https://sos.wyo.gov/Elections/ElectionInformation.aspx"
+    },
+    {
+      "text": "Election Results",
+      "url": "https://sos.wyo.gov/Elections/ElectionResults.aspx"
+    },
+    {
+      "text": "Ethics Disclosure",
+      "url": "https://sos.wyo.gov/Elections/EthicsDisclosure.aspx"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://sos.wyo.gov/faqs.aspx?root=ELEC"
+    },
+    {
+      "text": "Forms",
+      "url": "https://sos.wyo.gov/Forms/Default.aspx?root=Elections"
+    },
+    {
+      "text": "Initiative & Referendum",
+      "url": "https://sos.wyo.gov/Elections/InitiativeReferendumInfo.aspx"
+    },
+    {
+      "text": "Lobbying",
+      "url": "https://lobbyist.wyo.gov"
+    },
+    {
+      "text": "Political Action Committees",
+      "url": "https://www.wycampaignfinance.gov/WYCFWebApplication/Reports/ResearchToolsAndLists.aspx"
+    },
+    {
+      "text": "Voting",
+      "url": "https://sos.wyo.gov/Elections/Voting.aspx"
+    },
+    {
+      "text": "Forms",
+      "url": "https://sos.wyo.gov/Forms/default.aspx"
+    },
+    {
+      "text": "Investing",
+      "url": "#"
+    },
+    {
+      "text": "Investing Home",
+      "url": "https://sos.wyo.gov/Investing/Default.aspx"
+    },
+    {
+      "text": "Administration",
+      "url": "https://sos.wyo.gov/Investing/AdminHome.aspx"
+    },
+    {
+      "text": "Enforcement",
+      "url": "https://sos.wyo.gov/Investing/EnforcementHome.aspx"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://sos.wyo.gov/faqs.aspx?root=IBDA"
+    },
+    {
+      "text": "Industry Information",
+      "url": "https://sos.wyo.gov/Investing/IndustryHome.aspx"
+    },
+    {
+      "text": "Investor Education",
+      "url": "https://sos.wyo.gov/Investing/InvestorHome.aspx"
+    },
+    {
+      "text": "Services & Information",
+      "url": "#"
+    },
+    {
+      "text": "Services Home",
+      "url": "https://sos.wyo.gov/Services/Default.aspx"
+    },
+    {
+      "text": "Administrative Rules System",
+      "url": "https://rules.wyo.gov"
+    },
+    {
+      "text": "Apostilles/Authentications",
+      "url": "https://sos.wyo.gov/Services/Authentication.aspx"
+    },
+    {
+      "text": "Bucking Horse & Rider",
+      "url": "https://sos.wyo.gov/Services/BHR.aspx"
+    },
+    {
+      "text": "General Information",
+      "url": "https://sos.wyo.gov/Services/GeneralInformation.aspx"
+    },
+    {
+      "text": "Great Seal",
+      "url": "https://sos.wyo.gov/Services/GreatSeal.aspx"
+    },
+    {
+      "text": "Historical Information",
+      "url": "https://sos.wyo.gov/Services/HistoricalInfo.aspx"
+    },
+    {
+      "text": "Statutory Notices",
+      "url": "https://sos.wyo.gov/Services/StatutoryNotices.aspx"
+    },
+    {
+      "text": "Notary Public",
+      "url": "https://sos.wyo.gov/Services/Notaries.aspx"
+    },
+    {
+      "text": "Publications",
+      "url": "https://sos.wyo.gov/Services/PublicationsHome.aspx"
+    },
+    {
+      "text": "Student's Corner",
+      "url": "https://sos.wyo.gov/Services/StudentHome.aspx"
+    },
+    {
+      "text": "FAQs - Fiscal",
+      "url": "https://sos.wyo.gov/faqs.aspx?root=FISC"
+    },
+    {
+      "text": "Contact",
+      "url": "https://sos.wyo.gov/contactus.aspx"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "8a405adfdb71af9fb5e4f7be8ea24a4c3e48459836123f7f1c6dbae060d171c3",
+  "captured_at_utc": "2026-12-20T01:35:12Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/wy/20261220T013512-8a405adf.json"
+}
