@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "ma",
+  "category": "business filing",
+  "requested_url": "https://www.sec.state.ma.us/divisions/corporations/corporations.htm",
+  "final_url": "https://www.sec.state.ma.us/divisions/corporations/corporations.htm",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+  "captured_at_utc": "2026-12-20T01:33:12Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ma/20261220T013312-d0203228.json"
+}
