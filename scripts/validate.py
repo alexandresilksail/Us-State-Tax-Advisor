@@ -9,6 +9,7 @@ import json
 import re
 import subprocess
 import unicodedata
+from collections import Counter
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -24,6 +25,7 @@ COMMERCIAL_HEADER = ("Category", "Provider", "Parent", "Page title", "URL", "Acc
 SUMMARY_HEADER = ("Category", "Verified independent providers", "Classification")
 CATALOG_HEADER = ("Category", "Topic/service", "Lead authority", "Reference files", "Coverage")
 INVENTORY_CATEGORIES = {"business filing", "tax", "labor/UI/workers comp", "industry regulator", "charity", "business portal", "local"}
+STATUS_REASON_CODES = {"NOT_ATTEMPTED", "URL_NOT_FOUND", "BLOCKED_ANTIBOT", "TLS_ERROR", "REDIRECT_FAILURE", "NO_CONTENT_JS", "ROBOTS_DISALLOWED", "CATEGORY_NOT_LOCATED", "PENDING_LOCAL_CAPTURE", "NETWORK_UNAVAILABLE", "TOOL_DEFECT", "PROMOTED"}
 SHARED_FILES = ("intake-checklists.md", "answer-template.md", "verification-protocol.md", "source-policy.md", "topic-map.md", "style-guide.md")
 FORBIDDEN_SHARED = re.compile(r"\b(?:NYC|NY|MTA|PFL|DBL|MCTMT|Yonkers|New\s+York(?:\s+City)?)\b|纽约", re.I)
 CHANGING_VALUE = re.compile(r"(?:\$\s?\d|\bUSD\s?\d|\b\d{1,2}/\d{1,2}/(?:19|20|21)\d{2}\b|\b\d+(?:\.\d+)?\s?(?:%|percent|per cent)|\b(?:19|20|21)\d{2}(?:[-/]\d{1,2}(?:[-/]\d{1,2})?)?\b|\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},?\s+(?:19|20|21)\d{2}\b)", re.I)
@@ -354,6 +356,119 @@ def validate_profile(profile, sid, pack, errors):
         elif not good_date(str(att.get("review_date", ""))): errors.append("{} completion_attestation review_date must be YYYY-MM-DD".format(sid))
 
 
+def validate_status_reasons(root, entries, errors):
+    path = root / "docs" / "status" / "reasons.yaml"
+    try:
+        data = parse_yaml_subset(path.read_text(encoding="utf-8-sig"))
+        rows = data.get("jurisdictions") if isinstance(data, dict) else None
+        if not isinstance(rows, list):
+            errors.append("status reasons jurisdictions must be a list")
+            return
+    except Exception as exc:
+        errors.append("status reasons file missing or invalid: {}".format(exc))
+        return
+    by_id = {}
+    for row in rows:
+        if not isinstance(row, dict) or not row.get("id"):
+            errors.append("status reasons contains an invalid jurisdiction row")
+            continue
+        sid = str(row["id"]).lower()
+        if sid in by_id:
+            errors.append("status reasons duplicate jurisdiction {}".format(sid))
+        by_id[sid] = row
+    registry = {str(item.get("id", "")).lower(): item for item in entries if isinstance(item, dict)}
+    expected = {sid for sid, item in registry.items() if sid != "ny" and item.get("pack_status") not in {"research", "complete"}}
+    for sid in sorted(expected - set(by_id)):
+        errors.append("status reasons missing jurisdiction {}".format(sid))
+    allowed = {sid for sid in registry if sid != "ny"}
+    for sid in sorted(set(by_id) - allowed):
+        errors.append("status reasons has unexpected jurisdiction {}".format(sid))
+    for sid in sorted(expected & set(by_id)):
+        row = by_id[sid]
+        entry = registry[sid]
+        reasons = row.get("reason_codes", [])
+        if not isinstance(reasons, list):
+            errors.append("{} reason_codes must be a list".format(sid)); continue
+        unknown = set(reasons) - STATUS_REASON_CODES
+        if unknown:
+            errors.append("{} has invalid reason code(s): {}".format(sid, ", ".join(sorted(str(x) for x in unknown))))
+        raw = root / "evidence" / "raw" / sid
+        captures = []
+        if raw.is_dir():
+            for capture_path in raw.glob("*.json"):
+                try: captures.append(json.loads(capture_path.read_text(encoding="utf-8")))
+                except Exception: continue
+        status_counts = Counter(str(item.get("capture_status", "error")) for item in captures)
+        expected_count_keys = {"captured", "blocked", "no-content", "http-error", "error"}
+        row_counts = row.get("capture_counts")
+        if not isinstance(row_counts, dict) or set(row_counts) != expected_count_keys:
+            errors.append("{} status capture_counts must contain captured/blocked/no-content/http-error/error".format(sid))
+        else:
+            normalized_counts = {
+                "captured": status_counts["captured"],
+                "blocked": status_counts["blocked"],
+                "no-content": status_counts["no-content"],
+                "http-error": status_counts["http-error"],
+                "error": sum(count for key, count in status_counts.items() if key not in expected_count_keys - {"error"}),
+            }
+            if any(row_counts.get(key) != value for key, value in normalized_counts.items()):
+                errors.append("{} status capture_counts contradict attempt-report.py capture data".format(sid))
+        attempts_path = root / "docs" / "batch-notes" / "attempts" / (sid + ".md")
+        if row.get("attempted") != bool(captures or (attempts_path.is_file() and attempts_path.read_text(encoding="utf-8-sig").strip())):
+            errors.append("{} attempted field contradicts captures and attempts record".format(sid))
+        capture_dates = []
+        for capture in captures:
+            try:
+                timestamp = datetime.fromisoformat(str(capture.get("captured_at_utc", "")).replace("Z", "+00:00"))
+                if timestamp.tzinfo is not None:
+                    capture_dates.append(timestamp.astimezone(timezone.utc).date().isoformat())
+            except ValueError:
+                continue
+        if row.get("last_capture_date", "") != (max(capture_dates) if capture_dates else ""):
+            errors.append("{} last_capture_date contradicts UTC capture timestamps".format(sid))
+        expected_covered = {item.get("category") for item in captures if item.get("capture_status") == "captured" and item.get("category") in INVENTORY_CATEGORIES}
+        covered = row.get("categories_covered")
+        if not isinstance(covered, list) or set(covered) != expected_covered:
+            errors.append("{} categories_covered contradicts captured evidence".format(sid))
+        if row.get("categories_missing") != [category for category in ("business filing", "tax", "labor/UI/workers comp", "industry regulator", "charity", "business portal", "local") if category not in expected_covered]:
+            errors.append("{} categories_missing contradicts captured evidence".format(sid))
+        if "NOT_ATTEMPTED" in reasons and sum(status_counts.values()) > 0:
+            errors.append("{} NOT_ATTEMPTED contradicts existing capture data".format(sid))
+        if "NOT_ATTEMPTED" in reasons and (root / "docs" / "batch-notes" / "attempts" / (sid + ".md")).is_file():
+            errors.append("{} NOT_ATTEMPTED contradicts attempts record".format(sid))
+        if "PROMOTED" in reasons and entry.get("pack_status") not in {"routing", "research", "complete"}:
+            errors.append("{} PROMOTED requires routing or higher pack status".format(sid))
+        if "BLOCKED_ANTIBOT" in reasons and not any(item.get("http_status") in (403, 429) or re.search(r"cf-chl|_incapsula_resource|request unsuccessful.*incapsula|px-captcha|pardon our interruption|access denied with reference", " ".join(str(x) for x in item.get("block_signals", [])), re.I) for item in captures):
+            errors.append("{} BLOCKED_ANTIBOT contradicts capture data".format(sid))
+        if "PENDING_LOCAL_CAPTURE" in reasons and status_counts["blocked"] == 0:
+            errors.append("{} PENDING_LOCAL_CAPTURE contradicts zero blocked captures".format(sid))
+        if "NO_CONTENT_JS" in reasons and status_counts["no-content"] == 0:
+            errors.append("{} NO_CONTENT_JS contradicts zero no-content captures".format(sid))
+        if "TLS_ERROR" in reasons and not any("tls" in str(item.get("error", "")).lower() or "ssl" in str(item.get("error", "")).lower() for item in captures):
+            errors.append("{} TLS_ERROR contradicts capture data".format(sid))
+        if "REDIRECT_FAILURE" in reasons and not any("redirect" in str(item.get("error", "")).lower() for item in captures):
+            errors.append("{} REDIRECT_FAILURE contradicts capture data".format(sid))
+        if "URL_NOT_FOUND" in reasons and not any(item.get("http_status") == 404 or "404" in str(item.get("error", "")) for item in captures):
+            errors.append("{} URL_NOT_FOUND contradicts capture data".format(sid))
+        if "NETWORK_UNAVAILABLE" in reasons and not any(item.get("capture_status") == "error" or "could not be checked" in str(item.get("robots_status", "")).lower() for item in captures):
+            errors.append("{} NETWORK_UNAVAILABLE contradicts capture data".format(sid))
+        if "CATEGORY_NOT_LOCATED" in reasons:
+            by_category = {}
+            for item in captures:
+                category = item.get("category")
+                if category in INVENTORY_CATEGORIES:
+                    if item.get("capture_status") == "http-error" and item.get("http_status") == 404 and item.get("requested_url"):
+                        by_category.setdefault(category, set()).add(item.get("requested_url"))
+            eligible = any(len(urls) >= 2 and not any(item.get("category") == category and item.get("capture_status") == "captured" for item in captures) for category, urls in by_category.items())
+            if not eligible:
+                errors.append("{} CATEGORY_NOT_LOCATED requires two distinct unsuccessful candidate URLs for a category".format(sid))
+        if "TOOL_DEFECT" in reasons:
+            attempt_path = root / "docs" / "batch-notes" / "attempts" / (sid + ".md")
+            log_text = attempt_path.read_text(encoding="utf-8-sig") if attempt_path.is_file() else ""
+            if not re.search(r"(?:commit|fix)\s+[0-9a-f]{7,40}", log_text, re.I):
+                errors.append("{} TOOL_DEFECT requires a cited fixing commit in attempts record".format(sid))
+
+
 def validate_hardcoded(pack, errors):
     for path in pack.rglob("*.md"):
         try: lines = path.read_text(encoding="utf-8-sig").splitlines()
@@ -406,6 +521,7 @@ def validate(root, previous_ref=None):
         if not isinstance(entries,list): raise ValueError("jurisdictions must be list")
     except Exception as exc: return ["registry YAML parse error: {}".format(exc)]
     registry_map={str(e.get("id","")).lower():e for e in entries if isinstance(e,dict)}
+    validate_status_reasons(root, entries, errors)
     ids=set(registry_map); names=[str(e.get("name","")) for e in entries if isinstance(e,dict)]
     if len(ids)!=51: errors.append("registry must have 51 unique entries")
     districts=[e for e in entries if isinstance(e,dict) and e.get("type")=="district"]

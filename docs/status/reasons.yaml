@@ -1,0 +1,1109 @@
+jurisdictions:
+  - id: "al"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 4
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "charity"
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, local; record two distinct candidate URLs per category."
+  - id: "ak"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 1
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "az"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 0
+      blocked: 3
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered: []
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-02.md, then ingest captures and review missing categories."
+  - id: "ar"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 1
+      blocked: 2
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes:
+      - "BLOCKED_ANTIBOT"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-04.md, then ingest captures and review missing categories."
+  - id: "ca"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 1
+      blocked: 11
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "tax"
+    categories_missing:
+      - "business filing"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-01.md, then ingest captures and review missing categories."
+  - id: "co"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 0
+      blocked: 3
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered: []
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-02.md, then ingest captures and review missing categories."
+  - id: "ct"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 7
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "tax"
+      - "labor/UI/workers comp"
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "de"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 31
+      blocked: 6
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business filing"
+      - "tax"
+      - "industry regulator"
+      - "business portal"
+      - "local"
+    categories_missing:
+      - "labor/UI/workers comp"
+      - "charity"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-01.md, then ingest captures and review missing categories."
+  - id: "fl"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 29
+      blocked: 8
+      no-content: 0
+      http-error: 2
+      error: 0
+    categories_covered:
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    categories_missing:
+      - "business filing"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+      - "URL_NOT_FOUND"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-01.md, then ingest captures and review missing categories."
+  - id: "ga"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 0
+      blocked: 3
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered: []
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-02.md, then ingest captures and review missing categories."
+  - id: "hi"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 2
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "id"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 7
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business filing"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "business portal"
+    categories_missing:
+      - "tax"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: tax, charity, local; record two distinct candidate URLs per category."
+  - id: "il"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 0
+      blocked: 2
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered: []
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-01.md, then ingest captures and review missing categories."
+  - id: "in"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 4
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "industry regulator"
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, charity, local; record two distinct candidate URLs per category."
+  - id: "ia"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 5
+      blocked: 1
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "industry regulator"
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "charity"
+      - "local"
+    reason_codes:
+      - "BLOCKED_ANTIBOT"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-04.md, then ingest captures and review missing categories."
+  - id: "ks"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 11
+      blocked: 2
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "business portal"
+      - "local"
+    categories_missing:
+      - "charity"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-04.md, then ingest captures and review missing categories."
+  - id: "ky"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 3
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "la"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 4
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "industry regulator"
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, charity, local; record two distinct candidate URLs per category."
+  - id: "me"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 4
+      blocked: 1
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "tax"
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-05.md, then ingest captures and review missing categories."
+  - id: "md"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 5
+      blocked: 1
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business filing"
+      - "tax"
+      - "business portal"
+    categories_missing:
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-02.md, then ingest captures and review missing categories."
+  - id: "ma"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 2
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business filing"
+    categories_missing:
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: tax, labor/UI/workers comp, industry regulator, charity, business portal, local; record two distinct candidate URLs per category."
+  - id: "mi"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 7
+      blocked: 4
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business filing"
+      - "tax"
+      - "industry regulator"
+      - "business portal"
+      - "local"
+    categories_missing:
+      - "labor/UI/workers comp"
+      - "charity"
+    reason_codes:
+      - "BLOCKED_ANTIBOT"
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-02.md, then ingest captures and review missing categories."
+  - id: "mn"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 3
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "ms"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 2
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "mo"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 4
+      blocked: 7
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business filing"
+      - "charity"
+      - "business portal"
+    categories_missing:
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "local"
+    reason_codes:
+      - "BLOCKED_ANTIBOT"
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+      - "ROBOTS_DISALLOWED"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-04.md, then ingest captures and review missing categories."
+  - id: "mt"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 8
+      blocked: 2
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "tax"
+      - "labor/UI/workers comp"
+      - "charity"
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "industry regulator"
+      - "local"
+    reason_codes:
+      - "BLOCKED_ANTIBOT"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-04.md, then ingest captures and review missing categories."
+  - id: "ne"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 10
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    categories_missing: []
+    reason_codes: []
+    next_action: "Complete provenance review and evaluate routing readiness."
+  - id: "nv"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 0
+      blocked: 2
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered: []
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "PENDING_LOCAL_CAPTURE"
+      - "ROBOTS_DISALLOWED"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-01.md, then ingest captures and review missing categories."
+  - id: "nh"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 1
+      blocked: 2
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes:
+      - "BLOCKED_ANTIBOT"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-05.md, then ingest captures and review missing categories."
+  - id: "nj"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 0
+      blocked: 2
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered: []
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-01.md, then ingest captures and review missing categories."
+  - id: "nm"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 8
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, charity, local; record two distinct candidate URLs per category."
+  - id: "nc"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 0
+      blocked: 3
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered: []
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-02.md, then ingest captures and review missing categories."
+  - id: "nd"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 2
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "oh"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 0
+      blocked: 3
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered: []
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-02.md, then ingest captures and review missing categories."
+  - id: "ok"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 5
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "tax"
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "or"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 3
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "pa"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 0
+      blocked: 2
+      no-content: 0
+      http-error: 1
+      error: 0
+    categories_covered: []
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+      - "URL_NOT_FOUND"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-02.md, then ingest captures and review missing categories."
+  - id: "ri"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 11
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 1
+    categories_covered:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "business portal"
+    categories_missing:
+      - "charity"
+      - "local"
+    reason_codes:
+      - "REDIRECT_FAILURE"
+    next_action: "Discover and capture official pages for: charity, local; record two distinct candidate URLs per category."
+  - id: "sc"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 3
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "sd"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 2
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "tn"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 5
+      blocked: 2
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business filing"
+      - "tax"
+      - "charity"
+      - "business portal"
+    categories_missing:
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-02.md, then ingest captures and review missing categories."
+  - id: "tx"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 1
+      blocked: 3
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "tax"
+    categories_missing:
+      - "business filing"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-01.md, then ingest captures and review missing categories."
+  - id: "ut"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 3
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "vt"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 7
+      blocked: 1
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "business portal"
+    categories_missing:
+      - "charity"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-05.md, then ingest captures and review missing categories."
+  - id: "va"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 0
+      blocked: 3
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered: []
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "NETWORK_UNAVAILABLE"
+      - "PENDING_LOCAL_CAPTURE"
+      - "ROBOTS_DISALLOWED"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-02.md, then ingest captures and review missing categories."
+  - id: "wa"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 0
+      blocked: 2
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered: []
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "business portal"
+      - "local"
+    reason_codes:
+      - "BLOCKED_ANTIBOT"
+      - "PENDING_LOCAL_CAPTURE"
+    next_action: "Complete local capture from docs/batch-notes/needs-local-capture-batch-01.md, then ingest captures and review missing categories."
+  - id: "wv"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 2
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "wi"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 3
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."
+  - id: "wy"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 37
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business filing"
+      - "industry regulator"
+      - "business portal"
+    categories_missing:
+      - "tax"
+      - "labor/UI/workers comp"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: tax, labor/UI/workers comp, charity, local; record two distinct candidate URLs per category."
+  - id: "dc"
+    pack_status: "scaffold"
+    attempted: true
+    last_capture_date: "2026-12-20"
+    capture_counts:
+      captured: 1
+      blocked: 0
+      no-content: 0
+      http-error: 0
+      error: 0
+    categories_covered:
+      - "business portal"
+    categories_missing:
+      - "business filing"
+      - "tax"
+      - "labor/UI/workers comp"
+      - "industry regulator"
+      - "charity"
+      - "local"
+    reason_codes: []
+    next_action: "Discover and capture official pages for: business filing, tax, labor/UI/workers comp, industry regulator, charity, local; record two distinct candidate URLs per category."

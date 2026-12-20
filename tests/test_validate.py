@@ -48,7 +48,7 @@ def make_root(base, status="scaffold"):
     write(root / "README.md", "See generated jurisdiction index.\n")
     (root / "scripts").mkdir(parents=True)
     src = VALIDATOR.parent
-    for filename in ("validate.py", "build-topic-index.py", "scaffold-state.py", "capture-evidence.py", "attempt-report.py"):
+    for filename in ("validate.py", "build-topic-index.py", "scaffold-state.py", "capture-evidence.py", "attempt-report.py", "status-report.py"):
         write(root / "scripts" / filename, (src / filename).read_text(encoding="utf-8"))
     write(refs / "jurisdictions.yaml", registry(dc_status=status))
     attestation = "" if status != "complete" else "completion_attestation:\n  reviewer: Reviewer\n  review_date: 2026-12-18\n  evidence_commit: abc123\n"
@@ -63,6 +63,7 @@ def make_root(base, status="scaffold"):
     write(refs / "catalogs" / "dc.md", "| Category | Topic/service | Lead authority | Reference files | Coverage |\n|---|---|---|---|---|\n")
     for filename in SHARED:
         write(refs / filename, "# Generic shared guidance\n")
+    subprocess.run([sys.executable, str(root / "scripts/status-report.py"), "--root", str(root)], check=True, capture_output=True, text=True)
     return root
 
 
@@ -97,6 +98,7 @@ def promote_to_routing(root):
     write(pack / "topic.md", "# Topic\n\n## Authorities\nAgency.\n\n## Topics\nTopic.\n\n## Official links\nhttps://agency.gov/a https://agency.gov/b https://agency.gov/c\n\n## Known pitfalls\nVerify scope.\n\n## Recommended second-source type\nStatute or another agency.\n")
     write(root / "references/catalogs/dc.md", "| Category | Topic/service | Lead authority | Reference files | Coverage |\n|---|---|---|---|---|\n| Tax | Personal tax | Agency | `states/dc/topic.md` | 导航级 |\n| Business | Entity filings | Agency | `states/dc/topic.md` | 未覆盖 |\n")
     write(root / "evals/states/dc.md", "# DC evals\n")
+    subprocess.run([sys.executable, str(root / "scripts/status-report.py"), "--root", str(root)], check=True, capture_output=True, text=True)
 
 
 class ValidatorTests(unittest.TestCase):
@@ -140,6 +142,7 @@ class ValidatorTests(unittest.TestCase):
         )
         with (self.root / "docs/batch-notes/attempts/dc.md").open("a", encoding="utf-8", newline="\n") as handle:
             handle.write("\n## attempt-report.py output\n\n" + report)
+        subprocess.run([sys.executable, str(self.root / "scripts/status-report.py"), "--root", str(self.root)], check=True, capture_output=True, text=True)
         self.assertEqual(self.run_validation()[0], 0, self.run_validation()[1])
 
     def test_kept_scaffold_attempt_report_required(self):
@@ -170,6 +173,34 @@ class ValidatorTests(unittest.TestCase):
         with attempt_file.open("a", encoding="utf-8", newline="\n") as handle:
             handle.write("\n## attempt-report.py output\n\n" + report)
         self.assert_error("no-content pages require a No-content follow-up section")
+
+    def test_status_reason_code_contradiction_rejected(self):
+        path = self.root / "docs/status/reasons.yaml"
+        text = path.read_text(encoding="utf-8")
+        start = text.index('  - id: "dc"')
+        stop = text.find("  - id:", start + 3)
+        if stop < 0: stop = len(text)
+        block = __import__("re").sub(r"(?ms)(^    reason_codes:)(?:\s*\[\]|(?:\n      - .*?)*)(?=\n    next_action:)", '    reason_codes:\n      - "BLOCKED_ANTIBOT"', text[start:stop], count=1)
+        path.write_text(text[:start] + block + text[stop:], encoding="utf-8")
+        self.assert_error("blocked_antibot contradicts capture data")
+
+    def test_status_reason_missing_entry_rejected(self):
+        path = self.root / "docs/status/reasons.yaml"
+        text = path.read_text(encoding="utf-8")
+        match = __import__("re").search(r'(?ms)^  - id: "dc"\n.*?(?=^  - id:|\Z)', text)
+        self.assertIsNotNone(match)
+        path.write_text(text[:match.start()] + text[match.end():], encoding="utf-8")
+        self.assert_error("status reasons missing jurisdiction dc")
+
+    def test_not_attempted_with_capture_rejected(self):
+        promote_to_routing(self.root)
+        path = self.root / "docs/status/reasons.yaml"
+        text = path.read_text(encoding="utf-8")
+        match = __import__("re").search(r'(?ms)^  - id: "dc"\n.*?(?=^  - id:|\Z)', text)
+        self.assertIsNotNone(match)
+        block = match.group(0).replace("    attempted: true", "    attempted: false").replace('    reason_codes:\n      - "PROMOTED"', '    reason_codes:\n      - "NOT_ATTEMPTED"')
+        path.write_text(text[:match.start()] + block + text[match.end():], encoding="utf-8")
+        self.assert_error("not_attempted contradicts existing capture data")
 
     def test_blocked_capture_cannot_be_verified(self):
         promote_to_routing(self.root)
