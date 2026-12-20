@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "tx",
+  "category": "tax",
+  "requested_url": "https://comptroller.texas.gov/taxes/",
+  "final_url": "https://comptroller.texas.gov/taxes/",
+  "redirect_chain": [],
+  "http_status": null,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "",
+  "captured_at_utc": "2026-12-19T15:16:48Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt could not be checked: URLError",
+  "tls_retry": "not-needed",
+  "error": "robots.txt could not be checked: URLError",
+  "capture_id": "evidence/raw/tx/20261219T151648-ea8f61a8.json"
+}
