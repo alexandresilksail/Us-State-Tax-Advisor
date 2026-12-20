@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "pa",
+  "category": "business filing",
+  "requested_url": "https://www.pa.gov/agencies/dos/programs/corporations",
+  "final_url": "https://www.pa.gov/agencies/dos/programs/corporations",
+  "redirect_chain": [],
+  "http_status": null,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "",
+  "captured_at_utc": "2026-12-19T15:17:00Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt could not be checked: URLError",
+  "tls_retry": "not-needed",
+  "error": "robots.txt could not be checked: URLError",
+  "capture_id": "evidence/raw/pa/20261219T151700-b793372b.json"
+}
