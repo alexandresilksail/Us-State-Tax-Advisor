@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "il",
+  "category": "business filing",
+  "requested_url": "https://www.ilsos.gov/departments/business_services/home.html",
+  "final_url": "https://www.ilsos.gov/departments/business_services/home.html",
+  "redirect_chain": [],
+  "http_status": null,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "",
+  "captured_at_utc": "2026-12-20T01:04:01Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt could not be checked: TimeoutError",
+  "tls_retry": "not-needed",
+  "error": "robots.txt could not be checked: TimeoutError",
+  "capture_id": "evidence/raw/il/20261220T010401-896f04cc.json"
+}
