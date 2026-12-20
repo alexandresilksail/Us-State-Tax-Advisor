@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "va",
+  "category": "business filing",
+  "requested_url": "https://www.scc.virginia.gov/pages/Business-Home",
+  "final_url": "https://www.scc.virginia.gov/pages/Business-Home",
+  "redirect_chain": [],
+  "http_status": null,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "",
+  "captured_at_utc": "2026-12-20T02:02:36Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt disallows this path",
+  "tls_retry": "not-needed",
+  "error": "robots.txt disallows this path",
+  "capture_id": "evidence/raw/va/20261220T020236-b981411a.json"
+}
