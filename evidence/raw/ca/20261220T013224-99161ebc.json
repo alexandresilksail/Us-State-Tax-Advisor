@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "ca",
+  "category": "tax",
+  "requested_url": "https://www.ftb.ca.gov/file/business/index.html",
+  "final_url": "https://www.ftb.ca.gov/file/business/index.html",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "99161ebcf7c94192958535af7482e52e11d0ce3235966fe9231cf3215b67ec93",
+  "captured_at_utc": "2026-12-20T01:32:24Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "anti-bot marker: akamai",
+  "capture_id": "evidence/raw/ca/20261220T013224-99161ebc.json"
+}

@@ -1,0 +1,276 @@
+{
+  "jurisdiction": "ca",
+  "category": "tax",
+  "requested_url": "https://www.cdtfa.ca.gov/services/",
+  "final_url": "https://cdtfa.ca.gov/services/",
+  "redirect_chain": [
+    {
+      "from": "https://www.cdtfa.ca.gov/services/",
+      "status": 301,
+      "to": "https://cdtfa.ca.gov/services/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Online Services — Overview",
+  "h1": "Online Services Overview",
+  "meta_description": "We offer a variety of online services that make completing your CDTFA business easy and efficient. Using our online services, you can file a return, make a payment, submit a claim for refund, file an appeal and much more.",
+  "links": [
+    {
+      "text": "How Do I…",
+      "url": ""
+    },
+    {
+      "text": "File a Return",
+      "url": "/services/file-a-return.htm"
+    },
+    {
+      "text": "Make a Return Prepayment",
+      "url": "/services/make-a-prepayment.htm"
+    },
+    {
+      "text": "Find Your Tax Rate",
+      "url": "/taxes-and-fees/rates.htm"
+    },
+    {
+      "text": "Identify a Letter or Notice",
+      "url": "/notices.htm"
+    },
+    {
+      "text": "Make a Payment",
+      "url": "/services/make-a-payment.htm"
+    },
+    {
+      "text": "Register for a Permit, License, or Account",
+      "url": "/services/registration.htm"
+    },
+    {
+      "text": "Report a Violation",
+      "url": "/report-violation.htm"
+    },
+    {
+      "text": "Request an Extension or Relief",
+      "url": "/services/request-relief.htm"
+    },
+    {
+      "text": "Verify a Permit, License, or Account",
+      "url": "https://onlineservices.cdtfa.ca.gov/?Link=PermitSearch"
+    },
+    {
+      "text": "Tax Programs",
+      "url": ""
+    },
+    {
+      "text": "Sales & Use Tax",
+      "url": "/taxes-and-fees/sutprograms.htm"
+    },
+    {
+      "text": "Special Taxes & Fees",
+      "url": "/taxes-and-fees/stfprograms.htm"
+    },
+    {
+      "text": "Tax Resources",
+      "url": ""
+    },
+    {
+      "text": "Calculators",
+      "url": "/taxes-and-fees/calculate.htm"
+    },
+    {
+      "text": "Tax Education",
+      "url": "/tax-education/"
+    },
+    {
+      "text": "Forms & Publications",
+      "url": "/formspubs/"
+    },
+    {
+      "text": "Industry Guides",
+      "url": "/industry/"
+    },
+    {
+      "text": "Tax Guide for Local Jurisdictions and Districts",
+      "url": "/industry/local-jurisdictions-and-districts/"
+    },
+    {
+      "text": "Research & Data Tools",
+      "url": "/legal/research-and-statistics/reports-and-resources.htm"
+    },
+    {
+      "text": "Taxpayers' Rights Advocate",
+      "url": "/tra/"
+    },
+    {
+      "text": "New Business Roadmap",
+      "url": "/new-business-roadmap.htm"
+    },
+    {
+      "text": "Join Us",
+      "url": ""
+    },
+    {
+      "text": "Doing Business with California",
+      "url": "/doing-business-with-cdtfa.htm"
+    },
+    {
+      "text": "Jobs with CDTFA",
+      "url": "/jobs/"
+    },
+    {
+      "text": "Sign Up for Updates",
+      "url": "/subscribe/"
+    },
+    {
+      "text": "Contact Us",
+      "url": ""
+    },
+    {
+      "text": "Key Contacts",
+      "url": "/contact.htm"
+    },
+    {
+      "text": "Call Wait Times",
+      "url": "/customer-service-dashboard/"
+    },
+    {
+      "text": "Email Us",
+      "url": "/email/"
+    },
+    {
+      "text": "Office Locations",
+      "url": "/office-locations.htm"
+    },
+    {
+      "text": "Home",
+      "url": "/"
+    },
+    {
+      "text": "Overview",
+      "url": "/services/"
+    },
+    {
+      "text": "Registration",
+      "url": "/services/registration.htm"
+    },
+    {
+      "text": "Return Prepayments",
+      "url": "/services/make-a-prepayment.htm"
+    },
+    {
+      "text": "Payments",
+      "url": "/services/make-a-payment.htm"
+    },
+    {
+      "text": "Request Relief",
+      "url": "/services/request-relief.htm"
+    },
+    {
+      "text": "Payment Plan",
+      "url": "/services/online-services-payment-plan.htm"
+    },
+    {
+      "text": "Additional Topics",
+      "url": "/services/additional-topics.htm"
+    },
+    {
+      "text": "Resources",
+      "url": "/services/resources.htm"
+    },
+    {
+      "text": "Video Tutorials",
+      "url": "/video-resources.htm"
+    },
+    {
+      "text": "Español",
+      "url": "/services-spanish/"
+    },
+    {
+      "text": "Log In",
+      "url": "https://onlineservices.cdtfa.ca.gov/_/"
+    },
+    {
+      "text": "Sign Up Now",
+      "url": "https://onlineservices.cdtfa.ca.gov/eserv/?Link=RegLanding"
+    },
+    {
+      "text": "publication 63, Cigarette Distributor Licensing and Tax Stamp Guide",
+      "url": "/formspubs/pub63.pdf"
+    },
+    {
+      "text": "Order Cigarette Stamps Online Now",
+      "url": "https://onlineservices.cdtfa.ca.gov/_/"
+    },
+    {
+      "text": "Verify a Permit, License, or Account Now",
+      "url": "https://onlineservices.cdtfa.ca.gov/?Link=PermitSearch"
+    },
+    {
+      "text": "Electronic Funds Transfer (EFT) Information",
+      "url": "/services/eft.htm"
+    },
+    {
+      "text": "Direct Transmit Program",
+      "url": "/services/direct-transmit.htm"
+    },
+    {
+      "text": "Online Filing Service Providers",
+      "url": "/services/online-filing-service-providers.htm"
+    },
+    {
+      "text": "Obtaining a Seller's Permit",
+      "url": "/taxes-and-fees/faqseller.htm"
+    },
+    {
+      "text": "Temporary Seller’s Permits",
+      "url": "/industry/temporary-sellers/"
+    },
+    {
+      "text": "Special Taxes and Fees",
+      "url": "/taxes-and-fees/stfprograms.htm"
+    },
+    {
+      "text": "Tax Guide for New Permit and License Holders",
+      "url": "/industry/new-permit-and-license-holders/"
+    },
+    {
+      "text": "Publication 73, Your California Seller's Permit",
+      "url": "/formspubs/pub73.pdf"
+    },
+    {
+      "text": "Publication 74, Closing Out Your Account",
+      "url": "/formspubs/pub74/"
+    },
+    {
+      "text": "Publication 77, Out-of-State Sellers: Do You Need to Register with California?",
+      "url": "/formspubs/pub77/"
+    },
+    {
+      "text": "Governor's Office of Business and Economic Development",
+      "url": "https://business.ca.gov/"
+    },
+    {
+      "text": "CalGold",
+      "url": "https://www.calgold.ca.gov/"
+    },
+    {
+      "text": "California Business Portal",
+      "url": "https://calosba.ca.gov/"
+    },
+    {
+      "text": "Tutorial videos",
+      "url": "/video-resources.htm"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Online Services Overview"
+    }
+  ],
+  "response_sha256": "2016eb29a2ef08cbc2b0b1a049313a732b3126defb53b2762c37f2e2e1e4bf90",
+  "captured_at_utc": "2026-12-20T01:32:27Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ca/20261220T013227-2016eb29.json"
+}

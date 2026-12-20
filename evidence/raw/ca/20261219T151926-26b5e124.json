@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "ca",
+  "category": "business filing",
+  "requested_url": "https://www.sos.ca.gov/business-programs/business-entities",
+  "final_url": "https://www.sos.ca.gov/business-programs/business-entities",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "26b5e1241edf744888a55c4c275ccf6e2a30b66cdae64f5a6a3918563473362c",
+  "captured_at_utc": "2026-12-19T15:19:26Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "anti-bot marker: imperva",
+  "capture_id": "evidence/raw/ca/20261219T151926-26b5e124.json"
+}

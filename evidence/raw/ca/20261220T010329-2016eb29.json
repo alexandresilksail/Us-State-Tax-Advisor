@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "ca",
+  "category": "tax",
+  "requested_url": "https://www.cdtfa.ca.gov/services/",
+  "final_url": "https://cdtfa.ca.gov/services/",
+  "redirect_chain": [
+    {
+      "from": "https://www.cdtfa.ca.gov/services/",
+      "status": 301,
+      "to": "https://cdtfa.ca.gov/services/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "2016eb29a2ef08cbc2b0b1a049313a732b3126defb53b2762c37f2e2e1e4bf90",
+  "captured_at_utc": "2026-12-20T01:03:29Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "anti-bot marker: challenge",
+  "capture_id": "evidence/raw/ca/20261220T010329-2016eb29.json"
+}
