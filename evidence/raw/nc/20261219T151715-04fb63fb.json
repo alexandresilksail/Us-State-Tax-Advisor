@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "nc",
+  "category": "business filing",
+  "requested_url": "https://www.sosnc.gov/divisions/business_registration",
+  "final_url": "https://www.sosnc.gov/divisions/business_registration",
+  "redirect_chain": [],
+  "http_status": null,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "",
+  "captured_at_utc": "2026-12-19T15:17:15Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt could not be checked: URLError",
+  "tls_retry": "not-needed",
+  "error": "robots.txt could not be checked: URLError",
+  "capture_id": "evidence/raw/nc/20261219T151715-04fb63fb.json"
+}
