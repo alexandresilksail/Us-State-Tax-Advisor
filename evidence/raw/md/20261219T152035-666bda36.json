@@ -1,0 +1,57 @@
+{
+  "jurisdiction": "md",
+  "category": "business portal",
+  "requested_url": "https://egov.maryland.gov/BusinessExpress",
+  "final_url": "https://egov.maryland.gov/BusinessExpress",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Register Your Business Online | Maryland.gov",
+  "h1": "Registrations & Filings",
+  "meta_description": "Easy online tools to register and start a business in Maryland, register a trade name in Maryland and establish tax accounts in Maryland.",
+  "links": [
+    {
+      "text": "Search for a Business",
+      "url": "/BusinessExpress/EntitySearch/Search"
+    },
+    {
+      "text": "Order Business Documents & Certificates of Status",
+      "url": "/BusinessExpress/EntitySearch/Search"
+    },
+    {
+      "text": "Register a New Business, Trade Name or Tax Account",
+      "url": "/BusinessExpress/UBD/Create"
+    },
+    {
+      "text": "Manage Change, Cancel, Revive and Manage Existing Businesses",
+      "url": "/BusinessExpress/Account/Logon?searchAction=Resolution"
+    },
+    {
+      "text": "File Annual Report & Personal Property Tax Returns, Late Penalty Payments",
+      "url": "/BusinessExpress/Home/GoToPPF"
+    },
+    {
+      "text": "Business FAQs",
+      "url": "/BusinessExpress/Home/faq"
+    },
+    {
+      "text": "» Forgot Username?",
+      "url": "/BusinessExpress/Account/RemindUserName"
+    },
+    {
+      "text": "» Forgot Password?",
+      "url": "https://egov.maryland.gov/Accounts/resetpassword.aspx"
+    },
+    {
+      "text": "Create User Account",
+      "url": "/BusinessExpress/Account/Register"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "666bda36db266a00c3469f37f1d3088f61a88cf229f32d5166e183f2fa3fbb00",
+  "captured_at_utc": "2026-12-19T15:20:35Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/md/20261219T152035-666bda36.json"
+}

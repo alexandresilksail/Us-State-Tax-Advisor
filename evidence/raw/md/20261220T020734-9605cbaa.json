@@ -1,0 +1,139 @@
+{
+  "jurisdiction": "md",
+  "category": "business filing",
+  "requested_url": "https://egov.maryland.gov/BusinessExpress/UBD/Create",
+  "final_url": "https://egov.maryland.gov/BusinessExpress/Account/LogOn?ReturnUrl=%2fBusinessExpress%2fUBD%2fCreate",
+  "redirect_chain": [
+    {
+      "from": "https://egov.maryland.gov/BusinessExpress/UBD/Create",
+      "status": 302,
+      "to": "https://egov.maryland.gov/BusinessExpress/Account/LogOn?ReturnUrl=%2fBusinessExpress%2fUBD%2fCreate"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Register Your Business Online | Maryland.gov",
+  "h1": "Registrations & Filings",
+  "meta_description": "Easy online tools to register and start a business in Maryland, register a trade name in Maryland and establish tax accounts in Maryland.",
+  "links": [
+    {
+      "text": "Business Search",
+      "url": "/BusinessExpress/EntitySearch"
+    },
+    {
+      "text": "Fee Schedule",
+      "url": "/BusinessExpress/Payment/FeesSchedule"
+    },
+    {
+      "text": "What types of businesses can I register online?",
+      "url": "#/"
+    },
+    {
+      "text": "Maryland Department of Assessments and Taxation",
+      "url": "https://dat.maryland.gov/Pages/default.aspx"
+    },
+    {
+      "text": "Can I register or renew a Trade Name online?",
+      "url": "#/"
+    },
+    {
+      "text": "Trademarks and Servicemarks FAQ",
+      "url": "https://sos.maryland.gov/Pages/Trademarks/TrademarkFAQ.aspx"
+    },
+    {
+      "text": "What other filings can I submit online?",
+      "url": "#/"
+    },
+    {
+      "text": "Can I use my own documentation when filing online?",
+      "url": "#/"
+    },
+    {
+      "text": "What changes to my business can I make online?",
+      "url": "#/"
+    },
+    {
+      "text": "Maryland State Department of Assessments and Taxation’s Forms and Applications",
+      "url": "https://dat.maryland.gov/Pages/sdatforms.aspx"
+    },
+    {
+      "text": "Do I need to file an Annual Report?",
+      "url": "#/"
+    },
+    {
+      "text": "Do I need to file a Personal Property Tax Return?",
+      "url": "#/"
+    },
+    {
+      "text": "paper forms",
+      "url": "https://dat.maryland.gov/Pages/sdatforms.aspx"
+    },
+    {
+      "text": "sdat.cscc@maryland.gov",
+      "url": "mailto:sdat.cscc@maryland.gov"
+    },
+    {
+      "text": "sdat.persprop@maryland.gov",
+      "url": "sdat.persprop@maryland.gov"
+    },
+    {
+      "text": "Can I file my Annual Report/Personal Property Tax Return online?",
+      "url": "#/"
+    },
+    {
+      "text": "Download Annual Report and Personal Property Tax Return forms here.",
+      "url": "https://dat.maryland.gov/Pages/sdatforms.aspx#BPP"
+    },
+    {
+      "text": "Can I file my Annual Report/Personal Property Tax Return for prior years?",
+      "url": "#/"
+    },
+    {
+      "text": "Download Annual Report and/or Personal Property Tax Return forms here",
+      "url": "http://www.dat.maryland.gov/Pages/sdatforms.aspx#BPP"
+    },
+    {
+      "text": "online entity search",
+      "url": "/BusinessExpress/EntitySearch/Search"
+    },
+    {
+      "text": "Good Standing Checklist",
+      "url": "https://dat.maryland.gov/Documents/Accessible%20Documents/Charter%20-%20Resource%20Docs/SDAT%20Good%20Standing%20Checklist_0726-A.pdf"
+    },
+    {
+      "text": "Can I pay a late filing penalty online?",
+      "url": "#/"
+    },
+    {
+      "text": "Forfeited status",
+      "url": "https://dat.maryland.gov/businesses/SiteAssets/Pages/default/What%20it%20means%20when%20a%20business%20is%20Not%20in%20Good%20Standing%20or%20Forfeited%20-%20Entity%20Status_1126-A.pdf"
+    },
+    {
+      "text": "State of Maryland Central Collection Unit website",
+      "url": "https://www.velocitypayment.com/vbills/bankofamerica/mdccu/login.go"
+    },
+    {
+      "text": "sdat.forfeiture@maryland.gov",
+      "url": "mailto:sdat.forfeiture@maryland.gov"
+    },
+    {
+      "text": "» Forgot Username?",
+      "url": "/BusinessExpress/Account/RemindUserName"
+    },
+    {
+      "text": "» Forgot Password?",
+      "url": "https://egov.maryland.gov/Accounts/resetpassword.aspx"
+    },
+    {
+      "text": "Create User Account",
+      "url": "/BusinessExpress/Account/Register"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "9605cbaa98da99b5ad05edde9627e223156c438c9dc9b059afae80ac3ec33c43",
+  "captured_at_utc": "2026-12-20T02:07:34Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/md/20261220T020734-9605cbaa.json"
+}

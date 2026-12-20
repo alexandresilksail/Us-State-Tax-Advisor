@@ -1,0 +1,538 @@
+{
+  "jurisdiction": "md",
+  "category": "business portal",
+  "requested_url": "https://egov.maryland.gov/BusinessExpress/Home/faq",
+  "final_url": "https://egov.maryland.gov/BusinessExpress/Home/faq",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Register Your Business Online | Maryland.gov",
+  "h1": "Registrations & Filings Processing Times",
+  "meta_description": "Easy online tools to register and start a business in Maryland, register a trade name in Maryland and establish tax accounts in Maryland.",
+  "links": [
+    {
+      "text": "Business Search",
+      "url": "/BusinessExpress/EntitySearch"
+    },
+    {
+      "text": "Common Filing Questions",
+      "url": "#/"
+    },
+    {
+      "text": "Annual Report/ Personal Property Questions",
+      "url": "#/"
+    },
+    {
+      "text": "Account Questions",
+      "url": "#/"
+    },
+    {
+      "text": "Business Search",
+      "url": "#/"
+    },
+    {
+      "text": "Business Status",
+      "url": "#/"
+    },
+    {
+      "text": "Business Registration",
+      "url": "#/"
+    },
+    {
+      "text": "Filing Amendments",
+      "url": "#/"
+    },
+    {
+      "text": "Fees",
+      "url": "#/"
+    },
+    {
+      "text": "Trade Names",
+      "url": "#/"
+    },
+    {
+      "text": "Ordering Business Documents",
+      "url": "#/"
+    },
+    {
+      "text": "What types of businesses can I register online?",
+      "url": "#/"
+    },
+    {
+      "text": "Maryland Department of Assessments and Taxation",
+      "url": "https://dat.maryland.gov/Pages/default.aspx"
+    },
+    {
+      "text": "Can I register or renew a Trade Name online?",
+      "url": "#/"
+    },
+    {
+      "text": "Trademarks and Servicemarks FAQ",
+      "url": "https://sos.maryland.gov/Pages/Trademarks/TrademarkFAQ.aspx"
+    },
+    {
+      "text": "What other filings can I submit online?",
+      "url": "#/"
+    },
+    {
+      "text": "Can I use my own documentation when filing online?",
+      "url": "#/"
+    },
+    {
+      "text": "What changes to my business can I make online?",
+      "url": "#/"
+    },
+    {
+      "text": "Maryland State Department of Assessments and Taxation’s Forms and Applications",
+      "url": "https://dat.maryland.gov/Pages/sdatforms.aspx"
+    },
+    {
+      "text": "Do I need to file an Annual Report?",
+      "url": "#/"
+    },
+    {
+      "text": "Do I need to file a Personal Property Tax Return?",
+      "url": "#/"
+    },
+    {
+      "text": "paper forms",
+      "url": "https://dat.maryland.gov/Pages/sdatforms.aspx"
+    },
+    {
+      "text": "sdat.cscc@maryland.gov",
+      "url": "mailto:sdat.cscc@maryland.gov"
+    },
+    {
+      "text": "sdat.persprop@maryland.gov",
+      "url": "sdat.persprop@maryland.gov"
+    },
+    {
+      "text": "Can I file my Annual Report/Personal Property Tax Return for prior years?",
+      "url": "#/"
+    },
+    {
+      "text": "Download Annual Report and/or Personal Property Tax Return forms here",
+      "url": "http://www.dat.maryland.gov/Pages/sdatforms.aspx#BPP"
+    },
+    {
+      "text": "sdat.charterhelp@maryland.gov",
+      "url": "mailto:sdat.charterhelp@maryland.gov"
+    },
+    {
+      "text": "How do I start an Annual Report/Personal Property Tax Return?",
+      "url": "#/"
+    },
+    {
+      "text": "How do I know if I am eligible to file an Annual Report/Personal Property Tax Return online?",
+      "url": "#/"
+    },
+    {
+      "text": "download Annual Report/Personal Property Tax forms",
+      "url": "http://dat.maryland.gov/Pages/sdatforms.aspx#BPP"
+    },
+    {
+      "text": "How do I access or pay for an Annual Report filing that I already started?",
+      "url": "#/"
+    },
+    {
+      "text": "Can I file my Annual Report/Personal Property Tax Return online but mail in a check?",
+      "url": "#/"
+    },
+    {
+      "text": "sdat.persprop@maryland.gov",
+      "url": "mailto:sdat.persprop@maryland.gov"
+    },
+    {
+      "text": "Why am I not prompted to complete the Personal Property portion of my Annual Report?",
+      "url": "#/"
+    },
+    {
+      "text": "The Owner or Officer did not receive the email with the link to review an Annual Report. What do I do?",
+      "url": "#/"
+    },
+    {
+      "text": "How do I find out the status of my submitted Annual Report/Personal Property Tax Return?",
+      "url": "#/"
+    },
+    {
+      "text": "What if I am both the preparer (agent) and the corporate officer for my business?",
+      "url": "#/"
+    },
+    {
+      "text": "The Owner sent the Annual Report/Personal Property filing back to me in error. What should I do?",
+      "url": "#/"
+    },
+    {
+      "text": "Can I pay a late filing penalty using Maryland Business Express?",
+      "url": "#/"
+    },
+    {
+      "text": "logged into your Maryland Business Express account",
+      "url": "/BusinessExpress/"
+    },
+    {
+      "text": "Forfeited status",
+      "url": "https://dat.maryland.gov/businesses/SiteAssets/Pages/default/What%20it%20means%20when%20a%20business%20is%20Not%20in%20Good%20Standing%20or%20Forfeited%20-%20Entity%20Status_1126-A.pdf"
+    },
+    {
+      "text": "State of Maryland Central Collection Unit website",
+      "url": "https://www.velocitypayment.com/vbills/bankofamerica/mdccu/login.go"
+    },
+    {
+      "text": "sdat.forfeiture@maryland.gov",
+      "url": "mailto:sdat.forfeiture@maryland.gov"
+    },
+    {
+      "text": "Can I amend a previously submitted Annual Report/Personal Property Tax Return?",
+      "url": "#/"
+    },
+    {
+      "text": "Paper forms are available here.",
+      "url": "https://dat.maryland.gov/Pages/sdatforms.aspx"
+    },
+    {
+      "text": "I forgot my username and/or password. What do I do?",
+      "url": "#/"
+    },
+    {
+      "text": "enter your email address here",
+      "url": "/BusinessExpress/Account/RemindUserName"
+    },
+    {
+      "text": "reset your password here",
+      "url": "https://egov.maryland.gov/Accounts/help/password"
+    },
+    {
+      "text": "How do I delete my account and create a new one?",
+      "url": "#/"
+    },
+    {
+      "text": "Create a new account here",
+      "url": "/BusinessExpress/Account/Register"
+    },
+    {
+      "text": "How do I change the account holder name on my account?",
+      "url": "#/"
+    },
+    {
+      "text": "Do I need to create a user account for each entity that I create and/or manage?",
+      "url": "#/"
+    },
+    {
+      "text": "I can’t find my business when I am logged in to my user account in Maryland Business Express. What do I do?",
+      "url": "#/"
+    },
+    {
+      "text": "search for your business",
+      "url": "/BusinessExpress/EntitySearch"
+    },
+    {
+      "text": "I have not heard back on a filing submission. How do I find out the status of my transaction?",
+      "url": "#/"
+    },
+    {
+      "text": "Click here to see current processing times for submitted filings.",
+      "url": "/BusinessExpress/Home/ProcessingTimes"
+    },
+    {
+      "text": "SDAT.CharterHelp@Maryland.gov",
+      "url": "mailto:SDAT.CharterHelp@Maryland.gov"
+    },
+    {
+      "text": "My business is not in Good Standing. What do I do now?",
+      "url": "#/"
+    },
+    {
+      "text": "Business Entity Search",
+      "url": "/BusinessExpress/EntitySearch/Search"
+    },
+    {
+      "text": "› What does it mean that a business entity is not in good standing or forfeited?",
+      "url": "https://dat.maryland.gov/businesses/SiteAssets/Pages/default/What%20it%20means%20when%20a%20business%20is%20Not%20in%20Good%20Standing%20or%20Forfeited%20-%20Entity%20Status_1126-A.pdf"
+    },
+    {
+      "text": "› Frequently Asked Forfeiture Questions",
+      "url": "https://dat.maryland.gov/businesses/Pages/Frequently-Asked-Forfeiture-Questions.aspx"
+    },
+    {
+      "text": "› Maintain Good Standing Status",
+      "url": "https://businessexpress.maryland.gov/manage/maintain-good-standing-status"
+    },
+    {
+      "text": "› End, Cancel, or Revive a Business",
+      "url": "#/"
+    },
+    {
+      "text": "Articles of Revival for the Charter of a Maryland Corporation",
+      "url": "#/"
+    },
+    {
+      "text": "Articles or Certificate of Reinstatement for an LLC, LLP, or LP",
+      "url": "#/"
+    },
+    {
+      "text": "can be obtained from the Department’s website",
+      "url": "https://dat.maryland.gov/Pages/sdatforms.aspx"
+    },
+    {
+      "text": "free PDF reader",
+      "url": "https://acrobat.adobe.com/us/en/acrobat/pdf-reader.html"
+    },
+    {
+      "text": "SDAT.charterhelp@maryland.gov",
+      "url": "mailto:SDAT.charterhelp@maryland.gov"
+    },
+    {
+      "text": "Where do I go for resources on how to plan, register, manage, and grow my business?",
+      "url": "#/"
+    },
+    {
+      "text": "Maryland Business Express resources website",
+      "url": "https://businessexpress.maryland.gov"
+    },
+    {
+      "text": "How do I register my business?",
+      "url": "#/"
+    },
+    {
+      "text": "Does the creation of a Sole Proprietorship or General Partnership automatically create a Trade Name for my business?",
+      "url": "#/"
+    },
+    {
+      "text": "Is the creation of a Sole Proprietorship/General Partnership the same as creating a Maryland LLC?",
+      "url": "#/"
+    },
+    {
+      "text": "Maryland Business Express: Choose a Business Structure",
+      "url": "https://businessexpress.maryland.gov/plan/choose-business-structure"
+    },
+    {
+      "text": "Small Business Administration: Choose a business structure",
+      "url": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure"
+    },
+    {
+      "text": "Can I edit a filing that I have already submitted?",
+      "url": "#/"
+    },
+    {
+      "text": "Can I re-submit a filing that has been refunded?",
+      "url": "#/"
+    },
+    {
+      "text": "Is the Department ID the same as a Tax ID or EIN (Employer Identification Number)?",
+      "url": "#/"
+    },
+    {
+      "text": "Click here for more information.",
+      "url": "https://dat.maryland.gov/businesses/Pages/Tax-ID-Numbers-or-FEIN.aspx"
+    },
+    {
+      "text": "Can I decide to process my filing faster after submission?",
+      "url": "#/"
+    },
+    {
+      "text": "Fee Schedule",
+      "url": "/BusinessExpress/Payment/FeesSchedule"
+    },
+    {
+      "text": "How do I make changes or file amendments to a current business?",
+      "url": "#/"
+    },
+    {
+      "text": "› Manage an Existing Business",
+      "url": "#/"
+    },
+    {
+      "text": "Articles of Amendment for a Corporation",
+      "url": "#/"
+    },
+    {
+      "text": "Articles of Amendment for a Maryland LLC",
+      "url": "#/"
+    },
+    {
+      "text": "Certificate of Correction",
+      "url": "#/"
+    },
+    {
+      "text": "Articles Supplementary",
+      "url": "#/"
+    },
+    {
+      "text": "Articles of Merger",
+      "url": "#/"
+    },
+    {
+      "text": "Articles of Amendment and Restatement",
+      "url": "#/"
+    },
+    {
+      "text": "Articles of Restatement",
+      "url": "#/"
+    },
+    {
+      "text": "› Foreign (non-Maryland) Businesses",
+      "url": "#/"
+    },
+    {
+      "text": "Certificate of Cancellation of a Foreign LLC",
+      "url": "#/"
+    },
+    {
+      "text": "Foreign Corp Requalification",
+      "url": "#/"
+    },
+    {
+      "text": "Foreign LLC Re-registration",
+      "url": "#/"
+    },
+    {
+      "text": "Maryland State Department of Assessments and Taxation’s Forms and Applications page",
+      "url": "https://dat.maryland.gov/Pages/sdatforms.aspx"
+    },
+    {
+      "text": "How do I know if my Resolution has been completed?",
+      "url": "#/"
+    },
+    {
+      "text": "How do I Renew my Trade Name?",
+      "url": "#/"
+    },
+    {
+      "text": "How do I file a Trade Name Amendment?",
+      "url": "#/"
+    },
+    {
+      "text": "Download the Trade Name Amendment form and instructions here.",
+      "url": "https://dat.maryland.gov/Documents/Accessible%20Documents/Charter%20-%20Make%20Changes%20to%20an%20Existing%20Business/Trade%20Name%20Amendment%20form%20and%20instructions_0326-A.pdf"
+    },
+    {
+      "text": "Click here for instructions regarding drop box submissions.",
+      "url": "https://dat.maryland.gov/businesses/Pages/default.aspx"
+    },
+    {
+      "text": "sdat.tradenamehelp@maryland.gov",
+      "url": "mailto:sdat.tradenamehelp@maryland.gov"
+    },
+    {
+      "text": "How can I cancel or change my Sole Proprietorship/ General Partnership online?",
+      "url": "#/"
+    },
+    {
+      "text": "How do I add members to my LLC?",
+      "url": "#/"
+    },
+    {
+      "text": "What are the fees for registering or amending a business, filing an Annual Report, or ordering documents?",
+      "url": "#/"
+    },
+    {
+      "text": "Fee Schedule for fees associated with Maryland Business Express Filings",
+      "url": "/BusinessExpress/Payment/FeesSchedule"
+    },
+    {
+      "text": "Is there a non-expedited option for online filings?",
+      "url": "#/"
+    },
+    {
+      "text": "current fee schedule",
+      "url": "/BusinessExpress/Payment/FeesSchedule"
+    },
+    {
+      "text": "Is a Trade Name different from the legal name of the business?",
+      "url": "#/"
+    },
+    {
+      "text": "Do I need to register a Trade Name?",
+      "url": "#/"
+    },
+    {
+      "text": "Trademarks and Servicemarks FAQ.",
+      "url": "https://sos.maryland.gov/Pages/Trademarks/TrademarkFAQ.aspx"
+    },
+    {
+      "text": "Do I have to register my business before I register my trade name?",
+      "url": "#/"
+    },
+    {
+      "text": "change in the statute",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0181?ys=2021RS"
+    },
+    {
+      "text": "How long will my Trade Name be valid for?",
+      "url": "#/"
+    },
+    {
+      "text": "Renew your Trade Name here.",
+      "url": "/BusinessExpress/EntitySearch/Search?searchAction=TradeNameRenewal"
+    },
+    {
+      "text": "How do I file a Trade Name?",
+      "url": "#/"
+    },
+    {
+      "text": "Account Home",
+      "url": "/BusinessExpress/Home/Filings"
+    },
+    {
+      "text": "Maryland Business Express Demo",
+      "url": "https://egov.maryland.gov/preview/mdi/businessexpress/demo/index.html"
+    },
+    {
+      "text": "How do I notify SDAT of changes to the business that uses Trade Name?",
+      "url": "#/"
+    },
+    {
+      "text": "Download the Trade Name Amendment form here.",
+      "url": "https://dat.maryland.gov/Documents/Accessible%20Documents/Charter%20-%20Make%20Changes%20to%20an%20Existing%20Business/Trade%20Name%20Amendment%20form%20and%20instructions_0326-A.pdf"
+    },
+    {
+      "text": "What do I do if the Trade Name location changes?",
+      "url": "#/"
+    },
+    {
+      "text": "Trade Name Amendment",
+      "url": "https://dat.maryland.gov/Documents/Accessible%20Documents/Charter%20-%20Make%20Changes%20to%20an%20Existing%20Business/Trade%20Name%20Amendment%20form%20and%20instructions_0326-A.pdf"
+    },
+    {
+      "text": "Are there special requirements for registering a Trade Name for a home improvement company?",
+      "url": "#/"
+    },
+    {
+      "text": "How do I order business documents?",
+      "url": "#/"
+    },
+    {
+      "text": "Business Entity Search",
+      "url": "/BusinessExpress/EntitySearch"
+    },
+    {
+      "text": "How do I order a certificate of status for my Sole Proprietorship/ General Partnership or Trade Name?",
+      "url": "#/"
+    },
+    {
+      "text": "sdat.goodstanding@maryland.gov",
+      "url": "mailto:sdat.goodstanding@maryland.gov"
+    },
+    {
+      "text": "Back",
+      "url": "javascript:history.go(-1)"
+    },
+    {
+      "text": "Close",
+      "url": "#"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Processing Times"
+    }
+  ],
+  "response_sha256": "b25317583aaddd1b272328cbfbd7a59d57f9011f9c6fd7f7332e6af8e8a6e088",
+  "captured_at_utc": "2026-12-20T02:07:47Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/md/20261220T020747-b2531758.json"
+}

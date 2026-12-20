@@ -1,0 +1,45 @@
+{
+  "jurisdiction": "md",
+  "category": "business filing",
+  "requested_url": "https://egov.maryland.gov/BusinessExpress/EntitySearch/Search",
+  "final_url": "https://egov.maryland.gov/BusinessExpress/EntitySearch/Search",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Register Your Business Online | Maryland.gov",
+  "h1": "Business Entity Search",
+  "meta_description": "Easy online tools to register and start a business in Maryland, register a trade name in Maryland and establish tax accounts in Maryland.",
+  "links": [
+    {
+      "text": "Business Search",
+      "url": "/BusinessExpress/EntitySearch"
+    },
+    {
+      "text": "How do I reinstate my business?",
+      "url": "https://dat.maryland.gov/businesses/SiteAssets/Pages/default/What%20it%20means%20when%20a%20business%20is%20Not%20in%20Good%20Standing%20or%20Forfeited%20-%20Entity%20Status_1126-A.pdf"
+    },
+    {
+      "text": "sdat.goodstanding@maryland.gov",
+      "url": "mailto:sdat.goodstanding@maryland.gov"
+    },
+    {
+      "text": "sdat.charterhelp@maryland.gov",
+      "url": "mailto:sdat.charterhelp@maryland.gov"
+    },
+    {
+      "text": "sdat.tradenamehelp@maryland.gov",
+      "url": "mailto:sdat.tradenamehelp@maryland.gov"
+    },
+    {
+      "text": "Back",
+      "url": "javascript:history.go(-1)"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "853f0d3f8a6ae9c00bae3bf8c151180ebecd451d971b1f088d2e9ee8e025547d",
+  "captured_at_utc": "2026-12-20T02:07:30Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/md/20261220T020730-853f0d3f.json"
+}
