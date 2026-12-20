@@ -1,0 +1,254 @@
+{
+  "jurisdiction": "tn",
+  "category": "tax",
+  "requested_url": "https://www.comptroller.tn.gov/",
+  "final_url": "https://www.comptroller.tn.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Comptroller of the Treasury - Comptroller.TN.gov",
+  "h1": "Comptroller of the Treasury Home",
+  "meta_description": "Tennessee Comptroller of the Treasury - Comptroller.TN.gov",
+  "links": [
+    {
+      "text": "Print This Page",
+      "url": "javascript:window.print();"
+    },
+    {
+      "text": "Go to Home | Tennessee Comptroller of the Treasury",
+      "url": "/"
+    },
+    {
+      "text": "About Us",
+      "url": "/about-us.html"
+    },
+    {
+      "text": "Comptroller of the Treasury Jason E. Mumpower",
+      "url": "/about-us/jason-mumpower.html"
+    },
+    {
+      "text": "Comptroller Emeritus Justin P. Wilson",
+      "url": "/about-us/meet-the-comptroller-of-the-treasury.html"
+    },
+    {
+      "text": "Learn About Our Office",
+      "url": "/about-us/learn-about-our-office.html"
+    },
+    {
+      "text": "Public Records Requests",
+      "url": "/about-us/public-records-requests.html"
+    },
+    {
+      "text": "Office Functions",
+      "url": "/office-functions.html"
+    },
+    {
+      "text": "State Audit",
+      "url": "/office-functions/state-audit.html"
+    },
+    {
+      "text": "Local Government Audit",
+      "url": "/office-functions/la.html"
+    },
+    {
+      "text": "Investigations",
+      "url": "/office-functions/investigations.html"
+    },
+    {
+      "text": "Property Assessments",
+      "url": "/office-functions/pa.html"
+    },
+    {
+      "text": "State Assessed Properties",
+      "url": "/office-functions/state-assessed-properties.html"
+    },
+    {
+      "text": "State Government Finance",
+      "url": "/office-functions/sgf.html"
+    },
+    {
+      "text": "Local Government Finance",
+      "url": "/office-functions/lgf.html"
+    },
+    {
+      "text": "Research and Education Accountability",
+      "url": "/office-functions/research-and-education-accountability.html"
+    },
+    {
+      "text": "Health Provider Review",
+      "url": "/office-functions/hpr.html"
+    },
+    {
+      "text": "Open Records Counsel",
+      "url": "/office-functions/open-records-counsel.html"
+    },
+    {
+      "text": "Small Business Advocate",
+      "url": "/office-functions/small-business-advocate.html"
+    },
+    {
+      "text": "Higher Education Resource Officer",
+      "url": "/office-functions/hero.html"
+    },
+    {
+      "text": "Boards",
+      "url": "/boards.html"
+    },
+    {
+      "text": "State Board of Equalization",
+      "url": "/boards/state-board-of-equalization.html"
+    },
+    {
+      "text": "State Funding Board",
+      "url": "/boards/tennessee-state-funding-board.html"
+    },
+    {
+      "text": "Tennessee Local Development Authority",
+      "url": "/boards/tennessee-local-development-authority.html"
+    },
+    {
+      "text": "Tennessee State School Bond Authority",
+      "url": "/boards/tennessee-state-school-bond-authority.html"
+    },
+    {
+      "text": "State Energy Policy Council",
+      "url": "/boards/sepc.html"
+    },
+    {
+      "text": "Tennessee Board of Utility Regulation",
+      "url": "/boards/utilities.html"
+    },
+    {
+      "text": "Tennessee Transportation Financing Authority",
+      "url": "/boards/tennessee-transportation-financing-authority.html"
+    },
+    {
+      "text": "Joint Capital Tourism Board",
+      "url": "/boards/jctb.html"
+    },
+    {
+      "text": "Find a Report",
+      "url": "/advanced-search.html"
+    },
+    {
+      "text": "Maps",
+      "url": "/maps.html"
+    },
+    {
+      "text": "Careers",
+      "url": "/careers.html"
+    },
+    {
+      "text": "News",
+      "url": "/news.html"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/contact-us.html"
+    },
+    {
+      "text": "Go to Search",
+      "url": ""
+    },
+    {
+      "text": "Top Workplace in the USA The Comptroller's Office is one of the nation's best places to work according to USA Today!",
+      "url": "/careers.html"
+    },
+    {
+      "text": "Mapping Tennessee Comptroller Investigations Click below to view an interactive map detailing our investigations of fraud, waste, and abuse.",
+      "url": "/office-functions/investigations/mapping-tennessee-investigations.html"
+    },
+    {
+      "text": "Online Utility Training The Comptroller's Office now offers free online utility training for board members who oversee a water and/or wastewater system.",
+      "url": "/boards/utilities/utility-training/online-utility-training.html"
+    },
+    {
+      "text": "Make Government Work Better.",
+      "url": "https://www.youtube.com/watch?v=LNbVk6y01t8"
+    },
+    {
+      "text": "Tennessee Property Assessment Data",
+      "url": "https://assessment.cot.tn.gov/RE_Assessment/"
+    },
+    {
+      "text": "Find an Audit or Report",
+      "url": "/advanced-search.html"
+    },
+    {
+      "text": "Office of Open Records Counsel Inquiry",
+      "url": "/office-functions/open-records-counsel/submit-an-inquiry.html"
+    },
+    {
+      "text": "Where the Money Goes",
+      "url": "/office-functions/la/e-services/tag-tableau.html"
+    },
+    {
+      "text": "Investor Updates",
+      "url": "/office-functions/sgf/investor-information/investor-updates.html"
+    },
+    {
+      "text": "COVID Exemption",
+      "url": "https://comptroller.tn.gov/covidexemption.html"
+    },
+    {
+      "text": "Report Fraud, Waste, & Abuse",
+      "url": "/office-functions/investigations/fraud-waste-and-abuse.html"
+    },
+    {
+      "text": "Christmas Eve",
+      "url": "/events/2026/12/24/christmas-eve.html"
+    },
+    {
+      "text": "Christmas Day",
+      "url": "/events/2026/12/25/christmas-day.html"
+    },
+    {
+      "text": "New Year's Eve",
+      "url": "/events/2026/12/31/new-year-s-eve-.html"
+    },
+    {
+      "text": "View All Events",
+      "url": "/events.html"
+    },
+    {
+      "text": "Joint Capital Tourism Board Determines $124.7 Million in Excess Revenues to Support Tourism in Nashville",
+      "url": "/news/2026/12/14/joint-capital-tourism-board-determines--124-7-million--in-excess-revenues-to-support-tourism-in-nashvi.html"
+    },
+    {
+      "text": "Former West Tennessee Criminal Investigators Association Treasurer Indicted After Misappropriating More Than $25,000",
+      "url": "/news/2026/12/2/former-west-tennessee-criminal-investigators-association-treasurer-indicted-after-misappropriating-more-than--25-000.html"
+    },
+    {
+      "text": "Former Tullahoma Elementary School PTO President Misappropriated More Than $57,000",
+      "url": "/news/2026/11/16/former-tullahoma-elementary-school-pto-president--misappropriated-more-than--57-000.html"
+    },
+    {
+      "text": "Former Tennessee Tech Fraternity Alumni Treasurer Indicted After Misappropriating More Than $214,000",
+      "url": "/news/2026/9/29/former-tennessee-tech-fraternity-alumni-treasurer-indicted-after-misappropriating-more-than--214-000.html"
+    },
+    {
+      "text": "Former Siam Utility District Office Manager Indicted After Receiving Nearly $100,000 in Unauthorized and Questionable Compensation",
+      "url": "/news/2026/9/30/former-siam-utility-district-office-manager-indicted-after-receiving-nearly--100-000-in-unauthorized-and-questionable-compensation.html"
+    },
+    {
+      "text": "Comptroller Announces Inaugural Financial Excellence Award Winners",
+      "url": "/news/2026/9/30/comptroller-announces-inaugural-financial-excellence-award-winners.html"
+    },
+    {
+      "text": "View All News",
+      "url": "/news.html"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Comptroller of the Treasury Home"
+    }
+  ],
+  "response_sha256": "8a913f927b4170168dfa513ea6037f0358ab2c16e16083736d16378272b2279a",
+  "captured_at_utc": "2026-12-20T02:07:19Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/tn/20261220T020719-8a913f92.json"
+}

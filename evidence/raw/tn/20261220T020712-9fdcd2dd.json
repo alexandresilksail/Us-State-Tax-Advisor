@@ -1,0 +1,133 @@
+{
+  "jurisdiction": "tn",
+  "category": "business filing",
+  "requested_url": "https://sos.tn.gov/businesses",
+  "final_url": "https://sos.tn.gov/businesses",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Businesses | Tennessee Secretary of State",
+  "h1": "Businesses",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Businesses",
+      "url": "/businesses"
+    },
+    {
+      "text": "Charities",
+      "url": "/charities"
+    },
+    {
+      "text": "Civics",
+      "url": "/civics"
+    },
+    {
+      "text": "Elections",
+      "url": "/elections"
+    },
+    {
+      "text": "Publications",
+      "url": "/publications"
+    },
+    {
+      "text": "Library & Archives",
+      "url": "/tsla"
+    },
+    {
+      "text": "Safe At Home",
+      "url": "/SafeAtHome"
+    },
+    {
+      "text": "TBAT",
+      "url": "https://tbat.tnsos.gov/"
+    },
+    {
+      "text": "Hearings",
+      "url": "/apd"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/contact"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/newsroom/pages/contact-us-tennessee-secretary-state"
+    },
+    {
+      "text": "Library & Archives Visitor Information",
+      "url": "/tsla/plan-your-visit"
+    },
+    {
+      "text": "About the Secretary of State's Office",
+      "url": "/newsroom/pages/about-tennessee-secretary-states-office"
+    },
+    {
+      "text": "Secretary of State Bio",
+      "url": "/newsroom/pages/about-our-leadership"
+    },
+    {
+      "text": "Secretary of State Newsroom",
+      "url": "/newsroom"
+    },
+    {
+      "text": "Sign up for Email Updates",
+      "url": "/newsroom/pages/sign-email-updates"
+    },
+    {
+      "text": "Administrative Hearings",
+      "url": "/apd"
+    },
+    {
+      "text": "Business Services",
+      "url": "/businesses"
+    },
+    {
+      "text": "Charitable Solicitations and Gaming",
+      "url": "/charities"
+    },
+    {
+      "text": "Human Resources",
+      "url": "/hr"
+    },
+    {
+      "text": "Records Management",
+      "url": "/rmd"
+    },
+    {
+      "text": "Tennessee General Assembly",
+      "url": "https://capitol.tn.gov/"
+    },
+    {
+      "text": "Bureau of Ethics and Campaign Finance",
+      "url": "https://www.tn.gov/tref/"
+    },
+    {
+      "text": "Tennessee Code Unannotated",
+      "url": "http://www.lexisnexis.com/hottopics/tncode/"
+    },
+    {
+      "text": "State Comptroller",
+      "url": "https://www.comptroller.tn.gov/"
+    },
+    {
+      "text": "State Treasurer",
+      "url": "https://treasury.tn.gov/"
+    },
+    {
+      "text": "Title VI Information",
+      "url": "/TitleVI"
+    },
+    {
+      "text": "Public Records Policy and Records Request Form",
+      "url": "/newsroom/services/public-records-policy"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "9fdcd2dd82b441cb94960f39feed591fb9a5ebe0cc1ac82fb89e5be6f46918d9",
+  "captured_at_utc": "2026-12-20T02:07:12Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/tn/20261220T020712-9fdcd2dd.json"
+}
