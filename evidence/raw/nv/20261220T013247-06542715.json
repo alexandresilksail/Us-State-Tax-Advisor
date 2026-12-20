@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "nv",
+  "category": "business portal",
+  "requested_url": "https://www.nv.gov/",
+  "final_url": "https://www.nv.gov/",
+  "redirect_chain": [],
+  "http_status": null,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "",
+  "captured_at_utc": "2026-12-20T01:32:47Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt disallows this path",
+  "tls_retry": "not-needed",
+  "error": "robots.txt disallows this path",
+  "capture_id": "evidence/raw/nv/20261220T013247-06542715.json"
+}
