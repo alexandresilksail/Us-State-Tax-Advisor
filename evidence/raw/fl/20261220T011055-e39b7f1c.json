@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "fl",
+  "category": "tax",
+  "requested_url": "https://floridarevenue.com/Pages/forms_index.aspx",
+  "final_url": "https://floridarevenue.com/Pages/forms_index.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Florida Dept. of Revenue - ​​​​Forms and Publications",
+  "h1": "Forms and Publications",
+  "meta_description": "Florida Department of Revenue - The Florida Department of Revenue has three primary lines of business: (1) Administer tax law for 36 taxes and fees, processing nearly $37.5 billion and more than 10 million tax filings annually; (2) Enforce child support law on behalf of about 1,025,000 children with $1.26 billion collected in FY 06/07; (3) Oversee property tax administration involving 10.9 million parcels of property worth $2.4 trillion.",
+  "links": [],
+  "headings": [],
+  "response_sha256": "e39b7f1cb855795213e33d51d97b20b3cd99ff71b4027d1be4a56a64f68431b1",
+  "captured_at_utc": "2026-12-20T01:10:55Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261220T011055-e39b7f1c.json"
+}

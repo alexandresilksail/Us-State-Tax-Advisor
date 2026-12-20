@@ -1,0 +1,70 @@
+{
+  "jurisdiction": "fl",
+  "category": "industry regulator",
+  "requested_url": "https://floridarevenue.com/taxes/compliance/Pages/ablicenseapproval.aspx",
+  "final_url": "https://floridarevenue.com/taxes/compliance/Pages/ablicenseapproval.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Florida Dept. of Revenue - Alcoholic Beverage License Approvals Alcoholic Beverage License Approvals",
+  "h1": "Alcoholic Beverage License Approvals",
+  "meta_description": "Florida Department of Revenue - The Florida Department of Revenue has three primary lines of business: (1) Administer tax law for 36 taxes and fees, processing nearly $37.5 billion and more than 10 million tax filings annually; (2) Enforce child support law on behalf of about 1,025,000 children with $1.26 billion collected in FY 06/07; (3) Oversee property tax administration involving 10.9 million parcels of property worth $2.4 trillion.",
+  "links": [
+    {
+      "text": "Privacy Notice - Disclaimer",
+      "url": "/Pages/privacy.aspx"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/taxes/Pages/gta_contact.aspx"
+    },
+    {
+      "text": "Alcoholic Beverage and Tobacco Products Reporting",
+      "url": "/taxes/compliance/Pages/wholesale_reporting.aspx"
+    },
+    {
+      "text": "Florida Wholesaler/Distributor Reporting System",
+      "url": "/taxes/eservices/Pages/abtlogin.aspx"
+    },
+    {
+      "text": "Import File Information for Taxpayers",
+      "url": "/taxes/eservices/Pages/importinfo.aspx"
+    },
+    {
+      "text": "Taxes and Fees or Refunds",
+      "url": "/taxes/taxesfees/Pages/default.aspx"
+    },
+    {
+      "text": "Division of Alcoholic Beverages and Tobacco",
+      "url": "http://www.myfloridalicense.com/DBPR/alcoholic-beverages-and-tobacco/"
+    },
+    {
+      "text": "Open My Florida Business",
+      "url": "http://www.myfloridalicense.com/DBPR/"
+    },
+    {
+      "text": "Account Registration",
+      "url": "/taxes/eservices/Pages/registration.aspx"
+    },
+    {
+      "text": "GTA_Beverage_License_Approval@floridarevenue.com",
+      "url": "mailto:GTA_Beverage_License_Approval@floridarevenue.com"
+    },
+    {
+      "text": "taxpayer service center",
+      "url": "/taxes/Pages/servicecenters.aspx"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Alcoholic Beverage License Approvals"
+    }
+  ],
+  "response_sha256": "3a41e350624ced5305511102458a88b0d03f037d1858bc4b0ed68ba37e685be8",
+  "captured_at_utc": "2026-12-20T01:07:27Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261220T010727-3a41e350.json"
+}

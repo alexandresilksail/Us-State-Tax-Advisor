@@ -1,0 +1,214 @@
+{
+  "jurisdiction": "fl",
+  "category": "tax",
+  "requested_url": "https://floridarevenue.com/taxes/taxesfees/Pages/fuel.aspx",
+  "final_url": "https://floridarevenue.com/taxes/taxesfees/Pages/fuel.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Florida Dept. of Revenue - Fuel Tax Florida ​Fuel Tax​​​​​",
+  "h1": "Florida ​Fuel Tax​​​​​",
+  "meta_description": "Florida Department of Revenue - The Florida Department of Revenue has three primary lines of business: (1) Administer tax law for 36 taxes and fees, processing nearly $37.5 billion and more than 10 million tax filings annually; (2) Enforce child support law on behalf of about 1,025,000 children with $1.26 billion collected in FY 06/07; (3) Oversee property tax administration involving 10.9 million parcels of property worth $2.4 trillion.",
+  "links": [
+    {
+      "text": "Privacy Notice - Disclaimer",
+      "url": "/Pages/privacy.aspx"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/taxes/Pages/gta_contact.aspx"
+    },
+    {
+      "text": "Tax Distributio​n Data",
+      "url": "/DataPortal/Pages/TaxResearch.aspx#ui-id-1"
+    },
+    {
+      "text": "Taxes and Fees or Refunds",
+      "url": "/taxes/taxesfees/Pages/default.aspx"
+    },
+    {
+      "text": "Update Account Information",
+      "url": "https://taxapp.floridarevenue.com/TaxInquiry/"
+    },
+    {
+      "text": "Fuel and Pollutant Taxes Forms and Publications",
+      "url": "/Pages/forms_index.aspx#fuel"
+    },
+    {
+      "text": "Fuel Tax Frequently Asked Questions",
+      "url": "/faq/Pages/FAQSearch.aspx?Cat=4&Subcat=35"
+    },
+    {
+      "text": "Tax Information Publications",
+      "url": "/taxes/tips/Pages/default.aspx"
+    },
+    {
+      "text": "Tax Law Library",
+      "url": "/TaxLaw/Pages/results.aspx"
+    },
+    {
+      "text": "Florida Department of Highway Safety and Motor Vehicles - International Fuel Tax Agreement",
+      "url": "https://www.flhsmv.gov/driver-licenses-id-cards/commercial-motor-vehicle-drivers/international-fuel-tax-agreement/"
+    },
+    {
+      "text": "Florida Department of Highway Safety and Motor Vehicles - International Registration Plan",
+      "url": "https://www.flhsmv.gov/driver-licenses-id-cards/commercial-motor-vehicle-drivers/international-registration-plan/"
+    },
+    {
+      "text": "Florida Department of Environmental Protection Storage Tank​​ Contaminated Facility Name and Address Search",
+      "url": "https://prodapps.dep.state.fl.us/www_stcm/reports/Stcm02"
+    },
+    {
+      "text": "Internal Revenue Service - Terminal Control Number/Terminal Locations Directory",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/terminal-control-number-tcn-terminal-locations-directory"
+    },
+    {
+      "text": "Blender",
+      "url": "/taxes/taxesfees/Pages/blender.aspx"
+    },
+    {
+      "text": "Exporter",
+      "url": "/taxes/taxesfees/Pages/exporter.aspx"
+    },
+    {
+      "text": "Local Government User",
+      "url": "/taxes/taxesfees/Pages/local_government_user.aspx"
+    },
+    {
+      "text": "Mass Transit System Provider",
+      "url": "/taxes/taxesfees/Pages/mass_transit.aspx"
+    },
+    {
+      "text": "Petroleum Carrier",
+      "url": "/taxes/taxesfees/Pages/petroleum_carrier.aspx"
+    },
+    {
+      "text": "Pollutants",
+      "url": "/taxes/taxesfees/Pages/pollutants.aspx"
+    },
+    {
+      "text": "Retail Dealer and Reseller",
+      "url": "/taxes/taxesfees/Pages/dealers_resellers.aspx"
+    },
+    {
+      "text": "Retailer of Natural Gas Fuels",
+      "url": "/taxes/taxesfees/Pages/retailer_natural_gas_fuels.aspx"
+    },
+    {
+      "text": "Terminal Operator",
+      "url": "/taxes/taxesfees/Pages/terminal_operator.aspx"
+    },
+    {
+      "text": "Terminal Supplier",
+      "url": "/taxes/taxesfees/Pages/terminal_supplier.aspx"
+    },
+    {
+      "text": "Wholesaler/Importer",
+      "url": "/taxes/taxesfees/Pages/wholesaler_importer.aspx"
+    },
+    {
+      "text": "Registration Package for Motor Fuel and/or Pollutants Registrants (Form GT-400401 )",
+      "url": "/Forms_library/current/gt400401.pdf"
+    },
+    {
+      "text": "update your account online",
+      "url": "https://taxapp.floridarevenue.com/TaxInquiry"
+    },
+    {
+      "text": "Florida Temporary Fuel Tax Application (Form DR-156T )",
+      "url": "/Forms_library/current/dr156t.pdf"
+    },
+    {
+      "text": "motor_fuel@floridarevenue.com",
+      "url": "mailto:motor_fuel@floridarevenue.com"
+    },
+    {
+      "text": "Wholesaler/Importer Fuel Tax Return (Form DR-309632 )",
+      "url": "/Forms_library/current/dr309632.pdf"
+    },
+    {
+      "text": "Petroleum Carrier Information Return (Form DR-309637 )",
+      "url": "/Forms_library/current/dr309637.pdf"
+    },
+    {
+      "text": "Exporter Fuel Tax Return (Form DR-309638 )",
+      "url": "/Forms_library/current/dr309638.pdf"
+    },
+    {
+      "text": "Pollutants Tax Return (Form DR-904 )",
+      "url": "/Forms_library/current/dr904.pdf"
+    },
+    {
+      "text": "Fuel and Pollutants Taxes forms and publications",
+      "url": "/Pages/forms_index.aspx#fuel"
+    },
+    {
+      "text": "refunds",
+      "url": "/taxes/taxesfees/Pages/fuel_tax_refunds.aspx"
+    },
+    {
+      "text": "​Active Fuel Licenses",
+      "url": "/taxes/taxesfees/Pages/fuel_active.aspx?Filter=1"
+    },
+    {
+      "text": "Inactive and Canceled Fuel Licenses",
+      "url": "/taxes/taxesfees/Pages/fuel_inactive.aspx?Filter=1"
+    },
+    {
+      "text": "2027 Fuel Tax Rate Charts",
+      "url": "/taxes/Documents/fuel_charts/26B05-04_chart.pdf"
+    },
+    {
+      "text": "2026 Fuel Tax Rate Charts",
+      "url": "/taxes/Documents/fuel_charts/25B05-05_chart.pdf"
+    },
+    {
+      "text": "2025 Fuel Tax Rate Charts",
+      "url": "/taxes/Documents/fuel_charts/24B05-05_chart.pdf"
+    },
+    {
+      "text": "2024 (10/01/24 - 12/31/24) Fuel Tax Rate Charts",
+      "url": "/taxes/Documents/fuel_charts/24B05-02_chart.pdf"
+    },
+    {
+      "text": "2024 (1/1/24 - 9/30/24) Fuel Tax Rate Charts",
+      "url": "/taxes/Documents/fuel_charts/23B05-03_chart.pdf"
+    },
+    {
+      "text": "12/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Dec_2026.xlsx"
+    },
+    {
+      "text": "11/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Nov_2026.xlsx"
+    },
+    {
+      "text": "10/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Oct_2026.xlsx"
+    },
+    {
+      "text": "09/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Sep_2026.xlsx"
+    },
+    {
+      "text": "08/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Aug_2026.xlsx"
+    },
+    {
+      "text": "07/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Jul_2026.xlsx"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Florida ​Fuel Tax​​​​​"
+    }
+  ],
+  "response_sha256": "f66f173e05365aae5f7cc8163a0b03448494eef11fcf04900b36f9282d061e48",
+  "captured_at_utc": "2026-12-20T01:07:32Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261220T010732-f66f173e.json"
+}

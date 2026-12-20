@@ -1,0 +1,534 @@
+{
+  "jurisdiction": "fl",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://www.floridajobs.org/",
+  "final_url": "https://www.floridajobs.org/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home",
+  "h1": "Florida Commerce Homepage Florida Commerce Homepage",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Target Industries",
+      "url": "https://floridajobs.org/target-industries"
+    },
+    {
+      "text": "Aerospace and Aviation",
+      "url": "https://floridajobs.org/target-industries/aerospace-and-aviation"
+    },
+    {
+      "text": "AgTech",
+      "url": "https://floridajobs.org/target-industries/ag-tech"
+    },
+    {
+      "text": "Corporate Headquarters",
+      "url": "https://floridajobs.org/target-industries/corporate-headquarter's"
+    },
+    {
+      "text": "Energy Security",
+      "url": "https://floridajobs.org/target-industries/energy-security"
+    },
+    {
+      "text": "Financial Services",
+      "url": "https://floridajobs.org/target-industries/financial-services"
+    },
+    {
+      "text": "Information Technology",
+      "url": "https://floridajobs.org/target-industries/information-technology"
+    },
+    {
+      "text": "Life Sciences",
+      "url": "https://floridajobs.org/target-industries/life-sciences"
+    },
+    {
+      "text": "Logistics",
+      "url": "https://floridajobs.org/target-industries/logistics"
+    },
+    {
+      "text": "Manufacturing",
+      "url": "https://floridajobs.org/target-industries/manufacturing"
+    },
+    {
+      "text": "Maritime",
+      "url": "https://floridajobs.org/target-industries/maritime"
+    },
+    {
+      "text": "Military and Defense",
+      "url": "https://floridajobs.org/target-industries/military-and-defense"
+    },
+    {
+      "text": "Research and Development",
+      "url": "https://floridajobs.org/target-industries/research-and-development"
+    },
+    {
+      "text": "Business Growth",
+      "url": "https://floridajobs.org/business-growth"
+    },
+    {
+      "text": "State Small Business Credit Initiative",
+      "url": "https://floridajobs.org/business-growth/State-Small-Business-Credit-Initiative"
+    },
+    {
+      "text": "Economic Development Incentives Portal",
+      "url": "https://floridajobs.org/business-growth/economic-development-incentives-portal"
+    },
+    {
+      "text": "Opportunity Zones Program",
+      "url": "https://floridajobs.org/business-growth/opportunity-zones-program"
+    },
+    {
+      "text": "Office of Partnership Engagement",
+      "url": "https://floridajobs.org/business-growth/office-of-partnership-engagement"
+    },
+    {
+      "text": "Florida Job Growth Grant Fund",
+      "url": "https://floridajobs.org/business-growth/florida-job-growth-grant-fund"
+    },
+    {
+      "text": "Incentives and Grants",
+      "url": "https://floridajobs.org/business-growth/incentives---grants"
+    },
+    {
+      "text": "Stakeholder Toolkit",
+      "url": "https://floridajobs.org/business-growth/stakeholder-toolkit"
+    },
+    {
+      "text": "The Shipbuilding and Defense Industrial Base Apprenticeship Incentive Fund",
+      "url": "https://floridajobs.org/business-growth/the-shipbuilding-and-defense-industrial-base-apprenticeship-incentive-fund"
+    },
+    {
+      "text": "Workforce Resources",
+      "url": "https://floridajobs.org/workforce-resources"
+    },
+    {
+      "text": "Reemployment Assistance",
+      "url": "https://floridajobs.org/workforce-resources/reemployment-assistance"
+    },
+    {
+      "text": "The Shipbuilding and Defense Industrial Base Apprenticeship Incentive Fund",
+      "url": "https://floridajobs.org/workforce-resources/ApprenticeshipIncentiveFund"
+    },
+    {
+      "text": "EmployFlorida",
+      "url": "https://floridajobs.org/workforce-resources/employflorida"
+    },
+    {
+      "text": "Workforce Programs",
+      "url": "https://floridajobs.org/workforce-resources/workforce-programs"
+    },
+    {
+      "text": "Local Workforce Development Boards",
+      "url": "https://floridajobs.org/workforce-resources/local-workforce-development-boards"
+    },
+    {
+      "text": "One Stop Program Support (OSPS)",
+      "url": "https://floridajobs.org/workforce-resources/one-stop-program-support-(osps)"
+    },
+    {
+      "text": "Law Enforcement Recruitment Bonus Payment Program",
+      "url": "https://floridajobs.org/workforce-resources/law-enforcement-recruitment-bonus-payment-program"
+    },
+    {
+      "text": "Worker Adjustment and Retraining Notification (WARN)",
+      "url": "https://floridajobs.org/workforce-resources/worker-adjustment-and-retraining-notification-(warn)"
+    },
+    {
+      "text": "Workforce Data",
+      "url": "https://floridajobs.org/workforce-resources/workforce-data"
+    },
+    {
+      "text": "Incentives and Grants",
+      "url": "https://floridajobs.org/workforce-resources/incentives---grants"
+    },
+    {
+      "text": "Stakeholder Toolkit",
+      "url": "https://floridajobs.org/workforce-resources/stakeholder-toolkit"
+    },
+    {
+      "text": "Talent Pipeline Portal",
+      "url": "https://floridajobs.org/workforce-resources/talent-pipeline-portal"
+    },
+    {
+      "text": "Reemployment Assistance Appeals Commission",
+      "url": "https://floridajobs.org/workforce-resources/about-the-reemployment-assistance-appeals-commission"
+    },
+    {
+      "text": "Reconnect",
+      "url": "https://floridajobs.org/workforce-resources/reconnect"
+    },
+    {
+      "text": "FLWINS",
+      "url": "https://floridajobs.org/workforce-resources/flwins"
+    },
+    {
+      "text": "Community Development",
+      "url": "https://floridajobs.org/community-development"
+    },
+    {
+      "text": "Stakeholder Toolkit",
+      "url": "https://floridajobs.org/community-development/stakeholder-toolkit"
+    },
+    {
+      "text": "Law Enforcement Recruitment Bonus Payment Program",
+      "url": "https://floridajobs.org/community-development/Law-Enforcement-Recruitment-Bonus-Payment-Program"
+    },
+    {
+      "text": "Office of Long-Term Resiliency",
+      "url": "https://floridajobs.org/community-development/office-of-long-term-resiliency"
+    },
+    {
+      "text": "Low-Income Home Energy Assistance Program",
+      "url": "https://floridajobs.org/community-development/Low-Income-Home-Energy-Assistance-Program"
+    },
+    {
+      "text": "Community Planning",
+      "url": "https://floridajobs.org/community-development/community-planning"
+    },
+    {
+      "text": "Broadband",
+      "url": "https://floridajobs.org/community-development/broadband"
+    },
+    {
+      "text": "Community Services Block Grant Program",
+      "url": "https://floridajobs.org/community-development/community-services-block-grant-program"
+    },
+    {
+      "text": "Weatherization Assistance Program",
+      "url": "https://floridajobs.org/community-development/Weatherization-Assistance-Program"
+    },
+    {
+      "text": "Small Cities and Rural Communities",
+      "url": "https://floridajobs.org/community-development/small-cities-and-rural-communities"
+    },
+    {
+      "text": "Environmental Review Process",
+      "url": "https://floridajobs.org/community-development/environmental-review-process"
+    },
+    {
+      "text": "Opportunity Zones Program",
+      "url": "https://floridajobs.org/community-development/opportunity-zones-program"
+    },
+    {
+      "text": "Community Action Agencies",
+      "url": "https://floridajobs.org/community-development/community-action-agencies"
+    },
+    {
+      "text": "Rural",
+      "url": "https://floridajobs.org/rural"
+    },
+    {
+      "text": "Office of Rural Initiatives",
+      "url": "https://floridajobs.org/rural/office-of-rural-initiatives"
+    },
+    {
+      "text": "Rural Community Investment Program",
+      "url": "https://floridajobs.org/rural/rural-community-investment-program"
+    },
+    {
+      "text": "Broadband",
+      "url": "https://floridajobs.org/rural/broadband"
+    },
+    {
+      "text": "State Small Business Credit Initiative",
+      "url": "https://floridajobs.org/rural/state-small-business-credit-initiative"
+    },
+    {
+      "text": "Incentives and Grants",
+      "url": "https://floridajobs.org/rural/incentives-and-grants"
+    },
+    {
+      "text": "Tax Credits",
+      "url": "https://floridajobs.org/rural/tax-credits"
+    },
+    {
+      "text": "Stakeholder Toolkit",
+      "url": "https://floridajobs.org/rural/stakeholder-toolkit"
+    },
+    {
+      "text": "Opportunity Zones Program",
+      "url": "https://floridajobs.org/rural/opportunity-zones-program"
+    },
+    {
+      "text": "The Shipbuilding and Defense Industrial Base Apprenticeship Incentive Fund",
+      "url": "https://floridajobs.org/rural/the-shipbuilding-and-defense-industrial-base-apprenticeship-incentive-fund"
+    },
+    {
+      "text": "Small Business",
+      "url": "https://floridajobs.org/small-business"
+    },
+    {
+      "text": "Incentives and Grants",
+      "url": "https://floridajobs.org/small-business/incentives-and-grants"
+    },
+    {
+      "text": "Stakeholder Toolkit",
+      "url": "https://floridajobs.org/small-business/stakeholder-toolkit"
+    },
+    {
+      "text": "The Rural Community Development Revolving Loan Fund",
+      "url": "https://floridajobs.org/small-business/the-rural-community-development-revolving-loan-fund"
+    },
+    {
+      "text": "Small Business Emergency Bridge Loan",
+      "url": "https://floridajobs.org/small-business/small-business-emergency-bridge-loan"
+    },
+    {
+      "text": "Opportunity Zones Program",
+      "url": "https://floridajobs.org/small-business/opportunity-zones-program"
+    },
+    {
+      "text": "Rural Community Investment Program",
+      "url": "https://floridajobs.org/small-business/rural-community-investment-program"
+    },
+    {
+      "text": "State Small Business Credit Initiative",
+      "url": "https://floridajobs.org/small-business/State-Small-Business-Credit-Initiative"
+    },
+    {
+      "text": "The Shipbuilding and Defense Industrial Base Apprenticeship Incentive Fund",
+      "url": "https://floridajobs.org/small-business/the-shipbuilding-and-defense-industrial-base-apprenticeship-incentive-fund"
+    },
+    {
+      "text": "Military & Defense",
+      "url": "https://floridajobs.org/military-defense"
+    },
+    {
+      "text": "Florida Defense Support Commission",
+      "url": "https://floridajobs.org/military-defense/florida-defense-support-commission"
+    },
+    {
+      "text": "Florida Defense Alliance",
+      "url": "https://floridajobs.org/military-defense/florida-defense-alliance"
+    },
+    {
+      "text": "Florida Aerospace and Defense Portal",
+      "url": "https://floridajobs.org/military-defense/florida-aerospace-and-defense-portal"
+    },
+    {
+      "text": "Incentives and Grants",
+      "url": "https://floridajobs.org/military-defense/incentives-and-grants"
+    },
+    {
+      "text": "Stakeholder Toolkit",
+      "url": "https://floridajobs.org/military-defense/stakeholder-toolkit"
+    },
+    {
+      "text": "Law Enforcement Recruitment Bonus Payment Program",
+      "url": "https://floridajobs.org/military-defense/law-enforcement-recruitment-bonus-payment-program"
+    },
+    {
+      "text": "Talent Pipeline Portal",
+      "url": "https://floridajobs.org/military-defense/Talent-Pipeline-portal"
+    },
+    {
+      "text": "The Shipbuilding and Defense Industrial Base Apprenticeship Incentive Fund",
+      "url": "https://floridajobs.org/military-defense/the-shipbuilding-and-defense-industrial-base-apprenticeship-incentive-fund"
+    },
+    {
+      "text": "Disaster Recovery",
+      "url": "https://floridajobs.org/disaster-recovery"
+    },
+    {
+      "text": "FloridaDisaster.biz",
+      "url": "https://floridajobs.org/disaster-recovery/floridadisaster.biz"
+    },
+    {
+      "text": "Disaster Unemployment Assistance",
+      "url": "https://floridajobs.org/disaster-recovery/disaster-unemployment-assistance"
+    },
+    {
+      "text": "Florida Small Business Emergency Bridge Loan",
+      "url": "https://floridajobs.org/disaster-recovery/small-business-emergency-bridge-loan"
+    },
+    {
+      "text": "Florida Local Government Emergency Bridge Loan",
+      "url": "https://floridajobs.org/disaster-recovery/Emergency-Bridge-Loan-Local-Government"
+    },
+    {
+      "text": "Dislocated Worker Grants",
+      "url": "https://floridajobs.org/disaster-recovery/disaster-recovery-dislocated-worker-grants"
+    },
+    {
+      "text": "Office of Long-Term Resiliency",
+      "url": "https://floridajobs.org/disaster-recovery/office-of-long-term-resiliency"
+    },
+    {
+      "text": "SecureFlorida",
+      "url": "https://floridajobs.org/secure-florida"
+    },
+    {
+      "text": "Portal",
+      "url": "https://floridajobs.org/secure-florida/portal"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://floridajobs.org/secure-florida/faqs"
+    },
+    {
+      "text": "Register a Property",
+      "url": "https://floridajobs.org/secure-florida/register-a-property"
+    },
+    {
+      "text": "VerifyFlorida",
+      "url": "https://floridajobs.org/secure-florida/VerifyFlorida"
+    },
+    {
+      "text": "Law Enforcement Recruitment Bonus Payment Program",
+      "url": "https://floridajobs.org/secure-florida/Law-Enforcement-Recruitment-Bonus-Payment-Program"
+    },
+    {
+      "text": "Twitter FLACommerce",
+      "url": "https://x.com/FLACommerce"
+    },
+    {
+      "text": "Youtube Florida Commerce",
+      "url": "https://www.youtube.com/@FloridaCommerce"
+    },
+    {
+      "text": "Linked In FLACommerce",
+      "url": "https://www.linkedin.com/company/floridacommerce/"
+    },
+    {
+      "text": "Target Industries",
+      "url": "/target-industries"
+    },
+    {
+      "text": "Business Growth",
+      "url": "/business-growth"
+    },
+    {
+      "text": "Workforce Resources",
+      "url": "/workforce-resources"
+    },
+    {
+      "text": "Community Development",
+      "url": "/community-development"
+    },
+    {
+      "text": "Rural",
+      "url": "/rural"
+    },
+    {
+      "text": "Small Business",
+      "url": "/small-business"
+    },
+    {
+      "text": "Military & Defense",
+      "url": "/military-defense"
+    },
+    {
+      "text": "Disaster Recovery",
+      "url": "/disaster-recovery"
+    },
+    {
+      "text": "SecureFlorida",
+      "url": "/secure-florida"
+    },
+    {
+      "text": "Workforce Data",
+      "url": "/economic-data"
+    },
+    {
+      "text": "Stakeholder Toolkit",
+      "url": "/rural/stakeholder-toolkit"
+    },
+    {
+      "text": "Partner Resources",
+      "url": "/partner-resources"
+    },
+    {
+      "text": "Claimants",
+      "url": "https://reconnect.commerce.fl.gov/"
+    },
+    {
+      "text": "Employers",
+      "url": "https://employers.connect.myflorida.com/Employer/Core/Login.ASPX"
+    },
+    {
+      "text": "The Shipbuilding and Defense Industrial Base Apprenticeship Incentive Fund",
+      "url": "/workforce-resources/ApprenticeshipIncentiveFund"
+    },
+    {
+      "text": "Disaster Unemployment Assistance",
+      "url": "/workforce-resources/reemployment-assistance/claimants/disaster-unemployment-assistance"
+    },
+    {
+      "text": "FDOT: SunTrax Air",
+      "url": "https://suntraxfl.com/suntrax-air/advanced-air-mobility/"
+    },
+    {
+      "text": "USDOL Pay-for-Performance Program",
+      "url": "/workforce-resources/workforce-programs/registered-apprenticeships-program"
+    },
+    {
+      "text": "Spirit Airlines Response",
+      "url": "/workforce-resources/job-assistance/spirit-airlines-response"
+    },
+    {
+      "text": "Opportunity Zones Program",
+      "url": "/community-development/opportunity-zones-program"
+    },
+    {
+      "text": "Newsroom",
+      "url": "/news"
+    },
+    {
+      "text": "Public Notices",
+      "url": "/news?category=public-notice"
+    },
+    {
+      "text": "State Small Business Credit Initiative",
+      "url": "/small-business/State-Small-Business-Credit-Initiative"
+    },
+    {
+      "text": "Talent Pipeline Portal",
+      "url": "/military-defense/Talent-Pipeline-portal"
+    },
+    {
+      "text": "FLWINS",
+      "url": "https://customer.flwins.fl.gov/flwins/s/?language=en_US"
+    },
+    {
+      "text": "Incentives and Grants",
+      "url": "/rural/incentives-and-grants"
+    },
+    {
+      "text": "Get Help",
+      "url": "/get-help"
+    },
+    {
+      "text": "Read More Read More FloridaCommerce Announces Disaster Unemployment Assistance is Now Available to Floridians in Seminole and Volusia Counties Impacted by November 16 Severe Storms and Flooding",
+      "url": "https://floridajobs.org/news/detail/2026/12/08/floridacommerce-announces-disaster-unemployment-assistance-is-now-available-to-floridians-in-seminole-and-volusia-counties-impacted-by-november-16-severe-storms-and-flooding"
+    },
+    {
+      "text": "Read More Read More FloridaCommerce Announces Disaster Unemployment Assistance is Available to Floridians Impacted by October and November Severe Storms and Flooding",
+      "url": "https://floridajobs.org/news/detail/2026/12/02/floridacommerce-announces-disaster-unemployment-assistance-is-available-to-floridians-impacted-by-october-and-november-severe-storms-and-flooding"
+    },
+    {
+      "text": "Read More Read More FloridaCommerce Activates the Florida Small Business Emergency Bridge Loan Program, Making $10 Million Available for Businesses Impacted by the 2026 Fall Flooding",
+      "url": "https://floridajobs.org/news/detail/2026/11/23/floridacommerce-activates-the-florida-small-business-emergency-bridge-loan-program--making--10-million-available-for-businesses-impacted-by-the-2026-fall-flooding"
+    },
+    {
+      "text": "Read More Read More FloridaCommerce Announces Funding is Available Through the Small Cities Community Development Block Grant Program",
+      "url": "https://floridajobs.org/news/detail/2026/11/05/floridacommerce-announces-available-funding-small-cities-community-development-block-grant"
+    },
+    {
+      "text": "View All",
+      "url": "/news"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Florida Commerce Homepage"
+    }
+  ],
+  "response_sha256": "0f36e857cdb12f59e9203a92968fe79f75f8ec3e75f800280c990e07bdf933e5",
+  "captured_at_utc": "2026-12-20T01:23:56Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261220T012356-0f36e857.json"
+}

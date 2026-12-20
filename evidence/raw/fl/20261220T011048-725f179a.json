@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "fl",
+  "category": "business portal",
+  "requested_url": "https://dos.fl.gov/sunbiz/",
+  "final_url": "https://dos.fl.gov/sunbiz/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "725f179a22839e311d7d8c93bca7b8e94cc9bbd732cb35afc1d9c6677c82c960",
+  "captured_at_utc": "2026-12-20T01:10:48Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt absent (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "anti-bot marker: cloudflare",
+  "capture_id": "evidence/raw/fl/20261220T011048-725f179a.json"
+}

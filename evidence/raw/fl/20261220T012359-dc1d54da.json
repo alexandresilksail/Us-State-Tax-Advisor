@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "fl",
+  "category": "industry regulator",
+  "requested_url": "https://www.myfloridalicense.com/dbpr",
+  "final_url": "https://www.myfloridalicense.com/dbpr",
+  "redirect_chain": [],
+  "http_status": 404,
+  "page_title": "404 - File or directory not found.",
+  "h1": "Server Error",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "dc1d54dab6ec8c00f70137927504e4f222c8395f10760b6beecfcfa94e08249f",
+  "captured_at_utc": "2026-12-20T01:23:59Z",
+  "capture_status": "http-error",
+  "robots_status": "robots.txt absent (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261220T012359-dc1d54da.json"
+}

@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "fl",
+  "category": "business portal",
+  "requested_url": "https://dos.fl.gov/library-archives/research/florida-information/government/state-resources/state-agency-homepages/",
+  "final_url": "https://dos.fl.gov/library-archives/research/florida-information/government/state-resources/state-agency-homepages/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "f1b6f116b68bde8198db9e3c60295150a354e89c1940eec1ca4522c679da5f60",
+  "captured_at_utc": "2026-12-20T01:35:50Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt absent (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "anti-bot marker: cloudflare",
+  "capture_id": "evidence/raw/fl/20261220T013550-f1b6f116.json"
+}

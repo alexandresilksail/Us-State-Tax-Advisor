@@ -1,0 +1,169 @@
+{
+  "jurisdiction": "fl",
+  "category": "charity",
+  "requested_url": "https://www.myfloridalegal.com/",
+  "final_url": "https://www.myfloridalegal.com/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home | My Florida Legal",
+  "h1": "Office of the Auditor General",
+  "meta_description": "Home My Florida Legal",
+  "links": [
+    {
+      "text": "Meet the Attorney General",
+      "url": "/ag-bio"
+    },
+    {
+      "text": "Attorney General James Uthmeier",
+      "url": "/ag-bio"
+    },
+    {
+      "text": "Official Photo",
+      "url": "/official-photo"
+    },
+    {
+      "text": "AG Opinions",
+      "url": "/page/legal-opinions"
+    },
+    {
+      "text": "Antitrust",
+      "url": "/antitrust"
+    },
+    {
+      "text": "Civil Legal Services",
+      "url": "/civil-legal-services"
+    },
+    {
+      "text": "Civil Litigation",
+      "url": "/civil-litigation-division"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "/consumer-protection"
+    },
+    {
+      "text": "Criminal Appeals",
+      "url": "/criminal-appeals"
+    },
+    {
+      "text": "Litigation Services",
+      "url": "/litigation-services"
+    },
+    {
+      "text": "Medicaid Fraud",
+      "url": "/medicaid-fraud-control-unit"
+    },
+    {
+      "text": "Parental Rights",
+      "url": "https://legacy.myfloridalegal.com/Contact.nsf/ParentalRights?OpenForm="
+    },
+    {
+      "text": "Solicitor General",
+      "url": "/solicitor-general"
+    },
+    {
+      "text": "Statewide Prosecution",
+      "url": "/statewide-prosecution"
+    },
+    {
+      "text": "Back the Blue",
+      "url": "/home-page/back-the-blue"
+    },
+    {
+      "text": "Be a Florida Hero",
+      "url": "https://beafloridahero.com/"
+    },
+    {
+      "text": "Consumer Alerts",
+      "url": "/consumer-protection/consumer-alerts"
+    },
+    {
+      "text": "Criminal Justice Programs",
+      "url": "/criminal-justice"
+    },
+    {
+      "text": "Military and Veterans Assistance Program",
+      "url": "/mvap"
+    },
+    {
+      "text": "Seniors vs. Crime",
+      "url": "/seniors-vs-crime"
+    },
+    {
+      "text": "Cold Case Investigations Unit",
+      "url": "/cold-case-investigations-unit"
+    },
+    {
+      "text": "Civil Rights",
+      "url": "/civil-rights"
+    },
+    {
+      "text": "Human Trafficking Prevention and Awareness",
+      "url": "/human-trafficking"
+    },
+    {
+      "text": "Identity Theft",
+      "url": "/identity-theft/identity-theft"
+    },
+    {
+      "text": "Lemon Law",
+      "url": "/lemon-law"
+    },
+    {
+      "text": "Office of Inspector General",
+      "url": "/overview/office-of-inspector-general"
+    },
+    {
+      "text": "Open Government",
+      "url": "/open-government"
+    },
+    {
+      "text": "Victims Services",
+      "url": "/victim-programs"
+    },
+    {
+      "text": "Addresses & Phone Numbers",
+      "url": "https://www.myfloridalegal.com/contact/offices"
+    },
+    {
+      "text": "File A Complaint",
+      "url": "/how-to-contact-us/file-a-complaint"
+    },
+    {
+      "text": "General Inquiries",
+      "url": "/form/citizen-services-contact-form"
+    },
+    {
+      "text": "Media Contact",
+      "url": "/overview/communications-office"
+    },
+    {
+      "text": "Current page 1",
+      "url": "?page=0"
+    },
+    {
+      "text": "Page 2",
+      "url": "?page=1"
+    },
+    {
+      "text": "Page 3",
+      "url": "?page=2"
+    },
+    {
+      "text": "Next page ››",
+      "url": "?page=1"
+    },
+    {
+      "text": "Last page Last »",
+      "url": "?page=4"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "5d8b5fd94e445c1643f3eacdd96d55748d80f6c33400539daa09123cebe759de",
+  "captured_at_utc": "2026-12-20T01:36:30Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261220T013630-5d8b5fd9.json"
+}

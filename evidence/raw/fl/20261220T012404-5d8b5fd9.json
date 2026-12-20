@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "fl",
+  "category": "charity",
+  "requested_url": "https://www.myfloridalegal.com/",
+  "final_url": "https://www.myfloridalegal.com/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "response_sha256": "5d8b5fd94e445c1643f3eacdd96d55748d80f6c33400539daa09123cebe759de",
+  "captured_at_utc": "2026-12-20T01:24:04Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "anti-bot marker: cloudflare",
+  "capture_id": "evidence/raw/fl/20261220T012404-5d8b5fd9.json"
+}

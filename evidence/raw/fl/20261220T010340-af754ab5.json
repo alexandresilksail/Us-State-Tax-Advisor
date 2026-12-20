@@ -1,0 +1,127 @@
+{
+  "jurisdiction": "fl",
+  "category": "tax",
+  "requested_url": "https://floridarevenue.com/taxes/",
+  "final_url": "https://floridarevenue.com/taxes/Pages/default.aspx",
+  "redirect_chain": [
+    {
+      "from": "https://floridarevenue.com/taxes/",
+      "status": 302,
+      "to": "https://floridarevenue.com/taxes/Pages/default.aspx"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Florida Dept. of Revenue - General Tax Administration General Tax Administration Accordion",
+  "h1": "General Tax Administration",
+  "meta_description": "Florida Department of Revenue - The Florida Department of Revenue has three primary lines of business: (1) Administer tax law for 36 taxes and fees, processing nearly $37.5 billion and more than 10 million tax filings annually; (2) Enforce child support law on behalf of about 1,025,000 children with $1.26 billion collected in FY 06/07; (3) Oversee property tax administration involving 10.9 million parcels of property worth $2.4 trillion.",
+  "links": [
+    {
+      "text": "Businesses and Employers",
+      "url": "/Pages/info_business.aspx"
+    },
+    {
+      "text": "Individuals and Families",
+      "url": "/Pages/info_individuals.aspx"
+    },
+    {
+      "text": "Industry Professionals",
+      "url": "/Pages/info_industrypro.aspx"
+    },
+    {
+      "text": "Local Government Officials",
+      "url": "/Pages/info_localgovt.aspx"
+    },
+    {
+      "text": "About General Tax",
+      "url": "/taxes/Pages/gta_about_us.aspx"
+    },
+    {
+      "text": "1099-K Re​porting",
+      "url": "/taxes/compliance/Pages/reporting1099k.aspx"
+    },
+    {
+      "text": "Alcoholic Beverage License Approvals",
+      "url": "/taxes/compliance/Pages/ablicenseapproval.aspx"
+    },
+    {
+      "text": "Alcoholic Beverage or Tobacco Produ​​cts Reporting",
+      "url": "/taxes/compliance/Pages/wholesale_reporting.aspx"
+    },
+    {
+      "text": "Disaster Planning for Tax Documents",
+      "url": "/taxes/businesses/Pages/disaster.aspx"
+    },
+    {
+      "text": "Fuel Tax Temporary License",
+      "url": "/taxes/taxesfees/Pages/fuel.aspx#temp"
+    },
+    {
+      "text": "Help Us Improve the General Tax Administration Website",
+      "url": "https://gta-websurvey.questionpro.com/"
+    },
+    {
+      "text": "Tax Frequently Asked Questions",
+      "url": "/faq/pages/faqsearch.aspx?keywords=&cat=4&subcat=0"
+    },
+    {
+      "text": "Tax Incentives for Businesses",
+      "url": "/taxes/taxesfees/Pages/tax_incentives.aspx"
+    },
+    {
+      "text": "Update Account Information",
+      "url": "https://taxapp.floridarevenue.com/TaxInquiry/"
+    },
+    {
+      "text": "Audit - What to Expect",
+      "url": "/taxes/compliance/Pages/audit.aspx"
+    },
+    {
+      "text": "Florida Delinquent Taxpayers",
+      "url": "/taxes/compliance/Pages/delinquent_taxpayer.aspx"
+    },
+    {
+      "text": "Florida's ​New Hire Reporting Center",
+      "url": "https://servicesforemployers.floridarevenue.com/Pages/home.aspx"
+    },
+    {
+      "text": "Forms and Publications",
+      "url": "/Pages/forms_index.aspx"
+    },
+    {
+      "text": "Mobile Apps",
+      "url": "/pages/mobile.aspx"
+    },
+    {
+      "text": "Public Meetings",
+      "url": "/opengovt/Pages/meetings.aspx"
+    },
+    {
+      "text": "Tax Data",
+      "url": "/dataPortal/Pages/default.aspx"
+    },
+    {
+      "text": "Tax Law Library",
+      "url": "/TaxLaw/Pages/results.aspx"
+    },
+    {
+      "text": "Florida Department of State (SUNBIZ)",
+      "url": "https://dos.fl.gov/sunbiz/"
+    },
+    {
+      "text": "Internal Revenue Service",
+      "url": "https://www.irs.gov/"
+    },
+    {
+      "text": "State Agency Directory",
+      "url": "https://dos.fl.gov/library-archives/research/florida-information/government/state-resources/state-agency-homepages/"
+    }
+  ],
+  "headings": [],
+  "response_sha256": "af754ab5e7633cb01d6e6d83beadb6cd53a200e8ae5491a13b59ec244771a06d",
+  "captured_at_utc": "2026-12-20T01:03:40Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261220T010340-af754ab5.json"
+}
