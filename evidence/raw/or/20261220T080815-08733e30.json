@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "or",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/oregon",
+  "final_url": "https://www.usa.gov/states/oregon",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Oregon | USAGov Lock Warning",
+  "h1": "Oregon",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Oregon",
+      "url": "https://www.oregon.gov/pages/index.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Tina Kotek",
+      "url": "https://www.oregon.gov/gov/Pages/index.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Kotek",
+      "url": "https://www.oregon.gov/gov/pages/contact-us.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://www.oregon.gov/oda/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Human Services",
+      "url": "https://www.oregon.gov/odhs/pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://www.doj.state.or.us/consumer-protection/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://www.oregon.gov/doc/pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://sos.oregon.gov/blue-book/Pages/local.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - Oregon District",
+      "url": "https://www.justice.gov/usao-or",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.oregon.gov/ode/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Voting and Elections",
+      "url": "https://sos.oregon.gov/voting-elections/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Emergency Management",
+      "url": "https://www.oregon.gov/OEM/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Public Health Division",
+      "url": "https://www.oregon.gov/OHA/PH/Pages/index.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://www.oregon.gov/odot/DMV/Pages/index.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.doj.state.or.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Oregon",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "08733e30bd27291e7d1a2d1ca13ed019f0aa220f9d2f73d624df9f9f0cd6a507",
+  "response_snapshot": "evidence/raw/or/20261220T080815-08733e30.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:15Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/or/20261220T080815-08733e30.json"
+}

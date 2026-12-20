@@ -1,0 +1,406 @@
+{
+  "jurisdiction": "ks",
+  "category": "tax",
+  "requested_url": "https://portal.kansas.gov/services/taxes-finance/",
+  "final_url": "https://portal.kansas.gov/services/taxes-finance/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Taxes & Finance - Kansas.gov",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Kansas Department of Revenue",
+      "url": "https://www.ksrevenue.org/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Legislature",
+      "url": "http://kslegislature.org/li/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Labor",
+      "url": "https://www.dol.ks.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Insurance Commissioner – Securities Division",
+      "url": "https://insurance.kansas.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the State Bank Commissioner",
+      "url": "https://www.osbckansas.org",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas State Treasurer",
+      "url": "https://kansasstatetreasurer.com",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas WebFile",
+      "url": "https://www.kansas.gov/webfile/",
+      "scope": "main"
+    },
+    {
+      "text": "intangibles tax",
+      "url": "https://www.ksrevenue.org/perstaxtypesint.html",
+      "scope": "main"
+    },
+    {
+      "text": "Fiduciary taxes",
+      "url": "https://www.ksrevenue.org/perstaxtypesfid.html",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Fiduciary Income Tax return",
+      "url": "https://www.ksrevenue.org/forms-fid.html",
+      "scope": "main"
+    },
+    {
+      "text": "“Personal Property Guide”",
+      "url": "https://www.ksrevenue.org/pdf/PPVG.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas County Treasurers",
+      "url": "https://kansastreasurers.org",
+      "scope": "main"
+    },
+    {
+      "text": "made in-person or via mail",
+      "url": "https://kansastreasurers.org/index.php/directory/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Property Tax Payment",
+      "url": "https://www.kansas.gov/propertytax/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumers’ Compensating Use Tax",
+      "url": "https://www.ksrevenue.org/perstaxtypesccu.html",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas consumers to pay the current state sales tax rate for items purchased online",
+      "url": "https://www.ksrevenue.org/pub1510.html",
+      "scope": "main"
+    },
+    {
+      "text": "detailed information on Consumer’s Compensating Use Tax payments",
+      "url": "https://www.ksrevenue.org/pub1510.html#10",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Revenue’s website",
+      "url": "https://www.ksrevenue.org/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Revenue’s Customer Service Center",
+      "url": "https://www.ksrevenue.org/eservices.html",
+      "scope": "main"
+    },
+    {
+      "text": "Customer Service Center",
+      "url": "https://www.ksrevenue.org/eservices.html",
+      "scope": "main"
+    },
+    {
+      "text": "create an account with the Kansas Department of Labor",
+      "url": "https://www.kansasemployer.gov/uitax/account/Register.aspx?ReturnUrl",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Labor’s Handbook for Employers.",
+      "url": "https://www.dol.ks.gov/employers/guide-to-ks-employment-security-law",
+      "scope": "main"
+    },
+    {
+      "text": "Taxpayer Assistance Center",
+      "url": "https://www.ksrevenue.gov/taxpayeradvocate.html",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Refund Status",
+      "url": "https://www.kdor.ks.gov/Apps/kcsc/increfundstatus.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Delinquent Tax Payments",
+      "url": "https://debtpay.kdor.ks.gov/iia",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas State Treasurer",
+      "url": "https://kansasstatetreasurer.com/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Cash Management Services Division",
+      "url": "https://kansasstatetreasurer.com/fin_serv.html",
+      "scope": "main"
+    },
+    {
+      "text": "K.S.A 75-4201 et seq.",
+      "url": "http://kslegislature.org/li/b2021_22/statute/075_000_0000_chapter/075_042_0000_article/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Vendor Payment Information",
+      "url": "https://kansasstatetreasurer.com/check_search.php",
+      "scope": "main"
+    },
+    {
+      "text": "City Utility Low-Interest Loan Program",
+      "url": "https://kansasstatetreasurer.com/assets/Files/city_utility_loan_application_20210304.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Economic Recovery Loan Deposit Program",
+      "url": "https://kansasstatetreasurer.com/assets/Files/participation_agreement_20210422.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Extraordinary Utility Costs Loan Deposit Program",
+      "url": "https://kansasstatetreasurer.com/assets/Files/participation_agreement_20210422.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Agricultural Production Loan Deposit Program",
+      "url": "https://kansasstatetreasurer.com/assets/files/participation_agreement_20210422.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Housing Loan Deposit Program",
+      "url": "https://kansasstatetreasurer.com/assets/files/participation_agreement_20210422.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Banking and Trust organizations",
+      "url": "https://www.osbckansas.org/banking-trust/",
+      "scope": "main"
+    },
+    {
+      "text": "applications and forms",
+      "url": "https://www.osbckansas.org/banking-trust/application-forms/",
+      "scope": "main"
+    },
+    {
+      "text": "Mortgage, Finance, and Money Transmitting organizations",
+      "url": "https://www.osbckansas.org/consumer-mortgage-lending/",
+      "scope": "main"
+    },
+    {
+      "text": "forms, applications",
+      "url": "https://www.osbckansas.org/consumer-mortgage-lending/applications-forms/",
+      "scope": "main"
+    },
+    {
+      "text": "laws and guidance",
+      "url": "https://www.osbckansas.org/consumer-mortgage-lending/laws-guidance/",
+      "scope": "main"
+    },
+    {
+      "text": "educating",
+      "url": "https://www.osbckansas.org/consumers/#",
+      "scope": "main"
+    },
+    {
+      "text": "File a Complaint",
+      "url": "https://www.osbckansas.org/consumers/file-a-complaint/",
+      "scope": "main"
+    },
+    {
+      "text": "Lookup and verify the status",
+      "url": "https://www.osbckansas.org/online/",
+      "scope": "main"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://www.osbckansas.org/consumers/faqs/",
+      "scope": "main"
+    },
+    {
+      "text": "Perform an Open Records Request",
+      "url": "https://www.osbckansas.org/consumers/open-records-requests/",
+      "scope": "main"
+    },
+    {
+      "text": "compliance with insurance",
+      "url": "https://insurance.kansas.gov/legal-issues/",
+      "scope": "main"
+    },
+    {
+      "text": "securities laws and regulations",
+      "url": "http://www.kssos.org/pubs/pubs_kar.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "offering brochures",
+      "url": "https://insurance.ks.gov/department/publications.php",
+      "scope": "main"
+    },
+    {
+      "text": "rate guides",
+      "url": "https://insurance.kansas.gov/reports-services/comparing-rates/",
+      "scope": "main"
+    },
+    {
+      "text": "Companies",
+      "url": "https://towerii.ksinsurance.org/kid/signon.do",
+      "scope": "main"
+    },
+    {
+      "text": "producers, and agents",
+      "url": "https://towerii.ksinsurance.org/kid/psignon.do",
+      "scope": "main"
+    },
+    {
+      "text": "Prepare and submit taxes",
+      "url": "https://towerii.ksinsurance.org/kid/signon.do",
+      "scope": "main"
+    },
+    {
+      "text": "Pay fees electronically",
+      "url": "https://towerii.ksinsurance.org/kid/signon.do",
+      "scope": "main"
+    },
+    {
+      "text": "View licenses and continuing education credits",
+      "url": "https://towerii.ksinsurance.org/kid/psignon.do",
+      "scope": "main"
+    },
+    {
+      "text": "Renew Licenses",
+      "url": "https://towerii.ksinsurance.org/kid/psignon.do",
+      "scope": "main"
+    },
+    {
+      "text": "Compare rates",
+      "url": "https://insurance.kansas.gov/comparing-rates/",
+      "scope": "main"
+    },
+    {
+      "text": "File consumer complaints",
+      "url": "https://insurance.kansas.gov/complaint/",
+      "scope": "main"
+    },
+    {
+      "text": "Perform Open Records Requests",
+      "url": "https://insurance.ks.gov/department/recordRequest/open-rec/recordRequest.php",
+      "scope": "main"
+    },
+    {
+      "text": "All Services",
+      "url": "https://portal.kansas.gov/services/",
+      "scope": "main"
+    },
+    {
+      "text": "Business & Industry",
+      "url": "https://portal.kansas.gov/services/business-and-industry/",
+      "scope": "main"
+    },
+    {
+      "text": "Education & Training",
+      "url": "https://portal.kansas.gov/services/education-and-training/",
+      "scope": "main"
+    },
+    {
+      "text": "Jobs & Unemployment",
+      "url": "https://portal.kansas.gov/services/jobs-and-unemployment/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Tourism",
+      "url": "https://portal.kansas.gov/services/kansas-tourism/",
+      "scope": "main"
+    },
+    {
+      "text": "Natural Resources & Land",
+      "url": "https://portal.kansas.gov/services/natural-resources-land/",
+      "scope": "main"
+    },
+    {
+      "text": "Safety, Health, and Justice",
+      "url": "https://portal.kansas.gov/services/safety-health-justice/",
+      "scope": "main"
+    },
+    {
+      "text": "Taxes & Finance",
+      "url": "https://portal.kansas.gov/services/taxes-finance/",
+      "scope": "main"
+    },
+    {
+      "text": "Transportation & Roads",
+      "url": "https://portal.kansas.gov/services/transportation-roads/",
+      "scope": "main"
+    },
+    {
+      "text": "Voting & Civic Engagement",
+      "url": "https://portal.kansas.gov/services/voting-civic-engagement/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Oversight and Regulation",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Personal Taxes",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Business Taxes",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Other Tax Services",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Taxpayer Assistance Center",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Tax Refund Status",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Delinquent Tax Payments",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Finance",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "All Services",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "325ccfc0d988d7c4146fa6e887731be1671309c0332251868caeca61029cd796",
+  "response_snapshot": "evidence/raw/ks/20261220T082329-325ccfc0.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:23:29Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ks/20261220T082329-325ccfc0.json"
+}

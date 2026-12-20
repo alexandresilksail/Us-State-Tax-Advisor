@@ -1,0 +1,356 @@
+{
+  "jurisdiction": "ia",
+  "category": "industry regulator",
+  "requested_url": "https://iowadot.gov/",
+  "final_url": "https://iowadot.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Welcome | Department of Transportation",
+  "h1": "Iowa Department of Transportation",
+  "meta_description": "For more than 100 years, the Iowa Department of Transportation has promoted the growth and betterment of Iowa's transportation for the state and its citizens.",
+  "links": [
+    {
+      "text": "View the proclamation details",
+      "url": "/motor-carriers/proclamations",
+      "scope": "main"
+    },
+    {
+      "text": "View details",
+      "url": "/motor-carriers/proclamations",
+      "scope": "main"
+    },
+    {
+      "text": "Schedule an appointment",
+      "url": "/drivers-licenses-ids/schedule-appointment",
+      "scope": "main"
+    },
+    {
+      "text": "What documents do I need?",
+      "url": "https://ia.iowadot.gov/mvd/realid/success.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Renew your license",
+      "url": "/drivers-licenses-ids/get-or-renew-drivers-licenses-ids-permits",
+      "scope": "main"
+    },
+    {
+      "text": "Order or view license plates",
+      "url": "/registration-plates/license-plates",
+      "scope": "main"
+    },
+    {
+      "text": "Register a vehicle",
+      "url": "/registration-plates/vehicle-registration-titles/register-vehicle",
+      "scope": "main"
+    },
+    {
+      "text": "Take a practice test",
+      "url": "/drivers-licenses-ids/driver-education/manuals-practice-tests",
+      "scope": "main"
+    },
+    {
+      "text": "View all services",
+      "url": "/dmv-services",
+      "scope": "main"
+    },
+    {
+      "text": "Get a Real ID You must have a REAL ID by May 7, 2025 to fly commercially, access federal buildings, or enter nuclear facilities.",
+      "url": "/drivers-licenses-ids/get-or-renew-drivers-licenses-ids-permits/real-id",
+      "scope": "main"
+    },
+    {
+      "text": "Get an Under 18 Driving Permit Iowa has a graduated driver's license (GDL) system for drivers under 18 to improve driving skills.",
+      "url": "/drivers-licenses-ids/get-or-renew-drivers-licenses-ids-permits/under-18-permit-license-or-id",
+      "scope": "main"
+    },
+    {
+      "text": "Find a Location View our interactive map of locations across the State of Iowa for business hours, appointments, and more.",
+      "url": "/drivers-licenses-ids/find-dmv-location/all-dmv-locations",
+      "scope": "main"
+    },
+    {
+      "text": "Suspensions & Revocations Learn about OWIs and what to do if your license is suspended or revoked.",
+      "url": "/drivers-licenses-ids/suspensions-revocations",
+      "scope": "main"
+    },
+    {
+      "text": "Get a CDL Find out how to get a Commercial Driver's License (CDL).",
+      "url": "/drivers-licenses-ids/commercial-drivers",
+      "scope": "main"
+    },
+    {
+      "text": "Travel Information (511) View an interactive map of current road conditions, incidents, and construction to plan your travel.",
+      "url": "https://511ia.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Download Maps Download maps of cities, counties, public transportation, trails, and more.",
+      "url": "/travel-tools/maps",
+      "scope": "main"
+    },
+    {
+      "text": "View Construction Projects Explore major upcoming and current construction projects across the state.",
+      "url": "/modes-travel/roads-highways/major-construction-projects",
+      "scope": "main"
+    },
+    {
+      "text": "Go to 511ia.org",
+      "url": "https://www.511ia.org/",
+      "scope": "main"
+    },
+    {
+      "text": "View topic index",
+      "url": "/topic-index",
+      "scope": "main"
+    },
+    {
+      "text": "Consultants & Contractors View contract letting information, the electronic reference library, designer resources, and more.",
+      "url": "/consultants-contractors",
+      "scope": "main"
+    },
+    {
+      "text": "General Procurement & Auctions Learn about the many ways and how to conduct business with the Iowa Department of Transportation.",
+      "url": "/general-procurement-auctions",
+      "scope": "main"
+    },
+    {
+      "text": "Transportation Development View resources for the various modes of transit in the State of Iowa, and planning resources for the future.",
+      "url": "/transportation-development",
+      "scope": "main"
+    },
+    {
+      "text": "View all news",
+      "url": "/news",
+      "scope": "main"
+    },
+    {
+      "text": "Temporary overnight closure of U.S. 6/Hickman Road at I-35/I-80 scheduled for Monday night, Dec. 21",
+      "url": "/news/2026-12-18/temporary-overnight-closure-us-6hickman-road-i-35i-80-scheduled-monday-night-dec-21",
+      "scope": "main"
+    },
+    {
+      "text": "Iowa DOT invites comments on DBE goals for Federal Highway Administration funded projects",
+      "url": "/news/2026-12-17/iowa-dot-invites-comments-dbe-goals-federal-highway-administration-funded-projects",
+      "scope": "main"
+    },
+    {
+      "text": "Public invited to view updates on U.S. 67 (Centennial Bridge) corridor project",
+      "url": "/news/2026-12-17/public-invited-view-updates-us-67-centennial-bridge-corridor-project",
+      "scope": "main"
+    },
+    {
+      "text": "See blog",
+      "url": "/transportation-matters",
+      "scope": "main"
+    },
+    {
+      "text": "Personnel updates for November 20 to December 3, 2026",
+      "url": "/transportation-matters/2026-12-11/personnel-updates-november-20-december-3-2026",
+      "scope": "main"
+    },
+    {
+      "text": "December 2026 Service Awards",
+      "url": "/transportation-matters/2026-12-01/december-2026-service-awards",
+      "scope": "main"
+    },
+    {
+      "text": "Personnel updates for November 6 to November 19, 2026",
+      "url": "/transportation-matters/2026-11-30/personnel-updates-november-6-november-19-2026",
+      "scope": "main"
+    },
+    {
+      "text": "Will it be a Warm, Wet Winter? The DOT is Ready for Anything",
+      "url": "/transportation-matters/2026-11-23/will-it-be-warm-wet-winter-dot-ready-anything",
+      "scope": "main"
+    },
+    {
+      "text": "Subscribe to Iowa DOT News",
+      "url": "https://public.govdelivery.com/accounts/IACIO/subscriber/new?topic_id=IACIO_184",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://ia.iowadot.gov/contact-us",
+      "scope": "main"
+    },
+    {
+      "text": "View Open Career Opportunities",
+      "url": "https://iowa.attract.neogov.com/recruitment/p/dot",
+      "scope": "main"
+    },
+    {
+      "text": "About Iowa DOT",
+      "url": "/about",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Notice, Dyed Diesel Use Proclamation",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Notice, Harvest Proclamation Extended",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "Iowa Department of Transportation",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Popular Links",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Services",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Get a Real ID",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Get an Under 18 Driving Permit",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Find a Location",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Suspensions & Revocations",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Get a CDL",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Travel Information (511)",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Download Maps",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "View Construction Projects",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Traffic & Road Conditions Iowa 511",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Vendors & Partners",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Consultants & Contractors",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "General Procurement & Auctions",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Transportation Development",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Latest News",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Temporary overnight closure of U.S. 6/Hickman Road at I-35/I-80 scheduled for Monday night, Dec. 21",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Iowa DOT invites comments on DBE goals for Federal Highway Administration funded projects",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Public invited to view updates on U.S. 67 (Centennial Bridge) corridor project",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Transportation Matters",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Personnel updates for November 20 to December 3, 2026",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "December 2026 Service Awards",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Personnel updates for November 6 to November 19, 2026",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Will it be a Warm, Wet Winter? The DOT is Ready for Anything",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Be the First to Know",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Got Questions?",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Iowa DOT Careers",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Making Lives Better Through Transportation",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "8906c265d9a33afc021bd72e3e67e4e1078da69a5993b6d9a8fe138133ac36c5",
+  "response_snapshot": "evidence/raw/ia/20261220T082259-8906c265.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:22:59Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ia/20261220T082259-8906c265.json"
+}

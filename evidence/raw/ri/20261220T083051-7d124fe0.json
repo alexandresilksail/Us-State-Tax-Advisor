@@ -1,0 +1,117 @@
+{
+  "jurisdiction": "ri",
+  "category": "industry regulator",
+  "requested_url": "https://www.ri.gov/DEM/saltwater/",
+  "final_url": "https://rio.ri.gov/",
+  "redirect_chain": [
+    {
+      "from": "https://www.ri.gov/DEM/saltwater/",
+      "status": 302,
+      "to": "https://www.ri.gov/DEM/huntfish"
+    },
+    {
+      "from": "https://www.ri.gov/DEM/huntfish",
+      "status": 301,
+      "to": "https://rio.ri.gov/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "RIO - Rhode Island Outdoors - Home",
+  "h1": "",
+  "meta_description": "Welcome to the official state of Rhode Island Outdoor Portal. From this website, you can purchase hunting, fishing, and saltwater licenses and permits. This online service is a product of NIC, part of Tyler Technologies and operated under license to the RI Department of Environmental Management.",
+  "links": [
+    {
+      "text": "read our FAQ",
+      "url": "http://dem.ri.gov/programs/fish-wildlife/huntfish.php",
+      "scope": "main"
+    },
+    {
+      "text": "SIGN IN TO MY ACCOUNT",
+      "url": "/lookupaccount?ref=home",
+      "scope": "main"
+    },
+    {
+      "text": "CREATE AN ACCOUNT",
+      "url": "/customers/profile/new?ref=home",
+      "scope": "main"
+    },
+    {
+      "text": "REPORT A HARVEST",
+      "url": "/wildlife/harvest",
+      "scope": "main"
+    },
+    {
+      "text": "trout-stocked waters",
+      "url": "http://www.dem.ri.gov/programs/fish-wildlife/freshwater-fisheries/troutwaters.php",
+      "scope": "main"
+    },
+    {
+      "text": "calendar for upcoming clinics and special events",
+      "url": "http://www.dem.ri.gov/programs/fish-wildlife/upcoming-are-events.php",
+      "scope": "main"
+    },
+    {
+      "text": "FRESHWATER REGULATIONS",
+      "url": "https://www.eregulations.com/rhodeisland/freshwater",
+      "scope": "main"
+    },
+    {
+      "text": "calendar for upcoming clinics and special events",
+      "url": "http://www.dem.ri.gov/programs/fish-wildlife/wildlifehuntered/education/course-schedule.php",
+      "scope": "main"
+    },
+    {
+      "text": "HUNTING & TRAPPING REGULATIONS",
+      "url": "https://www.eregulations.com/rhodeisland/hunting",
+      "scope": "main"
+    },
+    {
+      "text": "www.dem.ri.gov/marine",
+      "url": "http://www.dem.ri.gov/marine",
+      "scope": "main"
+    },
+    {
+      "text": "SW FISHING REGULATIONS",
+      "url": "https://www.eregulations.com/rhodeisland/saltwater",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Welcome to RIO - Rhode Island Outdoors",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Freshwater Fishing",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Hunting",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Saltwater Fishing",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Support Error",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "7d124fe0087ceaeac1fb657bb152d8298a0619e5f2a83feb98b8c9efba00de26",
+  "response_snapshot": "evidence/raw/ri/20261220T083051-7d124fe0.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:30:51Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ri/20261220T083051-7d124fe0.json"
+}

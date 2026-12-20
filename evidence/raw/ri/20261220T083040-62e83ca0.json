@@ -1,0 +1,742 @@
+{
+  "jurisdiction": "ri",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://dlt.ri.gov/ui",
+  "final_url": "https://dlt.ri.gov/individuals/unemployment-insurance",
+  "redirect_chain": [
+    {
+      "from": "https://dlt.ri.gov/ui",
+      "status": 301,
+      "to": "https://dlt.ri.gov/individuals/unemployment-insurance"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Unemployment Insurance | RI Department of Labor & Training",
+  "h1": "Unemployment Insurance",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "About Us Toggle child menu",
+      "url": "/about-us",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/about-us",
+      "scope": "nav"
+    },
+    {
+      "text": "Language Access Assistance",
+      "url": "/about-us/language-access-assistance",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/about-us/contact-us",
+      "scope": "nav"
+    },
+    {
+      "text": "Boards and Partners",
+      "url": "/about-us/boards-and-partners",
+      "scope": "nav"
+    },
+    {
+      "text": "Public Records Requests",
+      "url": "/about-us/public-records-requests",
+      "scope": "nav"
+    },
+    {
+      "text": "Program Compliance & Technical Assistance",
+      "url": "/about-us/program-compliance-technical-assistance",
+      "scope": "nav"
+    },
+    {
+      "text": "Laws, Rules, and Regulations",
+      "url": "/about-us/laws-rules-and-regulations",
+      "scope": "nav"
+    },
+    {
+      "text": "Proposed Regulations",
+      "url": "/about-us/proposed-regulations",
+      "scope": "nav"
+    },
+    {
+      "text": "Program Funding",
+      "url": "/wds/program-funding",
+      "scope": "nav"
+    },
+    {
+      "text": "Annual Reports",
+      "url": "/about-us/annual-reports",
+      "scope": "nav"
+    },
+    {
+      "text": "For Individuals Toggle child menu",
+      "url": "/individuals",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/individuals",
+      "scope": "nav"
+    },
+    {
+      "text": "Jobseeker Resources",
+      "url": "/individuals/jobseeker-resources-2026",
+      "scope": "nav"
+    },
+    {
+      "text": "Career Services",
+      "url": "/career-services",
+      "scope": "nav"
+    },
+    {
+      "text": "Resources for Veterans",
+      "url": "/individuals/jobseeker-resources/resources-veterans",
+      "scope": "nav"
+    },
+    {
+      "text": "Youth Employment Resources",
+      "url": "/individuals/youth-employment-resources",
+      "scope": "nav"
+    },
+    {
+      "text": "Become an Apprentice",
+      "url": "/individuals/become-apprentice",
+      "scope": "nav"
+    },
+    {
+      "text": "Unemployment Insurance",
+      "url": "/individuals/unemployment-insurance",
+      "scope": "nav"
+    },
+    {
+      "text": "Temporary Disability / Caregiver Insurance",
+      "url": "/individuals/temporary-disability-caregiver-insurance",
+      "scope": "nav"
+    },
+    {
+      "text": "Fair Employment Practices",
+      "url": "/employers/fair-employment-practices",
+      "scope": "nav"
+    },
+    {
+      "text": "Personal Records Release Requests",
+      "url": "/individuals/personal-records-release-requests",
+      "scope": "nav"
+    },
+    {
+      "text": "For Employers Toggle child menu",
+      "url": "/employers",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/employers",
+      "scope": "nav"
+    },
+    {
+      "text": "Employer Tax Unit",
+      "url": "/employers/employer-tax-unit",
+      "scope": "nav"
+    },
+    {
+      "text": "Unemployment Insurance",
+      "url": "/employers/unemployment-insurance",
+      "scope": "nav"
+    },
+    {
+      "text": "TDI / TCI For Employers",
+      "url": "/individuals/temporary-disability-caregiver-insurance/employers",
+      "scope": "nav"
+    },
+    {
+      "text": "Find and Train Employees",
+      "url": "/employers/find-and-train-employees",
+      "scope": "nav"
+    },
+    {
+      "text": "Rhode Island Tax Credits",
+      "url": "/employers/rhode-island-tax-credits",
+      "scope": "nav"
+    },
+    {
+      "text": "For Eligible Training Providers",
+      "url": "/employers/eligible-training-providers",
+      "scope": "nav"
+    },
+    {
+      "text": "Register an Apprenticeship",
+      "url": "/employers/register-apprenticeship",
+      "scope": "nav"
+    },
+    {
+      "text": "Worker Adjustment And Retraining Notification (WARN)",
+      "url": "/employers/worker-adjustment-and-retraining-notification-warn",
+      "scope": "nav"
+    },
+    {
+      "text": "Required Workplace Posters",
+      "url": "/employers/required-workplace-posters",
+      "scope": "nav"
+    },
+    {
+      "text": "Employer Help Form",
+      "url": "/employer-help-form",
+      "scope": "nav"
+    },
+    {
+      "text": "Regulation and Safety Toggle child menu",
+      "url": "/regulation-and-safety",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/regulation-and-safety",
+      "scope": "nav"
+    },
+    {
+      "text": "Professional Regulation",
+      "url": "/regulation-and-safety/professional-regulation",
+      "scope": "nav"
+    },
+    {
+      "text": "Trade License Applications & Study Materials",
+      "url": "https://dlt.ri.gov/regulation-and-safety/professional-regulation/trade-license-applications-study-materials",
+      "scope": "nav"
+    },
+    {
+      "text": "Labor Standards",
+      "url": "/regulation-and-safety/labor-standards",
+      "scope": "nav"
+    },
+    {
+      "text": "Prevailing Wage",
+      "url": "/regulation-and-safety/prevailing-wage",
+      "scope": "nav"
+    },
+    {
+      "text": "Occupational Safety",
+      "url": "/regulation-and-safety/occupational-safety",
+      "scope": "nav"
+    },
+    {
+      "text": "Worker Misclassification",
+      "url": "/regulation-and-safety/worker-misclassification",
+      "scope": "nav"
+    },
+    {
+      "text": "Apprenticeship",
+      "url": "/regulation-and-safety/apprenticeship",
+      "scope": "nav"
+    },
+    {
+      "text": "Laws, Rules, And Regulations",
+      "url": "/regulation-and-safety/laws-rules-and-regulations",
+      "scope": "nav"
+    },
+    {
+      "text": "Workers' Compensation Toggle child menu",
+      "url": "/workers-compensation",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/workers-compensation",
+      "scope": "nav"
+    },
+    {
+      "text": "For Injured Workers",
+      "url": "/workers-compensation/injured-workers",
+      "scope": "nav"
+    },
+    {
+      "text": "For Employers",
+      "url": "/workers-compensation/employers",
+      "scope": "nav"
+    },
+    {
+      "text": "For Independent Contractors",
+      "url": "/workers-compensation/independent-contractors",
+      "scope": "nav"
+    },
+    {
+      "text": "For Insurers And Adjusters",
+      "url": "/workers-compensation/insurers-and-adjusters",
+      "scope": "nav"
+    },
+    {
+      "text": "Medical Forms",
+      "url": "/workers-compensation/medical-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Claims Forms",
+      "url": "/workers-compensation/claims-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Self-Insurance and Uninsured Protection Fund",
+      "url": "/workers-compensation/self-insurance-and-uninsured-protection-fund",
+      "scope": "nav"
+    },
+    {
+      "text": "Arrigan Rehabilitation Center",
+      "url": "/workers-compensation/arrigan-rehabilitation-center",
+      "scope": "nav"
+    },
+    {
+      "text": "Education Unit",
+      "url": "/workers-compensation/education-unit",
+      "scope": "nav"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/workers-compensation/frequently-asked-questions",
+      "scope": "nav"
+    },
+    {
+      "text": "Workers' Compensation Fraud",
+      "url": "/workers-compensation/workers-compensation-fraud",
+      "scope": "nav"
+    },
+    {
+      "text": "Laws, Rules, Regulations",
+      "url": "/workers-compensation/laws-rules-regulations",
+      "scope": "nav"
+    },
+    {
+      "text": "Labor Market Information Toggle child menu",
+      "url": "/labor-market-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/labor-market-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Data Center",
+      "url": "/labor-market-information/data-center",
+      "scope": "nav"
+    },
+    {
+      "text": "Publications",
+      "url": "/labor-market-information/publications",
+      "scope": "nav"
+    },
+    {
+      "text": "Other Resources",
+      "url": "/labor-market-information/other-resources",
+      "scope": "nav"
+    },
+    {
+      "text": "Office of Community Engagement",
+      "url": "/office-community-engagement",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms & Applications",
+      "url": "/forms-applications",
+      "scope": "nav"
+    },
+    {
+      "text": "Press Releases",
+      "url": "/media",
+      "scope": "nav"
+    },
+    {
+      "text": "Board Of Police Officer's Relief | RI Department of Labor & Training",
+      "url": "https://dlt.ri.gov/about-us/board-police-officer-relief",
+      "scope": "main"
+    },
+    {
+      "text": "Board of Firefighter's Relief | RI Department of Labor & Training",
+      "url": "https://dlt.ri.gov/about-us/board-fire-fighter-relief",
+      "scope": "main"
+    },
+    {
+      "text": "For Individuals",
+      "url": "/individuals",
+      "scope": "nav"
+    },
+    {
+      "text": "Career Centers",
+      "url": "/career-services",
+      "scope": "nav"
+    },
+    {
+      "text": "Open Training Opportunities",
+      "url": "/free-or-reduced-cost-training-programs",
+      "scope": "nav"
+    },
+    {
+      "text": "How Does Free or Reduced Cost Job Training Work?",
+      "url": "/individuals/jobseeker-resources/how-does-free-or-reduced-cost-job-training-work",
+      "scope": "nav"
+    },
+    {
+      "text": "Rhode Island State and Municipal Jobs",
+      "url": "/individuals/jobseeker-resources/rhode-island-state-and-municipal-jobs",
+      "scope": "nav"
+    },
+    {
+      "text": "Meet with a Career Coach (Youth WIOA)",
+      "url": "/individuals/youth-employment-resources/meet-career-coach-youth-wioa",
+      "scope": "nav"
+    },
+    {
+      "text": "Apply For Unemployment Benefits",
+      "url": "/individuals/unemployment-insurance/apply-unemployment-benefits",
+      "scope": "nav"
+    },
+    {
+      "text": "How to Request UI Payments",
+      "url": "/individuals/unemployment-insurance/apply-unemployment-benefits/how-request-ui-payments",
+      "scope": "nav"
+    },
+    {
+      "text": "Benefit Rights and Responsibilities",
+      "url": "/individuals/unemployment-insurance/benefit-rights-and-responsibilities",
+      "scope": "nav"
+    },
+    {
+      "text": "Fact-Finding Questionnaires (adjudication)",
+      "url": "/individuals/unemployment-insurance/fact-finding-questionnaires-adjudication",
+      "scope": "nav"
+    },
+    {
+      "text": "Appeal Process",
+      "url": "/individuals/unemployment-insurance/appeal-process",
+      "scope": "nav"
+    },
+    {
+      "text": "Appeal a Decision",
+      "url": "/individuals/unemployment-insurance/appeal-process/appeal-decision",
+      "scope": "nav"
+    },
+    {
+      "text": "Board Of Review",
+      "url": "/individuals/unemployment-insurance/appeal-process/board-review",
+      "scope": "nav"
+    },
+    {
+      "text": "Reemployment Services and Eligibility Assistance (RESEA)",
+      "url": "/individuals/unemployment-insurance/reemployment-services-and-eligibility-assistance-resea",
+      "scope": "nav"
+    },
+    {
+      "text": "1099-G Tax Information",
+      "url": "/individuals/unemployment-insurance/1099-g-tax-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Unemployment Insurance Fraud",
+      "url": "/individuals/unemployment-insurance/unemployment-insurance-fraud",
+      "scope": "nav"
+    },
+    {
+      "text": "Imposter Fraud",
+      "url": "/individuals/unemployment-insurance/unemployment-insurance-fraud/imposter-fraud",
+      "scope": "nav"
+    },
+    {
+      "text": "Report Fraudulent 1099-G",
+      "url": "/individuals/unemployment-insurance/unemployment-insurance-fraud/report-fraudulent-1099-g",
+      "scope": "nav"
+    },
+    {
+      "text": "Partial Benefits With Part-Time Work",
+      "url": "/individuals/unemployment-insurance/partial-benefits-part-time-work",
+      "scope": "nav"
+    },
+    {
+      "text": "Work Search Requirement",
+      "url": "/individuals/unemployment-insurance/work-search-requirement",
+      "scope": "nav"
+    },
+    {
+      "text": "Returning to Work",
+      "url": "/individuals/unemployment-insurance/returning-work",
+      "scope": "nav"
+    },
+    {
+      "text": "Electronic Payment Cards",
+      "url": "/individuals/unemployment-insurance/electronic-payment-card",
+      "scope": "nav"
+    },
+    {
+      "text": "Unemployment Insurance FAQ",
+      "url": "/individuals/unemployment-insurance/unemployment-insurance-faq",
+      "scope": "nav"
+    },
+    {
+      "text": "UI Help Form",
+      "url": "/ui-help",
+      "scope": "nav"
+    },
+    {
+      "text": "For Claimants",
+      "url": "/individuals/temporary-disability-caregiver-insurance/claimants",
+      "scope": "nav"
+    },
+    {
+      "text": "TDI and TCI Personal Records Release",
+      "url": "/individuals/temporary-disability-caregiver-insurance/claimants/tdi-and-tci-personal-records-release",
+      "scope": "nav"
+    },
+    {
+      "text": "TDI/TCI Help Form",
+      "url": "/tdi-help",
+      "scope": "nav"
+    },
+    {
+      "text": "TDI and TCI Tax Information",
+      "url": "/individuals/temporary-disability-caregiver-insurance/claimants/tdi-and-tci-tax-information",
+      "scope": "nav"
+    },
+    {
+      "text": "TDI/TCI Frequently Asked Questions (FAQs)",
+      "url": "/individuals/temporary-disability-caregiver-insurance/claimants/tditci-frequently-asked-questions",
+      "scope": "nav"
+    },
+    {
+      "text": "For Employers",
+      "url": "/individuals/temporary-disability-caregiver-insurance/employers",
+      "scope": "nav"
+    },
+    {
+      "text": "For Qualified Healthcare Providers (QHP)",
+      "url": "/individuals/temporary-disability-caregiver-insurance/qualified-healthcare-providers-qhp",
+      "scope": "nav"
+    },
+    {
+      "text": "TDI/TCI Fraud",
+      "url": "/individuals/temporary-disability-caregiver-insurance/tditci-fraud",
+      "scope": "nav"
+    },
+    {
+      "text": "UI Guide for Federal Workers PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur571/files/2025-10/Federal%20Workers%20Impacted%20by%20Gov%20Shutdown%20-%20Updated.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Applying for UI Benefits: A Step-by-Step Guide PDF file, about 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur571/files/2024-07/UI%20Client%20Pamphlet_English_FINAL_07.26.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Aplicando para solicitar los beneficios de UI: Una guía paso a paso PDF file, about 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur571/files/2024-07/UI%20Client%20Pamphlet_Spanish_FINAL_07.26.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "File a new claim/reopen a claim on UI Online",
+      "url": "https://beta.uionline.dlt.ri.gov",
+      "scope": "main"
+    },
+    {
+      "text": "How to Apply for Unemployment Benefits",
+      "url": "/individuals/unemployment-insurance/apply-unemployment-benefits",
+      "scope": "main"
+    },
+    {
+      "text": "UI Help Form",
+      "url": "https://dlt.ri.gov/node/1676",
+      "scope": "main"
+    },
+    {
+      "text": "How to File or Reopen a Claim",
+      "url": "https://dlt.ri.gov/individuals/unemployment-insurance/apply-unemployment-benefits",
+      "scope": "main"
+    },
+    {
+      "text": "Your Benefit Rights",
+      "url": "https://dlt.ri.gov/individuals/unemployment-insurance/benefit-rights-and-responsibilities",
+      "scope": "main"
+    },
+    {
+      "text": "Eligibility FAQs",
+      "url": "/individuals/unemployment-insurance-faq",
+      "scope": "main"
+    },
+    {
+      "text": "Check Claim Status",
+      "url": "https://beta.uionline.dlt.ri.gov",
+      "scope": "main"
+    },
+    {
+      "text": "How to Request a Payment",
+      "url": "/individuals/unemployment-insurance/request-ui-payments",
+      "scope": "main"
+    },
+    {
+      "text": "EPC Card Information",
+      "url": "https://dlt.ri.gov/individuals/unemployment-insurance/electronic-payment-card",
+      "scope": "main"
+    },
+    {
+      "text": "UI Online (Weekly Certification)",
+      "url": "https://beta.uionline.dlt.ri.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Partial Benefits With Part-Time Work",
+      "url": "/individuals/partial-benefits-calculator",
+      "scope": "main"
+    },
+    {
+      "text": "Download 1099-G",
+      "url": "/individuals/unemployment-insurance-tax-information",
+      "scope": "main"
+    },
+    {
+      "text": "Work Search Requirements",
+      "url": "/individuals/work-search-requirement",
+      "scope": "main"
+    },
+    {
+      "text": "Returning to Work",
+      "url": "/individuals/unemployment-insurance/returning-work",
+      "scope": "main"
+    },
+    {
+      "text": "Tuition Waiver",
+      "url": "https://dltweb.dlt.ri.gov/UITuitionWaiver/",
+      "scope": "main"
+    },
+    {
+      "text": "Appeal a Decision",
+      "url": "https://dlt.ri.gov/individuals/unemployment-insurance/appeal-decision",
+      "scope": "main"
+    },
+    {
+      "text": "Check Adjudication Status",
+      "url": "https://beta.uionline.dlt.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Board of Review",
+      "url": "/individuals/board-review",
+      "scope": "main"
+    },
+    {
+      "text": "Adjudication Questionnaires",
+      "url": "https://dlt.ri.gov/individuals/unemployment-insurance/appeals-and-board-review/fact-finding-questionnaires",
+      "scope": "main"
+    },
+    {
+      "text": "Unemployment Resources for Employers",
+      "url": "/employers/unemployment-insurance",
+      "scope": "main"
+    },
+    {
+      "text": "(401) 415-6772",
+      "url": "tel:(401) 415-6772",
+      "scope": "main"
+    },
+    {
+      "text": "FAQs",
+      "url": "/individuals/unemployment-insurance-faq",
+      "scope": "main"
+    },
+    {
+      "text": "Request for Personal Records Release",
+      "url": "https://dlt.ri.gov/sites/g/files/xkgbur571/files/2024-09/FINAL%20Request%20for%20Personal%20Records%20Release.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Forms / Publications",
+      "url": "/forms",
+      "scope": "main"
+    },
+    {
+      "text": "2026 UI/TDI Quick Reference",
+      "url": "https://dlt.ri.gov/sites/g/files/xkgbur571/files/2026-06/7.1.26%20UI%20%26%20TDI%20Quick%20Reference.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Rhode Island General Law",
+      "url": "https://webserver.rilegislature.gov/Statutes/Title28/28-44/index.htm",
+      "scope": "main"
+    },
+    {
+      "text": "Rules & Regulations",
+      "url": "https://rules.sos.ri.gov/regulations/part/260-40-05-1",
+      "scope": "main"
+    },
+    {
+      "text": "UI/TDI Data",
+      "url": "/labor-market-information/data-center/unemployment-insurance-ui-temporary-disability-insurance-tdi",
+      "scope": "main"
+    },
+    {
+      "text": "Employer Notice Requirement Memo",
+      "url": "/emergencyui/Employer%20Notice%20Requirement%20Memo.pdf",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 4,
+      "text": "For the Board of Police Officers' & Firefighters' Relief:",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "Unemployment Insurance",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Important Notice for iPhone Users Completing PDF Forms:",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Need assistance?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Apply for Unemployment",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Manage My Claim",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Adjudication & Appeals",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Contact Us",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Other Resources",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "62e83ca0d6c2028b8962e067f2bc8e637f3f57610d3661f21b57e09e7c6875d1",
+  "response_snapshot": "evidence/raw/ri/20261220T083040-62e83ca0.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:30:40Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ri/20261220T083040-62e83ca0.json"
+}

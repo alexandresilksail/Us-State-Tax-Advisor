@@ -1,0 +1,76 @@
+{
+  "jurisdiction": "mt",
+  "category": "charity",
+  "requested_url": "https://dojmt.gov/attorney-generals-office/attorney-general-opinions/",
+  "final_url": "https://dojmt.gov/attorney-generals-office/attorney-general-opinions/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Attorney General Opinions – Montana Department of Justice",
+  "h1": "",
+  "meta_description": "Your Content Goes Here Attorney General’s opinions are issued to answer questions of law raised by public agencies or officials, including:\r\n\r\nThe legislature or either house of the legislature\r\nAny state officer, board or commission\r\nThe city attorney of any city or town\r\nThe county attorney or board of county commissioners of any county\r\n\r\nThe opinions carry the weight of",
+  "links": [
+    {
+      "text": "Home",
+      "url": "https://dojmt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Attorney General’s Office",
+      "url": "https://dojmt.gov/attorney-generals-office/",
+      "scope": "nav"
+    },
+    {
+      "text": "DOJ Webmaster",
+      "url": "https://dojmt.gov/author/dojwebmaster/",
+      "scope": "main"
+    },
+    {
+      "text": "https://courts.mt.gov/library/mr/agopinions",
+      "url": "https://courts.mt.gov/library/mr/agopinions",
+      "scope": "main"
+    },
+    {
+      "text": "The Opinions",
+      "url": "https://dojmt.gov/attorney-generals-office/attorney-general-opinions/ag-opinions-table/",
+      "scope": "main"
+    },
+    {
+      "text": "View/Find an Opinion",
+      "url": "https://dojmt.gov/attorney-generals-office/attorney-general-opinions/ag-opinions-table/",
+      "scope": "main"
+    },
+    {
+      "text": "2-15-501(7)",
+      "url": "http://leg.mt.gov/bills/mca/2/15/2-15-501.htm",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Attorney General Opinions",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "The Opinions",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Guidelines for Opinion Requests",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "f369cbd2bcd380354611440fabe87b606fbcec9f579008cb5f30725d78c39f05",
+  "response_snapshot": "evidence/raw/mt/20261220T082738-f369cbd2.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:27:38Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mt/20261220T082738-f369cbd2.json"
+}

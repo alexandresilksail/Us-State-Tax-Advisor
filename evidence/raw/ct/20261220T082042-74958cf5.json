@@ -1,0 +1,286 @@
+{
+  "jurisdiction": "ct",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update",
+  "final_url": "https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "CT Dept of Labor ReEmployCT Cyber attack Update search",
+  "h1": "CT Dept. of Labor: ReEmployCT Cyberattack Update; Data Exposure; Timelines",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Press Release Homepage",
+      "url": "https://portal.ct.gov/dol/communications",
+      "scope": "main"
+    },
+    {
+      "text": "informational webpage",
+      "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery?language=en_US",
+      "scope": "main"
+    },
+    {
+      "text": "CTDOL.Communications@ct.gov",
+      "url": "mailto:CTDOL.Communications@ct.gov",
+      "scope": "main"
+    },
+    {
+      "text": "ct.gov/dol",
+      "url": "https://www.ct.gov/dol",
+      "scope": "main"
+    },
+    {
+      "text": "federal funding page",
+      "url": "https://portal.ct.gov/dol/knowledge-base/articles/trade-adjustment-assistance/federal-funding-at-ctdol",
+      "scope": "main"
+    },
+    {
+      "text": "Directory",
+      "url": "https://portal.ct.gov/dol/contact-dol",
+      "scope": "main"
+    },
+    {
+      "text": "(860) 263-6000",
+      "url": "tel:8602636000",
+      "scope": "main"
+    },
+    {
+      "text": "Equal Opportunity Policy Statement",
+      "url": "https://portal.ct.gov/dol/knowledge-base/articles/employment-and-training/wioa/equal-opportunity-policy-statement",
+      "scope": "main"
+    },
+    {
+      "text": "Sign up for notifications",
+      "url": "https://confirmsubscription.com/h/j/DC3B9C2ED8EC7D67",
+      "scope": "main"
+    },
+    {
+      "text": "Home",
+      "url": "https://portal.ct.gov/dol",
+      "scope": "main"
+    },
+    {
+      "text": "CTDOL News",
+      "url": "https://portal.ct.gov/DOLCommunications/News/Press-Room",
+      "scope": "main"
+    },
+    {
+      "text": "CT Labor Market Statistics",
+      "url": "https://www1.ctdol.state.ct.us/lmi/index2.asp",
+      "scope": "main"
+    },
+    {
+      "text": "Jobs",
+      "url": "https://portal.ct.gov/dol/job-seekers",
+      "scope": "main"
+    },
+    {
+      "text": "Find a New Job",
+      "url": "https://portal.ct.gov/dol/Job-Seekers#find_a_new_job",
+      "scope": "main"
+    },
+    {
+      "text": "Student and Young Workers",
+      "url": "https://portal.ct.gov/dol/Job-Seekers?language=en_US#student_young_worker",
+      "scope": "main"
+    },
+    {
+      "text": "Veterans",
+      "url": "https://portal.ct.gov/dol/divisions/veterans-services",
+      "scope": "main"
+    },
+    {
+      "text": "Upcoming Job Fairs & Recruitment Events",
+      "url": "https://portal.ct.gov/dol/divisions/american-job-centers/recruitment-events",
+      "scope": "main"
+    },
+    {
+      "text": "Workers",
+      "url": "https://portal.ct.gov/dol/knowledge-base/categories/workers",
+      "scope": "main"
+    },
+    {
+      "text": "Education and Training",
+      "url": "https://portal.ct.gov/dol/Knowledge-Base/Articles/Workers/Worker-Education-and-Training?language=en_US",
+      "scope": "main"
+    },
+    {
+      "text": "Health and Safety",
+      "url": "https://portal.ct.gov/dol/divisions/conn-osha?language=en_US",
+      "scope": "main"
+    },
+    {
+      "text": "Wage and Workplace Standards",
+      "url": "https://portal.ct.gov/dol/divisions/wage-and-workplace-standards?language=en_US",
+      "scope": "main"
+    },
+    {
+      "text": "Employers",
+      "url": "https://portal.ct.gov/dol/employers",
+      "scope": "main"
+    },
+    {
+      "text": "Recruitment and Training",
+      "url": "https://portal.ct.gov/dol/Employers?language=en_US#recruitment_training",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Credits and Incentives",
+      "url": "https://portal.ct.gov/dol/employers?language=en_US#taxcredits",
+      "scope": "main"
+    },
+    {
+      "text": "Unemployment Resources for Employers",
+      "url": "https://portal.ct.gov/dol/Employers?language=en_US#ui_employers",
+      "scope": "main"
+    },
+    {
+      "text": "Information for Workers",
+      "url": "https://portal.ct.gov/dol/Employers?language=en_US#info_workers",
+      "scope": "main"
+    },
+    {
+      "text": "Unemployment",
+      "url": "https://portal.ct.gov/dol/unemployment-benefits",
+      "scope": "main"
+    },
+    {
+      "text": "Appeals",
+      "url": "https://portal.ct.gov/dol/divisions/employment-security-appeals",
+      "scope": "main"
+    },
+    {
+      "text": "For employers",
+      "url": "https://portal.ct.gov/DOLUI/ReEmployctemployerinfo",
+      "scope": "main"
+    },
+    {
+      "text": "Overpayments and Penalties",
+      "url": "https://portal.ct.gov/dol/divisions/bpcu",
+      "scope": "main"
+    },
+    {
+      "text": "ReEmployCT",
+      "url": "https://portal.ct.gov/DOLUI/reemployctclaimants",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Assistance",
+      "url": "https://portal.ct.gov/dol/divisions/bpcu",
+      "scope": "main"
+    },
+    {
+      "text": "Guide to Unemployment Insurance",
+      "url": "https://portal.ct.gov/dolui/benefits-booklet/benefits-booklet---a-guide-to-collecting-benefits-in-connecticut",
+      "scope": "main"
+    },
+    {
+      "text": "About",
+      "url": "https://portal.ct.gov/dol/about-us",
+      "scope": "main"
+    },
+    {
+      "text": "All Divisions",
+      "url": "https://portal.ct.gov/dol/about-us",
+      "scope": "main"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "https://portal.ct.gov/dol/knowledge-base",
+      "scope": "main"
+    },
+    {
+      "text": "About the Commissioner",
+      "url": "https://portal.ct.gov/dol/Commissioner?language=en_US",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Diversity and Equity Programs",
+      "url": "https://portal.ct.gov/dol/divisions/office-of-diversity-and-equity-programs",
+      "scope": "main"
+    },
+    {
+      "text": "Employment Security Advisory Board",
+      "url": "https://portal.ct.gov/dol/knowledge-base/articles/employment-security-advisory-board",
+      "scope": "main"
+    },
+    {
+      "text": "Programs",
+      "url": "https://portal.ct.gov/dol/programs",
+      "scope": "main"
+    },
+    {
+      "text": "Support for Employers & Employees",
+      "url": "https://portal.ct.gov/dol/Programs?language=en_US#employer_support",
+      "scope": "main"
+    },
+    {
+      "text": "Careers",
+      "url": "https://portal.ct.gov/dol/Programs?language=en_US#careers",
+      "scope": "main"
+    },
+    {
+      "text": "Training",
+      "url": "https://portal.ct.gov/dol/Programs?language=en_US#training",
+      "scope": "main"
+    },
+    {
+      "text": "Access Health",
+      "url": "https://www.accesshealthct.com",
+      "scope": "main"
+    },
+    {
+      "text": "UI Claims related questions",
+      "url": "https://portal.ct.gov/DOLUI",
+      "scope": "main"
+    },
+    {
+      "text": "AJC Services",
+      "url": "https://ctdol.jotform.com/CT1/requestemploymentservices",
+      "scope": "main"
+    },
+    {
+      "text": "Submit an Inquiry Online",
+      "url": "https://ctdol.jotform.com/CT1/DOLHelp",
+      "scope": "main"
+    },
+    {
+      "text": "Freedom of Information Act Request for Information",
+      "url": "https://dolct.govqa.us/WEBAPP/_rs/(S(ircgez15hlxgvdlf0aefeo41))/supporthome.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "CTDOL Deaf, DeafBlind & Hard of Hearing Contact",
+      "url": "mailto:DOL.ADS@ct.gov",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "CT Dept. of Labor: ReEmployCT Cyberattack Update; Data Exposure; Timelines",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "CT Department of Labor",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "CONTACT DOL",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "74958cf502e79d279a096ac721a606b9e42f2c768992d820a8b2fc3d13949019",
+  "response_snapshot": "evidence/raw/ct/20261220T082042-74958cf5.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:20:42Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ct/20261220T082042-74958cf5.json"
+}

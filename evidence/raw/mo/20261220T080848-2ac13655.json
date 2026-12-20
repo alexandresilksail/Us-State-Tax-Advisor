@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "mo",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/missouri",
+  "final_url": "https://www.usa.gov/states/missouri",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Missouri | USAGov Lock Warning",
+  "h1": "Missouri",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Missouri",
+      "url": "https://www.mo.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Mike Kehoe",
+      "url": "https://governor.mo.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Kehoe",
+      "url": "https://governor.mo.gov/contact-us",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://agriculture.mo.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Social Services",
+      "url": "https://dss.mo.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection Section",
+      "url": "https://ago.mo.gov/civil-division/consumer",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://doc.mo.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.mo.gov/government/city-county-government/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Prosecution Services",
+      "url": "https://www.prosecutors.mo.gov/directory",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Elementary & Secondary Education",
+      "url": "https://dese.mo.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections and Voting",
+      "url": "https://www.sos.mo.gov/elections/",
+      "scope": "main"
+    },
+    {
+      "text": "State Emergency Management Agency",
+      "url": "https://sema.dps.mo.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health & Senior Services",
+      "url": "https://health.mo.gov/index.php",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://dor.mo.gov/motor-vehicle/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://ago.mo.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Missouri",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "2ac13655343a44cdee1776a0839669accceb6b80f0050c807a21e20461f5933e",
+  "response_snapshot": "evidence/raw/mo/20261220T080848-2ac13655.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:48Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mo/20261220T080848-2ac13655.json"
+}

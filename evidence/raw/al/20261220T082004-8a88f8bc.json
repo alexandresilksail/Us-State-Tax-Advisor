@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "al",
+  "category": "charity",
+  "requested_url": "https://www.alabamaag.gov/",
+  "final_url": "https://www.alabamaag.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Attorney General's Office - Alabama Attorney General's Office",
+  "h1": "ALABAMA ATTORNEY GENERAL",
+  "meta_description": "Steve Marshall was sworn in as the forty-eighth Attorney General of the State of Alabama on February 10, 2017.",
+  "links": [
+    {
+      "text": "Contact",
+      "url": "/general-contact/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/general-contact/",
+      "scope": "main"
+    },
+    {
+      "text": "Opinions",
+      "url": "https://www.alabamaag.gov/opinions/",
+      "scope": "main"
+    },
+    {
+      "text": "Search Opinions",
+      "url": "https://www.alabamaag.gov/opinions/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Complaints",
+      "url": "/consumer-complaint/",
+      "scope": "main"
+    },
+    {
+      "text": "Submit a Complaint",
+      "url": "/consumer-complaint/",
+      "scope": "main"
+    },
+    {
+      "text": "Victim Assistance",
+      "url": "/victim-assistance/",
+      "scope": "main"
+    },
+    {
+      "text": "Go to Victim Assistance",
+      "url": "/victim-assistance/",
+      "scope": "main"
+    },
+    {
+      "text": "Press Release",
+      "url": "https://www.alabamaag.gov/category/press-release/",
+      "scope": "main"
+    },
+    {
+      "text": "Attorney General Marshall Announces Court of Criminal Appeals Upholds Murder Conviction in Mobile County",
+      "url": "https://www.alabamaag.gov/attorney-general-marshall-announces-court-of-criminal-appeals-upholds-murder-conviction-in-mobile-county-3/",
+      "scope": "main"
+    },
+    {
+      "text": "Attorney General Marshall Congratulates Law Enforcement Coordinator Jackie Hornsby on Graduation from the FBI National Academy",
+      "url": "https://www.alabamaag.gov/attorney-general-marshall-congratulates-law-enforcement-coordinator-jackie-hornsby-on-graduation-from-the-fbi-national-academy/",
+      "scope": "main"
+    },
+    {
+      "text": "Attorney General Marshall Announces Arrest of Louisiana Man for Alleged Fraud Against City of Montgomery",
+      "url": "https://www.alabamaag.gov/attorney-general-marshall-announces-arrest-of-louisiana-man-for-alleged-fraud-against-city-of-montgomery/",
+      "scope": "main"
+    },
+    {
+      "text": "Attorney General Steve Marshall Announces ‘Fair and Reasonable’ Settlement with Department of Justice in Systemic Prison Suit",
+      "url": "https://www.alabamaag.gov/attorney-general-steve-marshall-announces-fair-and-reasonable-settlement-with-department-of-justice-in-systemic-prison-suit/",
+      "scope": "main"
+    },
+    {
+      "text": "Attorney General Marshall Seeks Public Input on Future Age-Verification Rules for App Stores",
+      "url": "https://www.alabamaag.gov/attorney-general-marshall-seeks-public-input-on-future-age-verification-rules-for-app-stores/",
+      "scope": "main"
+    },
+    {
+      "text": "Alabama Joins FTC in Settlement with Family Dollar Stores in Price Transparency Win for Consumers",
+      "url": "https://www.alabamaag.gov/alabama-joins-ftc-in-settlement-with-family-dollar-stores-in-price-transparency-win-for-consumers/",
+      "scope": "main"
+    },
+    {
+      "text": "View All Archived News",
+      "url": "/news/",
+      "scope": "main"
+    },
+    {
+      "text": "read more.",
+      "url": "/about/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "ALABAMA ATTORNEY GENERAL",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "STEVE MARSHALL",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Contact",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Opinions",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Consumer Complaints",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Victim Assistance",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Latest News",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "About Steve Marshall",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "8a88f8bcdb3c02401c8c1f1cdcb462e8f6f8774b70ae58d4335353922421a5de",
+  "response_snapshot": "evidence/raw/al/20261220T082004-8a88f8bc.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:20:04Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/al/20261220T082004-8a88f8bc.json"
+}

@@ -1,0 +1,591 @@
+{
+  "jurisdiction": "ne",
+  "category": "business filing",
+  "requested_url": "https://sos.nebraska.gov",
+  "final_url": "https://sos.nebraska.gov",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Welcome | Nebraska Secretary of State",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "About",
+      "url": "/business-services/business-services-division",
+      "scope": "nav"
+    },
+    {
+      "text": "Address Confidentiality",
+      "url": "/business-services/address-confidentiality-program",
+      "scope": "nav"
+    },
+    {
+      "text": "Annual / Biennial Reporting",
+      "url": "/business-services/annualbiennial-reporting",
+      "scope": "nav"
+    },
+    {
+      "text": "Apostilles and Authentication",
+      "url": "/business-services/apostilles-and-authentications",
+      "scope": "nav"
+    },
+    {
+      "text": "Corporate & Business Search",
+      "url": "https://business.nebraska.gov/search/business",
+      "scope": "nav"
+    },
+    {
+      "text": "Document eDelivery/Online Filing",
+      "url": "https://business.nebraska.gov/forms/business",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms and Fees",
+      "url": "/business-services/forms-and-fee-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Information and Online Services",
+      "url": "/business-services/corporate-and-business",
+      "scope": "nav"
+    },
+    {
+      "text": "New Business Information",
+      "url": "/business-services/new-business-information",
+      "scope": "nav"
+    },
+    {
+      "text": "New Online Business Filing System",
+      "url": "/new-online-business-filing-system",
+      "scope": "nav"
+    },
+    {
+      "text": "Notary Public",
+      "url": "/business-services/notary-public",
+      "scope": "nav"
+    },
+    {
+      "text": "Reinstatements",
+      "url": "/business-services/reinstatement-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Information and Forms",
+      "url": "/business-services/uniform-commercial-code",
+      "scope": "nav"
+    },
+    {
+      "text": "Online Search and Filing",
+      "url": "/business-services/uccefs-search-and-filing-center",
+      "scope": "nav"
+    },
+    {
+      "text": "About",
+      "url": "/elections-division",
+      "scope": "nav"
+    },
+    {
+      "text": "Candidate Filing Resources",
+      "url": "/elections/information-candidates",
+      "scope": "nav"
+    },
+    {
+      "text": "How to Become a Candidate",
+      "url": "/elections/information-candidates",
+      "scope": "nav"
+    },
+    {
+      "text": "Information on Campaign Finance",
+      "url": "/elections/information-candidates",
+      "scope": "nav"
+    },
+    {
+      "text": "County Election Office Directory",
+      "url": "/election-officials-contact-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Elections Division",
+      "url": "/elections-division",
+      "scope": "nav"
+    },
+    {
+      "text": "Other Government Agencies",
+      "url": "/elections/other-government-agencies",
+      "scope": "nav"
+    },
+    {
+      "text": "Login",
+      "url": "https://www.nebraska.gov/elesecweb/",
+      "scope": "nav"
+    },
+    {
+      "text": "District Maps",
+      "url": "/elections/district-subdivision-maps",
+      "scope": "nav"
+    },
+    {
+      "text": "Previous Election Results",
+      "url": "/previous-elections",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter File Requests",
+      "url": "/elections/voter-file-requests",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter Registration Statistics",
+      "url": "/elections/voter-registration-statistics",
+      "scope": "nav"
+    },
+    {
+      "text": "Current Petitions in Circulation",
+      "url": "/current-petitions-circulation",
+      "scope": "nav"
+    },
+    {
+      "text": "Initiative and Referendum Process",
+      "url": "/sites/default/files/doc/elections/2018/state-initiative-and-referendum-packet.pdf",
+      "scope": "nav"
+    },
+    {
+      "text": "General Voter Information",
+      "url": "/elections/general-voter-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Register to Vote",
+      "url": "https://www.nebraska.gov/apps-sos-voter-registration/",
+      "scope": "nav"
+    },
+    {
+      "text": "Update Voter Registration",
+      "url": "https://www.nebraska.gov/apps-sos-voter-registration/",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter FAQ",
+      "url": "/elections/general-voter-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter Forms",
+      "url": "/voter-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter Information Lookup",
+      "url": "https://www.votercheck.necvr.ne.gov/VoterView/",
+      "scope": "nav"
+    },
+    {
+      "text": "Nonpartisan Voting in Primaries",
+      "url": "/elections/how-nonpartisan-voting-works-nebraska-primary-elections",
+      "scope": "nav"
+    },
+    {
+      "text": "2026 Elections",
+      "url": "/elections",
+      "scope": "nav"
+    },
+    {
+      "text": "Fact vs Fake - Setting the Record Straight about Nebraska's Elections",
+      "url": "/fake-vs-fact-%E2%80%94-setting-record-straight-about-nebraskas-elections",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter ID",
+      "url": "/voter-id",
+      "scope": "nav"
+    },
+    {
+      "text": "About",
+      "url": "/international/international-relations-division",
+      "scope": "nav"
+    },
+    {
+      "text": "Apostilles and Authentications",
+      "url": "/business-services/apostilles-and-authentications",
+      "scope": "nav"
+    },
+    {
+      "text": "Diplomatic Offices",
+      "url": "/international/diplomatic-offices",
+      "scope": "nav"
+    },
+    {
+      "text": "International Resources",
+      "url": "/international-resources",
+      "scope": "nav"
+    },
+    {
+      "text": "International Trade",
+      "url": "/international/international-trade",
+      "scope": "nav"
+    },
+    {
+      "text": "International Travel",
+      "url": "https://www.state.gov/travelers/",
+      "scope": "nav"
+    },
+    {
+      "text": "Meetings with International Visitors",
+      "url": "/licensing/arranging-visit-secretary-state",
+      "scope": "nav"
+    },
+    {
+      "text": "About",
+      "url": "/licensing/licensing-division",
+      "scope": "nav"
+    },
+    {
+      "text": "Athlete Agents",
+      "url": "/licensing/athlete-agents",
+      "scope": "nav"
+    },
+    {
+      "text": "Collection Agencies",
+      "url": "/licensing/collection-agencies",
+      "scope": "nav"
+    },
+    {
+      "text": "Debt Management Companies",
+      "url": "/licensing/debt-management-agencies",
+      "scope": "nav"
+    },
+    {
+      "text": "Home Inspectors",
+      "url": "/licensing/home-inspectors",
+      "scope": "nav"
+    },
+    {
+      "text": "Charitable Solicitors",
+      "url": "/licensing/information-charitable-solicitors",
+      "scope": "nav"
+    },
+    {
+      "text": "Civil Litigation",
+      "url": "/licensing/nonrecourse-civil-litigation-funding",
+      "scope": "nav"
+    },
+    {
+      "text": "Credit Services",
+      "url": "/licensing/credit-services-organizations",
+      "scope": "nav"
+    },
+    {
+      "text": "Digital Signatures",
+      "url": "/digital-signatures-certification-authorites",
+      "scope": "nav"
+    },
+    {
+      "text": "Private Detectives",
+      "url": "/private-detectives",
+      "scope": "nav"
+    },
+    {
+      "text": "Truth & Deception Examiners",
+      "url": "/truth-and-deception-examiners",
+      "scope": "nav"
+    },
+    {
+      "text": "About",
+      "url": "https://rules.nebraska.gov/about",
+      "scope": "nav"
+    },
+    {
+      "text": "Browse Rules & Regulations by Agency",
+      "url": "https://rules.nebraska.gov/browse-rules",
+      "scope": "nav"
+    },
+    {
+      "text": "Proposed Rules & Regulations",
+      "url": "https://rules.nebraska.gov/docket",
+      "scope": "nav"
+    },
+    {
+      "text": "Search Rules & Regulations",
+      "url": "https://rules.nebraska.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "About",
+      "url": "/records-management-division",
+      "scope": "nav"
+    },
+    {
+      "text": "Disposition Form",
+      "url": "https://ne.accessgov.com/sos/Forms/Page/sos/sos-records-disposition-report",
+      "scope": "nav"
+    },
+    {
+      "text": "Durable Medium",
+      "url": "/durable-medium-frequently-asked-questions",
+      "scope": "nav"
+    },
+    {
+      "text": "Records Board",
+      "url": "https://staterecordsboard.nebraska.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Records Management Act",
+      "url": "/records-management/records-management-act",
+      "scope": "nav"
+    },
+    {
+      "text": "Resources",
+      "url": "/records-management/record-officer-resources",
+      "scope": "nav"
+    },
+    {
+      "text": "Retention Schedules - Local",
+      "url": "/records-management/records-retention-schedules-local-govt",
+      "scope": "nav"
+    },
+    {
+      "text": "Retention Schedules - State",
+      "url": "/records-management/records-retention-and-disposition-schedules-state-govt",
+      "scope": "nav"
+    },
+    {
+      "text": "State Records Center",
+      "url": "/records-management/src-software-resources",
+      "scope": "nav"
+    },
+    {
+      "text": "About the Office",
+      "url": "/about-office",
+      "scope": "main"
+    },
+    {
+      "text": "Robert Evnen Bio",
+      "url": "/secretary-state-robert-evnen",
+      "scope": "main"
+    },
+    {
+      "text": "News Releases",
+      "url": "/news-releases",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/contact",
+      "scope": "main"
+    },
+    {
+      "text": "Click for more information",
+      "url": "https://sos.nebraska.gov/new-online-business-filing-system",
+      "scope": "main"
+    },
+    {
+      "text": "UCC/EFS Online Search",
+      "url": "/business-services/uccefs-search-and-filing-center",
+      "scope": "main"
+    },
+    {
+      "text": "Notary Public",
+      "url": "/business-services/notary-public",
+      "scope": "main"
+    },
+    {
+      "text": "New Business Info",
+      "url": "/business-services/new-business-information",
+      "scope": "main"
+    },
+    {
+      "text": "Current Elections",
+      "url": "/elections",
+      "scope": "main"
+    },
+    {
+      "text": "Voter FAQ",
+      "url": "/elections/registering-vote",
+      "scope": "main"
+    },
+    {
+      "text": "Register to Vote",
+      "url": "https://www.nebraska.gov/apps-sos-voter-registration/",
+      "scope": "main"
+    },
+    {
+      "text": "International Trade",
+      "url": "/international/international-trade",
+      "scope": "main"
+    },
+    {
+      "text": "International Travel",
+      "url": "https://www.state.gov/travelers/",
+      "scope": "main"
+    },
+    {
+      "text": "Diplomatic Offices",
+      "url": "/international/diplomatic-offices",
+      "scope": "main"
+    },
+    {
+      "text": "Private Detectives",
+      "url": "/licensing/private-detectives",
+      "scope": "main"
+    },
+    {
+      "text": "Collection Agencies",
+      "url": "/licensing/collection-agencies",
+      "scope": "main"
+    },
+    {
+      "text": "Charitable Solicitors",
+      "url": "/licensing/information-charitable-solicitors",
+      "scope": "main"
+    },
+    {
+      "text": "Search Rules & Regs",
+      "url": "https://www.nebraska.gov/rules-and-regs/regsearch/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Browse Rules & Regs",
+      "url": "https://www.nebraska.gov/rules-and-regs/regsearch/Rules/index.cgi",
+      "scope": "main"
+    },
+    {
+      "text": "Regulation Process",
+      "url": "/regulations/overview-regulation-process",
+      "scope": "main"
+    },
+    {
+      "text": "Local Retention Schedules",
+      "url": "/records-management/records-retention-schedules-local-govt",
+      "scope": "main"
+    },
+    {
+      "text": "State Retention Schedules",
+      "url": "/records-management/records-retention-and-disposition-schedules-state-govt",
+      "scope": "main"
+    },
+    {
+      "text": "Resources",
+      "url": "/records-management/record-officer-resources",
+      "scope": "main"
+    },
+    {
+      "text": "Notary",
+      "url": "/business-services/notary-public",
+      "scope": "main"
+    },
+    {
+      "text": "Online Voter Registration",
+      "url": "https://www.nebraska.gov/apps-sos-voter-registration/",
+      "scope": "main"
+    },
+    {
+      "text": "Online Corporate Filings",
+      "url": "https://www.nebraska.gov/apps-sos-edocs/",
+      "scope": "main"
+    },
+    {
+      "text": "Online UCC",
+      "url": "/business-services/uccefs-search-and-filing-center",
+      "scope": "main"
+    },
+    {
+      "text": "Online Annual/ Biennial Filings",
+      "url": "/business-services/annualbiennial-reporting",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate & Business Search",
+      "url": "https://www.nebraska.gov/sos/corp/corpsearch.cgi?nav=search",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Robert B. Evnen",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Offices will be closed December 24-26, 2026 for Christmas",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "New Online Business Filing & Search System Now Available!",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Business Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Elections",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "International",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Licensing",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Regulations",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Records Management",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Notary",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Online Voter Registration",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Online Corporate Filings",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Online UCC",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Online Annual/ Biennial Filings",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Corporate & Business Search",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "85df295c8f7ec17f97bbc635adf4d7611714999b384f88f95c9d6033f5967164",
+  "response_snapshot": "evidence/raw/ne/20261220T082403-85df295c.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:24:03Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ne/20261220T082403-85df295c.json"
+}

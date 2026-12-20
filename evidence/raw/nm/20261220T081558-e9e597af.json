@@ -1,0 +1,386 @@
+{
+  "jurisdiction": "nm",
+  "category": "business portal",
+  "requested_url": "https://www.nm.gov/",
+  "final_url": "https://www.nm.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home - Official State of New Mexico Website",
+  "h1": "Explore New Mexico State Services",
+  "meta_description": "Discover New Mexico's state services, government branches, and more on the official homepage.",
+  "links": [
+    {
+      "text": "Find a State Agency",
+      "url": "/departments-and-agencies/",
+      "scope": "main"
+    },
+    {
+      "text": "Find a State Service",
+      "url": "/online-services/",
+      "scope": "main"
+    },
+    {
+      "text": "Working in New Mexico",
+      "url": "/working/",
+      "scope": "main"
+    },
+    {
+      "text": "Education in New Mexico",
+      "url": "/education/",
+      "scope": "main"
+    },
+    {
+      "text": "Health in New Mexico",
+      "url": "/health/",
+      "scope": "main"
+    },
+    {
+      "text": "Public Safety in New Mexico",
+      "url": "/public-safety/",
+      "scope": "main"
+    },
+    {
+      "text": "Visiting New Mexico",
+      "url": "https://www.newmexico.org/",
+      "scope": "main"
+    },
+    {
+      "text": "MVD Online Services",
+      "url": "https://eservices.mvd.newmexico.gov/eTapestry/_",
+      "scope": "main"
+    },
+    {
+      "text": "Road Conditions – NMRoads",
+      "url": "https://www.nmroads.com/mapIndex.html",
+      "scope": "main"
+    },
+    {
+      "text": "Taxpayer Access Point",
+      "url": "https://tap.state.nm.us/tap/_",
+      "scope": "main"
+    },
+    {
+      "text": "Women, Infants, and Children (WIC) Program",
+      "url": "https://www.nmwic.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Cannabis Control Division",
+      "url": "https://www.rld.nm.gov/cannabis/",
+      "scope": "main"
+    },
+    {
+      "text": "Supplemental Nutrition Assistance Program (SNAP)",
+      "url": "https://www.hca.nm.gov/get-help/programs-services-reforms-initiatives/food-nutrition-programs/supplemental-nutrition-assistance-program-snap",
+      "scope": "main"
+    },
+    {
+      "text": "How do I apply for health coverage?",
+      "url": "https://www.bewellnm.com/",
+      "scope": "main"
+    },
+    {
+      "text": "How do I file for unemployment?",
+      "url": "https://www.dws.state.nm.us/Unemployment",
+      "scope": "main"
+    },
+    {
+      "text": "How do I get a birth certificate?",
+      "url": "https://www.nmhealth.org/about/erd/bvrhs/vrp/birth/",
+      "scope": "main"
+    },
+    {
+      "text": "How do I obtain a fishing license?",
+      "url": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/",
+      "scope": "main"
+    },
+    {
+      "text": "How do I renew my drivers license?",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/renew-a-driving-credential/",
+      "scope": "main"
+    },
+    {
+      "text": "When do I file my taxes?",
+      "url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview",
+      "scope": "main"
+    },
+    {
+      "text": "Visit the Governor's Corner",
+      "url": "/departments-and-agencies/office-of-the-governor/",
+      "scope": "main"
+    },
+    {
+      "text": "search tool,",
+      "url": "/search/",
+      "scope": "main"
+    },
+    {
+      "text": "online services,",
+      "url": "/online-services/",
+      "scope": "main"
+    },
+    {
+      "text": "department & agencies",
+      "url": "/departments-and-agencies/",
+      "scope": "main"
+    },
+    {
+      "text": "Business in New Mexico",
+      "url": "/business/",
+      "scope": "main"
+    },
+    {
+      "text": "Recreation in New Mexico",
+      "url": "/recreation/",
+      "scope": "main"
+    },
+    {
+      "text": "Living in New Mexico",
+      "url": "/living/",
+      "scope": "main"
+    },
+    {
+      "text": "Gov. Lujan Grisham commits $42.75 million to flood recovery",
+      "url": "https://www.governor.nm.gov/newsroom/gov-lujan-grisham-commits-42-75-million-to-flood-recovery-2181/",
+      "scope": "main"
+    },
+    {
+      "text": "Read more...",
+      "url": "https://www.governor.nm.gov/newsroom/gov-lujan-grisham-commits-42-75-million-to-flood-recovery-2181/",
+      "scope": "main"
+    },
+    {
+      "text": "New Mexico sues federal government to halt illegal water use, well drilling",
+      "url": "https://www.governor.nm.gov/newsroom/new-mexico-sues-federal-government-to-halt-illegal-water-use-well-dril-2033/",
+      "scope": "main"
+    },
+    {
+      "text": "Read more...",
+      "url": "https://www.governor.nm.gov/newsroom/new-mexico-sues-federal-government-to-halt-illegal-water-use-well-dril-2033/",
+      "scope": "main"
+    },
+    {
+      "text": "Create your profile at nm.gov",
+      "url": "/app/subscribe",
+      "scope": "main"
+    },
+    {
+      "text": "Find My Legislator",
+      "url": "https://www.nmlegis.gov/Members/Find_My_Legislator",
+      "scope": "main"
+    },
+    {
+      "text": "Legislation",
+      "url": "https://www.nmlegis.gov/Legislation/Legislation_List",
+      "scope": "main"
+    },
+    {
+      "text": "Committees",
+      "url": "https://www.nmlegis.gov/Committee/Default",
+      "scope": "main"
+    },
+    {
+      "text": "Publications",
+      "url": "https://www.nmlegis.gov/Publications/",
+      "scope": "main"
+    },
+    {
+      "text": "Visit the Legislative Branch Website",
+      "url": "https://www.nmlegis.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Find a Court",
+      "url": "https://nmcourts.gov/search-for-your-court/",
+      "scope": "main"
+    },
+    {
+      "text": "Find a Case",
+      "url": "https://caselookup.nmcourts.gov/caselookup",
+      "scope": "main"
+    },
+    {
+      "text": "Pay a Fine or Fee",
+      "url": "https://publicaccess.nmcourts.gov/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Job with the Courts",
+      "url": "https://nmcourts.gov/careers/",
+      "scope": "main"
+    },
+    {
+      "text": "Visit the Judicial Branch Website",
+      "url": "https://nmcourts.gov/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Explore New Mexico State Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Welcome to the State of New Mexico",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "How can we help you?",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Popular Pages",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Popular Services",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Common Questions",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Welcome Message from Governor Michelle Lujan Grisham",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Explore New Mexico State Services",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Business in New Mexico",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Working in New Mexico",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Education in New Mexico",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Recreation in New Mexico",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Living in New Mexico",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Health in New Mexico",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Public Safety in New Mexico",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Visiting New Mexico",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Stay Up to Date",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Featu red News:",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "News Alerts",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Sign Up For News Alerts",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Additional Branches of Government",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "New Mexico Legislative Branch",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "New Mexico Judiciary Branch",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Elected Officials",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Michelle Lujan Grisham",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Howie Morales",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Maggie Toulouse Oliver",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Joseph Maestas",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Raúl Torrez",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Stephanie Garcia Richard",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Laura Montoya",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "e9e597af202f815cd9bd9dc5e903d12aa57a463449c07e798ce7dd203615181c",
+  "response_snapshot": "evidence/raw/nm/20261220T081558-e9e597af.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:15:58Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/nm/20261220T081558-e9e597af.json"
+}

@@ -1,0 +1,491 @@
+{
+  "jurisdiction": "ks",
+  "category": "business portal",
+  "requested_url": "https://portal.kansas.gov/services/business-and-industry/",
+  "final_url": "https://portal.kansas.gov/services/business-and-industry/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Business & Industry - Kansas.gov",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Framework for Growth",
+      "url": "https://www.kansascommerce.gov/kansas-framework-for-growth/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Agriculture",
+      "url": "https://agriculture.ks.gov/home",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Commerce",
+      "url": "https://www.kansascommerce.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Labor",
+      "url": "https://www.dol.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Revenue",
+      "url": "https://www.ksrevenue.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Secretary of State",
+      "url": "https://sos.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "businesses",
+      "url": "https://www.kansascommerce.gov/businesses/",
+      "scope": "main"
+    },
+    {
+      "text": "key industry",
+      "url": "https://www.kansascommerce.gov/businesses/industries/",
+      "scope": "main"
+    },
+    {
+      "text": "Business Incentive Programs",
+      "url": "https://www.kansascommerce.gov/businesses/incentives/",
+      "scope": "main"
+    },
+    {
+      "text": "International Trade and Investment Programs",
+      "url": "https://www.kansascommerce.gov/businesses/incentives/",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Credits and Financing Programs",
+      "url": "https://www.kansascommerce.gov/businesses/incentives/",
+      "scope": "main"
+    },
+    {
+      "text": "Federal Opportunity Zones",
+      "url": "https://www.kansascommerce.gov/program/taxes-and-financing/oz/",
+      "scope": "main"
+    },
+    {
+      "text": "currently 74 designated tracts across Kansas",
+      "url": "https://dashboards.mysidewalk.com/kansas-opportunity-zones/home",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Minority and Women Business Development",
+      "url": "https://www.kansascommerce.gov/program/business-incentives-and-services/mw-development/",
+      "scope": "main"
+    },
+    {
+      "text": "Disadvantaged Business Enterprise",
+      "url": "https://www.kansascommerce.gov/wp-content/uploads/2020/10/DBE_Eligibility.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Minority Business Enterprise",
+      "url": "https://www.kansascommerce.gov/wp-content/uploads/2020/08/MBE-WBE_Eligibility.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Woman Business Enterprise",
+      "url": "https://www.kansascommerce.gov/wp-content/uploads/2020/08/MBE-WBE_Eligibility.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Rural Opportunity Zones",
+      "url": "https://www.kansascommerce.gov/program/taxes-and-financing/roz/",
+      "scope": "main"
+    },
+    {
+      "text": "eligibility requirements",
+      "url": "https://www.kansascommerce.gov/wp-content/uploads/2021/07/ROZ-program-guidelines-FY22-KS-Revised-7.12.2021-3.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Student Loan Repayment Assistance",
+      "url": "https://www.kansascommerce.gov/wp-content/uploads/2021/06/ROZ-Applicant-FAQ-FY22.062421.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "State Income Tax Credits",
+      "url": "https://www.ksrevenue.org/prtaxcredits-roz.html",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Business One Stop",
+      "url": "https://ksbiz.kansas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Agriculture",
+      "url": "https://agriculture.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Commerce",
+      "url": "https://www.kansascommerce.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Labor",
+      "url": "https://www.dol.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Revenue",
+      "url": "https://www.ksrevenue.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Secretary of State",
+      "url": "https://sos.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Plan",
+      "url": "https://ksbiz.kansas.gov/plan/",
+      "scope": "main"
+    },
+    {
+      "text": "Start",
+      "url": "https://ksbiz.kansas.gov/start/",
+      "scope": "main"
+    },
+    {
+      "text": "Operate",
+      "url": "https://ksbiz.kansas.gov/operate/",
+      "scope": "main"
+    },
+    {
+      "text": "Grow",
+      "url": "https://ksbiz.kansas.gov/grow/",
+      "scope": "main"
+    },
+    {
+      "text": "Sell/Close",
+      "url": "https://ksbiz.kansas.gov/sell-close/",
+      "scope": "main"
+    },
+    {
+      "text": "organize and form",
+      "url": "https://ksbiz.kansas.gov/start/",
+      "scope": "main"
+    },
+    {
+      "text": "registering",
+      "url": "https://ksbiz.kansas.gov/start/register-a-business/",
+      "scope": "main"
+    },
+    {
+      "text": "operate",
+      "url": "https://ksbiz.kansas.gov/operate/",
+      "scope": "main"
+    },
+    {
+      "text": "grow",
+      "url": "https://ksbiz.kansas.gov/grow/",
+      "scope": "main"
+    },
+    {
+      "text": "sell or close",
+      "url": "https://ksbiz.kansas.gov/sell-close/",
+      "scope": "main"
+    },
+    {
+      "text": "Business Startup Wizard",
+      "url": "https://appengine.egov.com/apps/ks/kbos/startupwizard",
+      "scope": "main"
+    },
+    {
+      "text": "Business Starter Kit",
+      "url": "https://ksbiz.kansas.gov/business-starter-kit/",
+      "scope": "main"
+    },
+    {
+      "text": "Register Your Business",
+      "url": "https://sos.ks.gov/businesses/businesses.html",
+      "scope": "main"
+    },
+    {
+      "text": "Pay Your Business Taxes",
+      "url": "https://www.ksrevenue.gov/business.html",
+      "scope": "main"
+    },
+    {
+      "text": "File Corporate Annual Reports",
+      "url": "https://sos.ks.gov/businesses/businesses.html",
+      "scope": "main"
+    },
+    {
+      "text": "Unemployment Tax Filing",
+      "url": "https://www.dol.ks.gov/unemployment/unemployment-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Conduct Market Research",
+      "url": "https://www.kansassbdc.net/",
+      "scope": "main"
+    },
+    {
+      "text": "Business Name Reservation",
+      "url": "https://sos.ks.gov/businesses/businesses.html",
+      "scope": "main"
+    },
+    {
+      "text": "NetWork Kansas",
+      "url": "https://www.networkkansas.com",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Small Business Development Center",
+      "url": "https://www.kansassbdc.net",
+      "scope": "main"
+    },
+    {
+      "text": "NetWork Kansas",
+      "url": "https://www.networkkansas.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Classes",
+      "url": "https://www.networkkansas.com/events/",
+      "scope": "main"
+    },
+    {
+      "text": "Connections",
+      "url": "https://www.networkkansas.com/connections",
+      "scope": "main"
+    },
+    {
+      "text": "Capital",
+      "url": "https://www.networkkansas.com/capital",
+      "scope": "main"
+    },
+    {
+      "text": "(877) 521-8600",
+      "url": "tel:(877)521-8600",
+      "scope": "main"
+    },
+    {
+      "text": "info@networkkansas.com.",
+      "url": "mailto:info@networkkansas.com",
+      "scope": "main"
+    },
+    {
+      "text": "U.S. Small Business Administration",
+      "url": "https://www.sba.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Commerce",
+      "url": "https://www.kansascommerce.gov",
+      "scope": "main"
+    },
+    {
+      "text": "becoming a client",
+      "url": "https://www.kansassbdc.net/become-a-client",
+      "scope": "main"
+    },
+    {
+      "text": "connect with one of their 12 offices",
+      "url": "https://www.kansassbdc.net/contact",
+      "scope": "main"
+    },
+    {
+      "text": "various board and commissions",
+      "url": "https://portal.kansas.gov/agency-list/",
+      "scope": "main"
+    },
+    {
+      "text": "most common professional license types",
+      "url": "https://ksbiz.kansas.gov/plan/research-licenses-permits/",
+      "scope": "main"
+    },
+    {
+      "text": "contact your county or municipal office",
+      "url": "https://www.lkm.org/page/DirectorySearch",
+      "scope": "main"
+    },
+    {
+      "text": "boards and commissions",
+      "url": "https://portal.kansas.gov/agency-list/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection Division",
+      "url": "https://ag.ks.gov/in-your-corner-kansas",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Attorney General’s office",
+      "url": "https://ag.ks.gov/home",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection Act",
+      "url": "http://kslegislature.org/li/b2023_24/statute/050_000_0000_chapter/050_006_0000_article/050_006_0023_section/050_006_0023_k/",
+      "scope": "main"
+    },
+    {
+      "text": "No-Call Act",
+      "url": "http://www.kslegislature.org/li/b2013_14/statute/050_000_0000_chapter/050_006_0000_article/050_006_0070a_section/050_006_0070a_k/",
+      "scope": "main"
+    },
+    {
+      "text": "Roofing Registration Act",
+      "url": "http://kslegislature.org/li/b2013_14/measures/documents/hb2024_enrolled.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Charitable Organization and Solicitations Act",
+      "url": "http://www.kslegislature.org/li/b2023_24/statute/017_000_0000_chapter/017_017_0000_article/017_017_0069_section/017_017_0069_k/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas False Claims Act",
+      "url": "http://www.kslegislature.org/li/b2023_24/statute/075_000_0000_chapter/075_075_0000_article/075_075_0001_section/075_075_0001_k/",
+      "scope": "main"
+    },
+    {
+      "text": "Funeral and Cemetery Merchandise Agreements Act",
+      "url": "http://www.kslegislature.org/li/b2023_24/statute/016_000_0000_chapter/016_003_0000_article/016_003_0020_section/016_003_0020_k/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Cemetery Corporation Act",
+      "url": "http://kslegislature.org/li/b2023_24/statute/016_000_0000_chapter/016_003_0000_article/016_003_0031_section/016_003_0031_k/",
+      "scope": "main"
+    },
+    {
+      "text": "Wayne Owen Act",
+      "url": "http://ksrevisor.org/statutes/chapters/ch50/050_006_0139.html",
+      "scope": "main"
+    },
+    {
+      "text": "All Services",
+      "url": "https://portal.kansas.gov/services/",
+      "scope": "main"
+    },
+    {
+      "text": "Business & Industry",
+      "url": "https://portal.kansas.gov/services/business-and-industry/",
+      "scope": "main"
+    },
+    {
+      "text": "Education & Training",
+      "url": "https://portal.kansas.gov/services/education-and-training/",
+      "scope": "main"
+    },
+    {
+      "text": "Jobs & Unemployment",
+      "url": "https://portal.kansas.gov/services/jobs-and-unemployment/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Tourism",
+      "url": "https://portal.kansas.gov/services/kansas-tourism/",
+      "scope": "main"
+    },
+    {
+      "text": "Natural Resources & Land",
+      "url": "https://portal.kansas.gov/services/natural-resources-land/",
+      "scope": "main"
+    },
+    {
+      "text": "Safety, Health, and Justice",
+      "url": "https://portal.kansas.gov/services/safety-health-justice/",
+      "scope": "main"
+    },
+    {
+      "text": "Taxes & Finance",
+      "url": "https://portal.kansas.gov/services/taxes-finance/",
+      "scope": "main"
+    },
+    {
+      "text": "Transportation & Roads",
+      "url": "https://portal.kansas.gov/services/transportation-roads/",
+      "scope": "main"
+    },
+    {
+      "text": "Voting & Civic Engagement",
+      "url": "https://portal.kansas.gov/services/voting-civic-engagement/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Oversight and Regulation",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Industries",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Kansas Business One Stop",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Register Your Business",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Pay Your Business Taxes",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "File Corporate Annual Reports",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Unemployment Tax Filing",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Conduct Market Research",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Business Name Reservation",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Business Support Organizations",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Professional Licensing & Regulatory Compliance",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "All Services",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "38a8cecc26844b2a5086eab9345e384a7d003f0abdf0feb743a9cbba41893d40",
+  "response_snapshot": "evidence/raw/ks/20261220T082358-38a8cecc.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:23:58Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ks/20261220T082358-38a8cecc.json"
+}

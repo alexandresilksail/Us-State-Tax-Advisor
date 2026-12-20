@@ -1,0 +1,275 @@
+{
+  "jurisdiction": "ri",
+  "category": "business portal",
+  "requested_url": "https://www.ri.gov/",
+  "final_url": "https://www.ri.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "RI.gov: Rhode Island Government",
+  "h1": "",
+  "meta_description": "The Official Web Site of the State of Rhode Island",
+  "links": [
+    {
+      "text": "Online Services",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Menu",
+      "url": "#0",
+      "scope": "nav"
+    },
+    {
+      "text": "Browse Services",
+      "url": "/services/",
+      "scope": "nav"
+    },
+    {
+      "text": "Vehicle Registration Renewal DMV",
+      "url": "http://www.ri.gov/reg/",
+      "scope": "nav"
+    },
+    {
+      "text": "Saltwater Fishing Licenses DEM",
+      "url": "https://www.ri.gov/DEM/saltwater/",
+      "scope": "nav"
+    },
+    {
+      "text": "Where's My Refund? Division of Taxation",
+      "url": "https://www.ri.gov/taxation/refund/",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Taxes Division of Taxation",
+      "url": "https://taxportal.ri.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Start a Business in RI Secretary of State",
+      "url": "https://www.sos.ri.gov/divisions/business-services/ri-business",
+      "scope": "nav"
+    },
+    {
+      "text": "Apply for Services Department of Human Services",
+      "url": "http://www.dhs.ri.gov/Programs/index.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Driver's License Renewal DMV",
+      "url": "https://www.ri.gov/DMV/licenserenewal/",
+      "scope": "nav"
+    },
+    {
+      "text": "Commercial Fishing Licenses DEM",
+      "url": "https://www.ri.gov/DEM/commercialmarine/",
+      "scope": "nav"
+    },
+    {
+      "text": "Title Inquiry DMV",
+      "url": "https://www.ri.gov/DMV/titleinquiry",
+      "scope": "nav"
+    },
+    {
+      "text": "Government",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Browse Government",
+      "url": "/government/submenu.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Rhode Island Elected Officials Executive",
+      "url": "/officials/",
+      "scope": "nav"
+    },
+    {
+      "text": "RI General Assembly Legislative",
+      "url": "http://www.rilegislature.gov/Pages/Default.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Rhode Island Judiciary Judiciary",
+      "url": "https://www.courts.ri.gov/Pages/default.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "All Agencies A-Z Rhode Island State Agencies",
+      "url": "/guide/",
+      "scope": "nav"
+    },
+    {
+      "text": "Cities & Towns Rhode Island Cities & Towns",
+      "url": "/towns/",
+      "scope": "nav"
+    },
+    {
+      "text": "Government Transparency The RI Transparency Portal",
+      "url": "http://www.transparency.ri.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Business",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Browse Business",
+      "url": "/business/business2015.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Start a Business Secretary of State",
+      "url": "https://www.sos.ri.gov/divisions/business-services/ri-business",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Registration Division of Taxation",
+      "url": "https://www.ri.gov/taxation/BAR/",
+      "scope": "nav"
+    },
+    {
+      "text": "Rules & Regulations Department Of Business Regulation",
+      "url": "http://www.dbr.ri.gov/rules/",
+      "scope": "nav"
+    },
+    {
+      "text": "Taxes & Incentives Rhode Island Commerce Corporation",
+      "url": "http://commerceri.com",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Filings Secretary of State",
+      "url": "http://www.sos.ri.gov/divisions/Business-Portal/Forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Resources Rhode Island Commerce Corporation",
+      "url": "http://commerceri.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "Living",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Browse Living",
+      "url": "/citizens/submenu.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Register to Vote Board of Elections",
+      "url": "https://elections.ri.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Students & Families Department of Education",
+      "url": "http://www.ride.ri.gov/StudentsFamilies/Overview.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Find a Doctor Department of Health",
+      "url": "http://www.health.ri.gov/find/providers/index.php/",
+      "scope": "nav"
+    },
+    {
+      "text": "Human Services Department of Human Services",
+      "url": "http://www.dhs.ri.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Veterans Affairs Office of Veterans Affairs",
+      "url": "http://www.vets.ri.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Elderly Affairs Division of Elderly Affairs",
+      "url": "https://oha.ri.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Tips for Emergency Preparedness Emergency Management Agency",
+      "url": "http://www.riema.ri.gov/resources/citizens/index.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Visiting",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Visit Rhode Island visitrhodeisland.com",
+      "url": "https://www.visitrhodeisland.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "Parks, Beaches, and Campgrounds Division of Parks & Recreation",
+      "url": "http://www.riparks.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "RI Bike Paths Department of Transportation",
+      "url": "http://www.dot.ri.gov/travel/bikeri/index.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Employment",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Browse Employment",
+      "url": "/employment/",
+      "scope": "nav"
+    },
+    {
+      "text": "Job Search Employ RI",
+      "url": "https://www.employri.org/vosnet/Default.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Government Job Search State of Rhode Island",
+      "url": "http://agency.governmentjobs.com/rhodeisland/default.cfm",
+      "scope": "nav"
+    },
+    {
+      "text": "Training Programs Department of Labor and Training",
+      "url": "https://dlt.ri.gov/careertraining",
+      "scope": "nav"
+    },
+    {
+      "text": "Resources for State Employees Division of Human Resources",
+      "url": "http://www.hr.ri.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "File an Unemployment Claim Department of Labor and Training",
+      "url": "https://dlt.ri.gov/ui",
+      "scope": "nav"
+    },
+    {
+      "text": "File a TDI Claim Department of Labor and Training",
+      "url": "http://www.dlt.ri.gov/tdi/",
+      "scope": "nav"
+    },
+    {
+      "text": "Press",
+      "url": "/press/",
+      "scope": "nav"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "iso-8859-1",
+  "block_signals": [],
+  "response_sha256": "3b61fd26131cc714d76aae2bdde44d10a40a1705b8859a77b08a71dd6a65d3d6",
+  "response_snapshot": "evidence/raw/ri/20261220T081239-3b61fd26.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:12:39Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ri/20261220T081239-3b61fd26.json"
+}

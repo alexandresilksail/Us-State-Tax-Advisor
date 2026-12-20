@@ -1,0 +1,672 @@
+{
+  "jurisdiction": "nm",
+  "category": "tax",
+  "requested_url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview",
+  "final_url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/",
+  "redirect_chain": [
+    {
+      "from": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview",
+      "status": 301,
+      "to": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": ": Individuals Accessibility Tools Increase Text Decrease Text Grayscale Links Underline Readable Font Reset",
+  "h1": "New Mexico imposes a tax on the net income of every resident and on the net income of every nonresident employed or engaged in business in, into or from this state or deriving any income from any property or employment within this state. The personal income tax is filed using Form PIT-1, Personal Income Tax Return .",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Individuals",
+      "url": "/individuals/individuals/",
+      "scope": "main"
+    },
+    {
+      "text": "Online Services",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "Individuals",
+      "url": "https://www.tax.newmexico.gov/individuals/",
+      "scope": "main"
+    },
+    {
+      "text": "Online Services Overview",
+      "url": "https://www.tax.newmexico.gov/individuals/online-services-overview/",
+      "scope": "main"
+    },
+    {
+      "text": "Where Is My Refund?",
+      "url": "https://www.tax.newmexico.gov/individuals/online-services-overview/where-is-my-refund/",
+      "scope": "main"
+    },
+    {
+      "text": "Manage My Account",
+      "url": "https://tap.state.nm.us/TAP/_/",
+      "scope": "main"
+    },
+    {
+      "text": "Filing Your Tax Return Online",
+      "url": "https://tap.state.nm.us/TAP/_/",
+      "scope": "main"
+    },
+    {
+      "text": "Make A Payment",
+      "url": "https://tap.state.nm.us/TAP/_/",
+      "scope": "main"
+    },
+    {
+      "text": "MVD",
+      "url": "https://eservices.mvd.newmexico.gov/eTapestry/_/",
+      "scope": "main"
+    },
+    {
+      "text": "Taxpayer Advocate",
+      "url": "https://www.tax.newmexico.gov/individuals/online-services-overview/taxpayer-advocate/",
+      "scope": "main"
+    },
+    {
+      "text": "Personal Income Tax Forms",
+      "url": "https://www.tax.newmexico.gov/individuals/online-services-overview/personal-income-tax-forms/",
+      "scope": "main"
+    },
+    {
+      "text": "What’s New on TAP?",
+      "url": "https://www.tax.newmexico.gov/individuals/whats-new-on-tap/",
+      "scope": "main"
+    },
+    {
+      "text": "File Your Taxes",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "How to Make Payment",
+      "url": "https://www.tax.newmexico.gov/businesses/how-to-make-a-payment/",
+      "scope": "main"
+    },
+    {
+      "text": "Filing Assistance",
+      "url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-filing-assistance-information/",
+      "scope": "main"
+    },
+    {
+      "text": "Correcting a return",
+      "url": "https://www.tax.newmexico.gov/individuals/correcting-a-return/",
+      "scope": "main"
+    },
+    {
+      "text": "Credits & Rebates",
+      "url": "https://www.tax.newmexico.gov/individuals/credits-rebates/",
+      "scope": "main"
+    },
+    {
+      "text": "Extension of Time to File",
+      "url": "https://www.tax.newmexico.gov/individuals/extension-of-time-to-file/",
+      "scope": "main"
+    },
+    {
+      "text": "Estimated Payments",
+      "url": "https://www.tax.newmexico.gov/individuals/estimated-payments/",
+      "scope": "main"
+    },
+    {
+      "text": "Personal Income Tax Information",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "Overview",
+      "url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/",
+      "scope": "main"
+    },
+    {
+      "text": "New Mexico Child Tax Credit",
+      "url": "https://www.tax.newmexico.gov/new-mexico-child-tax-credit/",
+      "scope": "main"
+    },
+    {
+      "text": "New Mexico Angel Investment Credit",
+      "url": "https://www.tax.newmexico.gov/individuals/new-mexico-angel-investment-credit/",
+      "scope": "main"
+    },
+    {
+      "text": "Social Security Income Tax Exemption",
+      "url": "https://www.tax.newmexico.gov/social-security-income-tax-exemption/",
+      "scope": "main"
+    },
+    {
+      "text": "Refunds",
+      "url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/refunds/",
+      "scope": "main"
+    },
+    {
+      "text": "Refund Intercepts",
+      "url": "https://www.tax.newmexico.gov/individuals/refund-intercepts/",
+      "scope": "main"
+    },
+    {
+      "text": "Managed Audits",
+      "url": "https://www.tax.newmexico.gov/tax-professionals/e-filing-mandates-overview/request-a-managed-audit/",
+      "scope": "main"
+    },
+    {
+      "text": "Collections",
+      "url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/collections/",
+      "scope": "main"
+    },
+    {
+      "text": "Taxpayer Rights & Remedies",
+      "url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/taxpayer-rights-remedies/",
+      "scope": "main"
+    },
+    {
+      "text": "Independent Contractors vs Employees",
+      "url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/independent-contractors-vs-employees/",
+      "scope": "main"
+    },
+    {
+      "text": "Estate, Trust, and Fiduciary Income Tax",
+      "url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/estate-trust-and-fiduciary-income-tax/",
+      "scope": "main"
+    },
+    {
+      "text": "Property Tax",
+      "url": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/property-tax/",
+      "scope": "main"
+    },
+    {
+      "text": "Unclaimed Property",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "What is Unclaimed Property?",
+      "url": "https://www.tax.newmexico.gov/individuals/what-is-unclaimed-property/",
+      "scope": "main"
+    },
+    {
+      "text": "Search Unclaimed Property",
+      "url": "https://www.tax.newmexico.gov/individuals/what-is-unclaimed-property/search-unclaimed-property/",
+      "scope": "main"
+    },
+    {
+      "text": "Locators",
+      "url": "https://www.tax.newmexico.gov/individuals/what-is-unclaimed-property/locators/",
+      "scope": "main"
+    },
+    {
+      "text": "File a Claim",
+      "url": "https://www.tax.newmexico.gov/individuals/what-is-unclaimed-property/file-a-claim/",
+      "scope": "main"
+    },
+    {
+      "text": "Holders",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "Overview",
+      "url": "https://www.tax.newmexico.gov/individuals/holders-overview/",
+      "scope": "main"
+    },
+    {
+      "text": "Effective Reporting",
+      "url": "https://www.tax.newmexico.gov/individuals/holders-overview/effective-reporting/",
+      "scope": "main"
+    },
+    {
+      "text": "Holder Due Diligence",
+      "url": "https://www.tax.newmexico.gov/individuals/holders-overview/holder-due-diligence/",
+      "scope": "main"
+    },
+    {
+      "text": "When to File an Extension",
+      "url": "https://www.tax.newmexico.gov/individuals/holders-overview/when-to-file-an-extension/",
+      "scope": "main"
+    },
+    {
+      "text": "Reporting Methods & Requirements",
+      "url": "https://www.tax.newmexico.gov/individuals/holders-overview/reporting-methods-requirements/",
+      "scope": "main"
+    },
+    {
+      "text": "Unclaimed Property Holder Compliance",
+      "url": "https://www.tax.newmexico.gov/individuals/holders-overview/unclaimed-property-holder-compliance/",
+      "scope": "main"
+    },
+    {
+      "text": "Learn About Unclaimed Property",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "Overview",
+      "url": "https://www.tax.newmexico.gov/individuals/learn-about-unclaimed-property-overview/",
+      "scope": "main"
+    },
+    {
+      "text": "How Property Becomes Abandoned",
+      "url": "https://www.tax.newmexico.gov/individuals/learn-about-unclaimed-property-overview/how-property-becomes-abandoned/",
+      "scope": "main"
+    },
+    {
+      "text": "How to Prevent Unclaimed Property",
+      "url": "https://www.tax.newmexico.gov/individuals/learn-about-unclaimed-property-overview/how-to-prevent-unclaimed-property/",
+      "scope": "main"
+    },
+    {
+      "text": "Who Must Report Unclaimed Property",
+      "url": "https://www.tax.newmexico.gov/individuals/learn-about-unclaimed-property-overview/who-must-report-unclaimed-property/",
+      "scope": "main"
+    },
+    {
+      "text": "Taxpayer Access Point",
+      "url": "https://tap.state.nm.us/tap/_/",
+      "scope": "main"
+    },
+    {
+      "text": "is available here",
+      "url": "https://www.tax.newmexico.gov/all-nm-taxes/2020/10/20/payment-plan/",
+      "scope": "main"
+    },
+    {
+      "text": "here",
+      "url": "https://www.tax.newmexico.gov/all-nm-taxes/statutes-with-regulations/",
+      "scope": "main"
+    },
+    {
+      "text": "here",
+      "url": "https://www.tax.newmexico.gov/forms-publications/",
+      "scope": "main"
+    },
+    {
+      "text": "here",
+      "url": "https://www.tax.newmexico.gov/individuals/wp-content/uploads/sites/5/2021/12/PIT-rates_2005_2021.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "RPD-41083, Affidavit to Obtain Refund of New Mexico Tax Due a Deceased Taxpayer",
+      "url": "https://realfile.tax.newmexico.gov/rpd-41083.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "FYI-104, New Mexico Withholding Tax",
+      "url": "https://realfile.tax.newmexico.gov/FYI-104.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "TRD.TaxReturnHelp@tax.nm.gov",
+      "url": "mailto:TRD.TaxReturnHelp@tax.nm.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Taxpayer Access Point",
+      "url": "https://tap.state.nm.us/Tap",
+      "scope": "main"
+    },
+    {
+      "text": "Close",
+      "url": "#",
+      "scope": "main"
+    },
+    {
+      "text": "Home : Taxation and Revenue New Mexico",
+      "url": "/",
+      "scope": "main"
+    },
+    {
+      "text": "Forms & Publications : Taxation and Revenue New Mexico",
+      "url": "/forms-publications/",
+      "scope": "main"
+    },
+    {
+      "text": "Online Services : Taxation and Revenue New Mexico",
+      "url": "/online-services/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Us : Taxation and Revenue New Mexico",
+      "url": "/contact-us/",
+      "scope": "main"
+    },
+    {
+      "text": "Property Tax Division : Taxation and Revenue New Mexico",
+      "url": "/about-us/property-tax-division/",
+      "scope": "main"
+    },
+    {
+      "text": "Fill, Print & Go : Taxation and Revenue New Mexico",
+      "url": "/fill-print-go/",
+      "scope": "main"
+    },
+    {
+      "text": "Online Services : Taxation and Revenue New Mexico",
+      "url": "/Online-Services/",
+      "scope": "main"
+    },
+    {
+      "text": "CRS Redesign Project : Taxation and Revenue New Mexico",
+      "url": "/news-alerts/crs-redesign-project/",
+      "scope": "main"
+    },
+    {
+      "text": "News & Alerts : Taxation and Revenue New Mexico",
+      "url": "/gross-receipts-tax-historic-rates.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Search All Forms and Publications",
+      "url": "/forms-publications/",
+      "scope": "main"
+    },
+    {
+      "text": "CRS-1 Short",
+      "url": "/wp-content/uploads/2020/12/CRS1-SHORT-Form-Front-and-Back_01-2019.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "CRS-1 Long",
+      "url": "/wp-content/uploads/2020/12/crs-1-long-fr.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Refund",
+      "url": "/wp-content/uploads/2020/12/rpd-41071.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "ACD-31015 Business Tax Registration",
+      "url": "https://www.tax.newmexico.gov/wp-content/uploads/2022/11/acd-31015.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Workers Compensation",
+      "url": "/wp-content/uploads/2020/12/rpd-41054.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Pesonal Income Tax",
+      "url": "/individuals/online-services-overview/personal-income-tax-forms/",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate Income Tax",
+      "url": "/businesses/corporate-income-franchise-tax-overview/filing-requirements/",
+      "scope": "main"
+    },
+    {
+      "text": "S-Corp",
+      "url": "/businesses/corporate-income-franchise-tax-overview/filing-requirements/",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Expenditure Report",
+      "url": "/wp-content/uploads/2020/12/2013-Tax-Expenditure-Report-TRD-2013-11-12-final.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "File a Return",
+      "url": "https://tap.state.nm.us/",
+      "scope": "main"
+    },
+    {
+      "text": "File Gross Receipts Tax",
+      "url": "https://tap.state.nm.us/",
+      "scope": "main"
+    },
+    {
+      "text": "File Oil & Gas Tax",
+      "url": "https://tap.state.nm.us/",
+      "scope": "main"
+    },
+    {
+      "text": "File Worker’s Compensation",
+      "url": "https://tap.state.nm.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Make a Payment",
+      "url": "https://tap.state.nm.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Manage Tax Accounts",
+      "url": "https://tap.state.nm.us/tap/_/#1",
+      "scope": "main"
+    },
+    {
+      "text": "Register a New Business",
+      "url": "https://tap.state.nm.us/tap/_/#4",
+      "scope": "main"
+    },
+    {
+      "text": "Request Non-Taxable Transaction Certificates (NTTC’s)",
+      "url": "https://tap.state.nm.us/tap/_/#1",
+      "scope": "main"
+    },
+    {
+      "text": "Visit Our Online Services Page",
+      "url": "/individuals/online-services-overview/",
+      "scope": "main"
+    },
+    {
+      "text": "Home",
+      "url": "https://www.tax.newmexico.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Privacy & Security",
+      "url": "https://www.tax.newmexico.gov/about-us/privacy-security/",
+      "scope": "main"
+    },
+    {
+      "text": "Accessibility",
+      "url": "https://www.tax.newmexico.gov/accessibility-non-discrimination-statement/",
+      "scope": "main"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.tax.newmexico.gov/about-us/",
+      "scope": "main"
+    },
+    {
+      "text": "Site Map",
+      "url": "https://www.tax.newmexico.gov/site-map/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Information",
+      "url": "https://www.tax.newmexico.gov/contact-us/",
+      "scope": "main"
+    },
+    {
+      "text": "Real Time Solutions",
+      "url": "https://www.rtsolutions.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Website Design & Document Management",
+      "url": "https://www.rtsolutions.com/software-and-web-development/",
+      "scope": "main"
+    },
+    {
+      "text": "Open toolbar Accessibility Tools",
+      "url": "javascript:void(0);",
+      "scope": "nav"
+    },
+    {
+      "text": "Increase Text Increase Text",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Decrease Text Decrease Text",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Grayscale Grayscale",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Links Underline Links Underline",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Readable Font Readable Font",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Reset Reset",
+      "url": "#",
+      "scope": "nav"
+    }
+  ],
+  "headings": [
+    {
+      "level": 4,
+      "text": "Explore Section & Events",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Individuals",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "New Mexico imposes a tax on the net income of every resident and on the net income of every nonresident employed or engaged in business in, into or from this state or deriving any income from any property or employment within this state. The personal income tax is filed using Form PIT-1, Personal Income Tax Return .",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "FREQUENTLY ASKED QUESTIONS ABOUT PERSONAL INCOME TAX",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Who is required to file?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "What is New Mexico’s personal income tax rate?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "What forms do I need to file New Mexico personal income taxes?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "What forms do I need to submit if my spouse or parent, or family member passed away during a tax year?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "If I filed “married filing jointly” on my federal tax return, can I file “married filing separately” for New Mexico?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "How do I determine if I’m a resident or a nonresident?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "How is residency determined for active-duty military members and their spouses?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Why am I being taxed on income earned in another state just because I was in New Mexico for 185 days?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "I have income from both inside and outside New Mexico. Are there special forms that I must file?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Does New Mexico offer a credit for income tax paid to another state?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Does New Mexico have a state version of the federal Internal Revenue Service Form W-4?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Where can I get copies of my W-2s?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "What if withholding was submitted for me in error? Do I have to file a personal income tax return?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Does New Mexico offer a tax break for working families?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Who qualifies for the state’s low-income comprehensive tax rebate?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Does New Mexico offer a tax break to retirees?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Does New Mexico offer tax breaks to active-duty military members?",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "What do I need to do if I have received a letter asking me to verify my identity or income?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Pages",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Forms & Documents",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Online Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Online Services",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "9fd79f0430c1c5451324248798721370a5366840fc69a2e78f5e3d558274a65f",
+  "response_snapshot": "evidence/raw/nm/20261220T082446-9fd79f04.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:24:46Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/nm/20261220T082446-9fd79f04.json"
+}

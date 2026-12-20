@@ -1,0 +1,76 @@
+{
+  "jurisdiction": "or",
+  "category": "business portal",
+  "requested_url": "https://www.oregon.gov/pages/index.aspx",
+  "final_url": "https://www.oregon.gov/pages/index.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Oregon.gov : State of Oregon",
+  "h1": "",
+  "meta_description": "The official homepage of the State of Oregon",
+  "links": [
+    {
+      "text": "Search Agencies",
+      "url": "/Pages/agencies.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Search Services",
+      "url": "/Pages/services.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Go to Newsroom",
+      "url": "https://apps.oregon.gov/oregon-newsroom/OR/Posts",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Top Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Top Links",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Looking for a State Agency?",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Looking for an Online Service?",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Featured News & Initiatives",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Did you know…",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Latest News Stories",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "7ef085344f52ff8d8aefaa108a74c00e40153687f9f5e67829d63e68b99b8091",
+  "response_snapshot": "evidence/raw/or/20261220T081444-7ef08534.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:14:44Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/or/20261220T081444-7ef08534.json"
+}

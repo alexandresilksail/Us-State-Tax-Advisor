@@ -1,0 +1,362 @@
+{
+  "jurisdiction": "vt",
+  "category": "tax",
+  "requested_url": "https://tax.vermont.gov/business-and-corp/taxes-and-your-business",
+  "final_url": "https://tax.vermont.gov/business-center",
+  "redirect_chain": [
+    {
+      "from": "https://tax.vermont.gov/business-and-corp/taxes-and-your-business",
+      "status": 301,
+      "to": "https://tax.vermont.gov/business-center"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Business Center | Department of Taxes",
+  "h1": "Business Center",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/home",
+      "scope": "main"
+    },
+    {
+      "text": "Individuals",
+      "url": "/individuals",
+      "scope": "main"
+    },
+    {
+      "text": "Businesses",
+      "url": "/businesses",
+      "scope": "main"
+    },
+    {
+      "text": "File and Pay",
+      "url": "/business/file-and-pay",
+      "scope": "main"
+    },
+    {
+      "text": "File an Extension",
+      "url": "/business/request-extension",
+      "scope": "main"
+    },
+    {
+      "text": "Register for a Business Tax Account",
+      "url": "/business/register",
+      "scope": "main"
+    },
+    {
+      "text": "Business Center",
+      "url": "/business-center",
+      "scope": "main"
+    },
+    {
+      "text": "Start or Buy a Business",
+      "url": "/business/start-a-business",
+      "scope": "main"
+    },
+    {
+      "text": "Sales and Use Tax: Getting Started",
+      "url": "/business/sales-and-use-tax/getting-started",
+      "scope": "main"
+    },
+    {
+      "text": "Meals and Rooms: Getting Started",
+      "url": "/business/meals-and-rooms-tax/getting-started",
+      "scope": "main"
+    },
+    {
+      "text": "Nonprofit Organizations: Getting Started",
+      "url": "/business/start-a-nonprofit",
+      "scope": "main"
+    },
+    {
+      "text": "Hiring Employees",
+      "url": "/business/hire-employees",
+      "scope": "main"
+    },
+    {
+      "text": "Update, Expand, or Close a Business",
+      "url": "/business-and-corp/close-a-business",
+      "scope": "main"
+    },
+    {
+      "text": "Certificate of Good Standing",
+      "url": "/business/business-center/certificate-good-standing",
+      "scope": "main"
+    },
+    {
+      "text": "Business Center FAQs",
+      "url": "/business-and-corp/taxes-and-your-business/faqs",
+      "scope": "main"
+    },
+    {
+      "text": "Industry Guidance",
+      "url": "/business/industry",
+      "scope": "main"
+    },
+    {
+      "text": "Nonprofits",
+      "url": "/business/nonprofits",
+      "scope": "main"
+    },
+    {
+      "text": "Exemption Certificates",
+      "url": "/business/nonprofits/exemption-certificates",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Credits",
+      "url": "/business/tax-credits",
+      "scope": "main"
+    },
+    {
+      "text": "Business Entity Income Tax",
+      "url": "/business/business-entity-income-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate Income Tax",
+      "url": "/business/corporate-income-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Sales and Use Tax",
+      "url": "/business/sales-and-use-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Meals and Rooms Tax",
+      "url": "/business/meals-and-rooms-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Withholding",
+      "url": "/business/withholding",
+      "scope": "main"
+    },
+    {
+      "text": "Miscellaneous Taxes",
+      "url": "/business/miscellaneous-taxes",
+      "scope": "main"
+    },
+    {
+      "text": "Local Option Tax",
+      "url": "/business/local-option-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Child Care Contribution",
+      "url": "/business/child-care-contribution",
+      "scope": "main"
+    },
+    {
+      "text": "Health Care Fund Contribution Assessment",
+      "url": "/business/hcfca",
+      "scope": "main"
+    },
+    {
+      "text": "Abandoned Beverage Deposits",
+      "url": "/businesses/beverage-deposit",
+      "scope": "main"
+    },
+    {
+      "text": "Universal Service Charge (USC)",
+      "url": "/business-and-corp/universal-service-charge",
+      "scope": "main"
+    },
+    {
+      "text": "Property",
+      "url": "/property",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Professionals",
+      "url": "/tax-professionals",
+      "scope": "main"
+    },
+    {
+      "text": "Municipal Officials",
+      "url": "/municipal-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Forms and Publications",
+      "url": "/forms-and-publications",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Law and Guidance",
+      "url": "/tax-law-and-guidance",
+      "scope": "main"
+    },
+    {
+      "text": "Data and Statistics",
+      "url": "/data-and-statistics",
+      "scope": "main"
+    },
+    {
+      "text": "Help",
+      "url": "/help",
+      "scope": "main"
+    },
+    {
+      "text": "Closing or selling a business?",
+      "url": "http://tax.vermont.gov/business-and-corp/close-a-business",
+      "scope": "main"
+    },
+    {
+      "text": "Hiring employees or contractors?",
+      "url": "http://tax.vermont.gov/business-and-corp/hire-employees",
+      "scope": "main"
+    },
+    {
+      "text": "Looking for industry-specific information?",
+      "url": "https://tax.vermont.gov/business/industry",
+      "scope": "main"
+    },
+    {
+      "text": "Need to register for a Business Tax Account?",
+      "url": "https://tax.vermont.gov/business/register",
+      "scope": "main"
+    },
+    {
+      "text": "Recovering financially from a disaster?",
+      "url": "https://tax.vermont.gov/business/disaster-assistance",
+      "scope": "main"
+    },
+    {
+      "text": "Self-employed?",
+      "url": "https://tax.vermont.gov/individuals/estimated-income-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Selling a meal or renting a room?",
+      "url": "https://tax.vermont.gov/business/meals-and-rooms-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Selling a product (tangible personal property)?",
+      "url": "https://tax.vermont.gov/business/sales-and-use-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Selling alcoholic beverages?",
+      "url": "https://tax.vermont.gov/business-and-corp/alcoholic-bev-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Starting a new business?",
+      "url": "https://tax.vermont.gov/business/register",
+      "scope": "main"
+    },
+    {
+      "text": "Starting a nonprofit organization?",
+      "url": "https://tax.vermont.gov/business/nonprofits",
+      "scope": "main"
+    },
+    {
+      "text": "The new owner of an existing business?",
+      "url": "https://tax.vermont.gov/business/start-a-business",
+      "scope": "main"
+    },
+    {
+      "text": "Updating or expanding your business?",
+      "url": "https://tax.vermont.gov/business-and-corp/close-a-business",
+      "scope": "main"
+    },
+    {
+      "text": "sign up for our e-newsletters",
+      "url": "https://visitor.r20.constantcontact.com/manage/optin?v=001VC49k5ZuGT6M2_ZYXTHbY0UCcO_BDPjhUx4C2b8rTQ0H-UAVewpmXX74wwwdyHDKDNu4MBHiYilqZBTVZWDvCI1OxNZcxMLaPM-GIRzYiQu0r_eCVH41tw%3D%3D",
+      "scope": "main"
+    },
+    {
+      "text": "Title 32, Vermont Statutes Annotated",
+      "url": "http://legislature.vermont.gov/statutes/title/32",
+      "scope": "main"
+    },
+    {
+      "text": "R",
+      "url": "http://tax.vermont.gov/research-and-reports/legal-library/regulations",
+      "scope": "main"
+    },
+    {
+      "text": "ules",
+      "url": "https://tax.vermont.gov/research-and-reports/legal-library/regulations",
+      "scope": "main"
+    },
+    {
+      "text": "Technical Bulletins",
+      "url": "http://tax.vermont.gov/tax-law-and-guidance/technical-bulletins",
+      "scope": "main"
+    },
+    {
+      "text": "Formal Rulings",
+      "url": "https://tax.vermont.gov/tax-law-and-guidance/formal-rulings",
+      "scope": "main"
+    },
+    {
+      "text": "Highlights of Tax Legislation",
+      "url": "http://tax.vermont.gov/research-and-reports/legislative-updates",
+      "scope": "main"
+    },
+    {
+      "text": "Fact Sheets",
+      "url": "https://tax.vermont.gov/forms-and-publications/pub#businesses",
+      "scope": "main"
+    },
+    {
+      "text": "myVTax Help Center",
+      "url": "http://tax.vermont.gov/home/myvtax/about",
+      "scope": "main"
+    },
+    {
+      "text": "State of Vermont Business Portal",
+      "url": "http://www.vermont.gov/portal/business/",
+      "scope": "main"
+    },
+    {
+      "text": "Secretary of State Business Services Division",
+      "url": "https://bizfilings.vermont.gov/homepage",
+      "scope": "main"
+    },
+    {
+      "text": "Think Vermont",
+      "url": "https://www.thinkvermont.com/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Business Center",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Are you . . .",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Staying Current on Vermont Tax Law and Regulation",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Resources",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "0e712352994091e711c2c830c3c071cf48c38360468ded65a69201e15df3e421",
+  "response_snapshot": "evidence/raw/vt/20261220T082957-0e712352.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:29:57Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/vt/20261220T082957-0e712352.json"
+}

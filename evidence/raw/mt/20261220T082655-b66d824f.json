@@ -1,0 +1,832 @@
+{
+  "jurisdiction": "mt",
+  "category": "tax",
+  "requested_url": "https://mtrevenue.gov/taxes/",
+  "final_url": "https://revenue.mt.gov/taxes/",
+  "redirect_chain": [
+    {
+      "from": "https://mtrevenue.gov/taxes/",
+      "status": 301,
+      "to": "https://revenue.mt.gov/taxes/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Business & Income Tax",
+  "h1": "Business & Income Tax",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "Where’s My Refund?",
+      "url": "/taxes/individual-income-tax/individual-refunds",
+      "scope": "main"
+    },
+    {
+      "text": "Individual Income Tax Filing Options",
+      "url": "https://revenue.mt.gov/taxes/individual-income-tax/filing-options",
+      "scope": "main"
+    },
+    {
+      "text": "Filing Requirements",
+      "url": "/taxes/individual-income-tax/filing-requirements",
+      "scope": "main"
+    },
+    {
+      "text": "Filing Status",
+      "url": "/taxes/individual-income-tax/individual-income-tax-filing-statuses",
+      "scope": "main"
+    },
+    {
+      "text": "Income Tax Rates, Deductions, and Exemptions",
+      "url": "/taxes/montana-tax-tables-and-deductions",
+      "scope": "main"
+    },
+    {
+      "text": "Income Tax Recordkeeping",
+      "url": "/taxes/tax-records",
+      "scope": "main"
+    },
+    {
+      "text": "Making an Estimated Tax Payment",
+      "url": "https://revenue.mt.gov/taxes/estimated-tax-payments",
+      "scope": "main"
+    },
+    {
+      "text": "Requesting a Payment Plan",
+      "url": "/resources/payment-and-filing-options/payment-plan",
+      "scope": "main"
+    },
+    {
+      "text": "Montana Residency",
+      "url": "https://revenue.mt.gov/taxes/individual-income-tax/residency",
+      "scope": "main"
+    },
+    {
+      "text": "Filing Information for Military Personnel and Their Families",
+      "url": "https://revenue.mt.gov/taxes/military",
+      "scope": "main"
+    },
+    {
+      "text": "Working Military Retirement Exemption",
+      "url": "/taxes/individual-income-tax/working-military-retirement-exemption",
+      "scope": "main"
+    },
+    {
+      "text": "Filing Information for Enrolled Tribal Members",
+      "url": "https://revenue.mt.gov/taxes/individual-income-tax/enrolled-tribal-members",
+      "scope": "main"
+    },
+    {
+      "text": "Nonfilers",
+      "url": "https://revenue.mt.gov/taxes/individual-income-tax/nonfilers",
+      "scope": "main"
+    },
+    {
+      "text": "Frivolous Tax Positions",
+      "url": "https://revenue.mt.gov/taxes/frivolous-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Update Your Montana Individual Income Tax Account Information",
+      "url": "https://revenue.mt.gov/taxes/individual-income-tax/update-account",
+      "scope": "main"
+    },
+    {
+      "text": "Taxpayer Resources and Programs",
+      "url": "/resources/index#taxpayerResources",
+      "scope": "main"
+    },
+    {
+      "text": "2024 Tax Simplification",
+      "url": "/montana-tax-simplification-resource-hub",
+      "scope": "main"
+    },
+    {
+      "text": "Filing on Extension",
+      "url": "https://revenue.mt.gov/taxes/individual-income-tax/extensions",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate Income Tax",
+      "url": "/taxes/corporate-income-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Pass-Through Entities (S Corporations and Partnerships)",
+      "url": "/taxes/pass-through-entities/index",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Certificates",
+      "url": "/taxes/tax-certificates",
+      "scope": "main"
+    },
+    {
+      "text": "General Sales Tax and Business Registry Resale Certificate",
+      "url": "/taxes/general-sales-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Mineral Royalty Withholding",
+      "url": "/taxes/natural-resource-taxes/Mineral-Royalty-Withholding",
+      "scope": "main"
+    },
+    {
+      "text": "Nexus",
+      "url": "/taxes/nexus",
+      "scope": "main"
+    },
+    {
+      "text": "Voluntary Disclosure Program",
+      "url": "/taxpayer-resources/taxpayer-assistance/voluntary-disclosure",
+      "scope": "main"
+    },
+    {
+      "text": "Tax-Exempt Entities",
+      "url": "/taxes/tax-exempt-entities/index",
+      "scope": "main"
+    },
+    {
+      "text": "MEDIA Credit",
+      "url": "/taxes/tax-credits/media-tax-credit",
+      "scope": "main"
+    },
+    {
+      "text": "alcohol licensing and distribution",
+      "url": "/card/alcoholic-beverages/index",
+      "scope": "main"
+    },
+    {
+      "text": "Brewery Taxes",
+      "url": "/card/alcoholic-beverages/taxes/brewery",
+      "scope": "main"
+    },
+    {
+      "text": "Distillery Excise and License Tax",
+      "url": "/card/alcoholic-beverages/taxes/distillery-excise-and-license-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Distributor and Wholesale Tax",
+      "url": "/card/alcoholic-beverages/taxes/distributor-and-wholesaler",
+      "scope": "main"
+    },
+    {
+      "text": "Retailer Monthly Hard Report - Form HCT-2",
+      "url": "https://revenuefiles.mt.gov/files/Forms/Hard_Cider_DistributorsBrewers_Tax_Return_Form_HCT.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Winery and Hard Cider Taxes",
+      "url": "/card/alcoholic-beverages/taxes/winery-and-cider",
+      "scope": "main"
+    },
+    {
+      "text": "Beer Connoisseurs Tax",
+      "url": "/card/alcoholic-beverages/licenses/beer-connoisseur#tax",
+      "scope": "main"
+    },
+    {
+      "text": "Common Carriers Tax",
+      "url": "/publications/common-carrier-tax-report",
+      "scope": "main"
+    },
+    {
+      "text": "Sacramental Wine Tax",
+      "url": "/card/alcoholic-beverages/taxes/sacramental-wine-lincensee",
+      "scope": "main"
+    },
+    {
+      "text": "Bentonite Production Tax",
+      "url": "/taxes/natural-resource-taxes/bentonite-production-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Cement and Gypsum Producers License Tax",
+      "url": "/taxes/natural-resource-taxes/cement-and-gypsum-producers-license-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Coal Gross Proceeds Tax",
+      "url": "/taxes/natural-resource-taxes/coal-gross-proceeds-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Coal Severance Tax",
+      "url": "/taxes/natural-resource-taxes/coal-severance-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Electrical Energy Producers License Tax",
+      "url": "/taxes/natural-resource-taxes/electrical-energy-producers-license-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Metal Mines Gross Proceeds Tax",
+      "url": "/taxes/natural-resource-taxes/metal-mines-gross-proceeds-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Metal Mines License Tax",
+      "url": "/taxes/natural-resource-taxes/metal-mines-license-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Micaceous Mineral Mines License Tax",
+      "url": "/taxes/natural-resource-taxes/micaceous-mineral-mines",
+      "scope": "main"
+    },
+    {
+      "text": "Mineral Royalty Withholding Tax",
+      "url": "/taxes/natural-resource-taxes/Mineral-Royalty-Withholding",
+      "scope": "main"
+    },
+    {
+      "text": "Miscellaneous Mines Net Proceeds Tax",
+      "url": "/taxes/natural-resource-taxes/miscellaneous-mines-net-proceeds-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Oil and Natural Gas Production Tax",
+      "url": "/taxes/natural-resource-taxes/oil-and-natural-gas-production",
+      "scope": "main"
+    },
+    {
+      "text": "Resource Indemnity Trust & Ground Water Assessment Tax",
+      "url": "/taxes/natural-resource-taxes/resource-indemnity-trust-and-ground-water-assessment",
+      "scope": "main"
+    },
+    {
+      "text": "Wholesale Energy Transaction (WET) Tax",
+      "url": "/taxes/natural-resource-taxes/wholesale-energy-transaction-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Alcoholic Beverage Taxes",
+      "url": "/alcoholic-beverage-control/#AlcoholicBeverageTaxes",
+      "scope": "main"
+    },
+    {
+      "text": "Cannabis Tax",
+      "url": "/taxes/miscellaneous-taxes-and-fees/cannabis/index",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Counsel Fee (CCT)",
+      "url": "/taxes/miscellaneous/consumer-counsel-fee",
+      "scope": "main"
+    },
+    {
+      "text": "Contractor’s Gross Receipts Tax (CGR)",
+      "url": "/taxes/miscellaneous/cgr",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Telephone System Fee",
+      "url": "/taxes/miscellaneous/emergency-telephone-system-fee",
+      "scope": "main"
+    },
+    {
+      "text": "HELP Entity Fee (HEF)",
+      "url": "/taxes/miscellaneous/help-entity-fee",
+      "scope": "main"
+    },
+    {
+      "text": "HELP Integrity Fee (HIF)",
+      "url": "/taxes/miscellaneous/help-integrity-fee",
+      "scope": "main"
+    },
+    {
+      "text": "Hospital Facility Utilization Fee (HUF)",
+      "url": "/taxes/miscellaneous/huf",
+      "scope": "main"
+    },
+    {
+      "text": "Intermediate Care Facility Utilization Fee (ICFUF)",
+      "url": "/taxes/miscellaneous/ICFUF",
+      "scope": "main"
+    },
+    {
+      "text": "Local Resort Tax",
+      "url": "/taxes/miscellaneous/local-resort-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Lodging Facility Sales and Use Tax",
+      "url": "/taxes/miscellaneous/lodging-facility",
+      "scope": "main"
+    },
+    {
+      "text": "Nursing Facility Utilization Fee (NFBT)",
+      "url": "/taxes/miscellaneous/nursing-facility-utilization-fee",
+      "scope": "main"
+    },
+    {
+      "text": "Opioid Seller’s License",
+      "url": "/taxes/miscellaneous/opioid-license",
+      "scope": "main"
+    },
+    {
+      "text": "Public Service Regulation Fee (PSR)",
+      "url": "/taxes/miscellaneous/public-service-regulation-fee",
+      "scope": "main"
+    },
+    {
+      "text": "Rental Vehicle Tax (RVT)",
+      "url": "/taxes/miscellaneous/rental-vehicle-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Retail Telecommunications Excise Tax (RTE)",
+      "url": "/taxes/miscellaneous/retail-telecommunications-excise-tax",
+      "scope": "main"
+    },
+    {
+      "text": "TDD Telecommunications Service Fee",
+      "url": "/taxes/miscellaneous/tdd-telecommunications-service-fee",
+      "scope": "main"
+    },
+    {
+      "text": "Unclaimed Property Holders",
+      "url": "/unclaimed-property/report",
+      "scope": "main"
+    },
+    {
+      "text": "Universal Systems Benefits Programs",
+      "url": "/taxes/miscellaneous/universal-system-benefits-program",
+      "scope": "main"
+    },
+    {
+      "text": "Unlocatable Mineral Trusts",
+      "url": "/unclaimed-property/unlocatable-mineral-trusts",
+      "scope": "main"
+    },
+    {
+      "text": "Opening or Closing a Withholding Account",
+      "url": "/taxes/withholding-tax/accounts",
+      "scope": "main"
+    },
+    {
+      "text": "Filing Wage Withholding Returns",
+      "url": "/taxes/withholding-tax/wage-withholding-returns-and-payments",
+      "scope": "main"
+    },
+    {
+      "text": "Electronically Filing a Withholding Return (MW-3), W-2, or 1099",
+      "url": "/online-services/transaction-portal/electronic-filing-of-mw-3s-1099s-and-w2s-instructions",
+      "scope": "main"
+    },
+    {
+      "text": "Withholding Due Dates",
+      "url": "/taxes/withholding-tax/wage-withholding-returns-and-payments#due-dates",
+      "scope": "main"
+    },
+    {
+      "text": "Montana Form MW-4",
+      "url": "/taxes/withholding-tax/form-mw-4",
+      "scope": "main"
+    },
+    {
+      "text": "North Dakota Reciprocity Agreement",
+      "url": "/taxes/withholding-tax/north-dakota-reciprocity",
+      "scope": "main"
+    },
+    {
+      "text": "Forms 1099 with No Withholding",
+      "url": "/taxes/withholding-tax/1099-without-withholding-due-dates",
+      "scope": "main"
+    },
+    {
+      "text": "What is a Form 1099-G?",
+      "url": "/taxes/withholding-tax/form-1099-g",
+      "scope": "main"
+    },
+    {
+      "text": "Withholding Payments",
+      "url": "/taxes/withholding-tax/wage-withholding-returns-and-payments#payment-report-schedule",
+      "scope": "main"
+    },
+    {
+      "text": "Montana Withholding Tax Tables and Guide",
+      "url": "/publications/montana-employer-and-information-agent-guide",
+      "scope": "main"
+    },
+    {
+      "text": "Montana State Withholding RS Record Requirements",
+      "url": "/files/BIT/BIT-Home-Page/StateWithholdingRecord_CodeRS_Requirements-1.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Family Education Savings Account (529 Plan) Deduction",
+      "url": "/taxes/individual-income-tax/family-education-savings-account",
+      "scope": "main"
+    },
+    {
+      "text": "First-Time Home Buyer Savings Account",
+      "url": "/publications/montana-first-time-home-buyer-savings-account-form-ftb",
+      "scope": "main"
+    },
+    {
+      "text": "Filing Information for Military Personnel and Spouses",
+      "url": "https://revenue.mt.gov/taxes/military",
+      "scope": "main"
+    },
+    {
+      "text": "Montana ABLE Account (529A Plan) Deduction",
+      "url": "/taxes/individual-income-tax/Montana-ABLE-Account-Deductions",
+      "scope": "main"
+    },
+    {
+      "text": "Montana Farm and Ranch Risk Management Account (Form FRM)",
+      "url": "/publications/montana-farm-and-ranch-risk-management-account-form-frm",
+      "scope": "main"
+    },
+    {
+      "text": "Montana Medical Care Savings Account",
+      "url": "/taxes/mt-medical-care-savings-account",
+      "scope": "main"
+    },
+    {
+      "text": "Enrolled Tribal Members",
+      "url": "/taxes/individual-income-tax/enrolled-tribal-members",
+      "scope": "main"
+    },
+    {
+      "text": "Volunteer Firefighter and Emergency Care Provider Subtraction",
+      "url": "/taxes/volunteer-firefighter-ecp-subtraction",
+      "scope": "main"
+    },
+    {
+      "text": "Estate and Trust Filing Requirements",
+      "url": "/taxes/fiduciaries/estate-and-trust-filing-requirements",
+      "scope": "main"
+    },
+    {
+      "text": "Estate and Trust Taxes",
+      "url": "/taxes/fiduciaries/estate-and-trust",
+      "scope": "main"
+    },
+    {
+      "text": "Estate and Inheritance Tax",
+      "url": "https://revenue.mt.gov/taxes/fiduciaries/estate-and-inheritance-tax",
+      "scope": "main"
+    },
+    {
+      "text": "Amending Estate or Trust Return",
+      "url": "/taxes/fiduciaries/amend-return",
+      "scope": "main"
+    },
+    {
+      "text": "Apprenticeship Tax Credit",
+      "url": "/taxes/tax-credits/apprenticeship-tax-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Contractor’s Gross Receipt Tax Credit",
+      "url": "/taxes/tax-credits/contractors-gross-receipt-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Credit for Income Taxes Paid to Another State",
+      "url": "/taxes/tax-credits/credit-for-income-tax-paid-to-other-state",
+      "scope": "main"
+    },
+    {
+      "text": "Elderly Homeowner/Renter Credit",
+      "url": "/property/property-tax-help/montana-elderly-homeowner-renter-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Historic Property Preservation Credit",
+      "url": "/taxes/tax-credits/preservation-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Infrastructure Users Fee Credit",
+      "url": "/taxes/tax-credits/infrastructure-user-fee-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Innovative Education Program Credit",
+      "url": "/taxes/tax-credits/innovative-educational-program-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Jobs Growth Incentive Credit",
+      "url": "/taxes/tax-credits/jobs-growth-incentive-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Montana Adoption Credit",
+      "url": "/taxes/tax-credits/adoption-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Montana Earned Income Tax Credit",
+      "url": "/taxes/tax-credits/mt-earned-income-tax-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Media Tax Credit",
+      "url": "/taxes/tax-credits/media-tax-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Qualified Endowment Credit",
+      "url": "/taxes/tax-credits/qualified-endowment-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Recycle Credit",
+      "url": "/taxes/tax-credits/recycle-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Student Scholarship Organization Credit",
+      "url": "/taxes/tax-credits/student-scholarship-org-credit",
+      "scope": "main"
+    },
+    {
+      "text": "Trades Education and Training Credit",
+      "url": "/taxes/tax-credits/trades-education-and-training",
+      "scope": "main"
+    },
+    {
+      "text": "Repealed Tax Credits",
+      "url": "/taxes/repealed/index",
+      "scope": "main"
+    },
+    {
+      "text": "Unlocking Public Lands Credit",
+      "url": "/taxes/tax-credits/unlocking-public-lands",
+      "scope": "main"
+    },
+    {
+      "text": "Centrally Assessed Property",
+      "url": "/property/centrally-assessed/index",
+      "scope": "main"
+    },
+    {
+      "text": "Capitalization Rate Studies",
+      "url": "/dor-publications/cap-rate-studies",
+      "scope": "main"
+    },
+    {
+      "text": "Active Tobacco License List",
+      "url": "/taxes/tobacco/license-list",
+      "scope": "main"
+    },
+    {
+      "text": "Cigarette Minimum Price List",
+      "url": "/taxes/tobacco/minimum-price-list",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Justice Tobacco Sales and Directory",
+      "url": "https://dojmt.gov/office-of-consumer-protection/tobacco-directory-tobacco-settlement/",
+      "scope": "main"
+    },
+    {
+      "text": "Cigarette Taxes",
+      "url": "/taxes/tobacco/cigarette-taxes",
+      "scope": "main"
+    },
+    {
+      "text": "Moist Snuff Taxes",
+      "url": "/taxes/tobacco/moist-snuff-taxes",
+      "scope": "main"
+    },
+    {
+      "text": "Other Tobacco Product Taxes",
+      "url": "/taxes/tobacco/other-tobacco-product-taxes",
+      "scope": "main"
+    },
+    {
+      "text": "Tobacco and Nicotine Licenses",
+      "url": "/taxes/tobacco/tobacco-nicotine-licenses",
+      "scope": "main"
+    },
+    {
+      "text": "Tobacco PACT Act Reporting",
+      "url": "/taxes/tobacco/pact-act-reporting",
+      "scope": "main"
+    },
+    {
+      "text": "Injured Spouse Assistance",
+      "url": "/taxes/tax-relief/injured-spouse-assistance",
+      "scope": "main"
+    },
+    {
+      "text": "Innocent Spouse Relief",
+      "url": "/taxes/tax-relief/innocent-spouse",
+      "scope": "main"
+    },
+    {
+      "text": "Land Value Property Tax Assistance Program",
+      "url": "/property/property-tax-help/land-value-property-tax-assistance-program",
+      "scope": "main"
+    },
+    {
+      "text": "Montana Disabled Veteran Assistance Program (MDV)",
+      "url": "/property/property-tax-help/mdv",
+      "scope": "main"
+    },
+    {
+      "text": "Natural Disaster Forest Land Reduction",
+      "url": "/property/property-tax-help/natural-disaster-forest-land-reduction",
+      "scope": "main"
+    },
+    {
+      "text": "Natural Disaster Income Tax Extension",
+      "url": "/taxes/tax-relief/natural-disaster-income-tax-extension",
+      "scope": "main"
+    },
+    {
+      "text": "Natural Disaster Property Tax Reduction",
+      "url": "/property/property-tax-help/natural-disaster-tax-reduction",
+      "scope": "main"
+    },
+    {
+      "text": "Property Tax Assistance Program (PTAP)",
+      "url": "/property/property-tax-help/ptap",
+      "scope": "main"
+    },
+    {
+      "text": "Taxpayer Advocate",
+      "url": "/taxpayer-resources/taxpayer-assistance/index",
+      "scope": "main"
+    },
+    {
+      "text": "Information Disclosure and Power of Attorney",
+      "url": "/publications/power-of-attorney",
+      "scope": "main"
+    },
+    {
+      "text": "What is Tax Fraud?",
+      "url": "/resources/taxpayer-protection/tax-fraud",
+      "scope": "main"
+    },
+    {
+      "text": "Identity Theft Recovery",
+      "url": "/resources/taxpayer-protection/identity-theft",
+      "scope": "main"
+    },
+    {
+      "text": "Identity Verification Letters",
+      "url": "/resources/taxpayer-protection/identity-verification-letter",
+      "scope": "main"
+    },
+    {
+      "text": "Reporting Suspected Fraud",
+      "url": "/resources/taxpayer-protection/report-fraud",
+      "scope": "main"
+    },
+    {
+      "text": "Requesting a Copy of Your Fraudulent Return",
+      "url": "/resources/taxpayer-protection/fraudulent-tax-return",
+      "scope": "main"
+    },
+    {
+      "text": "Individual Filing Options",
+      "url": "/taxes/individual-income-tax/filing-options",
+      "scope": "main"
+    },
+    {
+      "text": "Where's My Refund",
+      "url": "/taxes/individual-income-tax/individual-refunds",
+      "scope": "main"
+    },
+    {
+      "text": "Verification Letters",
+      "url": "/resources/taxpayer-protection/identity-verification-letter",
+      "scope": "main"
+    },
+    {
+      "text": "Visit the TransAction Portal (TAP)",
+      "url": "https://tap.dor.mt.gov/_/",
+      "scope": "main"
+    },
+    {
+      "text": "Newsletter",
+      "url": "https://public.govdelivery.com/accounts/MTDOR/subscriber/new",
+      "scope": "main"
+    },
+    {
+      "text": "Subscribe",
+      "url": "https://public.govdelivery.com/accounts/MTDOR/subscriber/new",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Business & Income Tax",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Categories & Resources",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Individual Income Tax",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Business Taxes",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Alcoholic Beverage Taxes",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Natural Resource Taxes",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Miscellaneous Taxes and Fees",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Withholding Tax",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Income Tax Exclusions, Exemptions, and Deductions",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Estates and Trusts",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Income Tax Credits",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Centrally Assessed Property",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Tobacco and Nicotine Taxes",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Tax Relief Programs",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Taxpayer Protection & Fraud Prevention",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Top Links",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Recent News & Updates",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Looking for Your Refund?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Stay Up to Date",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "b66d824f6ea09714a4a6d8e22daf82df5bf98e1cce11607e04c82812dedb61f6",
+  "response_snapshot": "evidence/raw/mt/20261220T082655-b66d824f.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:26:55Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mt/20261220T082655-b66d824f.json"
+}

@@ -1,0 +1,41 @@
+{
+  "jurisdiction": "ri",
+  "category": "tax",
+  "requested_url": "https://taxportal.ri.gov/",
+  "final_url": "https://taxportal.ri.gov/rptp/portal/home/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijS0MnN09DIy83EODjQwc_R1DTcIcvYAsE_1wQgqigNIGOICjAVB_FCElBbkRBumOiooA7YFcLQ!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
+  "redirect_chain": [
+    {
+      "from": "https://taxportal.ri.gov/",
+      "status": 302,
+      "to": "https://taxportal.ri.gov/rptp/portal/home"
+    },
+    {
+      "from": "https://taxportal.ri.gov/rptp/portal/home",
+      "status": 302,
+      "to": "https://taxportal.ri.gov/rptp/portal/home/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijS0MnN09DIy83EODjQwc_R1DTcIcvYAsE_1wQgqigNIGOICjAVB_FCElBbkRBumOiooA7YFcLQ!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Home",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/rptp/portal/home",
+      "scope": "nav"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "6f46bbbccd21f48fd01f997b5a8a88800bf3cf4360fe6204f53602072c988af6",
+  "response_snapshot": "evidence/raw/ri/20261220T083018-6f46bbbc.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:30:18Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ri/20261220T083018-6f46bbbc.json"
+}

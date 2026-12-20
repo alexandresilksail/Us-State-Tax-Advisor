@@ -1,0 +1,421 @@
+{
+  "jurisdiction": "sc",
+  "category": "business portal",
+  "requested_url": "https://sc.gov/",
+  "final_url": "https://sc.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home | South Carolina",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Image Online Services Explore online services tailored to streamline interactions with government and access to vital resources. More Details",
+      "url": "/online-services",
+      "scope": "main"
+    },
+    {
+      "text": "Image Explore Our State Learn what to do and where to go when you vacation in South Carolina. More Details",
+      "url": "/visitors/exploring-our-state",
+      "scope": "main"
+    },
+    {
+      "text": "Image Move Here Register your vehicle, obtain a South Carolina driver’s license, register to vote or find tax information for SC residents. More Details",
+      "url": "/residents/living-sc/moving-sc",
+      "scope": "main"
+    },
+    {
+      "text": "View State Agencies",
+      "url": "/government/getting-know-your-government/agency-listing",
+      "scope": "main"
+    },
+    {
+      "text": "View Government Services",
+      "url": "/online-services",
+      "scope": "main"
+    },
+    {
+      "text": "Residents",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "Visitors",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "Business",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "Government",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "Job Opportunities",
+      "url": "/residents/finding-employment/job-opportunities",
+      "scope": "main"
+    },
+    {
+      "text": "Moving to SC",
+      "url": "/residents/living-sc/moving-sc",
+      "scope": "main"
+    },
+    {
+      "text": "Colleges and Universities List",
+      "url": "/residents/learning-sc/colleges-and-universities-list",
+      "scope": "main"
+    },
+    {
+      "text": "Taxes",
+      "url": "/residents/living-sc/taxes",
+      "scope": "main"
+    },
+    {
+      "text": "All Resources for SC Residents",
+      "url": "/residents",
+      "scope": "main"
+    },
+    {
+      "text": "Only in SC",
+      "url": "/visitors/learning-about-sc/only-sc",
+      "scope": "main"
+    },
+    {
+      "text": "Things to Do",
+      "url": "/visitors/exploring-our-state/things-do",
+      "scope": "main"
+    },
+    {
+      "text": "Places to Go",
+      "url": "/visitors/exploring-our-state/places-go",
+      "scope": "main"
+    },
+    {
+      "text": "Arts and Entertainment",
+      "url": "/visitors/exploring-our-state/arts-and-entertainment",
+      "scope": "main"
+    },
+    {
+      "text": "All Resources for Visitors",
+      "url": "/visitors",
+      "scope": "main"
+    },
+    {
+      "text": "Starting a Business",
+      "url": "/business/getting-started/starting-business",
+      "scope": "main"
+    },
+    {
+      "text": "Doing Business in SC",
+      "url": "/business/getting-started/doing-business-sc",
+      "scope": "main"
+    },
+    {
+      "text": "Regulations",
+      "url": "/business/managing-your-business/regulations",
+      "scope": "main"
+    },
+    {
+      "text": "Licenses, Permits and Registrations",
+      "url": "/business/getting-started/licenses-permits-and-registration",
+      "scope": "main"
+    },
+    {
+      "text": "All Resources for Businesses",
+      "url": "/business",
+      "scope": "main"
+    },
+    {
+      "text": "State Government",
+      "url": "/government/getting-know-your-government/state-government",
+      "scope": "main"
+    },
+    {
+      "text": "Local Government",
+      "url": "/government/getting-know-your-government/local-government",
+      "scope": "main"
+    },
+    {
+      "text": "Court Payments",
+      "url": "/government/engaging-government-services/traffic-tickets-and-court-payments",
+      "scope": "main"
+    },
+    {
+      "text": "Military and Veterans",
+      "url": "/government/engaging-government-services/military-and-veterans-services",
+      "scope": "main"
+    },
+    {
+      "text": "All Resources for Government",
+      "url": "/government",
+      "scope": "main"
+    },
+    {
+      "text": "Find Your Future Website",
+      "url": "https://findyourfuture.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Explore Find Your Future Today!",
+      "url": "https://findyourfuture.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Henry D. McMaster",
+      "url": "https://governor.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Facebook",
+      "url": "https://www.facebook.com/HenryMcMaster",
+      "scope": "main"
+    },
+    {
+      "text": "Instagram",
+      "url": "https://www.instagram.com/govhenrymcmaster",
+      "scope": "main"
+    },
+    {
+      "text": "X",
+      "url": "https://x.com/henrymcmaster",
+      "scope": "main"
+    },
+    {
+      "text": "Pamela Evette",
+      "url": "https://governor.sc.gov/lieutenant-governor",
+      "scope": "main"
+    },
+    {
+      "text": "Facebook",
+      "url": "https://www.facebook.com/test",
+      "scope": "main"
+    },
+    {
+      "text": "Curtis M. Loftis, Jr.",
+      "url": "http://www.treasurer.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Facebook",
+      "url": "https://www.facebook.com/SCStateTreasurer/",
+      "scope": "main"
+    },
+    {
+      "text": "Instagram",
+      "url": "https://www.instagram.com/scstatetreasurer/",
+      "scope": "main"
+    },
+    {
+      "text": "X",
+      "url": "https://x.com/treasurerloftis",
+      "scope": "main"
+    },
+    {
+      "text": "Mark Hammond",
+      "url": "https://sos.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Alan Wilson",
+      "url": "http://www.scag.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Facebook",
+      "url": "https://www.facebook.com/AGAlanWilson",
+      "scope": "main"
+    },
+    {
+      "text": "X",
+      "url": "https://x.com/SCAttyGenOffice",
+      "scope": "main"
+    },
+    {
+      "text": "Brian J. Gaines",
+      "url": "https://cg.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Facebook",
+      "url": "https://www.facebook.com/sccomptroller",
+      "scope": "main"
+    },
+    {
+      "text": "X",
+      "url": "https://x.com/SCComptroller",
+      "scope": "main"
+    },
+    {
+      "text": "Ellen Weaver",
+      "url": "http://www.ed.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Facebook",
+      "url": "https://www.facebook.com/scdoe",
+      "scope": "main"
+    },
+    {
+      "text": "Instagram",
+      "url": "https://www.instagram.com/educationsc#",
+      "scope": "main"
+    },
+    {
+      "text": "X",
+      "url": "https://x.com/EducationSC",
+      "scope": "main"
+    },
+    {
+      "text": "Hugh Weathers",
+      "url": "http://agriculture.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Facebook",
+      "url": "https://www.facebook.com/SCDAgriculture",
+      "scope": "main"
+    },
+    {
+      "text": "Instagram",
+      "url": "https://www.instagram.com/sc.agriculture/",
+      "scope": "main"
+    },
+    {
+      "text": "X",
+      "url": "https://x.com/SCDAgriculture",
+      "scope": "main"
+    },
+    {
+      "text": "View All State Agencies",
+      "url": "/government/getting-know-your-government/agency-listing",
+      "scope": "main"
+    },
+    {
+      "text": "Create a free My SC.GOV account",
+      "url": "https://register.sc.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Learn More",
+      "url": "/welcome",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Online Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Explore Our State",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Move Here",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Find Government Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Find it in South Carolina",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Live the Life You Love",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Plan Your Next Adventure",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Expand Your Business",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Connect With Us",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Explore Find Your Future Today!",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Statewide Elected Officials",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Henry D. McMaster",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Pamela Evette",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Curtis M. Loftis, Jr.",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Mark Hammond",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Alan Wilson",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Brian J. Gaines",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Ellen Weaver",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Hugh Weathers",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Did you know?",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "e2a8175ed4834a5dad086c06cf840b03684c6f4d16c13d9e0719754b86976b82",
+  "response_snapshot": "evidence/raw/sc/20261220T081509-e2a8175e.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:15:09Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/sc/20261220T081509-e2a8175e.json"
+}

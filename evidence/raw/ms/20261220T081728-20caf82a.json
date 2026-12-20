@@ -1,0 +1,51 @@
+{
+  "jurisdiction": "ms",
+  "category": "business portal",
+  "requested_url": "https://www.ms.gov/",
+  "final_url": "https://www.ms.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home | MS.GOV",
+  "h1": "Mississippi The Hospitality State",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Terms & Conditions",
+      "url": "/ai-terms-conditions",
+      "scope": "main"
+    },
+    {
+      "text": "Looking for MS.gov Search?",
+      "url": "/ms-search",
+      "scope": "main"
+    },
+    {
+      "text": "Submit a Photo",
+      "url": "https://ms.accessgov.com/ms-gov/Forms/Page/ms-gov/photo-submission/",
+      "scope": "main"
+    },
+    {
+      "text": "View All Photos from Mississippi.gov gallery",
+      "url": "https://www.flickr.com/groups/msgov/pool/page1",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Mississippi The Hospitality State",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "20caf82a4d846f9bca4f5f1cd5508832cd2f0fdcd2c25fa1e586185bae85b8b9",
+  "response_snapshot": "evidence/raw/ms/20261220T081728-20caf82a.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:17:28Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ms/20261220T081728-20caf82a.json"
+}

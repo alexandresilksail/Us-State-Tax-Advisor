@@ -1,0 +1,111 @@
+{
+  "jurisdiction": "ne",
+  "category": "tax",
+  "requested_url": "https://governor.nebraska.gov",
+  "final_url": "https://governor.nebraska.gov",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Latest News | Office of Governor Jim Pillen",
+  "h1": "Latest News",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Menu ☰",
+      "url": "javascript:void(0);",
+      "scope": "nav"
+    },
+    {
+      "text": "Gov. Pillen Highlights Nebraska Ag At USDA Fertilizer Roundtable",
+      "url": "/gov-pillen-highlights-nebraska-ag-usda-fertilizer-roundtable",
+      "scope": "main"
+    },
+    {
+      "text": "Gov. Pillen Announces Launch of Summer Internship Program: ‘Good Life. Great Possibilities. Internship’",
+      "url": "/gov-pillen-announces-launch-summer-internship-program-good-life-great-possibilities-internship",
+      "scope": "main"
+    },
+    {
+      "text": "Gov. Pillen, Clare Family Install Thomas Jefferson Statue In Capitol",
+      "url": "/gov-pillen-clare-family-install-thomas-jefferson-statue-capitol",
+      "scope": "main"
+    },
+    {
+      "text": "Gov. Pillen Appoints Sandra J. Allen as District Court Judge in the 11th Judicial District",
+      "url": "/gov-pillen-appoints-sandra-j-allen-district-court-judge-11th-judicial-district",
+      "scope": "main"
+    },
+    {
+      "text": "Gov. Pillen Highlights Job Growth Across Nebraska Metro Areas",
+      "url": "/gov-pillen-highlights-job-growth-across-nebraska-metro-areas",
+      "scope": "main"
+    },
+    {
+      "text": "Gov. Pillen Announces Upcoming Resignation of DED Director Larsen",
+      "url": "/gov-pillen-announces-upcoming-resignation-ded-director-larsen",
+      "scope": "main"
+    },
+    {
+      "text": "Gov. Pillen, First Lady Light State Christmas Tree",
+      "url": "/gov-pillen-first-lady-light-state-christmas-tree",
+      "scope": "main"
+    },
+    {
+      "text": "Press Releases",
+      "url": "/press-releases",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Latest News",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Gov. Pillen Highlights Nebraska Ag At USDA Fertilizer Roundtable",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Gov. Pillen Announces Launch of Summer Internship Program: ‘Good Life. Great Possibilities. Internship’",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Gov. Pillen, Clare Family Install Thomas Jefferson Statue In Capitol",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Gov. Pillen Appoints Sandra J. Allen as District Court Judge in the 11th Judicial District",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Gov. Pillen Highlights Job Growth Across Nebraska Metro Areas",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Gov. Pillen Announces Upcoming Resignation of DED Director Larsen",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Gov. Pillen, First Lady Light State Christmas Tree",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "4be66b648f29facfb881f07313cd6630e583fe7590fadc070bb8aaa1c14db5ac",
+  "response_snapshot": "evidence/raw/ne/20261220T082407-4be66b64.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:24:07Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ne/20261220T082407-4be66b64.json"
+}

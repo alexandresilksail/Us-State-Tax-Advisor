@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "al",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/alabama",
+  "final_url": "https://www.usa.gov/states/alabama",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Alabama | USAGov Lock Warning",
+  "h1": "Alabama",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Alabama",
+      "url": "https://www.alabama.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Kay Ivey",
+      "url": "https://governor.alabama.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Ivey",
+      "url": "https://governor.alabama.gov/contact/",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture & Industries",
+      "url": "https://agi.alabama.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Family Services",
+      "url": "https://dhr.alabama.gov/family-services/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Complaint",
+      "url": "https://www.alabamaag.gov/consumer-complaint/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://doc.alabama.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Alabama local governments",
+      "url": "https://www.sos.alabama.gov/index.php/city-county-lookup",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Prosecution Services District Attorney Listing",
+      "url": "https://ops.alabama.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.alabamaachieves.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Official Election Center",
+      "url": "https://www.sos.alabama.gov/alabama-votes",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management",
+      "url": "https://ema.alabama.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Public Health",
+      "url": "https://www.alabamapublichealth.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://www.revenue.alabama.gov/division/motor-vehicle/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.alabamaag.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Alabama",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "eabdf3dd5e409a5f4071b98872e77bd77df5ca9a3866c6b935a7aa0ea07027eb",
+  "response_snapshot": "evidence/raw/al/20261220T080837-eabdf3dd.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:37Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/al/20261220T080837-eabdf3dd.json"
+}

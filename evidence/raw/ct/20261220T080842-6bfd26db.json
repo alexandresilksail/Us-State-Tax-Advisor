@@ -1,0 +1,146 @@
+{
+  "jurisdiction": "ct",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/connecticut",
+  "final_url": "https://www.usa.gov/states/connecticut",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Connecticut | USAGov Lock Warning",
+  "h1": "Connecticut",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Connecticut",
+      "url": "https://portal.ct.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Ned Lamont",
+      "url": "https://portal.ct.gov/governor",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Lamont",
+      "url": "https://portal.ct.gov/Office-of-the-Governor/Contact/Email-Governor-Lamont",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://portal.ct.gov/DOAG",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Social Services",
+      "url": "https://portal.ct.gov/dsshome",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://portal.ct.gov/dcp",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://portal.ct.gov/doc",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://portal.ct.gov/en/Government/Cities-and-Towns",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://portal.ct.gov/sde",
+      "scope": "main"
+    },
+    {
+      "text": "Elections and Voting",
+      "url": "https://portal.ct.gov/sots/common-elements/v5-template---redesign/elections--voting--home-page",
+      "scope": "main"
+    },
+    {
+      "text": "Division of Emergency Management and Homeland Security",
+      "url": "https://portal.ct.gov/demhs",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Public Health",
+      "url": "https://portal.ct.gov/dph",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://portal.ct.gov/DMV?language=en_US",
+      "scope": "main"
+    },
+    {
+      "text": "Attorney General's Office",
+      "url": "https://portal.ct.gov/ag",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Connecticut",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "6bfd26db7d4996416722bf58dad633bde15e738ec70d329c9d32f7fb3a9aeb60",
+  "response_snapshot": "evidence/raw/ct/20261220T080842-6bfd26db.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:42Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ct/20261220T080842-6bfd26db.json"
+}

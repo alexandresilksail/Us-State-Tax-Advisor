@@ -1,0 +1,232 @@
+{
+  "jurisdiction": "id",
+  "category": "business filing",
+  "requested_url": "https://sos.idaho.gov/business-services-resources/",
+  "final_url": "https://sos.idaho.gov/business-resources/",
+  "redirect_chain": [
+    {
+      "from": "https://sos.idaho.gov/business-services-resources/",
+      "status": 301,
+      "to": "https://sos.idaho.gov/business-resources/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Starting a Business – Idaho Secretary of State",
+  "h1": "Starting a Business",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Get Step-By-Step Guidance",
+      "url": "https://business.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Business Wizard",
+      "url": "https://business.idaho.gov/business-wizard/?view=section-1",
+      "scope": "main"
+    },
+    {
+      "text": "Resource Wizard",
+      "url": "https://business.idaho.gov/resource-wizard/?view=questions",
+      "scope": "main"
+    },
+    {
+      "text": "File or Manage Your Business",
+      "url": "https://sosbiz.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Learn about business types",
+      "url": "/business-resources/business-entities/",
+      "scope": "main"
+    },
+    {
+      "text": "Learn about registered agents",
+      "url": "#registered-agents",
+      "scope": "main"
+    },
+    {
+      "text": "Business Search",
+      "url": "https://sosbiz.idaho.gov/search/business",
+      "scope": "main"
+    },
+    {
+      "text": "Register a business",
+      "url": "https://sosbiz.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Search for a business",
+      "url": "https://sosbiz.idaho.gov/search/business",
+      "scope": "main"
+    },
+    {
+      "text": "File an annual report",
+      "url": "https://sosbiz.idaho.gov/records/business",
+      "scope": "main"
+    },
+    {
+      "text": "Access your business filings",
+      "url": "https://sosbiz.idaho.gov/forms/business",
+      "scope": "main"
+    },
+    {
+      "text": "Request a certificate of existence",
+      "url": "#certificate-of-existence",
+      "scope": "main"
+    },
+    {
+      "text": "View recent registered agents",
+      "url": "https://sosbiz.idaho.gov/api/report/FromActiveReport/0/RARecentlyAppointed/0",
+      "scope": "main"
+    },
+    {
+      "text": "Idaho Statutes Governing Registered Agents",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title30/T30CH21PT4/",
+      "scope": "main"
+    },
+    {
+      "text": "Search for your business here",
+      "url": "https://sosbiz.idaho.gov/search/business",
+      "scope": "main"
+    },
+    {
+      "text": "paper form",
+      "url": "https://archive.sos.idaho.gov/CORP/forms/MISC/Certificate%20Request.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Use this tool to verify the authenticity of a certificate",
+      "url": "https://sosbiz.idaho.gov/verifycertificate",
+      "scope": "main"
+    },
+    {
+      "text": "Search Trademarks in Idaho",
+      "url": "https://sosbiz.idaho.gov/search/trademark",
+      "scope": "main"
+    },
+    {
+      "text": "Register a Trademark in Idaho",
+      "url": "https://sosbiz.idaho.gov/forms/trademark",
+      "scope": "main"
+    },
+    {
+      "text": "Learn more about Trademarks at the United States Patent & Trademark Office",
+      "url": "https://www.uspto.gov/trademarks/basics/what-trademark",
+      "scope": "main"
+    },
+    {
+      "text": "Small Business Development Center",
+      "url": "https://www.idahosbdc.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Service Corps of Retired Executives (SCORE) mentoring",
+      "url": "https://treasurevalley.score.org/mentors",
+      "scope": "main"
+    },
+    {
+      "text": "U.S. Small Business Administration (SBA)",
+      "url": "https://www.sba.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Idaho Department of Commerce",
+      "url": "https://commerce.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Business.Idaho.Gov",
+      "url": "https://business.idaho.gov/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Starting a Business",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Choose Your Path",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "I Need Help Getting Started",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Helpful Tools",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "I'm Ready To File",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Before You Register...",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Looking For A Business?",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "What You Can Do Here",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Registered Agents",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Registered agent requirements",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Registered Agent Resources",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Certificates of Existence",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Beware of False Certificate Scams",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Trademarks",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Additional Support",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "2a1cf5589689e4c89ca2f30d74559fa9dcd4c4dd72cc498fa6bed5f5426c0d4d",
+  "response_snapshot": "evidence/raw/id/20261220T082514-2a1cf558.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:25:14Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/id/20261220T082514-2a1cf558.json"
+}

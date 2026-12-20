@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "ut",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/utah",
+  "final_url": "https://www.usa.gov/states/utah",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Utah | USAGov Lock Warning",
+  "h1": "Utah",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Utah",
+      "url": "https://www.utah.gov/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Spencer J. Cox",
+      "url": "https://governor.utah.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Cox",
+      "url": "https://governor.utah.gov/contact/",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture and Food",
+      "url": "https://ag.utah.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Social Services",
+      "url": "https://dhhs.utah.gov/services/",
+      "scope": "main"
+    },
+    {
+      "text": "Division of Consumer Protection",
+      "url": "https://dcp.utah.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://corrections.utah.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.utah.gov/government/cityCounty.html",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - Utah District",
+      "url": "https://www.justice.gov/usao-ut",
+      "scope": "main"
+    },
+    {
+      "text": "Education",
+      "url": "https://www.utah.gov/education/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections",
+      "url": "https://vote.utah.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Public Safety - Division of Emergency Management",
+      "url": "https://dem.utah.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health and Human Services",
+      "url": "https://dhhs.utah.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://dmv.utah.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://attorneygeneral.utah.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Utah",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "22654ccc4e7d7d646292da9bb74ea594d86bc1b9089f1fc07e97007b7fbc9c23",
+  "response_snapshot": "evidence/raw/ut/20261220T080823-22654ccc.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:23Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ut/20261220T080823-22654ccc.json"
+}

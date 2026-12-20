@@ -1,0 +1,30 @@
+{
+  "jurisdiction": "sd",
+  "category": "business portal",
+  "requested_url": "https://www.sd.gov",
+  "final_url": "https://www.sd.gov/cs",
+  "redirect_chain": [
+    {
+      "from": "https://www.sd.gov",
+      "status": 302,
+      "to": "https://www.sd.gov/cs"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "South Dakota Official State Homepage - Citizen Services",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "2a79d551ea9998dffbe407d24be7a5f04ad295d116790db6523454a786f214d3",
+  "response_snapshot": "evidence/raw/sd/20261220T081735-2a79d551.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:17:35Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/sd/20261220T081735-2a79d551.json"
+}

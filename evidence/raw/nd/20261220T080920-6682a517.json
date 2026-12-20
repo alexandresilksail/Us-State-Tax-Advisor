@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "nd",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/north-dakota",
+  "final_url": "https://www.usa.gov/states/north-dakota",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "North Dakota | USAGov Lock Warning",
+  "h1": "North Dakota",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "North Dakota",
+      "url": "https://www.nd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Kelly Armstrong",
+      "url": "https://www.governor.nd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Armstrong",
+      "url": "https://www.governor.nd.gov/contact",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://www.ndda.nd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Health and Human Services",
+      "url": "https://www.hhs.nd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://attorneygeneral.nd.gov/consumer-resources/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections and Rehabilitation",
+      "url": "https://www.docr.nd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.nd.gov/government/local-government",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - District of North Dakota",
+      "url": "https://www.justice.gov/usao-nd",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Public Instruction",
+      "url": "https://www.nd.gov/dpi/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections and Voting",
+      "url": "https://vip.sos.nd.gov/PortalList.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Emergency Services",
+      "url": "https://www.des.nd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Public Health",
+      "url": "https://www.hhs.nd.gov/health",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://www.dot.nd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://attorneygeneral.nd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "North Dakota",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "6682a517f36cbd534391c3f562d7266681b524fee15b4179c399fa921fe56435",
+  "response_snapshot": "evidence/raw/nd/20261220T080920-6682a517.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:20Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/nd/20261220T080920-6682a517.json"
+}

@@ -1,0 +1,476 @@
+{
+  "jurisdiction": "me",
+  "category": "business portal",
+  "requested_url": "https://www.maine.gov/portal/index.html",
+  "final_url": "https://www.maine.gov/portal/index.html",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Maine.gov",
+  "h1": "",
+  "meta_description": "Maine.gov - Official site includes links to services available online, Governor, state agencies, Legislature, US Congressional delegation, state parks, and tax information.",
+  "links": [
+    {
+      "text": "Skip First Level Navigation",
+      "url": "#navigation",
+      "scope": "body"
+    },
+    {
+      "text": "Skip All Navigation",
+      "url": "#searchbox",
+      "scope": "body"
+    },
+    {
+      "text": "Skip To Footer",
+      "url": "#footer",
+      "scope": "body"
+    },
+    {
+      "text": "Menu",
+      "url": "",
+      "scope": "body"
+    },
+    {
+      "text": "Government",
+      "url": "/portal/government/",
+      "scope": "body"
+    },
+    {
+      "text": "Business",
+      "url": "/portal/business/",
+      "scope": "body"
+    },
+    {
+      "text": "Employment",
+      "url": "/portal/employment/",
+      "scope": "body"
+    },
+    {
+      "text": "Education",
+      "url": "/portal/education/",
+      "scope": "body"
+    },
+    {
+      "text": "Residents",
+      "url": "/portal/residents/",
+      "scope": "body"
+    },
+    {
+      "text": "Visitors",
+      "url": "/portal/visitors/",
+      "scope": "body"
+    },
+    {
+      "text": "About ME",
+      "url": "/portal/about_me/",
+      "scope": "body"
+    },
+    {
+      "text": "Agencies",
+      "url": "/portal/government/state-agencies/",
+      "scope": "body"
+    },
+    {
+      "text": "Services",
+      "url": "/portal/online_services/index.html",
+      "scope": "body"
+    },
+    {
+      "text": "Help",
+      "url": "/portal/help/index.html",
+      "scope": "body"
+    },
+    {
+      "text": "About Maine",
+      "url": "/portal/about_me/",
+      "scope": "body"
+    },
+    {
+      "text": "COVID-19",
+      "url": "https://www.maine.gov/covid19",
+      "scope": "body"
+    },
+    {
+      "text": "Jobs",
+      "url": "/portal/employment/jobs.html",
+      "scope": "body"
+    },
+    {
+      "text": "Visit Maine",
+      "url": "https://visitmaine.com/",
+      "scope": "body"
+    },
+    {
+      "text": "Voting",
+      "url": "/portal/government/edemocracy/elections_voting.html",
+      "scope": "body"
+    },
+    {
+      "text": "Hunting & Fishing",
+      "url": "/portal/residents/hunting_fishing.html",
+      "scope": "body"
+    },
+    {
+      "text": "Sign up for free email and SMS text notifications.",
+      "url": "https://www.maine.gov/portal/subscriptions/email.html",
+      "scope": "body"
+    },
+    {
+      "text": "Judicial Branch",
+      "url": "https://www.courts.maine.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Legislature",
+      "url": "https://legislature.maine.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "State Agencies",
+      "url": "https://www.maine.gov/portal/government/state-agencies/",
+      "scope": "body"
+    },
+    {
+      "text": "Visit the website of the Governor's Office",
+      "url": "https://www.maine.gov/governor/",
+      "scope": "body"
+    },
+    {
+      "text": "Resources to Start a Business",
+      "url": "business/starting.html",
+      "scope": "body"
+    },
+    {
+      "text": "Get Licensing & Permit Advice",
+      "url": "business/licensing.html",
+      "scope": "body"
+    },
+    {
+      "text": "How to form a Corporation",
+      "url": "business/corporate.html",
+      "scope": "body"
+    },
+    {
+      "text": "Small Business Development Centers",
+      "url": "business/econ_dev.html",
+      "scope": "body"
+    },
+    {
+      "text": "Register your ATV",
+      "url": "https://apps1.web.maine.gov/online/atv_snow/index.htm",
+      "scope": "body"
+    },
+    {
+      "text": "Get Hunting & Fishing Licenses",
+      "url": "https://moses.informe.org/cgi-bin/online/moses_v3/index",
+      "scope": "body"
+    },
+    {
+      "text": "Search State Parks",
+      "url": "https://www.maine.gov/cgi-bin/online/doc/parksearch/index.pl",
+      "scope": "body"
+    },
+    {
+      "text": "Learn about Invasive Species",
+      "url": "about_me/invasives.html",
+      "scope": "body"
+    },
+    {
+      "text": "Plan Your Trip",
+      "url": "https://visitmaine.com/",
+      "scope": "body"
+    },
+    {
+      "text": "Camping Reservations",
+      "url": "https://www.campwithme.com",
+      "scope": "body"
+    },
+    {
+      "text": "Get Your Acadia Park Pass Now",
+      "url": "https://www.nps.gov/acad/planyourvisit/fees.htm",
+      "scope": "body"
+    },
+    {
+      "text": "Ebooks and Audiobooks Will Transition to New Statewide Platform in 2027",
+      "url": "https://www.maine.gov/tools/whatsnew/index.php?topic=Portal+News&id=13370149&v=article-2023",
+      "scope": "body"
+    },
+    {
+      "text": "Maine State Library Welcomes the Public Back to its Renovated Home",
+      "url": "https://www.maine.gov/tools/whatsnew/index.php?topic=Portal+News&id=13368861&v=article-2023",
+      "scope": "body"
+    },
+    {
+      "text": "Working Group Submits Report Recommending Statewide Mental Health and Wellness Program for Maine's Heritage Industries",
+      "url": "https://www.maine.gov/tools/whatsnew/index.php?topic=Portal+News&id=13368572&v=article-2023",
+      "scope": "body"
+    },
+    {
+      "text": "Maine Forest Service report highlights effectiveness of forestry practices that protect water quality",
+      "url": "https://www.maine.gov/tools/whatsnew/index.php?topic=Portal+News&id=13363758&v=article-2023",
+      "scope": "body"
+    },
+    {
+      "text": "View all news",
+      "url": "government/state-news.html",
+      "scope": "body"
+    },
+    {
+      "text": "Sign up for Email and Text Alerts",
+      "url": "/portal/subscriptions/email.html",
+      "scope": "body"
+    },
+    {
+      "text": "Citizen Alert System",
+      "url": "https://www.maine.gov/portal/CAS/",
+      "scope": "body"
+    },
+    {
+      "text": "Maine Kids' Page",
+      "url": "https://www.maine.gov/sos/kids/",
+      "scope": "body"
+    },
+    {
+      "text": "Connect using Twitter, Facebook, and more",
+      "url": "/portal/social/",
+      "scope": "body"
+    },
+    {
+      "text": "Maine Open Checkbook",
+      "url": "https://opencheckbook.maine.gov/transparency/",
+      "scope": "body"
+    },
+    {
+      "text": "Absentee Ballot Request",
+      "url": "https://apps.web.maine.gov/cgi-bin/online/AbsenteeBallot/index.pl",
+      "scope": "body"
+    },
+    {
+      "text": "View all resources in table format",
+      "url": "https://apps.web.maine.gov/cgi-bin/minmap/mainegov/table",
+      "scope": "body"
+    },
+    {
+      "text": "Maps Icons Collection",
+      "url": "https://mapicons.mapsmarker.com",
+      "scope": "body"
+    },
+    {
+      "text": "Vehicle Registration Renewal Renew your motor vehicle registration and pay your local excise tax in one simple transaction (for participating towns).",
+      "url": "https://apps1.web.maine.gov/online/bmv/rapid-renewal/",
+      "scope": "body"
+    },
+    {
+      "text": "Public Criminal History Records Request public criminal history record and juvenile crime information maintained by the Maine State Police.",
+      "url": "https://www.maine.gov/pcr",
+      "scope": "body"
+    },
+    {
+      "text": "My Maine Connection My Maine Connection is a one-stop connection to the Food Supplement Program, Medical Assistance, Temporary Assistance to Needy Families (TANF) and/or Child Care.",
+      "url": "https://www.maine.gov/mymaineconnection",
+      "scope": "body"
+    },
+    {
+      "text": "View all services",
+      "url": "/portal/online_services/",
+      "scope": "body"
+    },
+    {
+      "text": "Executive",
+      "url": "https://www.maine.gov/governor/",
+      "scope": "body"
+    },
+    {
+      "text": "Legislative",
+      "url": "https://legislature.maine.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Judicial",
+      "url": "https://www.courts.maine.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Cities, Towns & Counties",
+      "url": "https://www.maine.gov/local/",
+      "scope": "body"
+    },
+    {
+      "text": "Awards",
+      "url": "/portal/awards/index.html",
+      "scope": "body"
+    },
+    {
+      "text": "Ask a Librarian",
+      "url": "https://www.maine.gov/msl/services/ask.htm",
+      "scope": "body"
+    },
+    {
+      "text": "Policies",
+      "url": "/portal/policies/index.html",
+      "scope": "body"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "/portal/policies/privacy.html",
+      "scope": "body"
+    },
+    {
+      "text": "Accessibility",
+      "url": "/portal/policies/accessibility.html",
+      "scope": "body"
+    },
+    {
+      "text": "Contact Maine.gov",
+      "url": "/portal/contact/contactus.html",
+      "scope": "body"
+    },
+    {
+      "text": "User Survey",
+      "url": "/portal/survey/survey.html",
+      "scope": "body"
+    },
+    {
+      "text": "Sitemap",
+      "url": "/portal/sitemap.html",
+      "scope": "body"
+    },
+    {
+      "text": "Facebook",
+      "url": "https://www.facebook.com/MaineGovernment/",
+      "scope": "body"
+    },
+    {
+      "text": "Twitter",
+      "url": "https://twitter.com/#!/mainegov_news",
+      "scope": "body"
+    },
+    {
+      "text": "RSS Feeds",
+      "url": "/portal/subscriptions/rss.html",
+      "scope": "body"
+    },
+    {
+      "text": "Mobile",
+      "url": "/portal/mobile/",
+      "scope": "body"
+    },
+    {
+      "text": "Connect with Agencies",
+      "url": "/portal/social/",
+      "scope": "body"
+    },
+    {
+      "text": "Citizen Alert System",
+      "url": "/portal/CAS/",
+      "scope": "body"
+    },
+    {
+      "text": "Email/Text Alerts",
+      "url": "/portal/subscriptions/email.html",
+      "scope": "body"
+    },
+    {
+      "text": "211 Maine",
+      "url": "https://211maine.org/",
+      "scope": "body"
+    },
+    {
+      "text": "511 Maine",
+      "url": "https://www.newengland511.org/",
+      "scope": "body"
+    },
+    {
+      "text": "911 Maine",
+      "url": "https://www.maine.gov/maine911/",
+      "scope": "body"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Flag Etiquette",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Get Notified",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Your Government",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Meet the Governor",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Maine is Open for Business",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Enjoy the Maine Outdoors",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Latest News",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "State Highlights",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Map It!",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Top Online Services",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Government",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Support",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Connect",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Alerts",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Tools",
+      "scope": "body"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "825193c3d52edc978c7fb37e4ce128e872af4a3c1d6cc9b8c5fcc6bc99d3a814",
+  "response_snapshot": "evidence/raw/me/20261220T081711-825193c3.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:17:11Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/me/20261220T081711-825193c3.json"
+}

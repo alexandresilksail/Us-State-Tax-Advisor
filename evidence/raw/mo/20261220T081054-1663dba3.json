@@ -1,0 +1,32 @@
+{
+  "jurisdiction": "mo",
+  "category": "business portal",
+  "requested_url": "https://www.mo.gov/",
+  "final_url": "https://mo.gov/",
+  "redirect_chain": [
+    {
+      "from": "https://www.mo.gov/",
+      "status": 302,
+      "to": "https://mo.gov/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "_Incapsula_Resource signature"
+  ],
+  "response_sha256": "1663dba30281fe3cd631f15756eec60a304debf26bc098fb0645ca26284fa5d6",
+  "response_snapshot": "evidence/raw/mo/20261220T081054-1663dba3.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:10:54Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "_Incapsula_Resource signature",
+  "capture_id": "evidence/raw/mo/20261220T081054-1663dba3.json"
+}

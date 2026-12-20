@@ -1,0 +1,276 @@
+{
+  "jurisdiction": "ok",
+  "category": "business portal",
+  "requested_url": "https://www.okcommerce.gov",
+  "final_url": "https://www.okcommerce.gov",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Oklahoma Department of Commerce | Building business in OK",
+  "h1": "Building Businesses and Communities",
+  "meta_description": "Our job is to bring employment, investment, and economic growth to Oklahoma. We are building a state where businesses grow and communities thrive.The Oklahoma Department of Commerce supports local businesses and communities. Learn more about the ways we bring economic opportunity to Oklahomans.",
+  "links": [
+    {
+      "text": "sign up for our newsletter",
+      "url": "#mailing-list",
+      "scope": "main"
+    },
+    {
+      "text": "Centrally Located in North America",
+      "url": "https://www.okcommerce.gov/doing-business/infrastructure-transportation/",
+      "scope": "main"
+    },
+    {
+      "text": "View Infrastructure Details",
+      "url": "https://www.okcommerce.gov/doing-business/infrastructure-transportation/",
+      "scope": "main"
+    },
+    {
+      "text": "Incentives to Help Businesses Grow",
+      "url": "https://www.okcommerce.gov/doing-business/business-relocation-expansion/incentives/",
+      "scope": "main"
+    },
+    {
+      "text": "Explore Business Incentives",
+      "url": "https://www.okcommerce.gov/doing-business/business-relocation-expansion/incentives/",
+      "scope": "main"
+    },
+    {
+      "text": "Support for Local Communities",
+      "url": "https://www.okcommerce.gov/doing-business/business-services/connex-oklahoma/",
+      "scope": "main"
+    },
+    {
+      "text": "Access Community Resources",
+      "url": "https://www.okcommerce.gov/community-development/local-governments-edos/economic-development-services/regional-specialist-support/",
+      "scope": "main"
+    },
+    {
+      "text": "Site Selection Maps and Data",
+      "url": "https://www.okcommerce.gov/doing-business/data-reports/maps-geographic-data/",
+      "scope": "main"
+    },
+    {
+      "text": "View OK Program Maps",
+      "url": "https://www.okcommerce.gov/doing-business/data-reports/maps-geographic-data/",
+      "scope": "main"
+    },
+    {
+      "text": "Bringing Opportunity to Oklahomans",
+      "url": "https://www.okcommerce.gov/about-us/",
+      "scope": "main"
+    },
+    {
+      "text": "View Business Resources",
+      "url": "https://www.okcommerce.gov/siteselection/",
+      "scope": "main"
+    },
+    {
+      "text": "Explore Community Programs",
+      "url": "https://www.okcommerce.gov/community-development/",
+      "scope": "main"
+    },
+    {
+      "text": "Why Oklahoma?",
+      "url": "https://www.okcommerce.gov/siteselection/",
+      "scope": "nav"
+    },
+    {
+      "text": "Operating Costs + Benefits",
+      "url": "https://www.okcommerce.gov/doing-business/business-relocation-expansion/business-costs/",
+      "scope": "nav"
+    },
+    {
+      "text": "Taxes + Incentives",
+      "url": "https://www.okcommerce.gov/doing-business/business-relocation-expansion/incentives/",
+      "scope": "nav"
+    },
+    {
+      "text": "Transportational Logistics",
+      "url": "https://www.okcommerce.gov/doing-business/business-relocation-expansion/transportational-logistics/",
+      "scope": "nav"
+    },
+    {
+      "text": "Buildings + Sites Search",
+      "url": "https://www.okcommerce.gov/doing-business/data-reports/buildings-sites-search/",
+      "scope": "nav"
+    },
+    {
+      "text": "Quality of Life",
+      "url": "https://liveinokla.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "Industry Sectors",
+      "url": "https://www.okcommerce.gov/doing-business/business-relocation-expansion/industry-sectors/",
+      "scope": "nav"
+    },
+    {
+      "text": "Community Development",
+      "url": "https://www.okcommerce.gov/community-development/",
+      "scope": "nav"
+    },
+    {
+      "text": "Local Governments + EDOs",
+      "url": "https://www.okcommerce.gov/community-development/local-governments-edos/",
+      "scope": "nav"
+    },
+    {
+      "text": "Community Action Agencies",
+      "url": "https://www.okcommerce.gov/community-development/community-action-agencies/",
+      "scope": "nav"
+    },
+    {
+      "text": "Oklahoma Main Street",
+      "url": "https://www.okcommerce.gov/community-development/oklahoma-main-street/",
+      "scope": "nav"
+    },
+    {
+      "text": "Oklahoma Childcare Survey",
+      "url": "https://www.okcommerce.gov/community-development/oklahoma-childcare-survey/",
+      "scope": "nav"
+    },
+    {
+      "text": "Resources",
+      "url": "https://www.okcommerce.gov/resources/",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Services",
+      "url": "https://www.okcommerce.gov/doing-business/business-services/",
+      "scope": "nav"
+    },
+    {
+      "text": "Brochures",
+      "url": "https://www.okcommerce.gov/brochures/",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Relocation + Expansion",
+      "url": "https://www.okcommerce.gov/doing-business/business-relocation-expansion/",
+      "scope": "nav"
+    },
+    {
+      "text": "Data + Reports",
+      "url": "https://www.okcommerce.gov/doing-business/data-reports/",
+      "scope": "nav"
+    },
+    {
+      "text": "Reporting + Compliance",
+      "url": "https://www.okcommerce.gov/reporting-compliance/",
+      "scope": "nav"
+    },
+    {
+      "text": "Startups + Entrepreneurs",
+      "url": "https://www.okcommerce.gov/doing-business/startups-entrepreneurs/",
+      "scope": "nav"
+    },
+    {
+      "text": "News",
+      "url": "https://www.okcommerce.gov/news/",
+      "scope": "nav"
+    },
+    {
+      "text": "Press + Media Inquiries",
+      "url": "https://www.okcommerce.gov/about-us/press-media-inquires/",
+      "scope": "nav"
+    },
+    {
+      "text": "Videos",
+      "url": "https://www.okcommerce.gov/about-us/videos/",
+      "scope": "nav"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.okcommerce.gov/about-us/",
+      "scope": "nav"
+    },
+    {
+      "text": "Our Team",
+      "url": "https://www.okcommerce.gov/about-us/our-team/",
+      "scope": "nav"
+    },
+    {
+      "text": "Oklahoma Department of Commerce Board",
+      "url": "https://www.okcommerce.gov/about-us/oklahoma-department-of-commerce-board/",
+      "scope": "nav"
+    },
+    {
+      "text": "Career Opportunities",
+      "url": "https://www.okcommerce.gov/about-us/career-opportunities/",
+      "scope": "nav"
+    },
+    {
+      "text": "International Protocol",
+      "url": "https://www.okcommerce.gov/about-us/international-protocol/",
+      "scope": "nav"
+    },
+    {
+      "text": "Meeting Notices + Proposals",
+      "url": "https://www.okcommerce.gov/about-us/meeting-notices/",
+      "scope": "nav"
+    },
+    {
+      "text": "Oklahoma’s Strategic Plan for Economic & Community Development",
+      "url": "https://www.okcommerce.gov/?page_id=32322",
+      "scope": "nav"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Building Businesses and Communities",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Learn more about what makes Oklahoma the land of opportunity.",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Centrally Located in North America",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Incentives to Help Businesses Grow",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Support for Local Communities",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Site Selection Maps and Data",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "About Oklahoma Commerce",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Doing Business In Oklahoma",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Community Development",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "929a790e49f3d61de402e84c9e80e54ac7b8db452367e54f59519085f1a2e4c2",
+  "response_snapshot": "evidence/raw/ok/20261220T082050-929a790e.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:20:50Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ok/20261220T082050-929a790e.json"
+}

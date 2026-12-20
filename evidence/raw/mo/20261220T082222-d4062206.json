@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "mo",
+  "category": "industry regulator",
+  "requested_url": "https://apps.mda.mo.gov/HayDirectory",
+  "final_url": "https://apps.mda.mo.gov/HayDirectory",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "_Incapsula_Resource signature"
+  ],
+  "response_sha256": "d4062206a88060a37e50ac730ba79cc45146971906a9e811917a98ddcb10e3ca",
+  "response_snapshot": "evidence/raw/mo/20261220T082222-d4062206.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:22:22Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "_Incapsula_Resource signature",
+  "capture_id": "evidence/raw/mo/20261220T082222-d4062206.json"
+}

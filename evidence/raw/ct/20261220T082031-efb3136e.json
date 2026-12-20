@@ -1,0 +1,111 @@
+{
+  "jurisdiction": "ct",
+  "category": "tax",
+  "requested_url": "https://portal.ct.gov/services/revenue",
+  "final_url": "https://portal.ct.gov/services/revenue",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "CT.gov Revenue Topic",
+  "h1": "Revenue",
+  "meta_description": "Property Tax, State Business Taxes, State Individual Taxes",
+  "links": [
+    {
+      "text": "CT.gov Home",
+      "url": "https://portal.ct.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Property Tax",
+      "url": "https://portal.ct.gov/services/revenue/property-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "State Business Taxes",
+      "url": "https://portal.ct.gov/services/revenue/state-business-taxes",
+      "scope": "nav"
+    },
+    {
+      "text": "State Individual Taxes",
+      "url": "https://portal.ct.gov/services/revenue/state-individual-taxes",
+      "scope": "nav"
+    },
+    {
+      "text": "myconneCT",
+      "url": "https://portal.ct.gov/drs/myconnect/myconnect",
+      "scope": "main"
+    },
+    {
+      "text": "Agency: Department of Revenue Services",
+      "url": "https://portal.ct.gov/drs",
+      "scope": "main"
+    },
+    {
+      "text": "Business Tax Information",
+      "url": "https://portal.ct.gov/drs/businesses/new-business-resource-center/getting-started-in-business",
+      "scope": "main"
+    },
+    {
+      "text": "Individual Income Tax Information",
+      "url": "https://portal.ct.gov/drs/individuals/individual-income-tax",
+      "scope": "main"
+    },
+    {
+      "text": "DRS Forms",
+      "url": "https://portal.ct.gov/drs/drs-forms/forms/drs-forms",
+      "scope": "main"
+    },
+    {
+      "text": "More Results",
+      "url": "https://portal.ct.gov/services/revenue?showall=true",
+      "scope": "main"
+    },
+    {
+      "text": "Sales and Use Tax Form OS-114",
+      "url": "https://portal.ct.gov/-/media/drs/forms/2019/sut/os-114_1019.pdf?rev=3db36332b90c45e9b3eb0c133d1ab565",
+      "scope": "main"
+    },
+    {
+      "text": "Filing for an Extension of Time to File",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "Managing Business Registration Information",
+      "url": "",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Revenue",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Sales and Use Tax Form OS-114",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Filing for an Extension of Time to File",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Managing Business Registration Information",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "efb3136e016f0c24fa0b489f714ccecaf9c4dd02a22e537995d772baa154e3cc",
+  "response_snapshot": "evidence/raw/ct/20261220T082031-efb3136e.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:20:31Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ct/20261220T082031-efb3136e.json"
+}

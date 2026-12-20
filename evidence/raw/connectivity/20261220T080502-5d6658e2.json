@@ -1,0 +1,156 @@
+{
+  "jurisdiction": "connectivity",
+  "category": "navigation",
+  "requested_url": "https://www.usa.gov/about-the-us",
+  "final_url": "https://www.usa.gov/about-the-us",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "The U.S. and its government | USAGov Lock Warning",
+  "h1": "The U.S. and its government",
+  "meta_description": "Get facts about the U.S., its laws, history, and statistics. Buy government property. Learn about the president and how to contact elected officials and federal agencies.",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "Find government agencies",
+      "url": "/agency-index",
+      "scope": "main"
+    },
+    {
+      "text": "Find out how to contact elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Learn about the branches of the U.S. government",
+      "url": "/branches-of-government",
+      "scope": "main"
+    },
+    {
+      "text": "Buying from the U.S. government Find out about surplus sales, collectibles, and other items available through purchase or auction.",
+      "url": "/buy-from-government",
+      "scope": "main"
+    },
+    {
+      "text": "U.S. facts and figures Learn about the United States, including American history, the president, holidays, the American flag, census data, and more.",
+      "url": "/facts-figures",
+      "scope": "main"
+    },
+    {
+      "text": "A-Z index of U.S. government departments and agencies Get contact information for U.S. federal government agencies, departments, corporations, instrumentalities, and government-sponsored enterprises. Find websites, email, phone numbers, addresses, and more.",
+      "url": "/agency-index",
+      "scope": "main"
+    },
+    {
+      "text": "State and local governments Find contact information for state and local government services, your governor, and more.",
+      "url": "/state-local-governments",
+      "scope": "main"
+    },
+    {
+      "text": "Branches of the U.S. government Learn about the legislative, judicial, and executive branches of the U.S. government.",
+      "url": "/branches-of-government",
+      "scope": "main"
+    },
+    {
+      "text": "Find and contact elected officials Get the names and contact information for your federal, state, and local elected officials.",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Federal laws and regulations Get copies of your government files. Research federal laws and regulations. Learn about copyrights.",
+      "url": "/laws-and-regulations",
+      "scope": "main"
+    },
+    {
+      "text": "Federally recognized Indian tribes and resources for Native Americans Find information about and resources for Native Americans and Alaska Native entities.",
+      "url": "/tribes",
+      "scope": "main"
+    },
+    {
+      "text": "Federal, state, territory, county, and municipal courts Learn about bankruptcy courts, immigration courts, and more.",
+      "url": "/courts",
+      "scope": "main"
+    },
+    {
+      "text": "Explore all topics and services",
+      "url": "/#all-topics-header",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The U.S. and its government",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Most popular",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Buying from the U.S. government",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "U.S. facts and figures",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "A-Z index of U.S. government departments and agencies",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State and local governments",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Branches of the U.S. government",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Find and contact elected officials",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Federal laws and regulations",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Federally recognized Indian tribes and resources for Native Americans",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Federal, state, territory, county, and municipal courts",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "5d6658e27dbee1b1a44cbe41f89006f9d32df2529e1db3a8f52d08137e63b16f",
+  "response_snapshot": "evidence/raw/connectivity/20261220T080502-5d6658e2.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:05:02Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/connectivity/20261220T080502-5d6658e2.json"
+}

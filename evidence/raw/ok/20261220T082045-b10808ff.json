@@ -1,0 +1,126 @@
+{
+  "jurisdiction": "ok",
+  "category": "tax",
+  "requested_url": "https://oklahoma.gov/tax",
+  "final_url": "https://oklahoma.gov/tax.html",
+  "redirect_chain": [
+    {
+      "from": "https://oklahoma.gov/tax",
+      "status": 301,
+      "to": "https://oklahoma.gov/tax.html"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Oklahoma Tax Commission",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Individuals",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "OVERVIEW",
+      "url": "/tax/individuals.html",
+      "scope": "nav"
+    },
+    {
+      "text": "FILE TAXES",
+      "url": "/tax/individuals/file-taxes.html",
+      "scope": "nav"
+    },
+    {
+      "text": "PAY TAXES",
+      "url": "/tax/individuals/pay-taxes.html",
+      "scope": "nav"
+    },
+    {
+      "text": "EXEMPTIONS",
+      "url": "/tax/individuals/exemptions.html",
+      "scope": "nav"
+    },
+    {
+      "text": "PARENTAL CHOICE TAX CREDIT",
+      "url": "/tax/individuals/parental-choice-tax-credit.html",
+      "scope": "nav"
+    },
+    {
+      "text": "SCHOLARSHIP GRANTING ORGANIZATIONS",
+      "url": "/tax/individuals/scholarship-granting-organizations.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Businesses",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "OVERVIEW",
+      "url": "/tax/businesses.html",
+      "scope": "nav"
+    },
+    {
+      "text": "SALES & USE TAX",
+      "url": "/tax/businesses/sales-use-tax.html",
+      "scope": "nav"
+    },
+    {
+      "text": "WITHHOLDING TAX",
+      "url": "/tax/businesses/withholding.html",
+      "scope": "nav"
+    },
+    {
+      "text": "NEW BUSINESS CENTER",
+      "url": "/tax/businesses/new-business-center.html",
+      "scope": "nav"
+    },
+    {
+      "text": "GROSS PRODUCTION",
+      "url": "/tax/businesses/gross-production.html",
+      "scope": "nav"
+    },
+    {
+      "text": "OTHER TAXES",
+      "url": "/tax/businesses/other-taxes.html",
+      "scope": "nav"
+    },
+    {
+      "text": "STATE SALES TAX ON FOOD AND FOOD PRODUCTS",
+      "url": "/tax/businesses/state-sales-tax-on-food-and-food-ingredients.html",
+      "scope": "nav"
+    },
+    {
+      "text": "OKLAHOMA DRIVE ACT TAX",
+      "url": "/tax/businesses/oklahoma-drive-act-tax.html",
+      "scope": "nav"
+    },
+    {
+      "text": "CONTRACTOR EXEMPTION",
+      "url": "/tax/businesses/contractor-exemption.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Ad Valorem",
+      "url": "/tax/ad-valorem.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Search",
+      "url": "#",
+      "scope": "nav"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "b10808ffd35456f7d939305b20ef944a694d6a5ad3951c693e86c1a82ed3ec43",
+  "response_snapshot": "evidence/raw/ok/20261220T082045-b10808ff.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:20:45Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ok/20261220T082045-b10808ff.json"
+}

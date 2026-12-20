@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "sc",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/south-carolina",
+  "final_url": "https://www.usa.gov/states/south-carolina",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "South Carolina | USAGov Lock Warning",
+  "h1": "South Carolina",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "South Carolina",
+      "url": "https://sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Henry McMaster",
+      "url": "https://governor.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor McMaster",
+      "url": "https://governor.sc.gov/contact-governors-office",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://agriculture.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Social Services",
+      "url": "https://dss.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Consumer Affairs",
+      "url": "https://consumer.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://www.doc.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://sc.gov/government",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - District of South Carolina",
+      "url": "https://www.justice.gov/usao-sc",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://ed.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Election Commission",
+      "url": "https://www.scvotes.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management Division",
+      "url": "https://www.scemd.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Public Health",
+      "url": "https://dph.sc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://scdmvonline.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.scag.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "South Carolina",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "285f7aeddbead429c97556c224a706c96bd42ada4be34e63196eb24667906aa7",
+  "response_snapshot": "evidence/raw/sc/20261220T080832-285f7aed.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:32Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "retried once with TLSv1 minimum; certificate verification remains enabled",
+  "error": "",
+  "capture_id": "evidence/raw/sc/20261220T080832-285f7aed.json"
+}

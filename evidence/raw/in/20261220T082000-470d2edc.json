@@ -1,0 +1,156 @@
+{
+  "jurisdiction": "in",
+  "category": "industry regulator",
+  "requested_url": "https://www.in.gov/pla/license/",
+  "final_url": "https://www.in.gov/pla/license/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "PLA Online Services: PLA Online Services IN.gov",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Indiana Professional Licensing Agency",
+      "url": "/pla/",
+      "scope": "nav"
+    },
+    {
+      "text": "PLA",
+      "url": "/pla/",
+      "scope": "nav"
+    },
+    {
+      "text": "PLA Online Services Home",
+      "url": "/pla/license/",
+      "scope": "nav"
+    },
+    {
+      "text": "MyLicense One Guide",
+      "url": "/pla/license/mylicenseoneguide",
+      "scope": "nav"
+    },
+    {
+      "text": "Change Collaborator Guide",
+      "url": "/pla/license/mylicenseoneguide/change-collaborator-guide",
+      "scope": "nav"
+    },
+    {
+      "text": "PLA Digital Certification",
+      "url": "/pla/license/pla-digital-certification",
+      "scope": "nav"
+    },
+    {
+      "text": "Download License Files",
+      "url": "/pla/license/download-license-files",
+      "scope": "nav"
+    },
+    {
+      "text": "Verification API",
+      "url": "/pla/license/verification-api",
+      "scope": "nav"
+    },
+    {
+      "text": "License Watch",
+      "url": "/pla/license/license-watch",
+      "scope": "nav"
+    },
+    {
+      "text": "Apply Now",
+      "url": "https://mylicense.in.gov/eGov/ML1PLA.html",
+      "scope": "main"
+    },
+    {
+      "text": "Renew Now",
+      "url": "https://mylicense.in.gov/eGov/ML1PLA.html",
+      "scope": "main"
+    },
+    {
+      "text": "Submit Now",
+      "url": "https://mylicense.in.gov/eGov/ML1PLA.html",
+      "scope": "main"
+    },
+    {
+      "text": "Login Now",
+      "url": "https://mylicense.in.gov/eGov/ML1PLA.html",
+      "scope": "main"
+    },
+    {
+      "text": "Upload Now",
+      "url": "https://mylicense.in.gov/eGov/ML1PLA.html",
+      "scope": "main"
+    },
+    {
+      "text": "MyLicense One Guide",
+      "url": "/pla/license/mylicenseoneguide",
+      "scope": "main"
+    },
+    {
+      "text": "Free Search",
+      "url": "https://mylicense.in.gov/EVerification/Search.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "$1 Search & Print",
+      "url": "https://secure.in.gov/apps/pla/search/?payment=1",
+      "scope": "main"
+    },
+    {
+      "text": "Digital Certification",
+      "url": "/pla/license/pla-digital-certification",
+      "scope": "main"
+    },
+    {
+      "text": "Subscribe Now",
+      "url": "https://www.in.gov/pla/license/license-watch",
+      "scope": "main"
+    },
+    {
+      "text": "Order File",
+      "url": "/pla/license/download-license-files",
+      "scope": "main"
+    },
+    {
+      "text": "Search Discipline",
+      "url": "https://www.in.gov/ai/appfiles/pla-litigation/",
+      "scope": "main"
+    },
+    {
+      "text": "Schedule Now",
+      "url": "https://telegov.egov.com/plaappointments",
+      "scope": "main"
+    },
+    {
+      "text": "Order a Decorative Wall Certificate",
+      "url": "https://officialframes.com/",
+      "scope": "main"
+    },
+    {
+      "text": "File a Complaint",
+      "url": "/pla/licensure-discipline/report-a-professional/",
+      "scope": "main"
+    },
+    {
+      "text": "License Data REST API",
+      "url": "/pla/license/verification-api",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "PLA PLA Online Services Home",
+      "scope": "nav"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "470d2edc57bba53e2c4664d21a4d759f60da14068fe1f641dd8ec07bec5f9d50",
+  "response_snapshot": "evidence/raw/in/20261220T082000-470d2edc.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:20:00Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/in/20261220T082000-470d2edc.json"
+}

@@ -1,0 +1,357 @@
+{
+  "jurisdiction": "mo",
+  "category": "business portal",
+  "requested_url": "https://www.mo.gov/",
+  "final_url": "https://mo.gov/",
+  "redirect_chain": [
+    {
+      "from": "https://www.mo.gov/",
+      "status": 302,
+      "to": "https://mo.gov/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Home | MO.gov Lock",
+  "h1": "Home",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "FSD Benefits Portal Medicaid Health Coverage, SNAP Food Assistance Benefits and Energy Assistance",
+      "url": "https://my.mo.gov/fsdbenefits",
+      "scope": "main"
+    },
+    {
+      "text": "My SNAP Benefits Apply for Missouri food assistance program (SNAP) and manage benefits.",
+      "url": "https://mydss.mo.gov/food-assistance",
+      "scope": "main"
+    },
+    {
+      "text": "Benefits.gov Federal Government Benefits Website",
+      "url": "https://www.benefits.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Child Support Portal Log into your child support customer portal.",
+      "url": "https://my.mo.gov/child_support",
+      "scope": "main"
+    },
+    {
+      "text": "Missouri Medicaid (Mo HealthNet) Application Missouri may be able to help you with certain medical costs. Learn more here...",
+      "url": "https://mydss.mo.gov/healthcare",
+      "scope": "main"
+    },
+    {
+      "text": "Children's Division Caregiver Portal Look up foster parent/care facility details and payment records.",
+      "url": "https://my.mo.gov/gsp?id=childrens_division_caregiver_portal",
+      "scope": "main"
+    },
+    {
+      "text": "Child Support Online Update Information Individuals with an open child support case with the Family Support Division (FSD) can report changes.",
+      "url": "https://apps.dss.mo.gov/ChildSupportOnlineUpdateAddress/",
+      "scope": "main"
+    },
+    {
+      "text": "Family Support Division Program Enrollment Apply for family medical, child care subsidy, food stamps, health care for aged/blind/disabled, and more.",
+      "url": "https://mydss.mo.gov/qualify",
+      "scope": "main"
+    },
+    {
+      "text": "View all resident services »",
+      "url": "https://my.mo.gov/gsp?id=all_services&categories=Resident",
+      "scope": "main"
+    },
+    {
+      "text": "Farmers' Market Search Allows customers to search for locally grown products, and businesses that carry locally grown merchandise through Missouri.",
+      "url": "https://missourigrownusa.com/categories/692/0/0",
+      "scope": "main"
+    },
+    {
+      "text": "Arts and Drama Touring Performers Online directory of Tourning Performers",
+      "url": "https://missouriartscouncil.org/touring-performers-directory/",
+      "scope": "main"
+    },
+    {
+      "text": "Hay Directory Department of Agriculture Hay Directory",
+      "url": "https://apps.mda.mo.gov/HayDirectory",
+      "scope": "main"
+    },
+    {
+      "text": "Missouri National Register Listings Access National Register nominations for each county in Missouri online.",
+      "url": "https://mostateparks.com/basic-page/missouri-national-register-listings-0",
+      "scope": "main"
+    },
+    {
+      "text": "Seedling Order Form To get the plants you want, order from September 3 through April 15.",
+      "url": "https://mdc.mo.gov/trees-plants/tree-seedlings/order-seedlings",
+      "scope": "main"
+    },
+    {
+      "text": "Missouri Information Analysis Center Information on crime and security in Missouri",
+      "url": "https://momiac.net/momiac",
+      "scope": "main"
+    },
+    {
+      "text": "Missouri Warming Centers Map Be safe and prepared for cold weather by locating warming centers in Missouri with the interactive map",
+      "url": "https://experience.arcgis.com/experience/3e73164b32444925819fd83fb8209088",
+      "scope": "main"
+    },
+    {
+      "text": "Administrative Hearing Commission feedback Administrative Hearing Commission Records Requests",
+      "url": "https://moexperience.qualtrics.com/jfe/form/SV_ddjnMKFK8FeODem",
+      "scope": "main"
+    },
+    {
+      "text": "View all visitor services »",
+      "url": "https://my.mo.gov/gsp?id=all_services&categories=Visitor",
+      "scope": "main"
+    },
+    {
+      "text": "License Plate Renewal Renew your license plates for your vehicles online here.",
+      "url": "https://sa.dor.mo.gov/mv/More/",
+      "scope": "main"
+    },
+    {
+      "text": "1099-G Inquiry Form 1099-G reports the amount of refunds, credits and other offsets of state income tax during the previous year.",
+      "url": "https://mytax.mo.gov/rptp/portal/home/1099g-inquiry/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQwNjAw9nA38DcICTQwCgZRfsJeZgYGLuX44WIEBDuBooB9FjH48CqLwGx-uHwVWYmxh4OzuYWDk5R4abGTg6O8YahLm6AVkmUAV4DGjIDc0wiDTUREAzYWZHQ!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicle Online Services View a list of online services for the Motor Vehicle Bureau.",
+      "url": "https://dor.mo.gov/motor-vehicle/plates/",
+      "scope": "main"
+    },
+    {
+      "text": "Animal Feeding Operations Interactive GIS map viewer of Missouri Animal Feeding Operations",
+      "url": "https://modnr.maps.arcgis.com/apps/webappviewer/index.html?id=cf630b020a17452fb30994cb4b36f003",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicle Record Search Search for motor vehicle records, requires an account.",
+      "url": "https://dors.mo.gov/dmv/nol/loginLink.do",
+      "scope": "main"
+    },
+    {
+      "text": "Agricultural Market Reports Missouri agricultural market news reports",
+      "url": "https://agmarketnews.mo.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Loans - U.S. Government Loans Online resource to help you find government loans.",
+      "url": "https://www.govloans.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "View all business services »",
+      "url": "https://my.mo.gov/gsp?id=all_services&categories=Business",
+      "scope": "main"
+    },
+    {
+      "text": "Well Installation Section Drilling Information Map (WISDIM) Well Installation Section Drilling Information Map (WISDIM)",
+      "url": "https://experience.arcgis.com/experience/ffa81590b1424d658ed3f7ac33cb6e76",
+      "scope": "main"
+    },
+    {
+      "text": "Well Information Management System - WIMS Online Well Information Management System",
+      "url": "https://apps5.mo.gov/wims2/welcome.action",
+      "scope": "main"
+    },
+    {
+      "text": "Low Income Home Energy Assistance Program (LIHEAP) LIHEAP may be able to help eligible Missourians pay their home energy bill.",
+      "url": "https://mydss.mo.gov/utility-assistance",
+      "scope": "main"
+    },
+    {
+      "text": "Unclaimed Property Search Search the unclaimed property database by name, claim number, or holder ID.",
+      "url": "https://treasurer.mo.gov/UnclaimedProperty/en/",
+      "scope": "main"
+    },
+    {
+      "text": "View all government services »",
+      "url": "https://my.mo.gov/gsp?id=all_services&categories=Government",
+      "scope": "main"
+    },
+    {
+      "text": "Find a State Agency",
+      "url": "/agencies",
+      "scope": "main"
+    },
+    {
+      "text": "Find a State Service",
+      "url": "https://my.mo.gov/gsp?id=all_services",
+      "scope": "main"
+    },
+    {
+      "text": "Open Meetings",
+      "url": "https://info.mo.gov/open-meetings/",
+      "scope": "main"
+    },
+    {
+      "text": "Explore the History of Missouri's Governors Image The Hall of Governors is a monumental tribute honoring the leaders who shaped Missouri's history. Learn More >>",
+      "url": "https://oa.mo.gov/hall_of_governors",
+      "scope": "main"
+    },
+    {
+      "text": "Your Career Growth Starts with the State of Missouri Image Join the State of Missouri's team of proud public servants for a challenging and transformative career experience. Apply Now >>",
+      "url": "https://mocareers.mo.gov/hiretrue/mo/mocareers/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Visiting the Capitol? Get the Details. Image Find the latest information, including maps and security precautions, for accessing the Missouri State Capitol Building. More Information >>",
+      "url": "https://mcp.dps.mo.gov/capitol-security.html",
+      "scope": "main"
+    },
+    {
+      "text": "Connect with State Procurement: MissouriBUYS Image MissouriBUYS is the procurement platform for State government, providing public bid/contract boards and supplier self-services for electronic purchases. Learn More >>",
+      "url": "https://missouribuys.mo.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Find Your Next Career in Missouri Image Jobs.mo.gov is the top Missouri employment resource, offering daily job searches, personalized openings, and a searchable electronic job seeker summary for employers. Search Jobs >>",
+      "url": "https://jobs.mo.gov",
+      "scope": "main"
+    },
+    {
+      "text": "The Rabbit hOle Image Experience classic stories in a brand-new way at The Rabbit hOle. This immersive adventure brings these tales to life for the whole family to enjoy. Step into the story >>",
+      "url": "https://www.visitmo.com/articles/indoor-tours-perfect-for-a-winter-day",
+      "scope": "main"
+    },
+    {
+      "text": "Alley Spring & Mill Image Enjoy the beautiful scenery and rich history of Alley Spring & Mill along the Ozark National Scenic Riverways. The famous red mill stands out among the winter landscape. Learn more >>",
+      "url": "https://www.visitmo.com/articles/get-outside-this-winter-in-missouri",
+      "scope": "main"
+    },
+    {
+      "text": "The Moto Museum Image Learn about the history of motorcycling and experience the evolution of motorcycle design at The Moto Museum, featuring more than 75 vintage motorcycles from around the world. Experience the Ride >>",
+      "url": "https://www.visitmo.com/articles/scenic-drives-on-highway-94",
+      "scope": "main"
+    },
+    {
+      "text": "Mizzou Campus Image For more than a century, The Columns at the University of Missouri have represented the strength and history of Mizzou and stood tall over the 1,252-acre campus. Visit Columbia >>",
+      "url": "https://www.visitcolumbiamo.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Dogwood Canyon Nature Park Image View 10,000 acres of wild winter landscape on foot, horseback, bike or tram at Dogwood Canyon Nature Park and experience Missouri nature up close. Learn more >>",
+      "url": "https://www.visitmo.com/articles/one-tank-trips-in-missouri",
+      "scope": "main"
+    },
+    {
+      "text": "Visit the Governor’s site »",
+      "url": "https://governor.mo.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Image Lt. Governor David Wasinger",
+      "url": "https://ltgov.mo.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Image Secretary of State Denny Hoskins",
+      "url": "https://sos.mo.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Image State Auditor Scott Fitzpatrick",
+      "url": "https://auditor.mo.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Image State Treasurer Vivek Malek",
+      "url": "https://treasurer.mo.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Image Attorney General Catherine Hanaway",
+      "url": "https://ago.mo.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Legislative Branch",
+      "url": "/government#mo-general-assembly",
+      "scope": "main"
+    },
+    {
+      "text": "Judicial Branch",
+      "url": "/government#courts-judicial",
+      "scope": "main"
+    },
+    {
+      "text": "Find Your Representatives",
+      "url": "https://www.senate.mo.gov/BillTracking/LegislatorLookup/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Home",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Resident",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Missouri Resident Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Visitor",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Missouri Visitor Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Business",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Missouri Business Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Government",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Missouri Government Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Visit Missouri",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor Mike Kehoe",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Missouri Government Officials",
+      "scope": "nav"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "42a8c5f5aa16618798611bd56390279db0e543c33a8ac46aa40e4e46a56c81d6",
+  "response_snapshot": "evidence/raw/mo/20261220T081532-42a8c5f5.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:15:32Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mo/20261220T081532-42a8c5f5.json"
+}

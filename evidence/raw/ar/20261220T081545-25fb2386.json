@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "ar",
+  "category": "business portal",
+  "requested_url": "https://portal.arkansas.gov/",
+  "final_url": "https://portal.arkansas.gov/",
+  "redirect_chain": [],
+  "http_status": 403,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "HTTP 403"
+  ],
+  "response_sha256": "25fb23868ebf48348f9e438e00cb9b9d9b3a054f32482a781c762cc4f9cc6393",
+  "response_snapshot": "evidence/raw/ar/20261220T081545-25fb2386.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:15:45Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "HTTP 403",
+  "capture_id": "evidence/raw/ar/20261220T081545-25fb2386.json"
+}

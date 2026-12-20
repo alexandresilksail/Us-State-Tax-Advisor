@@ -1,0 +1,186 @@
+{
+  "jurisdiction": "ia",
+  "category": "business portal",
+  "requested_url": "https://www.iowa.gov/",
+  "final_url": "https://www.iowa.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Welcome | Iowa.gov",
+  "h1": "Welcome to Iowa",
+  "meta_description": "Welcome to Iowa.gov, the hub for information on government, education, business regulations, health, transparency, and more.",
+  "links": [
+    {
+      "text": "About Iowa",
+      "url": "/about-iowa",
+      "scope": "main"
+    },
+    {
+      "text": "In-Person Capitol Tours",
+      "url": "https://www.legis.iowa.gov/resources/tourCapitol/request",
+      "scope": "main"
+    },
+    {
+      "text": "Online Capitol Tours",
+      "url": "https://www.legis.iowa.gov/resources/tourCapitol/requestFormOnline",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Governor",
+      "url": "https://governor.iowa.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Arts & Culture",
+      "url": "https://opportunityiowa.gov/community/arts-culture",
+      "scope": "main"
+    },
+    {
+      "text": "Outdoor Recreation",
+      "url": "https://www.traveliowa.com/things-to-do/outdoor-adventure/",
+      "scope": "main"
+    },
+    {
+      "text": "Assistance Programs Determine which assistance programs you may be eligible for.",
+      "url": "/assistance-programs-iowa",
+      "scope": "main"
+    },
+    {
+      "text": "Jobs in Iowa Find a job, create a resume, file for unemployment, and more. (opens in a new window)",
+      "url": "https://www.iowaworks.gov/vosnet/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Hunting and Fishing Permits Find tips, maps, regulations, and the best spots for fishing in Iowa’s lakes, rivers, and streams.",
+      "url": "https://www.iowadnr.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Explore Iowa's State Parks Plan your next outdoor adventure in one of Iowa's beautiful state parks, forests, recreation areas, or preserves.",
+      "url": "https://www.iowadnr.gov/places-go/state-parks",
+      "scope": "main"
+    },
+    {
+      "text": "Vehicle and Driver's License Renewal Renew your driver's license, ID, car registration, and more.",
+      "url": "https://iowadot.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Vital Records Requests Learn how to request births, deaths, and marriage vital records from the State of Iowa.",
+      "url": "https://hhs.iowa.gov/family-community/vital-records",
+      "scope": "main"
+    },
+    {
+      "text": "Use our build a trip tool",
+      "url": "https://www.traveliowa.com/",
+      "scope": "main"
+    },
+    {
+      "text": "State Bird: Goldfinch In 1933 the legislature named the eastern goldfinch , also called American goldfinch or wild canary as the state bird.",
+      "url": "https://publications.iowa.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "State Tree: Oak The oak was named as the official state tree in 1961 for its source of food and shelter for Iowa wildlife.",
+      "url": "https://publications.iowa.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "State Quarter: Education Minted in 2004, the quarter features Grant Wood's painting Arbor Day , symbolizing Iowa's Foundation in Education . (opens in a new window)",
+      "url": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/quarter/50-state-quarters/iowa",
+      "scope": "main"
+    },
+    {
+      "text": "Iowa State Flag Designed by Dixie Cornell Gebhardt of Knoxville and adopted in 1921. It features Iowa's state motto and an eagle.",
+      "url": "https://publications.iowa.gov/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Welcome to Iowa",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Get Started",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Most Used Tasks",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Assistance Programs",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Jobs in Iowa",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Hunting and Fishing Permits",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Explore Iowa's State Parks",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Vehicle and Driver's License Renewal",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Vital Records Requests",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Travel Iowa Travel Iowa, A Secret Worth Sharing",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Symbols of Iowa",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "State Bird: Goldfinch",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "State Tree: Oak",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "State Quarter: Education",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Iowa State Flag",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "b2f6139b28ce1b29ae1af35c580b5e9189410f94bfad96bc596e772b9cc3d56b",
+  "response_snapshot": "evidence/raw/ia/20261220T081539-b2f6139b.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:15:39Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ia/20261220T081539-b2f6139b.json"
+}

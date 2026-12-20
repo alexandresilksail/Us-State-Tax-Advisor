@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "in",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/indiana",
+  "final_url": "https://www.usa.gov/states/indiana",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Indiana | USAGov Lock Warning",
+  "h1": "Indiana",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Indiana",
+      "url": "https://www.in.gov/core/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Mike Braun",
+      "url": "https://www.in.gov/gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Braun",
+      "url": "https://www.in.gov/gov/ask-mike/",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://www.in.gov/isda/",
+      "scope": "main"
+    },
+    {
+      "text": "Family and Social Services Administration",
+      "url": "https://www.in.gov/fssa/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection Division",
+      "url": "https://www.in.gov/attorneygeneral/consumer-protection-division/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Correction",
+      "url": "https://www.in.gov/idoc/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.in.gov/counties/",
+      "scope": "main"
+    },
+    {
+      "text": "Prosecuting Attorneys Council",
+      "url": "https://www.in.gov/ipac/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.in.gov/doe/",
+      "scope": "main"
+    },
+    {
+      "text": "Voter Portal",
+      "url": "https://indianavoters.in.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management and Prepardness",
+      "url": "https://www.in.gov/dhs/emergency-management-and-preparedness/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://www.in.gov/health/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://www.in.gov/bmv/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.in.gov/attorneygeneral/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Indiana",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "40445588079bde936a6c95fdfb8b0c67249c20e1f5f4736ffe25cbdc4e67ada6",
+  "response_snapshot": "evidence/raw/in/20261220T080821-40445588.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:21Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/in/20261220T080821-40445588.json"
+}

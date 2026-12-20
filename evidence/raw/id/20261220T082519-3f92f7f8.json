@@ -1,0 +1,296 @@
+{
+  "jurisdiction": "id",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://lmi.idaho.gov/",
+  "final_url": "https://lmi.idaho.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Welcome to Idaho Labor Market Information Home - Idaho Labor Market Information",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Find a job",
+      "url": "https://idahoworks.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Career planning",
+      "url": "https://nextsteps.idaho.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Wages and occupations",
+      "url": "https://lmi.idaho.gov/data-tools/oews/",
+      "scope": "nav"
+    },
+    {
+      "text": "Job seeker services",
+      "url": "https://www.labor.idaho.gov/Job-Seekers",
+      "scope": "nav"
+    },
+    {
+      "text": "Occupations in demand",
+      "url": "https://lmi.idaho.gov/data-tools/occupations-in-demand/",
+      "scope": "nav"
+    },
+    {
+      "text": "Regional information",
+      "url": "https://lmi.idaho.gov/regional-info/",
+      "scope": "nav"
+    },
+    {
+      "text": "Unemployment reports",
+      "url": "https://lmi.idaho.gov/data-tools/unemployment-insurance-reports/",
+      "scope": "nav"
+    },
+    {
+      "text": "Projections",
+      "url": "https://lmi.idaho.gov/data-tools/occupational-industry-projections/",
+      "scope": "nav"
+    },
+    {
+      "text": "Census",
+      "url": "https://lmi.idaho.gov/census/",
+      "scope": "nav"
+    },
+    {
+      "text": "Ada",
+      "url": "ADA",
+      "scope": "main"
+    },
+    {
+      "text": "Adams",
+      "url": "ADAMS",
+      "scope": "main"
+    },
+    {
+      "text": "Bannock",
+      "url": "BANNOCK",
+      "scope": "main"
+    },
+    {
+      "text": "Bear Lake",
+      "url": "BEAR LAKE",
+      "scope": "main"
+    },
+    {
+      "text": "Benewah",
+      "url": "BENEWAH",
+      "scope": "main"
+    },
+    {
+      "text": "Bingham",
+      "url": "BINGHAM",
+      "scope": "main"
+    },
+    {
+      "text": "Blaine",
+      "url": "BLAINE",
+      "scope": "main"
+    },
+    {
+      "text": "Boise",
+      "url": "BOISE",
+      "scope": "main"
+    },
+    {
+      "text": "Bonner",
+      "url": "BONNER",
+      "scope": "main"
+    },
+    {
+      "text": "Bonneville",
+      "url": "BONNEVILLE",
+      "scope": "main"
+    },
+    {
+      "text": "Boundary",
+      "url": "BOUNDARY",
+      "scope": "main"
+    },
+    {
+      "text": "Butte",
+      "url": "BUTTE",
+      "scope": "main"
+    },
+    {
+      "text": "Camas",
+      "url": "CAMAS",
+      "scope": "main"
+    },
+    {
+      "text": "Canyon",
+      "url": "CANYON",
+      "scope": "main"
+    },
+    {
+      "text": "Caribou",
+      "url": "CARIBOU",
+      "scope": "main"
+    },
+    {
+      "text": "Cassia",
+      "url": "CASSIA",
+      "scope": "main"
+    },
+    {
+      "text": "Clark",
+      "url": "CLARK",
+      "scope": "main"
+    },
+    {
+      "text": "Clearwater",
+      "url": "CLEARWATER",
+      "scope": "main"
+    },
+    {
+      "text": "Custer",
+      "url": "CUSTER",
+      "scope": "main"
+    },
+    {
+      "text": "Elmore",
+      "url": "ELMORE",
+      "scope": "main"
+    },
+    {
+      "text": "Franklin",
+      "url": "FRANKLIN",
+      "scope": "main"
+    },
+    {
+      "text": "Fremont",
+      "url": "FREMONT",
+      "scope": "main"
+    },
+    {
+      "text": "Gem",
+      "url": "GEM",
+      "scope": "main"
+    },
+    {
+      "text": "Gooding",
+      "url": "GOODING",
+      "scope": "main"
+    },
+    {
+      "text": "Idaho",
+      "url": "IDAHO",
+      "scope": "main"
+    },
+    {
+      "text": "Jefferson",
+      "url": "JEFFERSON",
+      "scope": "main"
+    },
+    {
+      "text": "Jerome",
+      "url": "JEROME",
+      "scope": "main"
+    },
+    {
+      "text": "Kootenai",
+      "url": "KOOTENAI",
+      "scope": "main"
+    },
+    {
+      "text": "Latah",
+      "url": "LATAH",
+      "scope": "main"
+    },
+    {
+      "text": "Lemhi",
+      "url": "LEMHI",
+      "scope": "main"
+    },
+    {
+      "text": "Lewis",
+      "url": "LEWIS",
+      "scope": "main"
+    },
+    {
+      "text": "Lincoln",
+      "url": "LINCOLN",
+      "scope": "main"
+    },
+    {
+      "text": "Madison",
+      "url": "MADISON",
+      "scope": "main"
+    },
+    {
+      "text": "Minidoka",
+      "url": "MINIDOKA",
+      "scope": "main"
+    },
+    {
+      "text": "Nez Perce",
+      "url": "NEZ PERCE",
+      "scope": "main"
+    },
+    {
+      "text": "Oneida",
+      "url": "ONEIDA",
+      "scope": "main"
+    },
+    {
+      "text": "Owyhee",
+      "url": "OWYHEE",
+      "scope": "main"
+    },
+    {
+      "text": "Payette",
+      "url": "PAYETTE",
+      "scope": "main"
+    },
+    {
+      "text": "Power",
+      "url": "POWER",
+      "scope": "main"
+    },
+    {
+      "text": "Shoshone",
+      "url": "SHOSHONE",
+      "scope": "main"
+    },
+    {
+      "text": "Teton",
+      "url": "TETON",
+      "scope": "main"
+    },
+    {
+      "text": "Twin Falls",
+      "url": "TWIN FALLS",
+      "scope": "main"
+    },
+    {
+      "text": "Valley",
+      "url": "VALLEY",
+      "scope": "main"
+    },
+    {
+      "text": "Washington",
+      "url": "WASHINGTON",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Statistics by county",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "3f92f7f85339992e7321871524ee04e24dcac67d1606e73ba00b54f66fa23d5f",
+  "response_snapshot": "evidence/raw/id/20261220T082519-3f92f7f8.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:25:19Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/id/20261220T082519-3f92f7f8.json"
+}

@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "la",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/louisiana",
+  "final_url": "https://www.usa.gov/states/louisiana",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Louisiana | USAGov Lock Warning",
+  "h1": "Louisiana",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Louisiana",
+      "url": "https://www.louisiana.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Jeff Landry",
+      "url": "https://gov.louisiana.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Landry",
+      "url": "https://gov.louisiana.gov/page/contact",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture & Forestry",
+      "url": "https://www.ldaf.state.la.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Children and Family Services",
+      "url": "https://www.dcfs.louisiana.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://www.ag.state.la.us/Division/PublicProtection#consumer-protection",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Public Safety and Corrections",
+      "url": "https://doc.louisiana.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.louisiana.gov/local-louisiana/",
+      "scope": "main"
+    },
+    {
+      "text": "District Attorneys Association",
+      "url": "https://www.ldaa.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.louisianabelieves.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections and Voting",
+      "url": "https://www.sos.la.gov/ElectionsAndVoting/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Homeland Security & Emergency Preparedness",
+      "url": "https://gohsep.la.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://ldh.la.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://www.expresslane.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.ag.state.la.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Louisiana",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "57622978ee179b430602f6fa124bffe208c95f0b6648dac327e161e81a4cec6f",
+  "response_snapshot": "evidence/raw/la/20261220T080840-57622978.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:40Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/la/20261220T080840-57622978.json"
+}

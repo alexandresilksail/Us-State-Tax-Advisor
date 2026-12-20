@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "wv",
+  "category": "business portal",
+  "requested_url": "https://www.wv.gov/Pages/default.aspx",
+  "final_url": "https://www.wv.gov/",
+  "redirect_chain": [
+    {
+      "from": "https://www.wv.gov/Pages/default.aspx",
+      "status": 301,
+      "to": "https://www.wv.gov/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "State of West Virginia",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "State of West Virginia",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "Business",
+      "url": "/business",
+      "scope": "nav"
+    },
+    {
+      "text": "Education",
+      "url": "/education",
+      "scope": "nav"
+    },
+    {
+      "text": "Government",
+      "url": "/government",
+      "scope": "nav"
+    },
+    {
+      "text": "Tourism",
+      "url": "https://wvtourism.com",
+      "scope": "nav"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "5c407a469e35e5744d7f37b328c8c59c831bc75493f83cdf067139da7160f84a",
+  "response_snapshot": "evidence/raw/wv/20261220T081723-5c407a46.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:17:23Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/wv/20261220T081723-5c407a46.json"
+}

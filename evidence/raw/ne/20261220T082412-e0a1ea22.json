@@ -1,0 +1,921 @@
+{
+  "jurisdiction": "ne",
+  "category": "tax",
+  "requested_url": "https://revenue.nebraska.gov/about/frequently-asked-questions/nebraska-property-assessment-faqs",
+  "final_url": "https://revenue.nebraska.gov/about/frequently-asked-questions/nebraska-property-assessment-faqs",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Nebraska Property Assessment FAQs | Nebraska Department of Revenue",
+  "h1": "Nebraska Property Assessment FAQs",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Subscribe to Notifications",
+      "url": "https://public.govdelivery.com/accounts/NEREV/subscriber/new",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms",
+      "url": "https://revenue.nebraska.gov/about/forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Charitable Gaming/Nebraska Lottery",
+      "url": "https://revenue.nebraska.gov/about/forms/gaming-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Corporation and S Corporation Income Tax",
+      "url": "https://revenue.nebraska.gov/about/forms/corporation-and-s-corporation-income-tax-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Fiduciary Income Tax",
+      "url": "https://revenue.nebraska.gov/about/fiduciary-income-tax-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Financial Institution Tax",
+      "url": "https://revenue.nebraska.gov/about/financial-institution-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "Income Tax Withholding",
+      "url": "https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Individual Income Tax",
+      "url": "https://revenue.nebraska.gov/about/forms/individual-income-tax-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Miscellaneous Tax",
+      "url": "https://revenue.nebraska.gov/about/forms/miscellaneous-tax-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Motor Fuels",
+      "url": "https://revenue.nebraska.gov/about/forms/motor-fuels-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Multi-use",
+      "url": "https://revenue.nebraska.gov/about/forms/multi-use-tax-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Nebraska Incentives Credit Computation, Form 3800N",
+      "url": "https://revenue.nebraska.gov/about/forms/incentive-computation-form-3800n",
+      "scope": "nav"
+    },
+    {
+      "text": "Nebraska Tax Incentives",
+      "url": "https://revenue.nebraska.gov/about/forms/nebraska-tax-incentives-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Partnership Income Tax",
+      "url": "https://revenue.nebraska.gov/about/forms/partnership-tax-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Property Assessment",
+      "url": "https://revenue.nebraska.gov/about/forms/pad-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Sales and Use Tax",
+      "url": "https://revenue.nebraska.gov/about/forms/sales-and-use-tax-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Businesses",
+      "url": "/businesses/online-services-businesses",
+      "scope": "nav"
+    },
+    {
+      "text": "Sales Tax Rate Finder",
+      "url": "https://gis.ne.gov/portal/apps/webappviewer/index.html?id=8d517191978849dabda17a5e3d57cacc",
+      "scope": "nav"
+    },
+    {
+      "text": "File/Pay Your Return",
+      "url": "/businesses/online-filing-nebraska-business-taxes",
+      "scope": "nav"
+    },
+    {
+      "text": "Make a Payment Only",
+      "url": "/businesses/make-payment-only",
+      "scope": "nav"
+    },
+    {
+      "text": "Register a Business",
+      "url": "/businesses/register-business",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Tax Payment Plan",
+      "url": "/businesses/request-business-payment-tax-plan",
+      "scope": "nav"
+    },
+    {
+      "text": "Sales and Use Taxes Rates and Information",
+      "url": "/businesses/nebraska-sales-and-use-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "Streamlined Sales and Use Tax",
+      "url": "/businesses/sales-and-use-tax/streamlined-sales-and-use-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "Remote Sellers & Marketplace Facilitators",
+      "url": "/businesses/sales-and-use-tax/information-remote-sellers-and-marketplace-facilitators",
+      "scope": "nav"
+    },
+    {
+      "text": "Nebraska Sales Tax Exemptions",
+      "url": "https://revenue.nebraska.gov/about/information-guides/nebraska-sales-tax-exemptions",
+      "scope": "nav"
+    },
+    {
+      "text": "File a Protest",
+      "url": "/about/electronically-file-your-protest",
+      "scope": "nav"
+    },
+    {
+      "text": "Construction Contractors",
+      "url": "/businesses/information-construction-contractors",
+      "scope": "nav"
+    },
+    {
+      "text": "Cigarettes & Other Tobacco Products",
+      "url": "/businesses/cigarettes-other-tobacco-products",
+      "scope": "nav"
+    },
+    {
+      "text": "Kratom Information",
+      "url": "https://revenue.nebraska.gov/businesses/kratom-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Remittance Transfer Excise Tax",
+      "url": "https://revenue.nebraska.gov/businesses/remittance-transfer-excise-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "Nebraska Pass-Through Entity Tax (PTET)",
+      "url": "https://revenue.nebraska.gov/tax-credits/nebraska-pass-through-entity-tax-ptet",
+      "scope": "nav"
+    },
+    {
+      "text": "Individuals",
+      "url": "/individuals",
+      "scope": "nav"
+    },
+    {
+      "text": "File/Pay Your Return",
+      "url": "/individuals/individual-income-tax-e-filing",
+      "scope": "nav"
+    },
+    {
+      "text": "Make a Payment Only",
+      "url": "/individuals/electronic-payment-options-individual-income-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "Where's My Refund?",
+      "url": "/individuals/refund-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Individual Income Tax Balance Due Options",
+      "url": "https://revenue.nebraska.gov/balance-due-options-menu/individual-balance-due-options",
+      "scope": "nav"
+    },
+    {
+      "text": "Individual Income Tax Payment Plan",
+      "url": "/individuals/request-individual-payment-tax-plan",
+      "scope": "nav"
+    },
+    {
+      "text": "eDASH",
+      "url": "/electronic-document-application-submission-hub-edash",
+      "scope": "nav"
+    },
+    {
+      "text": "Property Assessment",
+      "url": "/PAD",
+      "scope": "nav"
+    },
+    {
+      "text": "Property",
+      "url": "/PAD/property",
+      "scope": "nav"
+    },
+    {
+      "text": "Real Property",
+      "url": "/PAD/real-property",
+      "scope": "nav"
+    },
+    {
+      "text": "Personal Property",
+      "url": "/PAD/personal-property",
+      "scope": "nav"
+    },
+    {
+      "text": "State Assessed",
+      "url": "/PAD/state-assessed-property",
+      "scope": "nav"
+    },
+    {
+      "text": "Documentary Stamp Tax",
+      "url": "/PAD/documentary-stamp-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "Conservation Easements",
+      "url": "/PAD/conservation-easements",
+      "scope": "nav"
+    },
+    {
+      "text": "Assessors/Parcel Search",
+      "url": "/PAD/county-assessors-and-parcel-search",
+      "scope": "nav"
+    },
+    {
+      "text": "Damaged Real Property",
+      "url": "/PAD/damaged-real-property",
+      "scope": "nav"
+    },
+    {
+      "text": "Nebraska Homestead Exemption",
+      "url": "/PAD/homestead-exemption",
+      "scope": "nav"
+    },
+    {
+      "text": "Permissive & Governmental Exemptions",
+      "url": "/PAD/permissive-and-governmental-exemptions",
+      "scope": "nav"
+    },
+    {
+      "text": "Legal Information",
+      "url": "/PAD/legal-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms & Calendars",
+      "url": "/PAD/forms-calendar",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms",
+      "url": "/about/forms/pad-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Assessor Certification and Education",
+      "url": "/PAD/Assessor-Certification-and-Education",
+      "scope": "nav"
+    },
+    {
+      "text": "Calendars",
+      "url": "/PAD/legal-information/pad-calendars",
+      "scope": "nav"
+    },
+    {
+      "text": "Education",
+      "url": "/PAD/assessor",
+      "scope": "nav"
+    },
+    {
+      "text": "Research & Statistical Reports",
+      "url": "https://revenue.nebraska.gov/PAD/research-statistical-reports",
+      "scope": "nav"
+    },
+    {
+      "text": "Property Tax Credits",
+      "url": "/PAD/Property-Tax-Credits",
+      "scope": "nav"
+    },
+    {
+      "text": "Other",
+      "url": "/PAD/about",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Staff",
+      "url": "/PAD/about/directory",
+      "scope": "nav"
+    },
+    {
+      "text": "FAQs",
+      "url": "/about/frequently-asked-questions/nebraska-property-assessment-faqs",
+      "scope": "nav"
+    },
+    {
+      "text": "Rent-Restricted Housing",
+      "url": "/PAD/rent-restricted-housing",
+      "scope": "nav"
+    },
+    {
+      "text": "Nameplate Capacity Tax",
+      "url": "/PAD/nameplate-capacity-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "News Releases",
+      "url": "/about/news-releases/property-assessment-news-releases",
+      "scope": "nav"
+    },
+    {
+      "text": "Inheritance Tax",
+      "url": "/PAD/inheritance-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Professionals",
+      "url": "/tax-professionals",
+      "scope": "nav"
+    },
+    {
+      "text": "Software Developers",
+      "url": "/tax-professionals/software-developers",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Preparers",
+      "url": "/tax-professionals/tax-preparers",
+      "scope": "nav"
+    },
+    {
+      "text": "Local Government",
+      "url": "/government/",
+      "scope": "nav"
+    },
+    {
+      "text": "Local Sales Tax",
+      "url": "/government/local-sales-tax-information-local-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Municipal Boundary Changes",
+      "url": "/government/municipal-boundary-changes-information-local-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "NE & County Lodging Tax",
+      "url": "/government/nebraska-and-county-lodging-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "Occupation Taxes",
+      "url": "/government/occupation-taxes",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Incentives Programs",
+      "url": "/government/nebraska-tax-incentives-information-local-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Turnback",
+      "url": "/government/turnback-information-local-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Calendar",
+      "url": "/about/tax-calendar",
+      "scope": "nav"
+    },
+    {
+      "text": "Motor Fuels",
+      "url": "/motor-fuels",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/about/contact-us",
+      "scope": "nav"
+    },
+    {
+      "text": "Electronic Filing",
+      "url": "/motor-fuels/motor-fuels-electronic-filing",
+      "scope": "nav"
+    },
+    {
+      "text": "Electronic Payments",
+      "url": "/businesses/make-payment-only",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms",
+      "url": "/about/forms/motor-fuels-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/about/frequently-asked-questions/e-15-access-standard-act-faqs",
+      "scope": "nav"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/about/frequently-asked-questions/motor-fuels-faqs",
+      "scope": "nav"
+    },
+    {
+      "text": "Fuel Tax Rates",
+      "url": "/motor-fuels/fuel-tax-rates",
+      "scope": "nav"
+    },
+    {
+      "text": "Legal Information",
+      "url": "/motor-fuels/motor-fuels-legal-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Licensees",
+      "url": "/revenue/fuels/licenses/",
+      "scope": "nav"
+    },
+    {
+      "text": "Major Legislative Changes",
+      "url": "/about/information-guides/legislation/major-legislative-changes",
+      "scope": "nav"
+    },
+    {
+      "text": "Motor Fuels Tax Rate",
+      "url": "/sites/default/files/doc/news-release/fuels/Motor_Fuels_Tax_Rate_1-2019.pdf",
+      "scope": "nav"
+    },
+    {
+      "text": "News & Information",
+      "url": "/motor-fuels/news-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Refunds",
+      "url": "/motor-fuels/motor-fuels-tax-refunds",
+      "scope": "nav"
+    },
+    {
+      "text": "Statistics",
+      "url": "/motor-fuels/motor-fuels-statistics",
+      "scope": "nav"
+    },
+    {
+      "text": "Charitable Gaming",
+      "url": "/gaming",
+      "scope": "nav"
+    },
+    {
+      "text": "2018 Charitable Gaming Annual Report",
+      "url": "/gaming/annual_reports/2018GamingAnnualReport.pdf",
+      "scope": "nav"
+    },
+    {
+      "text": "IRS Publication 3079, Gaming Publication for Tax-Exempt Organizations",
+      "url": "http://www.irs.gov/pub/irs-pdf/p3079.pdf",
+      "scope": "nav"
+    },
+    {
+      "text": "Gamblers Assistance Program",
+      "url": "https://problemgambling.nebraska.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Bingo",
+      "url": "/gaming/charitable-gaming-bingo",
+      "scope": "nav"
+    },
+    {
+      "text": "County/City Lottery (Keno)",
+      "url": "/gaming/charitable-gaming-countycity-lottery-keno",
+      "scope": "nav"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/about/frequently-asked-questions/charitable-gaming-faqs",
+      "scope": "nav"
+    },
+    {
+      "text": "Lottery/Raffle",
+      "url": "/gaming/charitable-gaming-lotteryraffle",
+      "scope": "nav"
+    },
+    {
+      "text": "News & Publications",
+      "url": "/gaming/publications",
+      "scope": "nav"
+    },
+    {
+      "text": "Online Services",
+      "url": "https://charitablegaming.nebraska.gov/clients/negam/private/OnlineServices.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Pickle Cards",
+      "url": "/gaming/pickle-cards",
+      "scope": "nav"
+    },
+    {
+      "text": "Other Gaming",
+      "url": "/gaming/mechanical-amusement-devices-cash-devices-other-gaming",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/gaming/contact-us",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Incentives",
+      "url": "/incentives/incentives",
+      "scope": "nav"
+    },
+    {
+      "text": "Nebraska Advantage Act",
+      "url": "/individuals/nebraska-advantage-act",
+      "scope": "nav"
+    },
+    {
+      "text": "Microenterprise",
+      "url": "/incentives/nebraska-advantage-microenterprise-tax-credit-act",
+      "scope": "nav"
+    },
+    {
+      "text": "Rural Development",
+      "url": "/incentives/nebraska-advantage-rural-development-act-lb-608-amended-lb-312",
+      "scope": "nav"
+    },
+    {
+      "text": "Research and Development",
+      "url": "/incentives/research-development",
+      "scope": "nav"
+    },
+    {
+      "text": "Nebraska Historic Tax Credit",
+      "url": "/incentives/nebraska-historic-tax-credit",
+      "scope": "nav"
+    },
+    {
+      "text": "Older Programs",
+      "url": "/incentives/older-programs",
+      "scope": "nav"
+    },
+    {
+      "text": "2017 Nebraska Tax Incentives Annual Report",
+      "url": "/sites/default/files/doc/incentives/annual_report/2017_Nebraska_Tax_Incentives.pdf",
+      "scope": "nav"
+    },
+    {
+      "text": "Previous Annual Reports",
+      "url": "/incentives/nebraska-tax-incentives-annual-reports",
+      "scope": "nav"
+    },
+    {
+      "text": "Revenue Rulings",
+      "url": "/about/legal-information/revenue-rulings-issued-tax-commissioner",
+      "scope": "nav"
+    },
+    {
+      "text": "Nebraska Department of Economic Development",
+      "url": "http://www.neded.org/",
+      "scope": "nav"
+    },
+    {
+      "text": "NextGen",
+      "url": "http://www.nextgen.nebraska.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Research",
+      "url": "/research",
+      "scope": "nav"
+    },
+    {
+      "text": "Reports",
+      "url": "/research/reports",
+      "scope": "nav"
+    },
+    {
+      "text": "Statistics",
+      "url": "/research/statistics",
+      "scope": "nav"
+    },
+    {
+      "text": "Compliance",
+      "url": "/about/tax-compliance-and-enforcement",
+      "scope": "nav"
+    },
+    {
+      "text": "About",
+      "url": "/about",
+      "scope": "nav"
+    },
+    {
+      "text": "About Us",
+      "url": "/about/about-us",
+      "scope": "nav"
+    },
+    {
+      "text": "Employment",
+      "url": "/about/employment-opportunities",
+      "scope": "nav"
+    },
+    {
+      "text": "Law & Guidance",
+      "url": "/tax-professionals/law-and-guidance",
+      "scope": "nav"
+    },
+    {
+      "text": "Motor Fuels",
+      "url": "/motor-fuels/nebraska-motor-fuels",
+      "scope": "nav"
+    },
+    {
+      "text": "Nebraska Lottery",
+      "url": "https://nelottery.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "Property Assessment Division",
+      "url": "https://revenue.nebraska.gov/PAD",
+      "scope": "nav"
+    },
+    {
+      "text": "Property",
+      "url": "https://revenue.nebraska.gov/PAD/property",
+      "scope": "nav"
+    },
+    {
+      "text": "Real Property",
+      "url": "https://revenue.nebraska.gov/PAD/real-property",
+      "scope": "nav"
+    },
+    {
+      "text": "Personal Property",
+      "url": "https://revenue.nebraska.gov/PAD/personal-property",
+      "scope": "nav"
+    },
+    {
+      "text": "Homestead Exemption",
+      "url": "https://revenue.nebraska.gov/PAD/homestead-exemption",
+      "scope": "nav"
+    },
+    {
+      "text": "Documentary Stamp Tax",
+      "url": "https://revenue.nebraska.gov/PAD/documentary-stamp-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "Conservation Easements",
+      "url": "https://revenue.nebraska.gov/PAD/conservation-easements",
+      "scope": "nav"
+    },
+    {
+      "text": "State Assessed Property",
+      "url": "https://revenue.nebraska.gov/PAD/state-assessed-property",
+      "scope": "nav"
+    },
+    {
+      "text": "Assessors/Parcel Search",
+      "url": "https://revenue.nebraska.gov/PAD/county-assessors-and-parcel-search",
+      "scope": "nav"
+    },
+    {
+      "text": "Rent-Restricted Housing",
+      "url": "https://revenue.nebraska.gov/PAD/rent-restricted-housing",
+      "scope": "nav"
+    },
+    {
+      "text": "Renewable Energy",
+      "url": "https://revenue.nebraska.gov/PAD/nameplate-capacity-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "Information",
+      "url": "https://revenue.nebraska.gov/PAD",
+      "scope": "nav"
+    },
+    {
+      "text": "Legal Information",
+      "url": "https://revenue.nebraska.gov/PAD/legal-information",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms",
+      "url": "https://revenue.nebraska.gov/about/forms/pad-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Calendars",
+      "url": "https://revenue.nebraska.gov/PAD/legal-information/pad-calendars",
+      "scope": "nav"
+    },
+    {
+      "text": "FAQ's",
+      "url": "https://revenue.nebraska.gov/about/frequently-asked-questions/nebraska-property-assessment-faqs",
+      "scope": "nav"
+    },
+    {
+      "text": "Education",
+      "url": "https://revenue.nebraska.gov/PAD/assessor",
+      "scope": "nav"
+    },
+    {
+      "text": "Research Reports",
+      "url": "https://revenue.nebraska.gov/PAD/research-statistical-reports",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Staff (PAD Directory)",
+      "url": "https://revenue.nebraska.gov/PAD/about/directory",
+      "scope": "nav"
+    },
+    {
+      "text": "News Releases",
+      "url": "https://revenue.nebraska.gov/about/news-releases/property-assessment-news-releases",
+      "scope": "nav"
+    },
+    {
+      "text": "Inheritance Tax",
+      "url": "https://revenue.nebraska.gov/PAD/inheritance-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "sign up for the subscription service",
+      "url": "https://public.govdelivery.com/accounts/NEREV/subscriber/new",
+      "scope": "main"
+    },
+    {
+      "text": "Nebraska Constitution, Article VIII",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/legal/constitution_article_VIII_revenue.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Neb. Rev. Stat. § 77-103",
+      "url": "http://www.nebraskalegislature.gov/laws/statutes.php?statute=77-103",
+      "scope": "main"
+    },
+    {
+      "text": "Nebraska Personal Property Return",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/forms/Nebr_Personal_Prop_Return_nocalc-1.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Personal Property Information Guide",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/info/per_prop_info_guide.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Title 350, Regulation Chapter 20, Personal Property",
+      "url": "https://revenue.nebraska.gov/sites/revenue.nebraska.gov/files/doc/legal/regs/pad/Chapter20_Personal_Property_3-15-2009.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Neb. Rev. Stat. § 77-105",
+      "url": "http://www.nebraskalegislature.gov/laws/statutes.php?statute=77-105",
+      "scope": "main"
+    },
+    {
+      "text": "Neb. Rev. Stat. § 77-1344",
+      "url": "http://www.nebraskalegislature.gov/laws/statutes.php?statute=77-1344",
+      "scope": "main"
+    },
+    {
+      "text": "Property Assessment Main Calendar",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/calendar/main_calendar.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Title 350, Regulation Chapter 14, Agricultural Land and Horticultural Land Assessment",
+      "url": "https://revenue.nebraska.gov/sites/revenue.nebraska.gov/files/doc/legal/regs/pad/Chapter14_Agricultural_Land_Assessment_3-15-2009.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Special Valuation Application, Form 456",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/forms/456_Special_Valuation_App-1.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Property Valuation Protest, Form 422",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/forms/422_Property_Valuation_Protest.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Homestead Exemption Information Guide",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/info/96-299-1.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Forms for Homestead Exemption",
+      "url": "/property-assessment/homestead-exemption",
+      "scope": "main"
+    },
+    {
+      "text": "Exemption Application, Form 451",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/forms/451_Exempt_App.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Exemption Application Motor Vehicle, Form 457",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/forms/457_Exempt_App_for_MV_by_Nonprofit_Org.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Title 350, Regulation Chapter 40, Property Tax Exemptions",
+      "url": "https://revenue.nebraska.gov/sites/revenue.nebraska.gov/files/doc/legal/regs/pad/Chapter40_Property_Tax_Exemptions.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Exemption Application, Form 453",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/forms/453_Exempt_App_for_Hon_Discharged_Disabled_Vets.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Exemption Application, Form 1027",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/forms/1027_Exempt_App_for_Begin_Farm.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Employment and Investment Growth Act, Form 775P",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/forms/775P_NE_Empl_Inv_Growth_Act_Clm.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Nebraska Advantage Act, Form 312P",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/forms/312P_Nebr_Advantage_Act_Claim.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Property Assessment Directive 16-1",
+      "url": "/sites/revenue.nebraska.gov/files/doc/pad/legal/dir16-01_Renewable_Energy_Generation_Facilities.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "38 U.S. Code § 3720",
+      "url": "http://uscode.house.gov/view.xhtml?req=(title:%20section:3720%20edition:prelim)%20OR%20(granuleid:USC-prelim-title-section3720)&f=treesort&edition=prelim&num=0&jumpTo=true",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Motor Vehicles (DMV)",
+      "url": "https://dmv.nebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicle Tax, Neb. Rev. Stat. § 60-3,187",
+      "url": "http://nebraskalegislature.gov/laws/statutes.php?statute=60-3,187",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicle Fee, Neb. Rev. Stat. § 60-3, 190",
+      "url": "http://nebraskalegislature.gov/laws/statutes.php?statute=60-3,190",
+      "scope": "main"
+    },
+    {
+      "text": "Sales and Use Tax Rates",
+      "url": "https://revenue.nebraska.gov/businesses/sales-and-use-tax",
+      "scope": "main"
+    },
+    {
+      "text": "DMV County Contact Information",
+      "url": "https://dmv.nebraska.gov/locations",
+      "scope": "main"
+    },
+    {
+      "text": "Contact the Property Assessment Division",
+      "url": "https://revenue.nebraska.gov/PAD/about/directory",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Bottom Navigation",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Property Assessment",
+      "scope": "nav"
+    },
+    {
+      "level": 1,
+      "text": "Nebraska Property Assessment FAQs",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "e0a1ea22fe409cc04ee666d5be66e6fd1ba916706c5f16b66f5f7370df941f24",
+  "response_snapshot": "evidence/raw/ne/20261220T082412-e0a1ea22.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:24:12Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ne/20261220T082412-e0a1ea22.json"
+}

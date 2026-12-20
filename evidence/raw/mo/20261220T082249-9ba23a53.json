@@ -1,0 +1,32 @@
+{
+  "jurisdiction": "mo",
+  "category": "local",
+  "requested_url": "https://mostateparks.com/basic-page/missouri-national-register-listings-0",
+  "final_url": "https://mostateparks.com/page/missouri-national-register-listings",
+  "redirect_chain": [
+    {
+      "from": "https://mostateparks.com/basic-page/missouri-national-register-listings-0",
+      "status": 301,
+      "to": "https://mostateparks.com/page/missouri-national-register-listings"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "_Incapsula_Resource signature"
+  ],
+  "response_sha256": "9ba23a53ac4975d73562983b6fabb2dcff18ef0ed48105d8cafe553e50fbbcb3",
+  "response_snapshot": "evidence/raw/mo/20261220T082249-9ba23a53.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:22:49Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "_Incapsula_Resource signature",
+  "capture_id": "evidence/raw/mo/20261220T082249-9ba23a53.json"
+}

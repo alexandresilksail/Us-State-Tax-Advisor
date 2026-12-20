@@ -1,0 +1,146 @@
+{
+  "jurisdiction": "ms",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/mississippi",
+  "final_url": "https://www.usa.gov/states/mississippi",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Mississippi | USAGov Lock Warning",
+  "h1": "Mississippi",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Mississippi",
+      "url": "https://www.ms.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Tate Reeves",
+      "url": "https://governorreeves.ms.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture and Commerce",
+      "url": "https://www.mdac.ms.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Human Services",
+      "url": "https://www.mdhs.ms.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection Division",
+      "url": "https://attorneygenerallynnfitch.com/divisions/consumer-protection/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://www.mdoc.ms.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://sos.ms.gov/communications-publications/2020-2024-mississippi-blue-book",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - Southern District of Mississippi",
+      "url": "https://www.justice.gov/usao-sdms",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.mdek12.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections and Voting",
+      "url": "https://www.sos.ms.gov/elections-voting",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management Agency",
+      "url": "https://www.msema.org/",
+      "scope": "main"
+    },
+    {
+      "text": "State Department of Health",
+      "url": "https://msdh.ms.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://www.mmvc.ms.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://attorneygenerallynnfitch.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Mississippi",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "9d147b47c46d3241223baee4cbdc9863465c73b14accbb1b87e3fa7b275a114d",
+  "response_snapshot": "evidence/raw/ms/20261220T080918-9d147b47.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:18Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ms/20261220T080918-9d147b47.json"
+}

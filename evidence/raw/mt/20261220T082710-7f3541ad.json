@@ -1,0 +1,252 @@
+{
+  "jurisdiction": "mt",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://statecareers.mt.gov/",
+  "final_url": "https://doa.mt.gov/shrd/state-careers/",
+  "redirect_chain": [
+    {
+      "from": "https://statecareers.mt.gov/",
+      "status": 302,
+      "to": "https://doa.mt.gov/shrd/state-careers/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "State of Montana Careers | Montana Department of Administration",
+  "h1": "State of Montana Careers",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Human Resources Division",
+      "url": "/SHRD/index",
+      "scope": "nav"
+    },
+    {
+      "text": "Jobs Junction 2026",
+      "url": "https://www.facebook.com/JobServiceHelena/",
+      "scope": "main"
+    },
+    {
+      "text": "Helena Job Services Facebook page",
+      "url": "https://www.facebook.com/JobServiceHelena/",
+      "scope": "main"
+    },
+    {
+      "text": "Job Service Workforce Center",
+      "url": "https://montanaworks.gov/job-service-montana/#js-locations",
+      "scope": "main"
+    },
+    {
+      "text": "Candidate User Guide",
+      "url": "/_docs/shrd/GuidesandForms/userguideCandidateTutorial.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "View and Apply for Careers",
+      "url": "https://mtstatejobs.taleo.net/careersection/200/jobsearch.ftl?lang=en",
+      "scope": "main"
+    },
+    {
+      "text": "Current State Employee Access",
+      "url": "https://mtstatejobs.taleo.net/careersection/100/jobsearch.ftl?lang=en",
+      "scope": "main"
+    },
+    {
+      "text": "View and Apply for Internships",
+      "url": "https://mtstatejobs.taleo.net/careersection/200/moresearch.ftl?lang=en&jobtype=2",
+      "scope": "main"
+    },
+    {
+      "text": "State Career Listings",
+      "url": "https://mtstatejobs.taleo.net/careersection/200/jobsearch.ftl?lang=en",
+      "scope": "main"
+    },
+    {
+      "text": "Current Employee Access",
+      "url": "https://mtstatejobs.taleo.net/careersection/100/jobsearch.ftl?lang=en",
+      "scope": "main"
+    },
+    {
+      "text": "State Internship Listings",
+      "url": "https://mtstatejobs.taleo.net/careersection/200/moresearch.ftl?lang=en&jobtype=2",
+      "scope": "main"
+    },
+    {
+      "text": "Montana State Fund Careers",
+      "url": "https://montanastatefundcareers.silkroad.com/",
+      "scope": "main"
+    },
+    {
+      "text": "State of Montana Careers application site",
+      "url": "https://mtstatejobs.taleo.net/careersection/200/jobsearch.ftl?lang=en",
+      "scope": "main"
+    },
+    {
+      "text": "Holidays & Benefits Flyer",
+      "url": "/_docs/shrd/StatewideBenefitsFlyer.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Health Care & Benefits Division",
+      "url": "/HCBD/index",
+      "scope": "main"
+    },
+    {
+      "text": "Montana Public Employee Retirement Administration",
+      "url": "https://mpera.mt.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "State Human Resources Policies",
+      "url": "/SHRD/policies",
+      "scope": "main"
+    },
+    {
+      "text": "State Policy Manual",
+      "url": "https://howto.mt.gov/MOM",
+      "scope": "main"
+    },
+    {
+      "text": "State Human Resources Division",
+      "url": "/SHRD/index",
+      "scope": "main"
+    },
+    {
+      "text": "Vocational Rehabilitation Programs",
+      "url": "https://dphhs.mt.gov/detd/vocrehab/VRBSServices",
+      "scope": "main"
+    },
+    {
+      "text": "state's file transfer service",
+      "url": "https://transfer.mt.gov/Home/Login",
+      "scope": "main"
+    },
+    {
+      "text": "Montana Secure File Transfer Service Instructions",
+      "url": "https://transfer.mt.gov/Home/Instructions",
+      "scope": "main"
+    },
+    {
+      "text": "Employer of National Service",
+      "url": "https://americorps.gov/partner/partnerships/employers-national-service-search",
+      "scope": "main"
+    },
+    {
+      "text": "State HR Help",
+      "url": "https://statehr.custhelp.com/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "State of Montana Careers",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Save the Date!",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Welcome to State of Montana Careers",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Topics",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Career Listings",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Internships",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Earn While You Learn",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "How to Apply",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Benefits",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Policies",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Reasonable Accommodations and Equal Employment Opportunity",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Reasonable Accommodations",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Equal Employment Opportunity",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Hiring Preference Information",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Veterans' Public Employment Preference",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Persons with Disabilities Public Employment Preference",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Documentation Requirements",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Employer of National Service",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Additional Information",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "7f3541ad40cdb40dafb3369ef9550408e9b052f645d6c620ff7778291fd43e1d",
+  "response_snapshot": "evidence/raw/mt/20261220T082710-7f3541ad.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:27:10Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mt/20261220T082710-7f3541ad.json"
+}

@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "mt",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://stats.bls.gov/eag/eag.mt.htm",
+  "final_url": "https://stats.bls.gov/eag/eag.mt.htm",
+  "redirect_chain": [],
+  "http_status": 403,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "HTTP 403"
+  ],
+  "response_sha256": "e9a08a2a85f5cbcdb7bc9c8440cd27d068462bab457c5f44978f8e37117701e9",
+  "response_snapshot": "evidence/raw/mt/20261220T082734-e9a08a2a.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:27:34Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt unrestricted (HTTP 403)",
+  "tls_retry": "not-needed",
+  "error": "HTTP 403",
+  "capture_id": "evidence/raw/mt/20261220T082734-e9a08a2a.json"
+}

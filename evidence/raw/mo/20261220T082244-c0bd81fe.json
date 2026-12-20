@@ -1,0 +1,106 @@
+{
+  "jurisdiction": "mo",
+  "category": "charity",
+  "requested_url": "https://ago.mo.gov",
+  "final_url": "https://ago.mo.gov",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Attorney General Office of Missouri | Jefferson City, Missouri",
+  "h1": "NEWS AND UPDATES",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "NEWS AND UPDATES",
+      "url": "https://ago.mo.gov/press-releases/",
+      "scope": "main"
+    },
+    {
+      "text": "Attorney General Hanaway Secures Resignation of Jailed Harrison County Clerk",
+      "url": "https://ago.mo.gov/attorney-general-hanaway-secures-resignation-of-jailed-harrison-county-clerk/",
+      "scope": "main"
+    },
+    {
+      "text": "AG Hanaway",
+      "url": "https://ago.mo.gov/author/abailey/",
+      "scope": "main"
+    },
+    {
+      "text": "Attorney General Hanaway Sues TikTok for Exploiting and Addicting Children for Profit",
+      "url": "https://ago.mo.gov/attorney-general-hanaway-sues-tiktok-for-exploiting-and-addicting-children-for-profit/",
+      "scope": "main"
+    },
+    {
+      "text": "Attorney General Hanaway Launches Investigation into Snapchat’s Treatment of Children",
+      "url": "https://ago.mo.gov/attorney-general-hanaway-launches-investigation-into-snapchats-treatment-of-children/",
+      "scope": "main"
+    },
+    {
+      "text": "« Older Entries",
+      "url": "https://ago.mo.gov/?paged=2&et_blog",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "How can we help you?",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Submit a Complaint",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Constituents",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Publications",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Press Releases",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "NEWS AND UPDATES",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Attorney General Hanaway Secures Resignation of Jailed Harrison County Clerk",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Attorney General Hanaway Sues TikTok for Exploiting and Addicting Children for Profit",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Attorney General Hanaway Launches Investigation into Snapchat’s Treatment of Children",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Catherine L. Hanaway",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "c0bd81fee77aed0730895f824502bdcc5364efcf9c0c82b0899690c5ca072f0c",
+  "response_snapshot": "evidence/raw/mo/20261220T082244-c0bd81fe.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:22:44Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mo/20261220T082244-c0bd81fe.json"
+}

@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "vt",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://www.vermontjoblink.com/ada/r/",
+  "final_url": "https://www.vermontjoblink.com/",
+  "redirect_chain": [
+    {
+      "from": "https://www.vermontjoblink.com/ada/r/",
+      "status": 301,
+      "to": "https://www.vermontjoblink.com/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Vermont JobLink - Vermont JobLink",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Learn More",
+      "url": "https://www.vermontjoblink.com/job_seeker",
+      "scope": "main"
+    },
+    {
+      "text": "Learn More",
+      "url": "https://www.vermontjoblink.com/employer",
+      "scope": "main"
+    },
+    {
+      "text": "Learn More",
+      "url": "/training",
+      "scope": "main"
+    },
+    {
+      "text": "https://usps.zoomgov.com/j/1605712420?pwd=ek5ma0pkaXFnMVBtMkdGUEk4Ymo4dz09",
+      "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fusps.zoomgov.com%2Fj%2F1605712420%3Fpwd%3Dek5ma0pkaXFnMVBtMkdGUEk4Ymo4dz09&data=05%7C02%7CIldiko.Mckeighan%40vermont.gov%7C148542b59c194f515b1608df30351710%7C20b4933bbaad433c9c0270edcc7559c6%7C0%7C0%7C639282677645141666%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=tdjxO8nQa8dW5JU8RHOO5S3mFUkyl0ET0lhTB286Q2I%3D&reserved=0",
+      "scope": "main"
+    },
+    {
+      "text": "More Details",
+      "url": "/events/9407?occurrence_id=11268",
+      "scope": "main"
+    },
+    {
+      "text": "More Details",
+      "url": "/events/9596?occurrence_id=11484",
+      "scope": "main"
+    },
+    {
+      "text": "More Details",
+      "url": "/events/9407?occurrence_id=11269",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Job Seekers",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Employers",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Training Providers",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "USPS Hiring Event",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "USPS Job Fair",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "6da2e6c73aac4c7c4349604f276e2e1389f72a1570551466c3e46f28ccac6523",
+  "response_snapshot": "evidence/raw/vt/20261220T083003-6da2e6c7.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:30:03Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/vt/20261220T083003-6da2e6c7.json"
+}

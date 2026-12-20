@@ -1,0 +1,306 @@
+{
+  "jurisdiction": "ks",
+  "category": "business portal",
+  "requested_url": "https://portal.kansas.gov/",
+  "final_url": "https://portal.kansas.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home - Kansas.gov",
+  "h1": "Welcome to Kansas.gov",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "There is an active Amber Alert in progress.",
+      "url": "https://kbi.kansas.gov/ksamber/",
+      "scope": "main"
+    },
+    {
+      "text": "Discover More",
+      "url": "https://portal.kansas.gov/government/",
+      "scope": "main"
+    },
+    {
+      "text": "Discover More",
+      "url": "https://www.kansasworks.com",
+      "scope": "main"
+    },
+    {
+      "text": "TravelKS",
+      "url": "https://www.travelks.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Taxes and Finance",
+      "url": "https://portal.kansas.gov/services/taxes-finance/",
+      "scope": "main"
+    },
+    {
+      "text": "Jobs and Unemployment",
+      "url": "https://portal.kansas.gov/services/jobs-and-unemployment/",
+      "scope": "main"
+    },
+    {
+      "text": "Business and Industry",
+      "url": "https://portal.kansas.gov/services/business-and-industry/",
+      "scope": "main"
+    },
+    {
+      "text": "Transportation and Roads",
+      "url": "https://portal.kansas.gov/services/transportation-roads/",
+      "scope": "main"
+    },
+    {
+      "text": "Natural Resources and Land",
+      "url": "https://portal.kansas.gov/services/natural-resources-land/",
+      "scope": "main"
+    },
+    {
+      "text": "Public Safety and Justice",
+      "url": "https://portal.kansas.gov/services/safety-health-justice/",
+      "scope": "main"
+    },
+    {
+      "text": "Let’s explore more services",
+      "url": "/services/",
+      "scope": "main"
+    },
+    {
+      "text": "Explore Services",
+      "url": "/services/",
+      "scope": "main"
+    },
+    {
+      "text": "State Agencies",
+      "url": "https://portal.kansas.gov/government/agency-list/",
+      "scope": "main"
+    },
+    {
+      "text": "More info about State Agencies",
+      "url": "https://portal.kansas.gov/government/agency-list/",
+      "scope": "main"
+    },
+    {
+      "text": "State Tourism",
+      "url": "https://portal.kansas.gov/services/kansas-tourism/",
+      "scope": "main"
+    },
+    {
+      "text": "More info about Kansas tourism",
+      "url": "https://portal.kansas.gov/services/kansas-tourism/",
+      "scope": "main"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://portal.kansas.gov/faq/",
+      "scope": "main"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "https://portal.kansas.gov/faq/",
+      "scope": "main"
+    },
+    {
+      "text": "Learn More about Governor Kelly",
+      "url": "https://www.governor.ks.gov/about-the-office/governor-laura-kelly",
+      "scope": "main"
+    },
+    {
+      "text": "List of agencies in and around Kansas government",
+      "url": "/social-media/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Public Square",
+      "url": "https://www.publicsquare.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "KS COVID-19 Response",
+      "url": "https://covid.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "File a Tax Return",
+      "url": "https://www.kansas.gov/webfile/",
+      "scope": "main"
+    },
+    {
+      "text": "Check Refund Status",
+      "url": "https://www.kdor.ks.gov/apps/kcsc/increfundstatus.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Run Background Check",
+      "url": "https://www.kansas.gov/criminalhistory/",
+      "scope": "main"
+    },
+    {
+      "text": "File Annual Report",
+      "url": "https://www.kansas.gov/annual-reports/index.do",
+      "scope": "main"
+    },
+    {
+      "text": "Get a Driver's License",
+      "url": "https://www.ksrevenue.org/dovlicenses.html",
+      "scope": "main"
+    },
+    {
+      "text": "Form a Business",
+      "url": "https://www.kansas.gov/businesscenter/",
+      "scope": "main"
+    },
+    {
+      "text": "Pay Property Tax",
+      "url": "https://www.kansas.gov/propertytax/",
+      "scope": "main"
+    },
+    {
+      "text": "View Amber Alerts",
+      "url": "https://kbi.kansas.gov/ksamber/",
+      "scope": "main"
+    },
+    {
+      "text": "Register to Vote",
+      "url": "https://myvoteinfo.voteks.org/voterview",
+      "scope": "main"
+    },
+    {
+      "text": "Find a Crash Log",
+      "url": "https://www.kansas.gov/khp-crashlogs/",
+      "scope": "main"
+    },
+    {
+      "text": "Buy Hunt/Fish License",
+      "url": "https://license.gooutdoorskansas.com/Licensing/CustomerLookup.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Vicky Schmidt Insurance Commissioner",
+      "url": "https://insurance.kansas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Kris Kobach Attorney General",
+      "url": "https://ag.ks.gov/home",
+      "scope": "main"
+    },
+    {
+      "text": "Steven Johnson State Treasurer",
+      "url": "https://www.kansasstatetreasurer.com",
+      "scope": "main"
+    },
+    {
+      "text": "Scott Schwab Secretary of State",
+      "url": "https://sos.ks.gov/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "There is an active Amber Alert in progress.",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "Welcome to Kansas.gov",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Taxes and Finance",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Jobs and Unemployment",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Business and Industry",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Transportation and Roads",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Natural Resources and Land",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Public Safety and Justice",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Let’s explore services and agencies",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "State Agencies",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "State Tourism",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "FAQs",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Laura Kelly",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Social Media Connections",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Open Meetings",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Kansas Public Square",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Explore Online Services & Resources",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Elected Officials",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Kansas Service Awards",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "fa303b3dfe992f29751b2e6f420b0984188bbab977e1d81a02a9bd952467ac73",
+  "response_snapshot": "evidence/raw/ks/20261220T081107-fa303b3d.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:11:07Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ks/20261220T081107-fa303b3d.json"
+}

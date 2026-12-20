@@ -1,0 +1,377 @@
+{
+  "jurisdiction": "id",
+  "category": "business portal",
+  "requested_url": "https://www.idaho.gov/",
+  "final_url": "https://idaho.gov/",
+  "redirect_chain": [
+    {
+      "from": "https://www.idaho.gov/",
+      "status": 302,
+      "to": "https://idaho.gov/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Home | Official Website for the State of Idaho",
+  "h1": "Welcome to Idaho",
+  "meta_description": "Find Idaho services, resources, and information in one place. Explore government, business, education, outdoor activities, and tools to help you live and thrive here.",
+  "links": [
+    {
+      "text": "Learn more",
+      "url": "https://nextsteps.idaho.gov/launch",
+      "scope": "body"
+    },
+    {
+      "text": "Disability Services",
+      "url": "https://healthandwelfare.idaho.gov/disability-services",
+      "scope": "body"
+    },
+    {
+      "text": "ADA and the Idaho Courts",
+      "url": "https://isc.idaho.gov/main/ADA",
+      "scope": "body"
+    },
+    {
+      "text": "Commission of Blind & Visually Impaired",
+      "url": "https://icbvi.idaho.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Accessible Activities in Idaho",
+      "url": "https://visitidaho.org/things-to-do/accessible-activities/)",
+      "scope": "body"
+    },
+    {
+      "text": "SILC Disability Resources",
+      "url": "https://silc.idaho.gov/resources-for-individuals-with-disabilities/",
+      "scope": "body"
+    },
+    {
+      "text": "Idaho ABLE Savings Plan",
+      "url": "https://idahoable.com/",
+      "scope": "body"
+    },
+    {
+      "text": "Creative Aging Art Classes",
+      "url": "https://arts.idaho.gov/creative-aging/",
+      "scope": "body"
+    },
+    {
+      "text": "Commission on Aging",
+      "url": "https://aging.idaho.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Fit and Fall Proof",
+      "url": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/womens-health-fit-fall-quit-smoking/fit-and-fall-proof-tm",
+      "scope": "body"
+    },
+    {
+      "text": "Assisted Care & Facilities",
+      "url": "https://healthandwelfare.idaho.gov/services-programs/children-families/assisted-care-and-facilities",
+      "scope": "body"
+    },
+    {
+      "text": "Senior Health Insurance Benefits Advisors",
+      "url": "https://doi.idaho.gov/shiba/",
+      "scope": "body"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.sde.idaho.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Find My School",
+      "url": "https://www.idahoreportcard.org/",
+      "scope": "body"
+    },
+    {
+      "text": "Parent Corner",
+      "url": "https://prtoolkit.org/my-school/",
+      "scope": "body"
+    },
+    {
+      "text": "Driver Education",
+      "url": "https://www.sde.idaho.gov/about-us/departments/student-engagement-safety-coordination/driver-education/",
+      "scope": "body"
+    },
+    {
+      "text": "College & Career",
+      "url": "https://prtoolkit.org/college-and-career/",
+      "scope": "body"
+    },
+    {
+      "text": "Idaho Launch",
+      "url": "https://nextsteps.idaho.gov/launch",
+      "scope": "body"
+    },
+    {
+      "text": "Running or Starting a Business",
+      "url": "https://business.idaho.gov",
+      "scope": "body"
+    },
+    {
+      "text": "Become a Vendor with the State",
+      "url": "https://purchasing.idaho.gov/information-for-vendors/",
+      "scope": "body"
+    },
+    {
+      "text": "Secretary of State Business Services",
+      "url": "https://sos.idaho.gov/business-services-resources/",
+      "scope": "body"
+    },
+    {
+      "text": "Professional Licenses",
+      "url": "https://dopl.idaho.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "IdahoWorks Employer Resources",
+      "url": "https://idahoworks.gov/employer",
+      "scope": "body"
+    },
+    {
+      "text": "Get a Driver’s License or Identification Card",
+      "url": "https://itd.idaho.gov/itddmv/?target=Drivers-License-ID-Cards",
+      "scope": "body"
+    },
+    {
+      "text": "Register to Vote",
+      "url": "https://voteidaho.gov/voter-registration/",
+      "scope": "body"
+    },
+    {
+      "text": "Find a Job",
+      "url": "https://idahoworks.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Register Your Vehicle",
+      "url": "https://itd.idaho.gov/itddmv/?target=registration-plates-titles",
+      "scope": "body"
+    },
+    {
+      "text": "Labor Market Information",
+      "url": "https://lmi.idaho.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Doing Business in Idaho",
+      "url": "https://idaho.gov/business",
+      "scope": "body"
+    },
+    {
+      "text": "Education Benefits",
+      "url": "https://boardofed.idaho.gov/resources/veterans-benefits/",
+      "scope": "body"
+    },
+    {
+      "text": "Job Resources",
+      "url": "https://www.labor.idaho.gov/job-seekers/veterans-services/",
+      "scope": "body"
+    },
+    {
+      "text": "Hunting & Fishing Programs",
+      "url": "https://idfg.idaho.gov/licenses/dav-programs",
+      "scope": "body"
+    },
+    {
+      "text": "Division of Veterans Services",
+      "url": "https://veterans.idaho.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Organizations & Resources",
+      "url": "https://veterans.idaho.gov/resources/veterans-organizations/",
+      "scope": "body"
+    },
+    {
+      "text": "Brad Little",
+      "url": "https://gov.idaho.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Youtube",
+      "url": "https://www.youtube.com/@governorbradlittle5478",
+      "scope": "body"
+    },
+    {
+      "text": "Scott Bedke",
+      "url": "https://lgo.idaho.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Phil McGrane",
+      "url": "https://sos.idaho.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Youtube",
+      "url": "https://www.youtube.com/channel/UCWIW8GT6nrLXD3Ptb28cYpg",
+      "scope": "body"
+    },
+    {
+      "text": "Raúl Labrador",
+      "url": "https://www.ag.idaho.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Brandon Woolf",
+      "url": "https://www.sco.idaho.gov/LivePages/scohome.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Julie Ellsworth",
+      "url": "https://sto.idaho.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Youtube",
+      "url": "https://www.youtube.com/channel/UCHYM8CGFgsA5g7qi5My-l3w",
+      "scope": "body"
+    },
+    {
+      "text": "Debbie Critchfield",
+      "url": "https://www.sde.idaho.gov/about-us/superintendent/",
+      "scope": "body"
+    },
+    {
+      "text": "Youtube",
+      "url": "https://www.youtube.com/user/SDEIdaho",
+      "scope": "body"
+    },
+    {
+      "text": "Hells Canyon",
+      "url": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-national-recreation-area",
+      "scope": "body"
+    },
+    {
+      "text": "Sun Valley Ski Resort",
+      "url": "https://www.sunvalley.com/",
+      "scope": "body"
+    },
+    {
+      "text": "Craters of the Moon National Monument",
+      "url": "https://www.nps.gov/crmo/index.htm",
+      "scope": "body"
+    },
+    {
+      "text": "Snake River Birds of Prey National Conservation Area",
+      "url": "https://www.blm.gov/programs/national-conservation-lands/idaho/morley-nelson-snake-river-birds-of-prey",
+      "scope": "body"
+    },
+    {
+      "text": "Shoshone Falls",
+      "url": "https://visitidaho.org/things-to-do/natural-attractions/shoshone-falls/",
+      "scope": "body"
+    },
+    {
+      "text": "Central Idaho Dark Sky Reserve",
+      "url": "https://idahodarksky.org/",
+      "scope": "body"
+    },
+    {
+      "text": "Bruneau Dunes State Park",
+      "url": "https://parksandrecreation.idaho.gov/state-park/bruneau-dunes-state-park/",
+      "scope": "body"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Welcome to Idaho",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "What are you searching for today?",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Grants for high school seniors",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Find services that matter to you",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Idaho's Elected Officials",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Brad Little",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Scott Bedke",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Phil McGrane",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Raúl Labrador",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Brandon Woolf",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Julie Ellsworth",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Debbie Critchfield",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Press Releases",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Growing Idaho – A historic housing market",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Idaho is one of the best places to live, study finds. Here’s why it ranked high.",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Idaho legislator to unveil proposed constitutional amendment protecting public lands",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Did you know?",
+      "scope": "body"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "d81c3182bf4a7b0d5fa5490b252d45ce96406097f55e14c88be083ba98f01bad",
+  "response_snapshot": "evidence/raw/id/20261220T081126-d81c3182.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:11:26Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/id/20261220T081126-d81c3182.json"
+}

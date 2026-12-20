@@ -1,0 +1,376 @@
+{
+  "jurisdiction": "hi",
+  "category": "business portal",
+  "requested_url": "https://portal.ehawaii.gov/",
+  "final_url": "https://portal.ehawaii.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "The Official Website of the Aloha State | Hawaii.gov",
+  "h1": "",
+  "meta_description": "The Official Website of the Aloha State",
+  "links": [
+    {
+      "text": "Government",
+      "url": "/#government",
+      "scope": "nav"
+    },
+    {
+      "text": "Business",
+      "url": "/#business",
+      "scope": "nav"
+    },
+    {
+      "text": "Residents",
+      "url": "/#residents",
+      "scope": "nav"
+    },
+    {
+      "text": "Visitors",
+      "url": "/#visitors",
+      "scope": "nav"
+    },
+    {
+      "text": "NOTICE OF INTENT TO REQUEST RELEASE OF FUNDS FOR KE OLA HOU RENTAL SUBSIDY",
+      "url": "https://dhhl.hawaii.gov/2026/12/18/notice-of-intent-to-request-release-of-funds-for-ke-ola-hou-rental-subsidy/",
+      "scope": "main"
+    },
+    {
+      "text": "12/18/26 – STATE WATER COMMITTEE PUBLISHES OVERVIEW OF H-POWER RESPONSE EFFORTS AND LAUNCHES WEBSITE",
+      "url": "https://dlnr.hawaii.gov/blog/2026/12/18/nr26-165/",
+      "scope": "main"
+    },
+    {
+      "text": "2026-68 HAWAIʻI MEDICAID FRAUD CONTROL UNIT REGAINS FEDERAL CERTIFICATION",
+      "url": "https://governor.hawaii.gov/newsroom/2026-68-hawai%ca%bbi-medicaid-fraud-control-unit-regains-federal-certification/",
+      "scope": "main"
+    },
+    {
+      "text": "RELEASE: DCCA DISCIPLINARY ACTIONS (THROUGH NOVEMBER 2026)",
+      "url": "https://governor.hawaii.gov/newsroom/release-dcca-disciplinary-actions-through-november-2026/",
+      "scope": "main"
+    },
+    {
+      "text": "RELEASE: OFFICE OF CONSUMER PROTECTION ANNOUNCES SETTLEMENT WITH AT&T FOR FAILING TO PROTECT CUSTOMERS FROM TWO MAJOR DATA BREACHES",
+      "url": "https://governor.hawaii.gov/newsroom/release-office-of-consumer-protection-announces-settlement-with-att-for-failing-to-protect-customers-from-two-major-data-breaches/",
+      "scope": "main"
+    },
+    {
+      "text": "More News Articles",
+      "url": "/home/latest-news",
+      "scope": "main"
+    },
+    {
+      "text": "Agencies",
+      "url": "/government/departments-and-agencies",
+      "scope": "main"
+    },
+    {
+      "text": "State Calendar",
+      "url": "//calendar.ehawaii.gov/calendar/",
+      "scope": "main"
+    },
+    {
+      "text": "State Officials",
+      "url": "/government/state-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Social Media",
+      "url": "/page/social-media",
+      "scope": "main"
+    },
+    {
+      "text": "Online Services",
+      "url": "/home/online-services",
+      "scope": "main"
+    },
+    {
+      "text": "Unemployment",
+      "url": "/residents/jobs-and-unemployment/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Green Governor Josh Green, M.D. was sworn in as the ninth Governor of the State of Hawaiʻi on Dec 5, 2022.",
+      "url": "//governor.hawaii.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Weather Lihue HI Light Rain and Breezy 73° Kaunakakai HI Light Rain 71° Honolulu HI Partly Cloudy 74° Lanai City HI Fair 67° Kahului HI Mostly Cloudy 70° Hilo HI Light Rain Fog/Mist 69°",
+      "url": "/visitors/weather",
+      "scope": "main"
+    },
+    {
+      "text": "Diamond Head State Monument Reservation - Oʻahu - Visitor",
+      "url": "https://gostateparks.hawaii.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Driver Records",
+      "url": "https://portal.ehawaii.gov/page/help/subscriber-account/purchase-bulk-traffic-abstracts",
+      "scope": "main"
+    },
+    {
+      "text": "Criminal History Record Search",
+      "url": "https://ecrim.ehawaii.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "More Online Services",
+      "url": "/home/online-services",
+      "scope": "main"
+    },
+    {
+      "text": "Departments & Agencies",
+      "url": "/government/departments-and-agencies",
+      "scope": "main"
+    },
+    {
+      "text": "County Governments",
+      "url": "/government/county-governments",
+      "scope": "main"
+    },
+    {
+      "text": "Government Guide & Directory",
+      "url": "//lrb.hawaii.gov/directory",
+      "scope": "main"
+    },
+    {
+      "text": "Hawaiʻi Legislature",
+      "url": "/government/hawaii-legislature",
+      "scope": "main"
+    },
+    {
+      "text": "Hawaiʻi Judiciary",
+      "url": "/government/hawaii-judiciary",
+      "scope": "main"
+    },
+    {
+      "text": "Federal Government",
+      "url": "/government/federal-government",
+      "scope": "main"
+    },
+    {
+      "text": "Voting & Elections",
+      "url": "/government/voting-and-elections",
+      "scope": "main"
+    },
+    {
+      "text": "Open Data",
+      "url": "//opendata.hawaii.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Starting a Business",
+      "url": "/business/starting-a-business",
+      "scope": "main"
+    },
+    {
+      "text": "Professional Licensing",
+      "url": "/business/professional-licensing",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Services",
+      "url": "/business/tax-services",
+      "scope": "main"
+    },
+    {
+      "text": "Check Out a Business",
+      "url": "//cca.hawaii.gov/businesscheck/",
+      "scope": "main"
+    },
+    {
+      "text": "Nonprofits",
+      "url": "/business/nonprofits",
+      "scope": "main"
+    },
+    {
+      "text": "Doing Business with the State",
+      "url": "/business/doing-business-with-the-state",
+      "scope": "main"
+    },
+    {
+      "text": "Register a Business Online",
+      "url": "//hbe.dcca.hawaii.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Business Annual Report Filing",
+      "url": "//hbe.dcca.hawaii.gov/manage?section=annual-report",
+      "scope": "main"
+    },
+    {
+      "text": "Search & Buy",
+      "url": "//hbe.dcca.hawaii.gov/search-and-buy",
+      "scope": "main"
+    },
+    {
+      "text": "Jobs & Unemployment",
+      "url": "/residents/jobs-and-unemployment/",
+      "scope": "main"
+    },
+    {
+      "text": "Newcomer's Guide",
+      "url": "/residents/newcomers-guide/",
+      "scope": "main"
+    },
+    {
+      "text": "Transportation & Vehicles",
+      "url": "/residents/transportation-and-vehicles/",
+      "scope": "main"
+    },
+    {
+      "text": "Recycling & Waste",
+      "url": "/residents/recycling-and-waste/",
+      "scope": "main"
+    },
+    {
+      "text": "Education",
+      "url": "/residents/education/",
+      "scope": "main"
+    },
+    {
+      "text": "Legal & Family Services",
+      "url": "/residents/legal-and-family-services/",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Information",
+      "url": "/residents/emergency-information/",
+      "scope": "main"
+    },
+    {
+      "text": "Libraries",
+      "url": "/residents/libraries/",
+      "scope": "main"
+    },
+    {
+      "text": "Buy Local",
+      "url": "/residents/made-in-hawaii/",
+      "scope": "main"
+    },
+    {
+      "text": "Discover Hawaii",
+      "url": "//www.gohawaii.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Getting Around",
+      "url": "/visitors/getting-around",
+      "scope": "main"
+    },
+    {
+      "text": "Getting Married",
+      "url": "/visitors/getting-married",
+      "scope": "main"
+    },
+    {
+      "text": "Explore the Outdoors",
+      "url": "/visitors/parks-and-recreation",
+      "scope": "main"
+    },
+    {
+      "text": "Weather",
+      "url": "/visitors/weather",
+      "scope": "main"
+    },
+    {
+      "text": "Events & Festivals",
+      "url": "//www.gohawaii.com/trip-planning/events-festivals",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Latest News",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "NOTICE OF INTENT TO REQUEST RELEASE OF FUNDS FOR KE OLA HOU RENTAL SUBSIDY",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "12/18/26 – STATE WATER COMMITTEE PUBLISHES OVERVIEW OF H-POWER RESPONSE EFFORTS AND LAUNCHES WEBSITE",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "2026-68 HAWAIʻI MEDICAID FRAUD CONTROL UNIT REGAINS FEDERAL CERTIFICATION",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "RELEASE: DCCA DISCIPLINARY ACTIONS (THROUGH NOVEMBER 2026)",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "RELEASE: OFFICE OF CONSUMER PROTECTION ANNOUNCES SETTLEMENT WITH AT&T FOR FAILING TO PROTECT CUSTOMERS FROM TWO MAJOR DATA BREACHES",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Governor Green",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Weather",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Popular Services",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Diamond Head State Monument Reservation - Oʻahu - Visitor",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Driver Records",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Criminal History Record Search",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Government ( Aupuni )",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Business ( ʻ Oihana )",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Residents ( Kama ʻ āina )",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Visitors ( Mea māka ʻ ika ʻ i )",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "39ac3e74e80bb122d211af8b1f39a5f88fbd4821afec8d37fbed8f309097f49f",
+  "response_snapshot": "evidence/raw/hi/20261220T081720-39ac3e74.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:17:20Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/hi/20261220T081720-39ac3e74.json"
+}

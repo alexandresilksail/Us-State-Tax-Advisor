@@ -1,0 +1,161 @@
+{
+  "jurisdiction": "ct",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://jobs.ct.gov/?language=en_US",
+  "final_url": "https://jobs.ct.gov/?language=en_US",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Jobs.CT.Gov search",
+  "h1": "",
+  "meta_description": "Jobs CT Connecticut",
+  "links": [
+    {
+      "text": "Sign up for Career ConneCT",
+      "url": "https://portal.ct.gov/careerconnect?language=en_US",
+      "scope": "main"
+    },
+    {
+      "text": "Create a CTHires account",
+      "url": "https://www.cthires.com/vosnet/Default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Visit American Job Centers",
+      "url": "https://portal.ct.gov/dol/divisions/american-job-centers",
+      "scope": "main"
+    },
+    {
+      "text": "Explore careers",
+      "url": "https://jobs.ct.gov/explore-career-pathways",
+      "scope": "main"
+    },
+    {
+      "text": "Find jobs",
+      "url": "https://jobs.ct.gov/find-a-job",
+      "scope": "main"
+    },
+    {
+      "text": "Prepare to apply",
+      "url": "https://jobs.ct.gov/prepare-to-apply",
+      "scope": "main"
+    },
+    {
+      "text": "Explore training",
+      "url": "https://jobs.ct.gov/training",
+      "scope": "main"
+    },
+    {
+      "text": "Find training",
+      "url": "https://jobs.ct.gov/training",
+      "scope": "main"
+    },
+    {
+      "text": "Training help",
+      "url": "https://jobs.ct.gov/career-support-by-need",
+      "scope": "main"
+    },
+    {
+      "text": "Career help by affinity",
+      "url": "https://jobs.ct.gov/career-support-by-affinity",
+      "scope": "main"
+    },
+    {
+      "text": "Career help by need",
+      "url": "https://jobs.ct.gov/career-support-by-need",
+      "scope": "main"
+    },
+    {
+      "text": "Employer resources",
+      "url": "https://jobs.ct.gov/your-employees",
+      "scope": "main"
+    },
+    {
+      "text": "Business resources",
+      "url": "https://jobs.ct.gov/your-business",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Get ready to get hired!",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Getting started",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Jobs & careers",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Explore careers",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Find jobs",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Prepare to apply",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Training & education",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Explore training",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Find training",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Training help",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Career help",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Career help by affinity",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Career help by need",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Employer materials",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "81ef36f6229d89efbc7e4900d11443884a0d9c14a89493bfa694ba8eb6a813bb",
+  "response_snapshot": "evidence/raw/ct/20261220T082034-81ef36f6.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:20:34Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ct/20261220T082034-81ef36f6.json"
+}

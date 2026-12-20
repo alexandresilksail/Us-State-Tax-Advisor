@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "sd",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/south-dakota",
+  "final_url": "https://www.usa.gov/states/south-dakota",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "South Dakota | USAGov Lock Warning",
+  "h1": "South Dakota",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "South Dakota",
+      "url": "https://www.sd.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Larry Rhoden",
+      "url": "https://governor.sd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Rhoden",
+      "url": "https://governor.sd.gov/office/contact.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture and Natural Resources",
+      "url": "https://danr.sd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Social Services",
+      "url": "https://dss.sd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://consumer.sd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://doc.sd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.sdcounties.org/counties/",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - District of South Dakota",
+      "url": "https://www.justice.gov/usao/sd/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://doe.sd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Division of Elections",
+      "url": "https://sdsos.gov/elections-voting/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management",
+      "url": "https://dps.sd.gov/emergency-services/emergency-management",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://doh.sd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://dor.sd.gov/individuals/motor-vehicle/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://atg.sd.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "South Dakota",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "b75316693b239c0e7e3a8185daa9f53f1a4e75b5726ee8de1c7cd358b5068154",
+  "response_snapshot": "evidence/raw/sd/20261220T080922-b7531669.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:22Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/sd/20261220T080922-b7531669.json"
+}

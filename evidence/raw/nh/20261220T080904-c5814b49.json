@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "nh",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/new-hampshire",
+  "final_url": "https://www.usa.gov/states/new-hampshire",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "New Hampshire | USAGov Lock Warning",
+  "h1": "New Hampshire",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "New Hampshire",
+      "url": "https://www.nh.gov/index.htm",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Kelly Ayotte",
+      "url": "https://www.governor.nh.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Ayotte",
+      "url": "https://www.governor.nh.gov/contact-governor-ayotte",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture, Markets & Food",
+      "url": "https://www.agriculture.nh.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health and Human Services",
+      "url": "https://www.dhhs.nh.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection and Antitrust Bureau",
+      "url": "https://www.doj.nh.gov/citizens/consumer-protection-antitrust-bureau",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://www.corrections.nh.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.nh.gov/government/cities-towns",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - District of New Hampshire",
+      "url": "https://www.justice.gov/usao-nh",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.education.nh.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Voters and Elections",
+      "url": "https://www.sos.nh.gov/elections/voters",
+      "scope": "main"
+    },
+    {
+      "text": "Homeland Security and Emergency Management",
+      "url": "https://www.nh.gov/safety/divisions/hsem/",
+      "scope": "main"
+    },
+    {
+      "text": "Health and Human Services – Health Care",
+      "url": "https://www.dhhs.nh.gov/programs-services/health-care",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://www.dmv.nh.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.doj.nh.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "New Hampshire",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "c5814b4949179cad8d2bae30a9e99389dbaf88ff4496f958b5e10ce7b06f54ee",
+  "response_snapshot": "evidence/raw/nh/20261220T080904-c5814b49.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:04Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/nh/20261220T080904-c5814b49.json"
+}

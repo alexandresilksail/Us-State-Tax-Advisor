@@ -1,0 +1,327 @@
+{
+  "jurisdiction": "ks",
+  "category": "industry regulator",
+  "requested_url": "https://www.ksrevenue.org/dovlicenses.html",
+  "final_url": "https://www.ksrevenue.gov/dovlicenses.html",
+  "redirect_chain": [
+    {
+      "from": "https://www.ksrevenue.org/dovlicenses.html",
+      "status": 301,
+      "to": "https://www.ksrevenue.gov/dovlicenses.html"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Kansas Department of Revenue Division of Vehicles - Licensing and Identification Cards",
+  "h1": "Licensing and Identification Cards",
+  "meta_description": "Official Website of the Kansas Department of Revenue Division of Vehicles",
+  "links": [
+    {
+      "text": "DOV Home",
+      "url": "dovindex.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Licenses/ID",
+      "url": "dovlicenses.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Getting a Driver’s License",
+      "url": "dovdrlic.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Driver Education",
+      "url": "dovdedportal.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Renew License",
+      "url": "https://ikan.ks.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Real ID Information",
+      "url": "dovrealid.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Commercial Driver’s License",
+      "url": "dovcdl.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Teen Driving",
+      "url": "dovteen.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Address Change",
+      "url": "https://www.kdor.ks.gov/Apps/MotorVehicles/motorvehicle/default",
+      "scope": "nav"
+    },
+    {
+      "text": "Senior Drivers",
+      "url": "dovmedvision.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Kansas Credential Fee Chart",
+      "url": "pdf/dmvlicfees.pdf",
+      "scope": "nav"
+    },
+    {
+      "text": "Gender Change",
+      "url": "dovgender.html",
+      "scope": "nav"
+    },
+    {
+      "text": "KnowToDrive",
+      "url": "https://knowtodrive.com/kansas/",
+      "scope": "nav"
+    },
+    {
+      "text": "Driver’s License Reciprocity",
+      "url": "dovreciprocity.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Titles/Tags",
+      "url": "dovtitle.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Titling New Vehicle",
+      "url": "dovtitlenew.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Title a Used Vehicle",
+      "url": "dovtitleused.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Vehicle Property Tax Lookup",
+      "url": "https://mvs2.dmv.kdor.ks.gov/vehiclepropertytaxlookup/",
+      "scope": "nav"
+    },
+    {
+      "text": "Renew Your Vehicle",
+      "url": "https://ikan.ks.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Print Registration Renewals",
+      "url": "https://mvs2.dmv.kdor.ks.gov/PrintRenewals/",
+      "scope": "nav"
+    },
+    {
+      "text": "Personalized Plate Availability",
+      "url": "https://www.kdor.ks.gov/Apps/MotorVehicles",
+      "scope": "nav"
+    },
+    {
+      "text": "Vehicle Inspection",
+      "url": "https://kansashighwaypatrol.org/get-a-vin-inspection/",
+      "scope": "nav"
+    },
+    {
+      "text": "Kansas Plate Replacement Information",
+      "url": "dovnewplate.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Vehicle Recall Check",
+      "url": "https://www.nhtsa.gov/recalls",
+      "scope": "nav"
+    },
+    {
+      "text": "Suspended License",
+      "url": "dovsuspended.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Apply for Restricted Driving Privileges",
+      "url": "dovrestricted.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Drivers License Reinstatement Payments",
+      "url": "https://www.kdor.ks.gov/Apps/MotorVehicles/DLReinstatement/Default",
+      "scope": "nav"
+    },
+    {
+      "text": "Ignition Interlock Providers",
+      "url": "https://www.kansashighwaypatrol.org/496/Approved-Ignition-Interlock-Manufacturer",
+      "scope": "nav"
+    },
+    {
+      "text": "Ignition Interlock Vendor Oversite Program",
+      "url": "https://kansashighwaypatrol.gov/find-a-troop/troop-location-map/special-operations/troop-j-training-academy/ignition-interlock-program/",
+      "scope": "nav"
+    },
+    {
+      "text": "Motor Carrier",
+      "url": "dovcmv.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Commercial Motor Vehicles",
+      "url": "dovcmv.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Trucking Through Kansas",
+      "url": "dovtruckingks.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Dealer Licensing",
+      "url": "dovdealer.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Online Services",
+      "url": "dovonlineservices.html",
+      "scope": "nav"
+    },
+    {
+      "text": "E-Lien",
+      "url": "dovelien.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Address Change Online",
+      "url": "https://www.kdor.ks.gov/Apps/MotorVehicles/motorvehicle/default",
+      "scope": "nav"
+    },
+    {
+      "text": "Renew Your Vehicle Registration with iKan",
+      "url": "https://ikan.ks.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "TruckingKS – Permits and Renewals",
+      "url": "ttk_permit_licensing.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Q-Flow Wait Line Management System",
+      "url": "dovqflow.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Driver’s Education Instructor Portal",
+      "url": "https://www.kdor.ks.gov/Apps/kcsc/default.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Driver’s License Status Check",
+      "url": "https://www.kdor.ks.gov/Apps/DLStatus/Secure/Default.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Order a Driving Record",
+      "url": "https://www.kansas.gov/ssrv-mvr-ltd/",
+      "scope": "nav"
+    },
+    {
+      "text": "See All Online Services",
+      "url": "dovonlineservices.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms",
+      "url": "dovforms.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact DOV",
+      "url": "dovcontact.html",
+      "scope": "nav"
+    },
+    {
+      "text": "PUBLICATIONS & FORMS",
+      "url": "dovforms.html",
+      "scope": "main"
+    },
+    {
+      "text": "ONLINE CHANGE OF ADDRESS",
+      "url": "dovonlineservices.html",
+      "scope": "main"
+    },
+    {
+      "text": "DRIVER'S LICENSE FAQS",
+      "url": "dovdlfaq.html",
+      "scope": "main"
+    },
+    {
+      "text": "ACCEPTABLE DOCUMENTS",
+      "url": "dovproof.html",
+      "scope": "main"
+    },
+    {
+      "text": "PRACTICE TEST",
+      "url": "dovalexa.html",
+      "scope": "main"
+    },
+    {
+      "text": "VOTER REGISTRATION",
+      "url": "https://www.kdor.ks.gov/apps/voterreg",
+      "scope": "main"
+    },
+    {
+      "text": "Teen Driver Information",
+      "url": "dovteen.html",
+      "scope": "main"
+    },
+    {
+      "text": "Senior Driver Information",
+      "url": "dovmedvision.html",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Driver Information",
+      "url": "dovcdl.html",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Licensing and Identification Cards",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Teen Drivers",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Senior Drivers",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Commercial Drivers",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Customer Survey",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "9f79eb346a7773670f32f08ba12a13cb753aaec27213797c535eb1bdeca14151",
+  "response_snapshot": "evidence/raw/ks/20261220T082340-9f79eb34.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:23:40Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ks/20261220T082340-9f79eb34.json"
+}

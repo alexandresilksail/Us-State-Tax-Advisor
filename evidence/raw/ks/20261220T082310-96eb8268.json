@@ -1,0 +1,591 @@
+{
+  "jurisdiction": "ks",
+  "category": "business filing",
+  "requested_url": "https://sos.ks.gov/",
+  "final_url": "https://sos.ks.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Kansas Secretary of State | Home",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Businesses",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Businesses",
+      "url": "businesses/businesses.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Search",
+      "url": "https://www.sos.ks.gov/eforms/BusinessEntity/Search.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Customer Login",
+      "url": "https://www.sos.ks.gov/eforms/user_login.aspx?frm=BS",
+      "scope": "nav"
+    },
+    {
+      "text": "Register a Business",
+      "url": "businesses/register-a-business.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Change/Amend a Business",
+      "url": "businesses/change-a-business.html",
+      "scope": "nav"
+    },
+    {
+      "text": "File Information Report",
+      "url": "businesses/information-reports.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Reinstate a Business",
+      "url": "businesses/reinstate-a-business.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Close a Business",
+      "url": "businesses/close-a-business.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Copies & Certifications",
+      "url": "businesses/copies-and-certifications.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Elections",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Elections",
+      "url": "elections/elections.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Elecciones",
+      "url": "elections/Spanish/elections-es.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter Registration",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter Registration (Online)",
+      "url": "https://www.kdor.ks.gov/Apps/VoterReg",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter Registration (Paper)",
+      "url": "forms/elections/voterregistration.pdf",
+      "scope": "nav"
+    },
+    {
+      "text": "Update Voter Registration",
+      "url": "https://www.kdor.ks.gov/Apps/VoterReg",
+      "scope": "nav"
+    },
+    {
+      "text": "Registering to Vote After Completing Felony Sentence",
+      "url": "elections/register-to-vote-felony.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Military and Overseas Citizens",
+      "url": "elections/military-overseas-citizens.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter Registration Statistics",
+      "url": "elections/voter-registration-statistics.html",
+      "scope": "nav"
+    },
+    {
+      "text": "VoterView",
+      "url": "https://kansasvoterinfo.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Advance Voting",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Advance Voting Information",
+      "url": "elections/advance-voting-information.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Advance Voting Data",
+      "url": "elections/advance-voting-data.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Campaign Finance & Ethics Filings",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "File Campaign Finance Report",
+      "url": "elections/campaign_finance/cfr_online.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "View Campaign Finance Report",
+      "url": "elections/cfr_viewer/cfr_examiner_entry.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Substantial Interest Filings",
+      "url": "elections/substantial-interest-center.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Important Election Dates",
+      "url": "elections/important-election-dates.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Proposed Constitutional Amendments",
+      "url": "elections/proposed-constitutional-amendments.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Candidates",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Candidate Information",
+      "url": "elections/candidate-information.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Candidate List",
+      "url": "elections/elections_upcoming_candidate.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "County Election Offices",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "County Election Offices",
+      "url": "elections/county_election_officers.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Certified Election Training",
+      "url": "elections/certified-election-training-program.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Election Results",
+      "url": "elections/election-results.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Election Security",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Election Security Initiative",
+      "url": "elections/election-security.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Did You Know?",
+      "url": "elections/did-you-know.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Report Voter Fraud",
+      "url": "elections/voterfraud/default.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Elections 101",
+      "url": "Pubs/Elections/Elections-101.pdf",
+      "scope": "nav"
+    },
+    {
+      "text": "Election Resources",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Election Guides & Resources",
+      "url": "elections/election-guides.html",
+      "scope": "nav"
+    },
+    {
+      "text": "District Maps",
+      "url": "elections/district-maps.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Voters",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter Information",
+      "url": "elections/voter-information.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Photo ID",
+      "url": "elections/photo-id.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Poll Workers",
+      "url": "elections/poll-worker.html",
+      "scope": "nav"
+    },
+    {
+      "text": "State Objections Board",
+      "url": "elections/state-objections-board.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms",
+      "url": "forms/forms_results.aspx?division=EL",
+      "scope": "nav"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "elections/election-faq.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Publications",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Publications",
+      "url": "publications/publications.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Kansas Administrative Regulations",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Kansas Administrative Regulations",
+      "url": "https://rules.ks.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Early Public Input Notices",
+      "url": "publications/early-public-input-notices.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Proposed Regulations Open for Comment",
+      "url": "publications/pubs_kar_inprocess.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Proposed Regulations Subscription Service",
+      "url": "publications/pubs_kar_subscription.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Future Effective Regulations",
+      "url": "publications/register/future-effective-regulations.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Regulation Resources and Fees",
+      "url": "publications/agency-regulation-resources.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Kansas Register",
+      "url": "https://rules.ks.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Session Laws of Kansas",
+      "url": "publications/session-laws.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Purchase Lawbooks",
+      "url": "publications/lawbooks.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Educational Publications",
+      "url": "publications/educational-publications.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Kansas Constitution",
+      "url": "publications/kansas-constitution.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "publications/publications-faq.html",
+      "scope": "nav"
+    },
+    {
+      "text": "General Services",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "General Services",
+      "url": "general-services/general-services.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Notary",
+      "url": "general-services/notary.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Apostilles & Authentications",
+      "url": "general-services/apostilles-authentications.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Uniform Commercial Code",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Filing Information",
+      "url": "general-services/ucc-filing-information.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Definitions",
+      "url": "general-services/ucc-definitions.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "general-services/ucc-faq.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Trademark/Service Mark",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Trademark/Service Mark Information",
+      "url": "general-services/trademark-information.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Trademark/Service Mark Search",
+      "url": "general-services/trademark/mark-search.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "general-services/trademark-faq.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Professional Employer Organization Filings",
+      "url": "general-services/professional-employer-organization.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Service of Process",
+      "url": "general-services/service-of-process.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Manual Signatures",
+      "url": "general-services/manual-signature.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Cemetery Filings",
+      "url": "general-services/cemetery-filings.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Athlete Agent Filings",
+      "url": "general-services/athlete-agent-filings.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Governmental Entity Filings",
+      "url": "general-services/governmental-entity-filings.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Purchase Kansas Flags",
+      "url": "https://store.sos.ks.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "KORA Policy Statement",
+      "url": "general-services/kora-policy-statement.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Labor Unions",
+      "url": "general-services/labor-unions.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Finance Rates",
+      "url": "general-services/finance-rates.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Lobbyist",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Lobbyist",
+      "url": "lobbyist/lobbyist.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Lobbyist Login",
+      "url": "elections/lobbyist/entry.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Apply for Lobbyist Login",
+      "url": "lobbyist/lobbyist-apply.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Lobbyist Directory",
+      "url": "lobbyist/lobbyist-directory.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Lobbyist Directory Search",
+      "url": "elections/lobbyists_directory_search.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Media",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Media",
+      "url": "media/media.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Media Contacts",
+      "url": "media/media-contacts.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Press Releases",
+      "url": "media/press-releases.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Letters",
+      "url": "media/letters-from-the-secretary.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Newsletter",
+      "url": "media/newsletter.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Media Election FAQs",
+      "url": "media/media-faq.html",
+      "scope": "nav"
+    },
+    {
+      "text": "About",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "About",
+      "url": "about/about-the-office.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Us",
+      "url": "about/contact-us.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Office Initiatives",
+      "url": "about/office-initiatives.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Internship Program",
+      "url": "about/internship-program.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Job Openings",
+      "url": "jobApp/default.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Schwab Biography",
+      "url": "about/schwab-biography.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Office Organization Chart",
+      "url": "about/office-organization.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Email Secretary Schwab",
+      "url": "mailto:sos@ks.gov",
+      "scope": "nav"
+    }
+  ],
+  "headings": [
+    {
+      "level": 5,
+      "text": "Menu",
+      "scope": "nav"
+    },
+    {
+      "level": 5,
+      "text": "Social Media",
+      "scope": "nav"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "96eb8268f430f3008ebccf64c4e5012fe01d791cad985a7e0109f1209f311104",
+  "response_snapshot": "evidence/raw/ks/20261220T082310-96eb8268.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:23:10Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ks/20261220T082310-96eb8268.json"
+}

@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "mn",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/minnesota",
+  "final_url": "https://www.usa.gov/states/minnesota",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Minnesota | USAGov Lock Warning",
+  "h1": "Minnesota",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Minnesota",
+      "url": "https://mn.gov/portal/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Tim Walz",
+      "url": "https://mn.gov/governor/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Walz",
+      "url": "https://mn.gov/governor/connect/contact-us/contact-form.jsp",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://www.mda.state.mn.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Social Services",
+      "url": "https://mn.gov/portal/residents/social-services.jsp",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.ag.state.mn.us/default.asp",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://mn.gov/doc/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://mn.gov/portal/government/local/",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - Minnesota District",
+      "url": "https://www.justice.gov/usao/mn/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://education.mn.gov/MDE/index.htm",
+      "scope": "main"
+    },
+    {
+      "text": "Elections and Voting",
+      "url": "https://www.sos.state.mn.us/elections-voting/",
+      "scope": "main"
+    },
+    {
+      "text": "Homeland Security and Emergency Management",
+      "url": "https://www.dps.mn.gov/divisions/hsem/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://www.health.state.mn.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://onlineservices.dps.mn.gov/EServices/_/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Attorney General",
+      "url": "https://www.ag.state.mn.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Minnesota",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "d3076c1e9cbef5390a498d29e660bde54d8e393c398a33b454c495f99426b5c4",
+  "response_snapshot": "evidence/raw/mn/20261220T080817-d3076c1e.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:17Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mn/20261220T080817-d3076c1e.json"
+}

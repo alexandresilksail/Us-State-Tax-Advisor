@@ -1,0 +1,176 @@
+{
+  "jurisdiction": "id",
+  "category": "industry regulator",
+  "requested_url": "https://dopl.idaho.gov/",
+  "final_url": "https://dopl.idaho.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Welcome to Division of Occupational and Professional Licenses - Division of Occupational and Professional Licenses",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Read the news release",
+      "url": "https://dopl.idaho.gov/wp-content/uploads/2025/10/DOPL-Impersonation-Scams-2026-08-14.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Learn More About DOPL Connect",
+      "url": "https://dopl.idaho.gov/pressrelease/dopl-connect-a-better-way-to-reach-dopl/",
+      "scope": "main"
+    },
+    {
+      "text": "Apply for or Renew a License Online Services Login",
+      "url": "https://edopl.idaho.gov/OnlineServices/",
+      "scope": "main"
+    },
+    {
+      "text": "Purchase an Electrical, HVAC or Plumbing Permit",
+      "url": "https://idaho.maps.arcgis.com/apps/instant/sidebar/index.html?appid=c568d3c03d5f43f0841dcfa9c2a9537e",
+      "scope": "main"
+    },
+    {
+      "text": "Request an Electrical, HVAC or Plumbing Inspection",
+      "url": "https://edopl.idaho.gov/OnlineServices/",
+      "scope": "main"
+    },
+    {
+      "text": "Search for a License or Registration",
+      "url": "https://edopl.idaho.gov/OnlineServices/?link=PubSearch",
+      "scope": "main"
+    },
+    {
+      "text": "Get a List of Licensees",
+      "url": "https://edopl.idaho.gov/OnlineServices/?link=PubListSearch",
+      "scope": "main"
+    },
+    {
+      "text": "File a Complaint Against a Licensee",
+      "url": "https://dopl.idaho.gov/investigation-and-disciplinary-process/",
+      "scope": "main"
+    },
+    {
+      "text": "Public Records Request",
+      "url": "/public-records-request/",
+      "scope": "main"
+    },
+    {
+      "text": "Statutes, Rules and Guidance",
+      "url": "/statutes-rules-and-guidance/",
+      "scope": "main"
+    },
+    {
+      "text": "Connect with DOPL Subscribe to receive updates from DOPL",
+      "url": "https://public.govdelivery.com/accounts/IDDOPL/subscriber/new",
+      "scope": "main"
+    },
+    {
+      "text": "DOPL Connect: A Better Way to Reach DOPL",
+      "url": "https://dopl.idaho.gov/pressrelease/dopl-connect-a-better-way-to-reach-dopl/",
+      "scope": "main"
+    },
+    {
+      "text": "Fraud Alert – emails and phone calls that appear to come from our office but are actually from scammers",
+      "url": "https://dopl.idaho.gov/pressrelease/fraud-alert/",
+      "scope": "main"
+    },
+    {
+      "text": "New Licensing System Coming in July 2024",
+      "url": "https://dopl.idaho.gov/pressrelease/new-licensing-system-coming-in-july-2024/",
+      "scope": "main"
+    },
+    {
+      "text": "Executive Order 2020-10: Enhancing Licensing Freedom: Organization of the Department of Self-Governing Agencies",
+      "url": "https://dopl.idaho.gov/pressrelease/executive-order-2020-10-enhancing-licensing-freedom-organization-of-the-department-of-self-governing-agencies/",
+      "scope": "main"
+    },
+    {
+      "text": "See All DOPL News",
+      "url": "https://dopl.idaho.gov/pressrelease",
+      "scope": "main"
+    },
+    {
+      "text": "CHRISTMAS DAY : CLOSED",
+      "url": "https://dopl.idaho.gov/events/christmas-day-closed-840-644-214/",
+      "scope": "main"
+    },
+    {
+      "text": "EVENT DETAIL",
+      "url": "https://dopl.idaho.gov/events/christmas-day-closed-840-644-214/",
+      "scope": "main"
+    },
+    {
+      "text": "NEW YEARS DAY : CLOSED",
+      "url": "https://dopl.idaho.gov/events/new-years-day-observed-closed-537-996-644-272/",
+      "scope": "main"
+    },
+    {
+      "text": "EVENT DETAIL",
+      "url": "https://dopl.idaho.gov/events/new-years-day-observed-closed-537-996-644-272/",
+      "scope": "main"
+    },
+    {
+      "text": "Liquefied Petroleum Gas Safety Board: Board Meeting – January 6, 2027",
+      "url": "https://dopl.idaho.gov/events/liquefied-petroleum-gas-safety-board-board-meeting-january-6-2027/",
+      "scope": "main"
+    },
+    {
+      "text": "EVENT DETAIL",
+      "url": "https://dopl.idaho.gov/events/liquefied-petroleum-gas-safety-board-board-meeting-january-6-2027/",
+      "scope": "main"
+    },
+    {
+      "text": "See All DOPL Events",
+      "url": "https://dopl.idaho.gov/calendar/",
+      "scope": "main"
+    },
+    {
+      "text": "Idaho Division of Occupational and Professional Licenses",
+      "url": "https://www.facebook.com/profile.php?id=100086408132306",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Recent DOPL News",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Upcoming DOPL Meetings",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "CHRISTMAS DAY : CLOSED",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "NEW YEARS DAY : CLOSED",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Liquefied Petroleum Gas Safety Board: Board Meeting – January 6, 2027",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Social Media",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "818ddef66a0e8989e96533c826eccaa5bad0b0071738b62e10deb43e080e6316",
+  "response_snapshot": "evidence/raw/id/20261220T082549-818ddef6.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:25:49Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/id/20261220T082549-818ddef6.json"
+}

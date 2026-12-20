@@ -1,0 +1,411 @@
+{
+  "jurisdiction": "ia",
+  "category": "industry regulator",
+  "requested_url": "https://www.iowadnr.gov/",
+  "final_url": "https://www.iowadnr.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Iowa Department of Natural Resources | Department of Natural Resources",
+  "h1": "Get Outside, Iowa.",
+  "meta_description": "Managing fish and wildlife programs, ensuring the health of Iowa’s forests and prairies, and providing recreational opportunities in Iowa’s state parks.",
+  "links": [
+    {
+      "text": "Fishing Report",
+      "url": "https://programs.iowadnr.gov/lakemanagement/FishIowa",
+      "scope": "main"
+    },
+    {
+      "text": "Environmental Protection",
+      "url": "/environmental-protection",
+      "scope": "main"
+    },
+    {
+      "text": "Hunting & Trapping",
+      "url": "/things-do/hunting-trapping",
+      "scope": "main"
+    },
+    {
+      "text": "Visit Iowa State Parks",
+      "url": "/places-go/state-parks",
+      "scope": "main"
+    },
+    {
+      "text": "Business Regulatory Assistance",
+      "url": "/programs-services/business-regulatory-assistance",
+      "scope": "main"
+    },
+    {
+      "text": "Join our team!",
+      "url": "/about/employment",
+      "scope": "main"
+    },
+    {
+      "text": "View all DNR News Releases",
+      "url": "/newsroom/news-releases",
+      "scope": "main"
+    },
+    {
+      "text": "New Nonresident Small Game Season beginning in 2027",
+      "url": "/news-release/2026-12-15/new-nonresident-small-game-season-beginning-2027",
+      "scope": "main"
+    },
+    {
+      "text": "Join a First Day Hike on New Year’s Day 2027",
+      "url": "/news-release/2026-12-15/join-first-day-hike-new-years-day-2027",
+      "scope": "main"
+    },
+    {
+      "text": "Seasonal Patrol Officer Opportunities with Iowa State Parks",
+      "url": "/employment/2026-12-10/seasonal-patrol-officer-opportunities-iowa-state-parks",
+      "scope": "main"
+    },
+    {
+      "text": "Contact a Conservation Officer Have a question or need to report a violation? Find your local conservation officer or learn how to report a concern.",
+      "url": "/programs-services/conservation-law-enforcement",
+      "scope": "main"
+    },
+    {
+      "text": "Find an Environmental Field Office Need assistance with an environmental question or concern? Find your local DNR field office or connect with staff.",
+      "url": "/about/environmental-field-offices",
+      "scope": "main"
+    },
+    {
+      "text": "Injured or Orphaned Wildlife Found an injured or orphaned animal? Learn when to leave wildlife alone, when to intervene and where to find help.",
+      "url": "/programs-services/wildlife-rehabilitation",
+      "scope": "main"
+    },
+    {
+      "text": "Find Forms & Permits Need to apply for a permit or submit paperwork? Browse Iowa DNR applications, forms and permits to find what you need.",
+      "url": "/programs-services/forms-applications",
+      "scope": "main"
+    },
+    {
+      "text": "Report a Hazardous Spill Need to report a hazardous spill or environmental release? Learn when and how to notify the Iowa DNR and get assistance.",
+      "url": "/environmental-protection/spills-emergency-planning/report-spill",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Customer Service Need to reach someone at the Iowa DNR? Find staff contact information or call 515-725-8200 for assistance.",
+      "url": "/about/contact",
+      "scope": "main"
+    },
+    {
+      "text": "Explore Hunting & Trapping in Iowa",
+      "url": "/things-do/hunting-trapping",
+      "scope": "main"
+    },
+    {
+      "text": "Buy Hunting Licenses & Tags Purchase licenses and permits, report your harvest, or manage your Iowa DNR customer account.",
+      "url": "https://license.gooutdoorsiowa.com/?_gl=1%2A5zlm6r%2A_gcl_au%2AMTE4NTA4MTUzMC4xNzkxODM4NjAzLjg4NDU4NzIxNy4xNzk1NDY3NTQ0LjE3OTU0NjkwMzcuNDU0MTcwMzA0LjE3OTU0Njc1NDQuMTc5NTQ2OTAzNw..",
+      "scope": "main"
+    },
+    {
+      "text": "Apply for a Nonresident Hunting License Planning to hunt in Iowa? Find license requirements, fees, application details and information on deer and turkey tags.",
+      "url": "/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses",
+      "scope": "main"
+    },
+    {
+      "text": "Hunter Education & Safety Learn about hunter education requirements, available courses and get the information you need to hunt safely in Iowa.",
+      "url": "/things-do/hunting-trapping/hunter-education-safety",
+      "scope": "main"
+    },
+    {
+      "text": "Learn About Chronic Wasting Disease Find information on CWD in Iowa, including testing, affected areas and what deer hunters need to know.",
+      "url": "/things-do/hunting-trapping/types-hunting-trapping/deer-hunting/deer-health/chronic-wasting-disease",
+      "scope": "main"
+    },
+    {
+      "text": "Check Hunting Seasons & Dates Plan your hunt with Iowa's current hunting season dates, species information and important deadlines.",
+      "url": "/things-do/hunting-trapping/iowa-hunting-seasons",
+      "scope": "main"
+    },
+    {
+      "text": "Find Public Hunting Areas Explore Iowa's public hunting lands using an interactive map to help locate places for your next hunt.",
+      "url": "https://iowadnr.maps.arcgis.com/apps/webappviewer/index.html?id=f9161b90cddb4fcfb35a96901882a4b7",
+      "scope": "main"
+    },
+    {
+      "text": "Review Hunting Regulations Find Iowa's hunting laws, bag limits, licensing requirements and current regulations before heading into the field.",
+      "url": "/things-do/hunting-trapping/hunting-regulations-laws",
+      "scope": "main"
+    },
+    {
+      "text": "Report Your Harvest Harvested a deer or turkey? Learn how to report your harvest and meet Iowa's reporting requirements.",
+      "url": "/things-do/hunting-trapping/report-your-harvest",
+      "scope": "main"
+    },
+    {
+      "text": "gooutdoorsiowa.com",
+      "url": "https://gooutdoorsiowa.com/?_gl=1%2Az7bdtt%2A_gcl_au%2AMTE4NTA4MTUzMC4xNzkxODM4NjAzLjg4NDU4NzIxNy4xNzk1NDY3NTQ0LjE3OTU0NzA4MTQuNDU0MTcwMzA0LjE3OTU0Njc1NDQuMTc5NTQ3MDgxNA..",
+      "scope": "main"
+    },
+    {
+      "text": "Buy Hunting Licenses Purchase or manage your Iowa hunting licenses and permits.",
+      "url": "https://gooutdoorsiowa.com/?_gl=1%2Ahdhwyi%2A_gcl_au%2AMTE4NTA4MTUzMC4xNzkxODM4NjAzLjg4NDU4NzIxNy4xNzk1NDY3NTQ0LjE3OTU0NzA4MTQuNDU0MTcwMzA0LjE3OTU0Njc1NDQuMTc5NTQ3MDgxNA..",
+      "scope": "main"
+    },
+    {
+      "text": "Report Your Harvest Submit your deer or turkey harvest report online.",
+      "url": "https://license.gooutdoorsiowa.com/?_gl=1%2Av09p35%2A_gcl_au%2AMTE4NTA4MTUzMC4xNzkxODM4NjAzLjg4NDU4NzIxNy4xNzk1NDY3NTQ0LjE3OTU0NzA4MTQuNDU0MTcwMzA0LjE3OTU0Njc1NDQuMTc5NTQ3MDgxNA..",
+      "scope": "main"
+    },
+    {
+      "text": "Register for Hunter Education Find and register for available hunter education classes.",
+      "url": "https://license.gooutdoorsiowa.com/Event/Events.aspx?_gl=1%2A1p5evef%2A_gcl_au%2AMTE4NTA4MTUzMC4xNzkxODM4NjAzLjg4NDU4NzIxNy4xNzk1NDY3NTQ0LjE3OTU0NzA4MTQuNDU0MTcwMzA0LjE3OTU0Njc1NDQuMTc5NTQ3MDgxNA..",
+      "scope": "main"
+    },
+    {
+      "text": "Check License Quotas View real-time license and tag availability.",
+      "url": "https://gooutdoorsiowa.com/RealTimeQuotas.aspx?_gl=1%2Af9d0q5%2A_gcl_au%2AMTY4NTU2NTc5My4xNzkzOTg5Njcy",
+      "scope": "main"
+    },
+    {
+      "text": "View Harvest Reports Check real-time harvest reporting information.",
+      "url": "https://gooutdoorsiowa.com/RealTimeHarvestReport.aspx?_gl=1%2A136tnho%2A_gcl_au%2AMTE4NTA4MTUzMC4xNzkxODM4NjAzLjg4NDU4NzIxNy4xNzk1NDY3NTQ0LjE3OTU0NzA4MTQuNDU0MTcwMzA0LjE3OTU0Njc1NDQuMTc5NTQ3MDgxNA..",
+      "scope": "main"
+    },
+    {
+      "text": "Nonresident Deer & Turkey Tags Access nonresident deer and turkey application services.",
+      "url": "https://quotahunt.gooutdoorsiowa.com/?_gl=1%2Az7bdtt%2A_gcl_au%2AMTE4NTA4MTUzMC4xNzkxODM4NjAzLjg4NDU4NzIxNy4xNzk1NDY3NTQ0LjE3OTU0NzA4MTQuNDU0MTcwMzA0LjE3OTU0Njc1NDQuMTc5NTQ3MDgxNA..",
+      "scope": "main"
+    },
+    {
+      "text": "Fish Iowa Classroom Curriculum and Online Resources Fish Iowa! angler education and outreach includes teaching materials, educator training, and general fishing education.",
+      "url": "https://sites.google.com/dnr.iowa.gov/takeitoutsideoutdoorskills/angler-education?authuser=0",
+      "scope": "main"
+    },
+    {
+      "text": "Iowa Conservation & Outdoor Education Locations & Contacts Online document with organization names, locations, website links and contact information.",
+      "url": "https://docs.google.com/spreadsheets/d/1-b9329WlG0reY8MVP1_VPu0XxXINJ3LBo-pDD6TtpSo/edit?gid=172926614#gid=172926614&fvid=1724989648",
+      "scope": "main"
+    },
+    {
+      "text": "Teacher Features Highlighting the people, projects, and ideas making a difference in classrooms across Iowa.",
+      "url": "/programs-services/education-learning/teacher-features",
+      "scope": "main"
+    },
+    {
+      "text": "Outdoor Phenomena and Career Connections A searchable page featuring Iowa DNR phenomena and staff.",
+      "url": "/programs-services/education-learning/dnr-classroom-connections",
+      "scope": "main"
+    },
+    {
+      "text": "View all DNR Current Employment Opportunities",
+      "url": "/about/employment",
+      "scope": "main"
+    },
+    {
+      "text": "Seasonal State Park Staff Opportunities with Iowa State Parks",
+      "url": "/employment/2026-12-10/seasonal-state-park-staff-opportunities-iowa-state-parks",
+      "scope": "main"
+    },
+    {
+      "text": "Sign up for job alerts",
+      "url": "https://www.governmentjobs.com/careers/iowa?department%5B0%5D=542%20Iowa%20Department%20of%20Natural%20Resources&sort=PositionTitle%7CAscending",
+      "scope": "main"
+    },
+    {
+      "text": "Check out Current Employment Opportunities",
+      "url": "/about/employment",
+      "scope": "main"
+    },
+    {
+      "text": "State Forest Nursery online store",
+      "url": "https://nursery.iowadnr.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "State Forest Nursery seedling orders open Sept 1",
+      "url": "/news-release/2026-08-18/dnr-state-forest-nursery-seedling-orders-start-sept-1-2026",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Get Outside, Iowa.",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "GET STARTED",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "New Nonresident Small Game Season beginning in 2027",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Join a First Day Hike on New Year’s Day 2027",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Seasonal Patrol Officer Opportunities with Iowa State Parks",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "How can we assist you?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Contact a Conservation Officer",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Find an Environmental Field Office",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Injured or Orphaned Wildlife",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Find Forms & Permits",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Report a Hazardous Spill",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Contact Customer Service",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Hunting in Iowa",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Buy Hunting Licenses & Tags",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Apply for a Nonresident Hunting License",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Hunter Education & Safety",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Learn About Chronic Wasting Disease",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Check Hunting Seasons & Dates",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Find Public Hunting Areas",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Review Hunting Regulations",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Report Your Harvest",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Go Outdoors Iowa: Licenses & More",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Buy Hunting Licenses",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Register for Hunter Education",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Check License Quotas",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "View Harvest Reports",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Nonresident Deer & Turkey Tags",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Iowa DNR's Classroom Resources",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Fish Iowa Classroom Curriculum and Online Resources",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Iowa Conservation & Outdoor Education Locations & Contacts",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Teacher Features",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Outdoor Phenomena and Career Connections",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Seasonal State Park Staff Opportunities with Iowa State Parks",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Employment Opportunities Turn Passion into Purpose!",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "SECURE YOUR NATIVE TREES TODAY Iowa State Forest Nursery Online Store",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "abeaa64080cb49aa2b8a51992845ada3081469a631abb411784943f5cb389443",
+  "response_snapshot": "evidence/raw/ia/20261220T082304-abeaa640.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:23:04Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ia/20261220T082304-abeaa640.json"
+}

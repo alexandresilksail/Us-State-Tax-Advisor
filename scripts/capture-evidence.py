@@ -60,9 +60,9 @@ class PageParser(HTMLParser):
         if tag == "title":
             self._title = True
         if tag == "meta" and attrs.get("name", "").lower() == "description":
-            self.meta_description = attrs.get("content", "").strip()
+            self.meta_description = (attrs.get("content") or "").strip()
         if self.in_content and tag == "a":
-            self._link = {"text_parts": [], "url": attrs.get("href", "").strip(), "scope": self._scope()}
+            self._link = {"text_parts": [], "url": (attrs.get("href") or "").strip(), "scope": self._scope()}
         if self.in_content and re.fullmatch(r"h[1-6]", tag):
             self._heading = {"level": int(tag[1]), "text_parts": [], "scope": self._scope()}
 
@@ -348,7 +348,24 @@ def capture(url, sid, category, root, timeout=20, sleep_fn=time.sleep, opener_fa
     else:
         content_type = headers.get("Content-Type", "") if hasattr(headers, "get") else ""
         if "html" in content_type.lower() or body.lstrip().startswith((b"<!doctype html", b"<html", b"<HTML")):
-            base.update(parse_page(body, headers))
+            try:
+                base.update(parse_page(body, headers))
+            except Exception as exc:
+                base.update({
+                    "capture_status": "error",
+                    "error": "HTML parse failed: {}: {}".format(type(exc).__name__, exc),
+                })
+                if len(body) <= MAX_SNAPSHOT_BYTES:
+                    snapshot_name = re.sub(r"\.json$", ".html.gz", save_name(base))
+                    snapshot_path = root / "evidence" / "raw" / sid / snapshot_name
+                    snapshot_path.parent.mkdir(parents=True, exist_ok=True)
+                    with snapshot_path.open("wb") as raw_file:
+                        with gzip.GzipFile(fileobj=raw_file, mode="wb", mtime=0) as zipped:
+                            zipped.write(body)
+                    base["response_snapshot"] = snapshot_path.relative_to(root).as_posix()
+                else:
+                    base["snapshot_note"] = "Response body exceeded 2 MiB; snapshot not saved."
+                return save_capture(root, sid, base)
             has_content = bool(base["links"] or base["headings"] or base["page_title"] or base["h1"])
             if 200 <= status < 400 and has_content:
                 base["capture_status"] = "captured"

@@ -1,0 +1,141 @@
+{
+  "jurisdiction": "dc",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/district-of-columbia",
+  "final_url": "https://www.usa.gov/states/district-of-columbia",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "District of Columbia | USAGov Lock Warning",
+  "h1": "District of Columbia",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "District of Columbia (Washington, DC)",
+      "url": "https://dc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Mayor Muriel Bowser",
+      "url": "https://mayor.dc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Mayor Bowser",
+      "url": "https://dcforms.dc.gov/webform/executive-office-mayor-ask-mayor",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Human Services",
+      "url": "https://dhs.dc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://oag.dc.gov/consumer-protection",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://doc.dc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://dccouncil.gov/the-council/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the State Superintendent for Education",
+      "url": "https://osse.dc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Board of Elections",
+      "url": "https://dcboe.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Homeland Security & Emergency Management Agency",
+      "url": "https://hsema.dc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://dchealth.dc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://dmv.dc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://oag.dc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "District of Columbia",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "1b858275c8591ec621c3f8dd86ca75f7329cd3727c7d0d13da5e52b9ec225676",
+  "response_snapshot": "evidence/raw/dc/20261220T080844-1b858275.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:44Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/dc/20261220T080844-1b858275.json"
+}

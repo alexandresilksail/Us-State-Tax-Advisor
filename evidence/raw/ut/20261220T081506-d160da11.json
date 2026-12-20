@@ -1,0 +1,161 @@
+{
+  "jurisdiction": "ut",
+  "category": "business portal",
+  "requested_url": "https://www.utah.gov/index.html",
+  "final_url": "https://www.utah.gov/index.html",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home | Utah.gov",
+  "h1": "",
+  "meta_description": "The Official Website of the State of Utah",
+  "links": [
+    {
+      "text": "Explore Now",
+      "url": "http://myutah.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "An outdoor person",
+      "url": "./services/personas.html?t=outdoors",
+      "scope": "main"
+    },
+    {
+      "text": "Self Employed",
+      "url": "./services/personas.html?t=selfemployed",
+      "scope": "main"
+    },
+    {
+      "text": "Parenting Teens",
+      "url": "./services/personas.html?t=teenparent",
+      "scope": "main"
+    },
+    {
+      "text": "Moving to Utah",
+      "url": "./services/personas.html?t=moving",
+      "scope": "main"
+    },
+    {
+      "text": "Turning 18",
+      "url": "./services/personas.html?t=turning18",
+      "scope": "main"
+    },
+    {
+      "text": "View More",
+      "url": "./services/personas.html",
+      "scope": "main"
+    },
+    {
+      "text": "Featured Services",
+      "url": "./services/",
+      "scope": "main"
+    },
+    {
+      "text": "Utah Local",
+      "url": "./local/",
+      "scope": "main"
+    },
+    {
+      "text": "My Representatives Find your local Representatives based on your location",
+      "url": "https://le.utah.gov/GIS/findDistrict.jsp",
+      "scope": "main"
+    },
+    {
+      "text": "Meetings Find upcoming meetings near you",
+      "url": "https://www.utah.gov/pmn/",
+      "scope": "main"
+    },
+    {
+      "text": "Jobs Find Job openings near you",
+      "url": "./local/#jobs",
+      "scope": "main"
+    },
+    {
+      "text": "Visiting Utah",
+      "url": "./visit/",
+      "scope": "main"
+    },
+    {
+      "text": "Travel & Tourism Information for traveling and touring Utah",
+      "url": "https://www.visitutah.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Utah State Parks Visit our many beautiful State Parks",
+      "url": "https://stateparks.utah.gov",
+      "scope": "main"
+    },
+    {
+      "text": "View More Utah visiting and travel information",
+      "url": "./visit/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Ready to simplify your connection to Utah?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "I am:",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Featured Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Utah Local",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "My Representatives",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Meetings",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Jobs",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Visiting Utah",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Travel & Tourism",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Utah State Parks",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "View More",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "d160da11e50abe0d471b82cd5b50328d9499c150e9283aefdd703f75ea2e3a89",
+  "response_snapshot": "evidence/raw/ut/20261220T081506-d160da11.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:15:06Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ut/20261220T081506-d160da11.json"
+}

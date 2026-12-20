@@ -1,0 +1,96 @@
+{
+  "jurisdiction": "ne",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://www.nebraska.gov/employment/find-job/",
+  "final_url": "https://www.nebraska.gov/employment/find-job/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Find a Job | Nebraska.gov",
+  "h1": "Find a Job",
+  "meta_description": "Finding a job or starting career in Nebraska has never been easier!  With our low unemployment rate and great work opportunities, you'll be able to find the right job just for you.",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "main"
+    },
+    {
+      "text": "Employment",
+      "url": "/employment/",
+      "scope": "main"
+    },
+    {
+      "text": "Find a Job",
+      "url": "/employment/find-job/",
+      "scope": "main"
+    },
+    {
+      "text": "Find a Job with NEworks",
+      "url": "https://neworks.nebraska.gov/vosnet/Default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Find a State Job",
+      "url": "http://statejobs.nebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Find a Federal Job",
+      "url": "https://www.usajobs.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Labor",
+      "url": "https://dol.nebraska.gov/home/index",
+      "scope": "main"
+    },
+    {
+      "text": "Nebraska Career Connections",
+      "url": "http://www.nebraskacareerconnections.org/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Find a Job",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Find a Job with NEworks",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Find a State Job",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Find a Federal Job",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Department of Labor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Nebraska Career Connections",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "d6f00ae890bfe09c4d7ed567d9fa4e48c11cdc6988945bd40ffb8e224c2ab470",
+  "response_snapshot": "evidence/raw/ne/20261220T082416-d6f00ae8.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:24:16Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ne/20261220T082416-d6f00ae8.json"
+}

@@ -1,0 +1,256 @@
+{
+  "jurisdiction": "ct",
+  "category": "business portal",
+  "requested_url": "https://portal.ct.gov/",
+  "final_url": "https://portal.ct.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "CT.GOV-Connecticut's Official State Website",
+  "h1": "CT Government",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Business",
+      "url": "https://business.ct.gov/?language=en_US",
+      "scope": "nav"
+    },
+    {
+      "text": "Driving and Transportation",
+      "url": "https://portal.ct.gov/services/driving-and-transportation",
+      "scope": "nav"
+    },
+    {
+      "text": "Education",
+      "url": "https://portal.ct.gov/services/education",
+      "scope": "nav"
+    },
+    {
+      "text": "Government",
+      "url": "https://portal.ct.gov/government",
+      "scope": "nav"
+    },
+    {
+      "text": "Health and Human Services",
+      "url": "https://health.ct.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Jobs and Employment",
+      "url": "https://jobs.ct.gov/?language=en_US",
+      "scope": "nav"
+    },
+    {
+      "text": "Land and Environment",
+      "url": "https://portal.ct.gov/services/land-and-environment",
+      "scope": "nav"
+    },
+    {
+      "text": "Public Safety",
+      "url": "https://portal.ct.gov/services/public-safety",
+      "scope": "nav"
+    },
+    {
+      "text": "Recreation",
+      "url": "https://portal.ct.gov/services/recreation",
+      "scope": "nav"
+    },
+    {
+      "text": "Revenue",
+      "url": "https://portal.ct.gov/services/revenue",
+      "scope": "nav"
+    },
+    {
+      "text": "Apply for State Job Openings",
+      "url": "https://portal.ct.gov/services/jobs-and-employment/state-job-openings",
+      "scope": "main"
+    },
+    {
+      "text": "Connecticut Judicial Branch",
+      "url": "http://www.jud.ct.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Departments and Agencies",
+      "url": "https://portal.ct.gov/government/departments-and-agencies/departments-and-agencies",
+      "scope": "main"
+    },
+    {
+      "text": "myconneCT - File, Pay & Register Taxes Online",
+      "url": "https://portal.ct.gov/drs/myconnect/myconnect",
+      "scope": "main"
+    },
+    {
+      "text": "Judicial Case Lookup",
+      "url": "http://www.jud.ct.gov/jud2.htm",
+      "scope": "main"
+    },
+    {
+      "text": "More Services",
+      "url": "https://portal.ct.gov/most-popular-services",
+      "scope": "main"
+    },
+    {
+      "text": "2027 Connecticut Inauguration",
+      "url": "https://portal.ct.gov/governor/inauguration",
+      "scope": "main"
+    },
+    {
+      "text": "Home Heating Assistance",
+      "url": "https://portal.ct.gov/heatinghelp",
+      "scope": "main"
+    },
+    {
+      "text": "Mobile ID",
+      "url": "https://portal.ct.gov/governor/news/press-releases/2026/11-2026/governor-lamont-and-connecticut-dmv-announce-launch-of-mobile-id",
+      "scope": "main"
+    },
+    {
+      "text": "CT Prepares: Emergency Management Resources",
+      "url": "https://portal.ct.gov/ctprepares",
+      "scope": "main"
+    },
+    {
+      "text": "Executive: Departments and Agencies",
+      "url": "https://portal.ct.gov/government/departments-and-agencies",
+      "scope": "main"
+    },
+    {
+      "text": "Judicial Opens in a new window Opens in a new window",
+      "url": "http://jud.ct.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Legislative Opens in a new window Opens in a new window",
+      "url": "http://cga.ct.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Cities and Towns",
+      "url": "https://portal.ct.gov/government/cities-and-towns",
+      "scope": "main"
+    },
+    {
+      "text": "For State Employees",
+      "url": "https://portal.ct.gov/government/for-state-employees",
+      "scope": "main"
+    },
+    {
+      "text": "Veterans",
+      "url": "https://portal.ct.gov/dva/dva-archive",
+      "scope": "main"
+    },
+    {
+      "text": "Elections and Voting",
+      "url": "https://portal.ct.gov/sots/common-elements/v5-template---redesign/elections-and-voting?archived=true",
+      "scope": "main"
+    },
+    {
+      "text": "Connecticut Open Data Opens in a new window Opens in a new window",
+      "url": "https://data.ct.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "State Agency Public Meeting Calendar Opens in a new window Opens in a new window",
+      "url": "https://egov.ct.gov/PMC/",
+      "scope": "main"
+    },
+    {
+      "text": "Flag Status",
+      "url": "https://portal.ct.gov/governor/flag-status",
+      "scope": "main"
+    },
+    {
+      "text": "LtGov",
+      "url": "https://portal.ct.gov/lt-governor",
+      "scope": "main"
+    },
+    {
+      "text": "12/16/2026 CT Department of Labor Update on ReEmployCT Cyberattack",
+      "url": "https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update",
+      "scope": "main"
+    },
+    {
+      "text": "12/16/2026 Governor Lamont Announces New Online Portal Providing Access To Learn About Record Erasure Under Connecticut’s Clean Slate Law",
+      "url": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-announces-new-online-portal-on-clean-slate",
+      "scope": "main"
+    },
+    {
+      "text": "12/14/2026 Governor Lamont Announces Launch of Tourism Infrastructure Initiative Aimed at Generating $2 Million in Destination Investments",
+      "url": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-announces-launch-of-tourism-infrastructure-initiative",
+      "scope": "main"
+    },
+    {
+      "text": "12/14/2026 Governor Lamont Appoints Mellaney Castro as Connecticut’s Chief Marketing Officer",
+      "url": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-appoints-mellaney-castro-as-chief-marketing-officer",
+      "scope": "main"
+    },
+    {
+      "text": "12/10/2026 Governor Lamont Announces Completion of Historic Medical Debt Relief Initiative, Eliminating $637 Million for 326,000 Connecticut Residents",
+      "url": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-announces-completion-of-historic-medical-debt-relief-initiative",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Most Popular",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "2027 Connecticut Inauguration",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Home Heating Assistance",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Mobile ID",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "CT Prepares: Emergency Management Resources",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "CT Government",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "CT Government",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Governor Ned Lamont",
+      "scope": "main"
+    },
+    {
+      "level": 5,
+      "text": "Lt. Governor Susan Bysiewicz",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Recent News",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "df7ca08a72e83b309227f281ae08b9e62ec080df019e6e023bb183c10eb9b76e",
+  "response_snapshot": "evidence/raw/ct/20261220T081044-df7ca08a.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:10:44Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ct/20261220T081044-df7ca08a.json"
+}

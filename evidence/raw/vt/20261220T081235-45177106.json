@@ -1,0 +1,416 @@
+{
+  "jurisdiction": "vt",
+  "category": "business portal",
+  "requested_url": "https://www.vermont.gov/",
+  "final_url": "https://www.vermont.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home | Vermont.gov Lock",
+  "h1": "Welcome to Vermont",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Register or Renew a Vehicle Find all of the resources you need to register and renew your vehicle in Vermont.",
+      "url": "http://dmv.vermont.gov/registrations",
+      "scope": "nav"
+    },
+    {
+      "text": "Taxes for Individuals File and pay taxes online and find required forms.",
+      "url": "http://tax.vermont.gov/individuals",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter Services Register to vote and find other useful information .",
+      "url": "https://sos.vermont.gov/elections/voters/registration/",
+      "scope": "nav"
+    },
+    {
+      "text": "Locate a Vital Record Search and request certificates of birth, death, marriage, civil union, divorce and dissolution.",
+      "url": "http://www.healthvermont.gov/stats/vital-records",
+      "scope": "nav"
+    },
+    {
+      "text": "Public Transportation Find information for public transit routes and services.",
+      "url": "http://vtrans.vermont.gov/public-transit",
+      "scope": "nav"
+    },
+    {
+      "text": "Social Assistance Browse and search for social benefit programs.",
+      "url": "https://dcf.vermont.gov/benefits",
+      "scope": "nav"
+    },
+    {
+      "text": "View More About Living in Vermont",
+      "url": "/live",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Start-Up Guide Step-by-step guide and resources for starting a new business in Vermont.",
+      "url": "https://bizfilings.vermont.gov/online/Home/BusinessStart",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Tax Center Find guidance on paying taxes as a business in Vermont.",
+      "url": "https://tax.vermont.gov/business-and-corp/taxes-and-your-business",
+      "scope": "nav"
+    },
+    {
+      "text": "Ready to Relocate to Vermont? Learn about expanding your business or becoming a new resident in the Green Mountain State.",
+      "url": "https://www.thinkvermont.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "Permit Navigator Find out what permits you need using the new Vermont Permit Navigator.",
+      "url": "https://permitnavigator.my.vermont.gov/s/",
+      "scope": "nav"
+    },
+    {
+      "text": "Employment with the State of Vermont View available job openings, position descriptions and apply online.",
+      "url": "http://humanresources.vermont.gov/careers",
+      "scope": "nav"
+    },
+    {
+      "text": "Vermont Job Link Find information for job seekers and employers on employment and training throughout the state.",
+      "url": "https://www.vermontjoblink.com/ada/r/",
+      "scope": "nav"
+    },
+    {
+      "text": "View More About Working in Vermont",
+      "url": "/work",
+      "scope": "nav"
+    },
+    {
+      "text": "Visiting Vermont Discover all the Green Mountain state has to offer for visitors and residents alike.",
+      "url": "https://www.vermontvacation.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "Historic Sites Find information and visit Vermont's state historic sites.",
+      "url": "http://historicsites.vermont.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Vermont State Parks Explore our state parks and immerse yourself in the beauty of Vermont.",
+      "url": "https://www.vtstateparks.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "Vermont Fish and Wildlife Find information, apply for licenses and permits, and learn about conservation.",
+      "url": "http://www.vtfishandwildlife.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "Events Make plans to participate in events throughout the state, all year long.",
+      "url": "https://www.vermontvacation.com/stay-and-play/events",
+      "scope": "nav"
+    },
+    {
+      "text": "Road Conditions Plan ahead and check the conditions before you start your trip.",
+      "url": "http://www.newengland511.org/",
+      "scope": "nav"
+    },
+    {
+      "text": "View More About Exploring Vermont",
+      "url": "/explore",
+      "scope": "nav"
+    },
+    {
+      "text": "Vermont Schools Directory and information about public, independent, and home study programs.",
+      "url": "http://education.vermont.gov/vermont-schools",
+      "scope": "nav"
+    },
+    {
+      "text": "Libraries Resources for and about Vermont libraries.",
+      "url": "http://libraries.vermont.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Colleges and Universities Directory of post-secondary and higher education institutions in Vermont.",
+      "url": "https://education.vermont.gov/vermont-schools/school-operations/post-secondary-programs",
+      "scope": "nav"
+    },
+    {
+      "text": "Continuing Education Career development opportunities and resources for adult learners.",
+      "url": "https://education.vermont.gov/student-support/adult-education",
+      "scope": "nav"
+    },
+    {
+      "text": "Universal Prekindergarten 3-, 4- and 5-year old Vermonters are eligible for ten free hours of PreK.",
+      "url": "https://education.vermont.gov/student-support/early-education/universal-prekindergarten-act-166/families-of-prekindergarten-students",
+      "scope": "nav"
+    },
+    {
+      "text": "State Board of Education Information about the Vermont State Board of Education.",
+      "url": "https://education.vermont.gov/state-board-councils/state-board",
+      "scope": "nav"
+    },
+    {
+      "text": "View More About Vermont Education",
+      "url": "/learn",
+      "scope": "nav"
+    },
+    {
+      "text": "Vermont Legislature Information about the House, Senate, and legislative activities for the State of Vermont.",
+      "url": "https://legislature.vermont.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Agency A-Z Search for all Vermont state agencies.",
+      "url": "/government/agency-a-z",
+      "scope": "nav"
+    },
+    {
+      "text": "Vermont Judiciary Learn more about the Vermont judicial court system.",
+      "url": "http://www.vermontjudiciary.org/",
+      "scope": "nav"
+    },
+    {
+      "text": "Statewide Officials Information about your Officials for the State of Vermont.",
+      "url": "/government/statewide-officials",
+      "scope": "nav"
+    },
+    {
+      "text": "Open Data Portal Search public data available from the State of Vermont.",
+      "url": "https://data.vermont.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Financial Transparency View performance management, budgets, and financial reports.",
+      "url": "https://spotlight.vermont.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "View More About Vermont Government",
+      "url": "/government",
+      "scope": "nav"
+    },
+    {
+      "text": "Vehicle Registration Renew or apply for a new Vermont vehicle registration online.",
+      "url": "http://dmv.vermont.gov/registrations",
+      "scope": "nav"
+    },
+    {
+      "text": "Public Benefits Review programs and apply for public benefit programs.",
+      "url": "https://dcf.vermont.gov/benefits",
+      "scope": "nav"
+    },
+    {
+      "text": "Pay Taxes Online File and pay individual and business taxes online.",
+      "url": "http://tax.vermont.gov/individuals",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Return or Refund Status Check the status on your tax return or refund.",
+      "url": "https://myvtax.vermont.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Employee Phone Directory Search for contact information for all State of Vermont employees.",
+      "url": "https://secure.vermont.gov/phonebook/",
+      "scope": "nav"
+    },
+    {
+      "text": "Vermont Courts Online Get online access for Vermont court appointments.",
+      "url": "https://secure.vermont.gov/vtcdas/user",
+      "scope": "nav"
+    },
+    {
+      "text": "View More About Online Services",
+      "url": "/online-services/a-z-listing",
+      "scope": "nav"
+    },
+    {
+      "text": "Online Services",
+      "url": "/online-services/a-z-listing",
+      "scope": "main"
+    },
+    {
+      "text": "VT-Alert",
+      "url": "http://vem.vermont.gov/vtalert",
+      "scope": "main"
+    },
+    {
+      "text": "Agencies (A -Z)",
+      "url": "/government/agency-a-z",
+      "scope": "main"
+    },
+    {
+      "text": "Find a Job in Vermont",
+      "url": "https://www.vermontjoblink.com/ada/r/",
+      "scope": "main"
+    },
+    {
+      "text": "Vermont Health Connect",
+      "url": "http://portal.healthconnect.vermont.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Vermont State Parks",
+      "url": "https://www.vtstateparks.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Find More News",
+      "url": "/latest-news",
+      "scope": "main"
+    },
+    {
+      "text": "Continue Reading : Governor Phil Scott Announces $2.4 Million in Rural Industry Development Program Funding to Help Attract New Businesses and Support Vermont Employers",
+      "url": "https://accd.vermont.gov/press-releases/governor-phil-scott-announces-24-million-rural-industry-development-program-funding",
+      "scope": "main"
+    },
+    {
+      "text": "Continue Reading : Governor Phil Scott Announces $2.4 Million in Rural Industry Development Program Funding to Help Attract New Businesses and Support Vermont Employers",
+      "url": "https://governor.vermont.gov/press-release/governor-phil-scott-announces-24-million-rural-industry-development-program-funding",
+      "scope": "main"
+    },
+    {
+      "text": "Continue Reading : Governor Phil Scott Announces Retirement of Buildings and General Services Commissioner Wanda Minoli",
+      "url": "https://governor.vermont.gov/press-release/governor-phil-scott-announces-retirement-buildings-and-general-services-commissioner",
+      "scope": "main"
+    },
+    {
+      "text": "Continue Reading : Weekly Field Memo: Recent News and Items of Interest From the Agency",
+      "url": "https://education.vermont.gov/weekly-field-memo/weekly-field-memo-recent-news-and-items-interest-agency-59",
+      "scope": "main"
+    },
+    {
+      "text": "View All News Stories",
+      "url": "/latest-news",
+      "scope": "main"
+    },
+    {
+      "text": "Meet Governor Scott",
+      "url": "http://governor.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Lieutenant Governor John Rodgers",
+      "url": "http://ltgov.vermont.gov",
+      "scope": "main"
+    },
+    {
+      "text": "State Attorney General Charity Clark",
+      "url": "http://ago.vermont.gov",
+      "scope": "main"
+    },
+    {
+      "text": "State Treasurer Mike Pieciak",
+      "url": "https://www.vermonttreasurer.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Secretary of State Sarah Copeland Hanzas",
+      "url": "https://sos.vermont.gov",
+      "scope": "main"
+    },
+    {
+      "text": "State Auditor Doug Hoffer",
+      "url": "http://auditor.vermont.gov",
+      "scope": "main"
+    },
+    {
+      "text": "State Assembly General Assembly",
+      "url": "https://legislature.vermont.gov",
+      "scope": "main"
+    },
+    {
+      "text": "State Representatives",
+      "url": "http://legislature.vermont.gov/people/all/2018/House",
+      "scope": "main"
+    },
+    {
+      "text": "State Senators",
+      "url": "http://legislature.vermont.gov/people/all/2018/Senate",
+      "scope": "main"
+    },
+    {
+      "text": "Local Officials",
+      "url": "https://www.vlct.org/municipal-directory",
+      "scope": "main"
+    },
+    {
+      "text": "Judiciary",
+      "url": "http://www.vermontjudiciary.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Legislature",
+      "url": "http://legislature.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Governor",
+      "url": "https://governor.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Agency A-Z",
+      "url": "/government/agency-a-z",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 4,
+      "text": "Common Services",
+      "scope": "nav"
+    },
+    {
+      "level": 1,
+      "text": "Welcome to Vermont",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Latest News Find More News",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Governor Phil Scott Announces $2.4 Million in Rural Industry Development Program Funding to Help Attract New Businesses and Support Vermont Employers",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Governor Phil Scott Announces Retirement of Buildings and General Services Commissioner Wanda Minoli",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Weekly Field Memo: Recent News and Items of Interest From the Agency",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Phil Scott",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Statewide Officials",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Elected Officials",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Your Government",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "4517710681f3f0d78a004568e7ea58e4b3c5fe5347f57db9998e6541b7db5983",
+  "response_snapshot": "evidence/raw/vt/20261220T081235-45177106.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:12:35Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/vt/20261220T081235-45177106.json"
+}

@@ -1,0 +1,112 @@
+{
+  "jurisdiction": "mt",
+  "category": "business portal",
+  "requested_url": "https://business.mt.gov",
+  "final_url": "https://commerce.mt.gov/Business/",
+  "redirect_chain": [
+    {
+      "from": "https://business.mt.gov",
+      "status": 302,
+      "to": "https://commerce.mt.gov/Business"
+    },
+    {
+      "from": "https://commerce.mt.gov/Business",
+      "status": 301,
+      "to": "http://commerce.mt.gov/Business/"
+    },
+    {
+      "from": "http://commerce.mt.gov/Business/",
+      "status": 302,
+      "to": "https://commerce.mt.gov/Business/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Business | Montana Department of Commerce",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "START UP START A MONTANA BUSINESS",
+      "url": "https://commerce.mt.gov/Business/Start-Up/index",
+      "scope": "main"
+    },
+    {
+      "text": "EXPAND GROW YOUR MONTANA BUSINESS",
+      "url": "https://commerce.mt.gov/Business/Expand/index",
+      "scope": "main"
+    },
+    {
+      "text": "Interactive Map Business Assets + Opportunities",
+      "url": "https://commerce.mt.gov/Data-Research/Business-and-Industry/Business-Assets",
+      "scope": "main"
+    },
+    {
+      "text": "starting a business in Montana",
+      "url": "https://commerce.mt.gov/Business/Programs-and-Services/Small-Business-Development-Center/services/Business-Start-Up-Checklist",
+      "scope": "main"
+    },
+    {
+      "text": "growing a Montana business",
+      "url": "https://commerce.mt.gov/Business/Programs-and-Services/Small-Business-Development-Center/services/Existing-Business-Planning",
+      "scope": "main"
+    },
+    {
+      "text": "moving a business in Montana",
+      "url": "https://commerce.mt.gov/Business/index",
+      "scope": "main"
+    },
+    {
+      "text": "Business Assistance",
+      "url": "https://commerce.mt.gov/Business/Business-Assistance/index",
+      "scope": "main"
+    },
+    {
+      "text": "Expand",
+      "url": "https://commerce.mt.gov/Business/Expand/index",
+      "scope": "main"
+    },
+    {
+      "text": "Indian Country",
+      "url": "https://commerce.mt.gov/Business/Indian-Country/index",
+      "scope": "main"
+    },
+    {
+      "text": "Locate",
+      "url": "https://commerce.mt.gov/Business/Locate/index",
+      "scope": "main"
+    },
+    {
+      "text": "Programs and Services",
+      "url": "https://commerce.mt.gov/Business/Programs-and-Services/index",
+      "scope": "main"
+    },
+    {
+      "text": "Resources",
+      "url": "https://commerce.mt.gov/Business/Resources/index",
+      "scope": "main"
+    },
+    {
+      "text": "Startup",
+      "url": "https://commerce.mt.gov/Business/Start-Up/index",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Business",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "ca47885023ce89b6966721ffe8f464be18b174866e07bb01d969b92484b1aa94",
+  "response_snapshot": "evidence/raw/mt/20261220T082742-ca478850.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:27:42Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mt/20261220T082742-ca478850.json"
+}

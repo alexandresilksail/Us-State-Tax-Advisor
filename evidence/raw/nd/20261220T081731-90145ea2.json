@@ -1,0 +1,156 @@
+{
+  "jurisdiction": "nd",
+  "category": "business portal",
+  "requested_url": "https://www.nd.gov/",
+  "final_url": "https://www.nd.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home | North Dakota State Government - ND Portal",
+  "h1": "North Dakota State Government - ND Portal",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Making North Dakota a better place to live, work, and raise a family",
+      "url": "/government/welcome-governor-armstrong",
+      "scope": "main"
+    },
+    {
+      "text": "# 3 Annual Crude Oil Production",
+      "url": "https://www.eia.gov/petroleum/production",
+      "scope": "main"
+    },
+    {
+      "text": "# 2 In Employment",
+      "url": "https://www.usnews.com/news/best-states/rankings/economy",
+      "scope": "main"
+    },
+    {
+      "text": "# 4 No. 4 State in the Country",
+      "url": "https://www.usnews.com/news/best-states/north-dakota",
+      "scope": "main"
+    },
+    {
+      "text": "# 1 In 10 Crops",
+      "url": "https://www.nass.usda.gov/Statistics_by_State/North_Dakota/Publications/Economic_Releases/Rank/2025/ND-rank25.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "View All News",
+      "url": "https://www.nd.gov/news",
+      "scope": "main"
+    },
+    {
+      "text": "Armstrong statement on Senate confirmation of ND Solicitor General Phil Axt as U.S. District Court Judge",
+      "url": "/news/armstrong-statement-senate-confirmation-nd-solicitor-general-phil-axt-us-district-court-judge",
+      "scope": "main"
+    },
+    {
+      "text": "Plan a North Dakota Winter Getaway: Four Trips Worth Bundling Up For",
+      "url": "/news/plan-north-dakota-winter-getaway-four-trips-worth-bundling",
+      "scope": "main"
+    },
+    {
+      "text": "Armstrong presents 2027-29 executive budget, calling for more property tax relief, closing general fund gap",
+      "url": "/news/armstrong-presents-2027-29-executive-budget-calling-more-property-tax-relief-closing-general",
+      "scope": "main"
+    },
+    {
+      "text": "Armstrong announces proposed changes to Commerce Department, winding down of ND Development Fund",
+      "url": "/news/armstrong-announces-proposed-changes-commerce-department-winding-down-nd-development-fund",
+      "scope": "main"
+    },
+    {
+      "text": "Governor, First Lady invite public to State Christmas Tree lighting ceremony, Christmas Kickoff on Sunday",
+      "url": "/news/governor-first-lady-invite-public-state-christmas-tree-lighting-ceremony-christmas-kickoff",
+      "scope": "main"
+    },
+    {
+      "text": "View All Events",
+      "url": "https://www.nd.gov/events",
+      "scope": "main"
+    },
+    {
+      "text": "Job Service North Dakota 2027 Virtual Job Fair",
+      "url": "/events/job-service-north-dakota-2027-virtual-job-fair",
+      "scope": "main"
+    },
+    {
+      "text": "Discover North Dakota",
+      "url": "https://www.ndtourism.com",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "North Dakota State Government - ND Portal",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "WELCOME FROM GOVERNOR ARMSTRONG",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "BE LEGENDARY",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "KEY INDUSTRIES",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Get the Latest News",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Armstrong statement on Senate confirmation of ND Solicitor General Phil Axt as U.S. District Court Judge",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Plan a North Dakota Winter Getaway: Four Trips Worth Bundling Up For",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Armstrong presents 2027-29 executive budget, calling for more property tax relief, closing general fund gap",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Armstrong announces proposed changes to Commerce Department, winding down of ND Development Fund",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Governor, First Lady invite public to State Christmas Tree lighting ceremony, Christmas Kickoff on Sunday",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Upcoming Events",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Job Service North Dakota 2027 Virtual Job Fair",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "90145ea281b2b2f8245175d231153c1d4c4c0f5325bb8e134b428303771a8375",
+  "response_snapshot": "evidence/raw/nd/20261220T081731-90145ea2.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:17:31Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/nd/20261220T081731-90145ea2.json"
+}

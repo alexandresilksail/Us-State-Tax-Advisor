@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "ri",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/rhode-island",
+  "final_url": "https://www.usa.gov/states/rhode-island",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Rhode Island | USAGov Lock Warning",
+  "h1": "Rhode Island",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Rhode Island",
+      "url": "https://www.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Dan McKee",
+      "url": "https://governor.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor McKee",
+      "url": "https://governor.ri.gov/contact",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Division of Agriculture and Forest Environment",
+      "url": "https://dem.ri.gov/natural-resources-bureau/agriculture-and-forest-environment",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Human Services",
+      "url": "https://dhs.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://riag.ri.gov/consumerprotection",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://doc.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://opengov.sos.ri.gov/GOVDirectoryPublic/OfficialSearch?topmenuId=104&page=IdxMuni",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - District of Rhode Island",
+      "url": "https://www.justice.gov/usao-ri",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://ride.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Voter Information Center",
+      "url": "https://vote.sos.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management Agency",
+      "url": "https://riema.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://health.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://dmv.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://riag.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Rhode Island",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "bfb5378b1387fb806ab9d38d81ff95119d6fc712421bfa6df47e9e103fd3ec28",
+  "response_snapshot": "evidence/raw/ri/20261220T080910-bfb5378b.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:10Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ri/20261220T080910-bfb5378b.json"
+}

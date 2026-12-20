@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "ky",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/kentucky",
+  "final_url": "https://www.usa.gov/states/kentucky",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Kentucky | USAGov Lock Warning",
+  "h1": "Kentucky",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Kentucky",
+      "url": "https://www.kentucky.gov/Pages/home.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Andy Beshear",
+      "url": "https://governor.ky.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Beshear",
+      "url": "https://governor.ky.gov/contact/contact-us",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://www.kyagr.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Social Services",
+      "url": "https://www.chfs.ky.gov/Pages/Social-Services.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Consumer Protection",
+      "url": "https://www.ag.ky.gov/about/Office-Divisions/OCP/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://corrections.ky.gov/Pages/index.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.kentucky.gov/government/Pages/local.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Commonwealth's and County Attorneys",
+      "url": "https://www.ag.ky.gov/Pages/attorneys.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://education.ky.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "State Board of Elections",
+      "url": "https://elect.ky.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management",
+      "url": "https://kyem.ky.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Public Health",
+      "url": "https://www.chfs.ky.gov/agencies/dph/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://drive.ky.gov/Pages/index.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.ag.ky.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Kentucky",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "8483fc0ed4846726cf3b9eeb8e8dfdd019e468397e24fcd34295981996c6e7d1",
+  "response_snapshot": "evidence/raw/ky/20261220T080838-8483fc0e.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:38Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ky/20261220T080838-8483fc0e.json"
+}

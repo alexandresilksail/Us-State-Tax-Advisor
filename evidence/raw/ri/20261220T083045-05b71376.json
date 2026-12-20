@@ -1,0 +1,527 @@
+{
+  "jurisdiction": "ri",
+  "category": "industry regulator",
+  "requested_url": "https://www.ri.gov/DEM/commercialmarine/",
+  "final_url": "https://dem.ri.gov/management-services/commercial-marine-license-information",
+  "redirect_chain": [
+    {
+      "from": "https://www.ri.gov/DEM/commercialmarine/",
+      "status": 301,
+      "to": "https://dem.ri.gov/management-services/commercial-marine-license-information/"
+    },
+    {
+      "from": "https://dem.ri.gov/management-services/commercial-marine-license-information/",
+      "status": 301,
+      "to": "https://dem.ri.gov/management-services/commercial-marine-license-information"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Commercial Marine License Information | Rhode Island Department of Environmental Management",
+  "h1": "Commercial Marine License Information",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "About Toggle child menu",
+      "url": "/about-us",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/about-us",
+      "scope": "nav"
+    },
+    {
+      "text": "Meet the Director",
+      "url": "/about-us/meet-director",
+      "scope": "nav"
+    },
+    {
+      "text": "Featured Initiatives",
+      "url": "/about-us/featured-initiatives",
+      "scope": "nav"
+    },
+    {
+      "text": "DEM Offices",
+      "url": "/about-us/dem-offices",
+      "scope": "nav"
+    },
+    {
+      "text": "Executive Staff",
+      "url": "/about-us/executive-staff",
+      "scope": "nav"
+    },
+    {
+      "text": "Directions",
+      "url": "/about-us/directions",
+      "scope": "nav"
+    },
+    {
+      "text": "Civil Rights, Non-Discrimination, and Accessibility",
+      "url": "/about-us/civil-rights-non-discrimination-and-accessibility",
+      "scope": "nav"
+    },
+    {
+      "text": "Natural Resources Bureau Toggle child menu",
+      "url": "/natural-resources-bureau",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/natural-resources-bureau",
+      "scope": "nav"
+    },
+    {
+      "text": "Initiatives",
+      "url": "/natural-resources-bureau/initiatives",
+      "scope": "nav"
+    },
+    {
+      "text": "Law Enforcement",
+      "url": "/law-enforcement",
+      "scope": "nav"
+    },
+    {
+      "text": "Agriculture and Forest Environment",
+      "url": "/natural-resources-bureau/agriculture-and-forest-environment",
+      "scope": "nav"
+    },
+    {
+      "text": "Boating Registration & Licenses",
+      "url": "/natural-resources-bureau/boating-registration-licenses",
+      "scope": "nav"
+    },
+    {
+      "text": "Coastal Resources",
+      "url": "/natural-resources-bureau/coastal-resources",
+      "scope": "nav"
+    },
+    {
+      "text": "Fish & Wildlife",
+      "url": "/natural-resources-bureau/fish-wildlife",
+      "scope": "nav"
+    },
+    {
+      "text": "Marine Fisheries",
+      "url": "/natural-resources-bureau/marine-fisheries",
+      "scope": "nav"
+    },
+    {
+      "text": "Narragansett Bay NERR",
+      "url": "http://nbnerr.org/",
+      "scope": "nav"
+    },
+    {
+      "text": "Parks and Recreation",
+      "url": "https://www.riparks.ri.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Planning & Development",
+      "url": "/natural-resources-bureau/planning-development",
+      "scope": "nav"
+    },
+    {
+      "text": "Directions",
+      "url": "/contact-us/directions",
+      "scope": "nav"
+    },
+    {
+      "text": "Staff",
+      "url": "/natural-resources-bureau/staff",
+      "scope": "nav"
+    },
+    {
+      "text": "Environmental Protection Bureau Toggle child menu",
+      "url": "/environmental-protection-bureau",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/environmental-protection-bureau",
+      "scope": "nav"
+    },
+    {
+      "text": "Initiatives",
+      "url": "/environmental-protection-bureau/initiatives",
+      "scope": "nav"
+    },
+    {
+      "text": "Air Resources",
+      "url": "/environmental-protection-bureau/air-resources-oar",
+      "scope": "nav"
+    },
+    {
+      "text": "Compliance and Inspection",
+      "url": "/environmental-protection-bureau/compliance-and-inspection",
+      "scope": "nav"
+    },
+    {
+      "text": "Customer and Technical Assistance",
+      "url": "/environmental-protection-bureau/customer-and-technical-assistance",
+      "scope": "nav"
+    },
+    {
+      "text": "Emergency Response",
+      "url": "/environmental-protection-bureau/emergency-response",
+      "scope": "nav"
+    },
+    {
+      "text": "Land Revitalization and Sustainable Materials Management",
+      "url": "/environmental-protection-bureau/land-revitalization-and-sustainable-materials-management",
+      "scope": "nav"
+    },
+    {
+      "text": "Water Resources",
+      "url": "/environmental-protection-bureau/water-resources",
+      "scope": "nav"
+    },
+    {
+      "text": "Directions",
+      "url": "/office-divisions/natural-resources-bureau/directions",
+      "scope": "nav"
+    },
+    {
+      "text": "Staff",
+      "url": "/environmental-protection-bureau/staff",
+      "scope": "nav"
+    },
+    {
+      "text": "All DEM Divisions",
+      "url": "/about-us/dem-offices",
+      "scope": "nav"
+    },
+    {
+      "text": "Online Services Toggle child menu",
+      "url": "/online-services-licenses-permits-renewals",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/online-services-licenses-permits-renewals",
+      "scope": "nav"
+    },
+    {
+      "text": "Online Permits & Licenses",
+      "url": "/online-services-licenses-permits-renewals",
+      "scope": "nav"
+    },
+    {
+      "text": "Applications & Forms",
+      "url": "/online-services/applications-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Data & Maps",
+      "url": "/online-services/data-maps",
+      "scope": "nav"
+    },
+    {
+      "text": "Rules & Regulations",
+      "url": "/online-services/rules-regulations",
+      "scope": "nav"
+    },
+    {
+      "text": "Reports & Policies",
+      "url": "/online-services/reports-policies",
+      "scope": "nav"
+    },
+    {
+      "text": "Publications",
+      "url": "/online-services/publications",
+      "scope": "nav"
+    },
+    {
+      "text": "News & Events Toggle child menu",
+      "url": "/news-events",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/news-events",
+      "scope": "nav"
+    },
+    {
+      "text": "Press Releases",
+      "url": "/press-releases",
+      "scope": "nav"
+    },
+    {
+      "text": "All DEM Events",
+      "url": "/events",
+      "scope": "nav"
+    },
+    {
+      "text": "Social Media",
+      "url": "/news-events/social-media",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Toggle child menu",
+      "url": "/contact-us",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/contact-us",
+      "scope": "nav"
+    },
+    {
+      "text": "Employment Opportunities",
+      "url": "/contact-us/employment-opportunities",
+      "scope": "nav"
+    },
+    {
+      "text": "Seasonal Jobs",
+      "url": "/seasonal-jobs",
+      "scope": "nav"
+    },
+    {
+      "text": "APRA Request",
+      "url": "/environmental-protection-bureau/customer-and-technical-assistance/file-review",
+      "scope": "nav"
+    },
+    {
+      "text": "DEM Staff List",
+      "url": "/contact-us/dem-staff-list",
+      "scope": "nav"
+    },
+    {
+      "text": "appropriate application form",
+      "url": "/about-us/dem-offices/boating-registration-licenses/commercial-recreational-marine-fisheries",
+      "scope": "main"
+    },
+    {
+      "text": "altered fees",
+      "url": "/management-services/commercial-marine-license-fees",
+      "scope": "main"
+    },
+    {
+      "text": "Marine Fisheries email alerts",
+      "url": "https://lp.constantcontactpages.com/sl/0p8YJQy",
+      "scope": "main"
+    },
+    {
+      "text": "Minimum Sizes & Possession Limits webpage",
+      "url": "/natural-resources-bureau/marine-fisheries/marine-fisheries-minimum-sizes-possession-limits",
+      "scope": "main"
+    },
+    {
+      "text": "conditional closure areas",
+      "url": "/environmental-protection-bureau/water-resources/research-monitoring/shellfish-area-monitoring",
+      "scope": "main"
+    },
+    {
+      "text": "30-minute online tutorial",
+      "url": "https://www.ri.gov/dem/training/shellfish/",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Marine License Forms",
+      "url": "/management-services/commercial-marine-license-forms",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Marine Fishing Licenses, Landing Permits, and Party and Charter Licenses (250-RICR-90-00-2)",
+      "url": "https://rules.sos.ri.gov/Regulations/part/250-90-00-2?reg_id=12816",
+      "scope": "main"
+    },
+    {
+      "text": "Renew Commercial Saltwater Fishing License Online",
+      "url": "https://rio.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Technical Assistance for Online Purchases",
+      "url": "https://recreationallicensing.zendesk.com/hc/en-us/requests/new",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Marine Fishing License Forms",
+      "url": "/programs/managementservices/licenses/commfish.php",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Marine Fishing License Fees",
+      "url": "/programs/managementservices/licenses/mffees.php",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Marine Fishing Sizes and Limits",
+      "url": "/programs/fish-wildlife/marine-fisheries/mfsizes.php",
+      "scope": "main"
+    },
+    {
+      "text": "Sign Up For Electronic Harvester Reporting",
+      "url": "https://docs.google.com/forms/d/1R5i3AoL5fCroH55vO2TVZUJW6dK5a5nMjeuref1h1JE/viewform?edit_requested=true",
+      "scope": "main"
+    },
+    {
+      "text": "Fish & Wildlife Home Page",
+      "url": "/programs/fish-wildlife/index.php",
+      "scope": "main"
+    },
+    {
+      "text": "SAFIS log-in for commercial dealers and fishermen",
+      "url": "https://safis.accsp.org:8443/safis_prod/f?p=SAFIS:101",
+      "scope": "main"
+    },
+    {
+      "text": "NEW - SAFIS Online Trip Reporting Training Videos",
+      "url": "https://www.youtube.com/channel/UC1sYpGuUNgyz0D5VzEvDTaQ",
+      "scope": "main"
+    },
+    {
+      "text": "Frequently Asked Questions about RI Online Trip Reporting",
+      "url": "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/bnatres/fishwild/pdf/logfaq.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "SAFIS Online Trip Reporting Help",
+      "url": "/programs/bnatres/fishwild/pdf/shelp.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "SAFIS Statistical Areas Maps",
+      "url": "http://accsp.org/sites/default/files/Standards_AppendixD_MapsofAreasFished_2012.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2026 New License Opportunity Non-Resident Application PDF file, about 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2025-12/nresopps.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2026 New License Opportunity Resident Application PDF file, about 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2025-12/newopps.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2026 New Multipurpose Vessel License Application & Guidance Document PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2026-01/multipurpose-vessel-license-app-guidance.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2026 Resident Standard Fishing License & Shellfish Over 65 License PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2025-12/ri-standard-marine-license-resident.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2026 Non Resident Standard Fishing Licenses Application PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2024-12/ri-standard-marine-license-non-resident.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2026 Marine Dealers' License Application PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2025-12/mardealr.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2026 Multi-Purpose License Renewal Application PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2025-12/multipurp.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Application for Non-Resident Landowner Shellfish License PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/programs/bpoladm/manserv/hfb/boating/pdfs/landown.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Aquaculture License Application PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2024-12/aquacult.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Vessel Declaration/Boat Plate Application All vessels employed in the commercial fishery are required to display a vessel declaration sticker indicating they are commercially declared. PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2023-08/vesseldc.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Non-Commercial Lobster Pot License & Diver License Application PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/programs/bpoladm/manserv/hfb/fishing/pdfs/lobpotdv.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Resident Green Crab Application PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2026-01/resident-green-crab-application.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Resident/Non-Resident Landing License Permit Application PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2023-07/resland.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2026 Student Shellfish License New/Renewal Application PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2025-12/studfs.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2026 Party & Charter Boat License Application PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2025-12/charter.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "RI 2026 Direct Sale Dealer License Application PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2025-12/directsales_0.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Taxpayer Certification Form (must be completed & submitted with all commercial marine licenses) PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2025-12/taxpayer.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Marine Fisheries Notice of Change of Address PDF file, less than 1 mb megabytes",
+      "url": "/sites/g/files/xkgbur861/files/2023-09/address.pdf",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Commercial Marine License Information",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "2024 License Types and Endorsements",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "RI Commercial Licensing Re-Structure",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "New License/Endorsement Types:",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Key Resources",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Commercial Marine Fisheries License Documents",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "05b71376648a05bc44c7823519be04f91cd764da3ddf060dad3def9c9173da20",
+  "response_snapshot": "evidence/raw/ri/20261220T083045-05b71376.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:30:45Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ri/20261220T083045-05b71376.json"
+}

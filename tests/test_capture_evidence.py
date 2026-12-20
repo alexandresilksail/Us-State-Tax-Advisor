@@ -31,7 +31,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header("Server", "cloudflare")
             self.send_header("Via", "AkamaiGHost")
         elif self.path == "/challenge-word":
-            body = b'<html><head><title>Challenge response services</title></head><body><div><h2>Challenge a decision</h2><a href="/one">Public service directory</a><a href="/two">Business filing services</a></div></body></html>'
+            body = b'<html><head><title>Challenge response services</title></head><body><div><h2>How to challenge an assessment</h2><a href="/one">Public service directory</a><a href="/two">Business filing services</a></div></body></html>'
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
         elif self.path == "/div-layout":
@@ -44,6 +44,10 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header("Content-Type", "text/html")
         elif self.path == "/empty":
             body = b"<html><head></head><body><div></div></body></html>"
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html")
+        elif self.path == "/missing-href":
+            body = b'<html><body><div><h2>Services</h2><a href>Directory item</a><a href="/ok">Valid item</a></div></body></html>'
             self.send_response(200)
             self.send_header("Content-Type", "text/html")
         elif self.path == "/blocked":
@@ -154,6 +158,11 @@ class CaptureEvidenceTests(unittest.TestCase):
         item = capture_module.capture(self.base + "/empty", "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
         self.assertEqual(item["capture_status"], "no-content")
         self.assertIn("JavaScript", item["error"])
+
+    def test_missing_href_does_not_crash_parser_or_batch(self):
+        item = capture_module.capture(self.base + "/missing-href", "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
+        self.assertEqual(item["capture_status"], "captured")
+        self.assertIn("Directory item", [link["text"] for link in item["links"]])
 
     def test_robots_403_is_unrestricted(self):
         server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)

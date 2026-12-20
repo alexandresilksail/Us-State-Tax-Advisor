@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "mt",
+  "category": "business filing",
+  "requested_url": "https://sosmt.gov/business/",
+  "final_url": "https://sosmt.gov/business/",
+  "redirect_chain": [],
+  "http_status": 403,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "HTTP 403"
+  ],
+  "response_sha256": "f0d9a7ea417bf348583b607ba21b48e35808c2686724bab612efb324d7db95ca",
+  "response_snapshot": "evidence/raw/mt/20261220T082652-f0d9a7ea.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:26:52Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "HTTP 403",
+  "capture_id": "evidence/raw/mt/20261220T082652-f0d9a7ea.json"
+}

@@ -1,0 +1,182 @@
+{
+  "jurisdiction": "id",
+  "category": "industry regulator",
+  "requested_url": "https://itd.idaho.gov/itddmv/?target=Drivers-License-ID-Cards",
+  "final_url": "https://itd.idaho.gov/dmv/",
+  "redirect_chain": [
+    {
+      "from": "https://itd.idaho.gov/itddmv/?target=Drivers-License-ID-Cards",
+      "status": 302,
+      "to": "https://itd.idaho.gov/dmv/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Idaho Division of Motor Vehicles | Idaho Transportation Department Idaho Transportation Department",
+  "h1": "Idaho Division of Motor Vehicles",
+  "meta_description": "The Idaho DMV works with the 44 counties across the state to provide Idahoans with motor vehicle services and secure identity credentials.",
+  "links": [
+    {
+      "text": "Log in to your DMV Account",
+      "url": "https://dmvonline.itd.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Drivers Licenses & ID Cards",
+      "url": "https://itd.idaho.gov/dmv/drivers-licenses-id-cards/",
+      "scope": "main"
+    },
+    {
+      "text": "Driver Records and Suspensions",
+      "url": "https://itd.idaho.gov/guide/driver-records-and-suspensions/",
+      "scope": "main"
+    },
+    {
+      "text": "Registrations, Plates, & Titles",
+      "url": "https://itd.idaho.gov/dmv/registrations-plates-titles/",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Vehicle Services",
+      "url": "https://itd.idaho.gov/dmv/commercial-vehicle-services/",
+      "scope": "main"
+    },
+    {
+      "text": "Add the Star today",
+      "url": "https://itd.idaho.gov/starcard/",
+      "scope": "main"
+    },
+    {
+      "text": "New to Idaho",
+      "url": "https://itd.idaho.gov/guide/new-to-idaho/",
+      "scope": "main"
+    },
+    {
+      "text": "Taking the Driver’s Test",
+      "url": "https://itd.idaho.gov/guide/taking-the-drivers-test/",
+      "scope": "main"
+    },
+    {
+      "text": "Visit the dealers page",
+      "url": "https://itd.idaho.gov/dmv/vehicle-dealers/",
+      "scope": "main"
+    },
+    {
+      "text": "DMV Locations",
+      "url": "https://itd.idaho.gov/dmv-locations/",
+      "scope": "main"
+    },
+    {
+      "text": "Grab your spot in the virtual lobby",
+      "url": "https://dmvvirtualvisit.adacounty.id.gov/services",
+      "scope": "main"
+    },
+    {
+      "text": "Ten Steps to getting an Idaho CDL",
+      "url": "https://itd.idaho.gov/guide/ten-steps-to-getting-an-idaho-cdl/",
+      "scope": "main"
+    },
+    {
+      "text": "Driver’s License and ID Required Documents",
+      "url": "https://itd.idaho.gov/service/drivers-license-and-id-required-documents/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Idaho Division of Motor Vehicles",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Log in to Your DMV Online Account",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Resources for Drivers",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Drivers Licenses & ID Cards",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Driver Records and Suspensions",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Registrations, Plates, & Titles",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Commercial Vehicle Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Star Card – Your License to Fly",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "New Residents & Drivers",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "New to Idaho",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Taking the Driver’s Test",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Vehicle Dealers",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "DMV Locations & Appointments",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Virtual Lobby",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Related Guides & Services",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Ten Steps to getting an Idaho CDL",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Driver’s License and ID Required Documents",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "513ae813c9b3b015844651fef503de1debdc69d0c37e8fe7f08a8e104d21a98f",
+  "response_snapshot": "evidence/raw/id/20261220T082617-513ae813.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:26:17Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/id/20261220T082617-513ae813.json"
+}

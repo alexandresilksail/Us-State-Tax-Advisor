@@ -1,0 +1,166 @@
+{
+  "jurisdiction": "ct",
+  "category": "tax",
+  "requested_url": "https://portal.ct.gov/drs/myconnect/myconnect",
+  "final_url": "https://portal.ct.gov/drs/myconnect/myconnect",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "myconneCT",
+  "h1": "myconneCT",
+  "meta_description": "myconneCT",
+  "links": [
+    {
+      "text": "CT.gov Home",
+      "url": "https://portal.ct.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Department of Revenue Services",
+      "url": "https://portal.ct.gov/drs",
+      "scope": "nav"
+    },
+    {
+      "text": "Featured Items",
+      "url": "https://portal.ct.gov/drs/_resources/agency-landing-page/trending-now",
+      "scope": "nav"
+    },
+    {
+      "text": "Electronic Filing FAQs",
+      "url": "https://portal.ct.gov/drs/myconnect/frequently-asked-questions-on-electronic-filing-informational-returns",
+      "scope": "nav"
+    },
+    {
+      "text": "myconneCT FAQs",
+      "url": "https://portal.ct.gov/drs/myconnect/myconnect-2/faq",
+      "scope": "nav"
+    },
+    {
+      "text": "myconneCT Tutorials",
+      "url": "https://portal.ct.gov/drs/myconnect/tutorials",
+      "scope": "nav"
+    },
+    {
+      "text": "For Businesses",
+      "url": "https://portal.ct.gov/drs/businesses/new-business-portal/for-businesses",
+      "scope": "nav"
+    },
+    {
+      "text": "For Individuals",
+      "url": "https://portal.ct.gov/drs/individuals/individual-income-tax",
+      "scope": "nav"
+    },
+    {
+      "text": "Practitioners",
+      "url": "https://portal.ct.gov/drs/_resources/agency-landing-page/practitioners",
+      "scope": "nav"
+    },
+    {
+      "text": "Refund Protection Program",
+      "url": "https://portal.ct.gov/drs/individuals/individual-tax-page/refund-protection-program",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms",
+      "url": "https://portal.ct.gov/drs/drs-forms/forms/drs-forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Publications",
+      "url": "https://portal.ct.gov/drs/publications/publications-page",
+      "scope": "nav"
+    },
+    {
+      "text": "Research Library",
+      "url": "https://portal.ct.gov/drs/_resources/agency-landing-page/research-library-reports",
+      "scope": "nav"
+    },
+    {
+      "text": "Filtered Topic Search",
+      "url": "#",
+      "scope": "nav"
+    },
+    {
+      "text": "Tutorials",
+      "url": "https://portal.ct.gov/drs/myconnect/tutorials",
+      "scope": "main"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://portal.ct.gov/drs/myconnect/myconnect-2/faq",
+      "scope": "main"
+    },
+    {
+      "text": "Click here to File and Pay on myconneCT!",
+      "url": "https://drs.ct.gov/eservices/_/#",
+      "scope": "main"
+    },
+    {
+      "text": "Click here to Register your Business!",
+      "url": "https://drs.ct.gov/eservices/?link=RegisterBusiness",
+      "scope": "main"
+    },
+    {
+      "text": "1099 & W2 Filing Information",
+      "url": "https://portal.ct.gov/drs/myconnect/electronically-filing-form-w2wage-and-nonwage-forms-1099r-1099misc-and-w2g",
+      "scope": "main"
+    },
+    {
+      "text": "Bulk Upload Returns/Payments Information",
+      "url": "https://portal.ct.gov/drs/myconnect/tpbf",
+      "scope": "main"
+    },
+    {
+      "text": "Debit Block Codes",
+      "url": "https://portal.ct.gov/-/media/drs/myconnect/debitblock.pdf?rev=0fb65fe009524f41b74d96e8ad8125a3&hash=33DF64CFB7F132AB423439077659708A",
+      "scope": "main"
+    },
+    {
+      "text": "Excise File Uploads",
+      "url": "https://portal.ct.gov/drs/myconnect/excise-file-uploads",
+      "scope": "main"
+    },
+    {
+      "text": "Excise Distributor Lists",
+      "url": "https://portal.ct.gov/drs/myconnect/excise-distributor-dealer-supplier-lists",
+      "scope": "main"
+    },
+    {
+      "text": "Creating a myconneCT Username tutorial",
+      "url": "https://portal.ct.gov/-/media/drs/myconnect/tutorials/creating-a-myconnect-username-businesses.pdf?rev=80b3cf4b82694979a4150bec895e1fdb&hash=C8679BAFFA704FFA126BD197CC986FA6",
+      "scope": "main"
+    },
+    {
+      "text": "CLICK myconneCT online center",
+      "url": "https://drs.ct.gov/eservices/_/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "myconneCT",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Need help?",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "myconneCT improvements",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "567c6e30847eadd1163001da95437dba897e03351e78e57fcada60254f5a66f3",
+  "response_snapshot": "evidence/raw/ct/20261220T082025-567c6e30.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:20:25Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ct/20261220T082025-567c6e30.json"
+}

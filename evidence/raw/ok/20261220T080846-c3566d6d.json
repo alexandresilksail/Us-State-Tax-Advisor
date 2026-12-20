@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "ok",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/oklahoma",
+  "final_url": "https://www.usa.gov/states/oklahoma",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Oklahoma | USAGov Lock Warning",
+  "h1": "Oklahoma",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Oklahoma",
+      "url": "https://oklahoma.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor J. Kevin Stitt",
+      "url": "https://oklahoma.gov/governor.html",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Stitt",
+      "url": "https://oklahoma.gov/governor/contact.html",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture, Food and Forestry",
+      "url": "https://ag.ok.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Human Services",
+      "url": "https://oklahoma.gov/okdhs.html",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://oklahoma.gov/oag/about/divisions/cpu.html",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://oklahoma.gov/doc.html",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.travelok.com/cities-and-regions",
+      "scope": "main"
+    },
+    {
+      "text": "District Attorneys Council",
+      "url": "https://www.ok.gov/dac/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://sde.ok.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Election Board",
+      "url": "https://oklahoma.gov/elections.html",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Emergency Management",
+      "url": "https://oklahoma.gov/oem.html",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://oklahoma.gov/health.html",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://oklahoma.gov/dps.html",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://oklahoma.gov/oag.html",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Oklahoma",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "c3566d6d6ae9dbf91cf8bbf7bfbc88ba126e5615661e5156d6beb5ae3bbf63f0",
+  "response_snapshot": "evidence/raw/ok/20261220T080846-c3566d6d.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:46Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ok/20261220T080846-c3566d6d.json"
+}

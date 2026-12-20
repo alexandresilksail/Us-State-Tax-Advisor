@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "me",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/maine",
+  "final_url": "https://www.usa.gov/states/maine",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Maine | USAGov Lock Warning",
+  "h1": "Maine",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Maine",
+      "url": "https://www.maine.gov/portal/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Janet T. Mills",
+      "url": "https://www.maine.gov/governor/mills/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Mills",
+      "url": "https://www.maine.gov/governor/mills/contact",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture, Conservation and Forestry",
+      "url": "https://www.maine.gov/dacf/",
+      "scope": "main"
+    },
+    {
+      "text": "Child and Family Services",
+      "url": "https://www.maine.gov/dhhs/programs-services/human-services",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://www.maine.gov/ag/consumer/index.shtml",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://www.maine.gov/corrections/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://aroostook.me.us/maine-counties/",
+      "scope": "main"
+    },
+    {
+      "text": "County District Attorneys",
+      "url": "https://www.mainecounties.org/district-attorneys.html",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.maine.gov/doe/home",
+      "scope": "main"
+    },
+    {
+      "text": "Elections and Voting",
+      "url": "https://www.maine.gov/sos/cec/elec/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management Agency",
+      "url": "https://www.maine.gov/mema/",
+      "scope": "main"
+    },
+    {
+      "text": "Health and Prevention Services",
+      "url": "https://www.maine.gov/dhhs/programs-services/health-prevention-services",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://www.maine.gov/sos/bmv/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.maine.gov/ag/index.shtml",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Maine",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "191ed3e9f4b965948812db321f1e003dec44e266c8af40af75a151172bfa1368",
+  "response_snapshot": "evidence/raw/me/20261220T080906-191ed3e9.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:06Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/me/20261220T080906-191ed3e9.json"
+}

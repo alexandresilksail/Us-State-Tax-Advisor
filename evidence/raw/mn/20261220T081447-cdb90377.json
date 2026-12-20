@@ -1,0 +1,36 @@
+{
+  "jurisdiction": "mn",
+  "category": "business portal",
+  "requested_url": "https://mn.gov/portal/",
+  "final_url": "http://validate.perfdrive.com/d5bd5333eafe8b0ccd6023ba818d1aa6/?ssa=f425b906-1d69-4b23-9249-a2dbe7b8ab89&ssb=70385230729&ssc=https%3A%2F%2Fmn.gov%2Fportal%2F&ssi=93c51e43-bf56-4a88-bbf0-23ec3121460d&ssk=support@shieldsquare.com&ssm=10736457474984710106296610691385&ssn=d8e5eab5f16109df5720631f6263b18df537b7914108-c889-437e-9d439a&sso=1c6e55c2-947ff5e54448364d2c4dfad04fd4d5d431e1f4267d549a0c&ssp=51081878641797796125179779796534606&ssq=58857935449023180073154490556815901145342&ssr=MzguMTkwLjE3Ni4yMDI=&sst=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=W10=",
+  "redirect_chain": [
+    {
+      "from": "https://mn.gov/portal/",
+      "status": 302,
+      "to": "http://validate.perfdrive.com/d5bd5333eafe8b0ccd6023ba818d1aa6/?ssa=f425b906-1d69-4b23-9249-a2dbe7b8ab89&ssb=70385230729&ssc=https%3A%2F%2Fmn.gov%2Fportal%2F&ssi=93c51e43-bf56-4a88-bbf0-23ec3121460d&ssk=support@shieldsquare.com&ssm=10736457474984710106296610691385&ssn=d8e5eab5f16109df5720631f6263b18df537b7914108-c889-437e-9d439a&sso=1c6e55c2-947ff5e54448364d2c4dfad04fd4d5d431e1f4267d549a0c&ssp=51081878641797796125179779796534606&ssq=58857935449023180073154490556815901145342&ssr=MzguMTkwLjE3Ni4yMDI=&sst=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=W10="
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Radware Bot Manager Captcha State of MN Logo",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Please validate your request",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "cdb9037767a1169e92fa658f9be90e74f00e1029c2658d7425eaa6976a01d63c",
+  "response_snapshot": "evidence/raw/mn/20261220T081447-cdb90377.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:14:47Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mn/20261220T081447-cdb90377.json"
+}

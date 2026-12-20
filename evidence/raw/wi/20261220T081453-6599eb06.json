@@ -1,0 +1,206 @@
+{
+  "jurisdiction": "wi",
+  "category": "business portal",
+  "requested_url": "https://www.wisconsin.gov/Pages/Home.aspx",
+  "final_url": "https://www.wisconsin.gov/Pages/Home.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Wisconsin.Gov Home",
+  "h1": "America's Dairyland",
+  "meta_description": "Wisconsin.gov The Official Website of the State of Wisconsin",
+  "links": [
+    {
+      "text": "Start Now (opens in a new tab)",
+      "url": "https://specialplates.wi.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "TravelWisconsin (opens in a new tab)",
+      "url": "http://www.travelwisconsin.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Register as a voter (opens in a new tab)",
+      "url": "https://myvote.wi.gov/en-us/RegisterToVote",
+      "scope": "main"
+    },
+    {
+      "text": "View career opportunities (opens in a new tab)",
+      "url": "https://jobcenterofwisconsin.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Job Centers, DMVs, and State Parks in Wisconsin (opens in a new tab)",
+      "url": "https://www.google.com/maps/d/viewer?mid=13oYPVpi0L6rA5gwgQdps_7OpgzaqxCTW&femb=1&ll=44.52406222777113%2C-89.0936265107334&z=7",
+      "scope": "main"
+    },
+    {
+      "text": "Agency Directory (opens in a new tab) Primary contact information, agency description, and social media directory for agencies and offices within the State of Wisconsin",
+      "url": "/Pages/AllAgencies.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "resident (opens in a new tab)",
+      "url": "/Pages/resident.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "business (opens in a new tab)",
+      "url": "/Pages/business.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "visitor (opens in a new tab)",
+      "url": "/Pages/visitor.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "government (opens in a new tab)",
+      "url": "/Pages/government.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "workforce directory (opens in a new tab)",
+      "url": "/Pages/workforce.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Wisconsin Apps (opens in a new tab) Looking for information or useful tools on the go? Check out Wisconsin mobile apps that have been developed for our citizens",
+      "url": "/Pages/MobileApps.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "More Wisconsin Symbols",
+      "url": "/Pages/WisconsinforKids.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Back to top button",
+      "url": "#main",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "America's Dairyland",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor Tony Evers",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Featured Services",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Renew today, explore tomorrow",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Travel Wisconsin",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Register to Vote",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Job Center of Wisconsin",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Find a Job, Renew Your License, or Visit One of Our Beautiful State Parks",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "In Wisconsin",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Directories",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Looking for Wisconsin directories? Whether you're looking for State Agencies, Online Services, or Wisconsin Apps... We've got you covered",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Agency Directory (opens in a new tab)",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Online Services",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Wisconsin Apps (opens in a new tab)",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Register to Vote at",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State Symbols",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Badger",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Robin",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Cheese",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Wood Violet",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Galena",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Dairy Cow",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "6599eb069eaecca7097c739aecf79958b2b9941bd35fa784be7c6f07d66a83bd",
+  "response_snapshot": "evidence/raw/wi/20261220T081453-6599eb06.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:14:53Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/wi/20261220T081453-6599eb06.json"
+}

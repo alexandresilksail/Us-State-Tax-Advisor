@@ -1,0 +1,271 @@
+{
+  "jurisdiction": "ks",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://portal.kansas.gov/services/jobs-and-unemployment/",
+  "final_url": "https://portal.kansas.gov/services/jobs-and-unemployment/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Jobs & Unemployment - Kansas.gov",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "labor force of over 1.5 million",
+      "url": "https://www.dol.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Labor",
+      "url": "https://www.dol.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Administration",
+      "url": "https://www.admin.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Human Rights Commission",
+      "url": "http://www.khrc.net/",
+      "scope": "main"
+    },
+    {
+      "text": "KANSAS WORKS",
+      "url": "https://www.kansasworks.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Jobs for Americas Graduates – Kansas",
+      "url": "https://jagkansas.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Insurance Department",
+      "url": "http://www.ksinsurance.org/",
+      "scope": "main"
+    },
+    {
+      "text": "70,000 job opportunities",
+      "url": "https://www.kansasworks.com/job_seeker",
+      "scope": "main"
+    },
+    {
+      "text": "KANSAS WORKS.com",
+      "url": "https://www.kansasworks.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Job Seeker Resources Page",
+      "url": "https://www.kansasworks.com/job_seeker",
+      "scope": "main"
+    },
+    {
+      "text": "Labor Market Information",
+      "url": "https://klic.dol.ks.gov/vosnet/Default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Workforce Centers",
+      "url": "https://www.kansasworks.com/contact",
+      "scope": "main"
+    },
+    {
+      "text": "KanVet",
+      "url": "https://kanvet.org/",
+      "scope": "main"
+    },
+    {
+      "text": "DD-214",
+      "url": "https://www.archives.gov/veterans/military-service-records",
+      "scope": "main"
+    },
+    {
+      "text": "Information on Veterans’ Preference in Hiring",
+      "url": "https://kanvet.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Employment Programs",
+      "url": "https://kanvet.org/employment/#employment-programs",
+      "scope": "main"
+    },
+    {
+      "text": "Local Veteran Employment Representatives",
+      "url": "https://kanvet.org/employment-resources/#lver",
+      "scope": "main"
+    },
+    {
+      "text": "State of Kansas Employment Center and Careers Portal",
+      "url": "https://admin.ks.gov/offices/personnel-services/jobs",
+      "scope": "main"
+    },
+    {
+      "text": "search postings and apply for jobs",
+      "url": "https://jobs.sok.ks.gov/psc/sokhrprdcg/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant",
+      "scope": "main"
+    },
+    {
+      "text": "apply for their unemployment benefits online",
+      "url": "https://www.getkansasbenefits.gov/BenefitsStartMenu.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "File for Unemployment",
+      "url": "https://kansasui.gov/cp/landing",
+      "scope": "main"
+    },
+    {
+      "text": "Unemployment FAQs",
+      "url": "https://www.dol.ks.gov/unemployment/unemployment-faqs",
+      "scope": "main"
+    },
+    {
+      "text": "Report Unemployment Fraud",
+      "url": "https://www.dol.ks.gov/unemployment/report-fraud",
+      "scope": "main"
+    },
+    {
+      "text": "Americans with Disabilities Act (ADA)",
+      "url": "https://www.ada.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Equal Opportunity Employment Commission (EEOC)",
+      "url": "https://www.eeoc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "file a complaint with the Kansas Human Rights Commission",
+      "url": "http://www.khrc.net/complaint.html",
+      "scope": "main"
+    },
+    {
+      "text": "filling out the KHRC’s online questionnaire",
+      "url": "https://www.surveymonkey.com/r/IntakeQuestionnaire-11-2016",
+      "scope": "main"
+    },
+    {
+      "text": "Wage Claim form",
+      "url": "https://www.dol.ks.gov/home/showpublisheddocument/102/638463547153030000",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Department of Labor (KDOL)",
+      "url": "https://www.dol.ks.gov/employers/workplace-laws/wage-claims",
+      "scope": "main"
+    },
+    {
+      "text": "conditions under which children are legally allowed to work",
+      "url": "http://kslegislature.org/li/b2021_22/statute/038_000_0000_chapter/038_006_0000_article/",
+      "scope": "main"
+    },
+    {
+      "text": "(785) 296-5000 ext. 1068",
+      "url": "tel:(785)2965000w1068",
+      "scope": "main"
+    },
+    {
+      "text": "KDOL.EmploymentStandards@ks.gov",
+      "url": "mailto:KDOL.EmploymentStandards@ks.gov",
+      "scope": "main"
+    },
+    {
+      "text": "All Services",
+      "url": "https://portal.kansas.gov/services/",
+      "scope": "main"
+    },
+    {
+      "text": "Business & Industry",
+      "url": "https://portal.kansas.gov/services/business-and-industry/",
+      "scope": "main"
+    },
+    {
+      "text": "Education & Training",
+      "url": "https://portal.kansas.gov/services/education-and-training/",
+      "scope": "main"
+    },
+    {
+      "text": "Jobs & Unemployment",
+      "url": "https://portal.kansas.gov/services/jobs-and-unemployment/",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas Tourism",
+      "url": "https://portal.kansas.gov/services/kansas-tourism/",
+      "scope": "main"
+    },
+    {
+      "text": "Natural Resources & Land",
+      "url": "https://portal.kansas.gov/services/natural-resources-land/",
+      "scope": "main"
+    },
+    {
+      "text": "Safety, Health, and Justice",
+      "url": "https://portal.kansas.gov/services/safety-health-justice/",
+      "scope": "main"
+    },
+    {
+      "text": "Taxes & Finance",
+      "url": "https://portal.kansas.gov/services/taxes-finance/",
+      "scope": "main"
+    },
+    {
+      "text": "Transportation & Roads",
+      "url": "https://portal.kansas.gov/services/transportation-roads/",
+      "scope": "main"
+    },
+    {
+      "text": "Voting & Civic Engagement",
+      "url": "https://portal.kansas.gov/services/voting-civic-engagement/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Oversight and Regulation",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Employment Resources",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Unemployment Benefits",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "File for Unemployment",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Unemployment FAQs",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Report Unemployment Fraud",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "All Services",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "4bf0c21ca23406f3dccfb61a502ef919a9def2968e1185d657216ccbe19941ac",
+  "response_snapshot": "evidence/raw/ks/20261220T082334-4bf0c21c.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:23:34Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ks/20261220T082334-4bf0c21c.json"
+}

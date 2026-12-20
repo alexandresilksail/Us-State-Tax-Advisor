@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "ia",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/iowa",
+  "final_url": "https://www.usa.gov/states/iowa",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Iowa | USAGov Lock Warning",
+  "h1": "Iowa",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Iowa",
+      "url": "https://www.iowa.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Kim Reynolds",
+      "url": "https://governor.iowa.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Reynolds",
+      "url": "https://governor.iowa.gov/contact-office-governor",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture and Land Stewardship",
+      "url": "https://iowaagriculture.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Social services",
+      "url": "https://hhs.iowa.gov/programs-and-services",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection Division",
+      "url": "https://www.iowaattorneygeneral.gov/about-us/divisions/consumer-protection",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://doc.iowa.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.iowa.gov/local-government",
+      "scope": "main"
+    },
+    {
+      "text": "The United States District Attorneys Office - District of Northern Iowa",
+      "url": "https://www.justice.gov/usao-ndia",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://educateiowa.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Election and voting information",
+      "url": "https://sos.iowa.gov/elections/voterinformation/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Homeland Security and Emergency Management",
+      "url": "https://homelandsecurity.iowa.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health and Human Services",
+      "url": "https://hhs.iowa.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://iowadot.gov/driversvehicles",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.iowaattorneygeneral.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Iowa",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "f5fb92cf5692f43bbd2b5cf6bc79466dae5043ed385b1599a68a0993ae08d4c3",
+  "response_snapshot": "evidence/raw/ia/20261220T080850-f5fb92cf.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:50Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ia/20261220T080850-f5fb92cf.json"
+}

@@ -1,0 +1,116 @@
+{
+  "jurisdiction": "nm",
+  "category": "industry regulator",
+  "requested_url": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/",
+  "final_url": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Licenses & Permits - NMDOW",
+  "h1": "",
+  "meta_description": "Fishing Licenses & Permits \r\n\r\nReference (NM Fishing Rules & Info)\r\nInformación sobre licencias (NM Pesca Reglas e Información) \r\n\r\nNeed a license? Licenses are available online, by phone 888-248-6866, or in person at license vendors.\r\nPrint your fishing license from your NMDOW account or request a copy by phone 888-248-6866, in",
+  "links": [
+    {
+      "text": "Valente Meza",
+      "url": "https://wildlife.dgf.nm.gov/author/vmeza/",
+      "scope": "main"
+    },
+    {
+      "text": "NM Fishing Rules & Info",
+      "url": "/download/?wpdmdl=54215",
+      "scope": "main"
+    },
+    {
+      "text": "NM Pesca Reglas e Información",
+      "url": "/download/?wpdmdl=54216",
+      "scope": "main"
+    },
+    {
+      "text": "online",
+      "url": "https://onlinesales.wildlife.state.nm.us/",
+      "scope": "main"
+    },
+    {
+      "text": "license vendors",
+      "url": "/home/contact/license-vendors/",
+      "scope": "main"
+    },
+    {
+      "text": "vendor",
+      "url": "http://wildlife.dgf.nm.gov/home/contact/license-vendors/",
+      "scope": "main"
+    },
+    {
+      "text": "ispa@dgf.nm.gov",
+      "url": "mailto:ispa@dgf.nm.gov",
+      "scope": "main"
+    },
+    {
+      "text": "100%-disabled resident veterans",
+      "url": "/fishing/licenses-permits/discounts-exceptions/",
+      "scope": "main"
+    },
+    {
+      "text": "NMDOW Headquarters in Santa Fe, NM",
+      "url": "/home/contact/location-map/",
+      "scope": "main"
+    },
+    {
+      "text": "Habitat Stamp",
+      "url": "/conservation/public-land-user-stamp/",
+      "scope": "main"
+    },
+    {
+      "text": "Gila Trout",
+      "url": "/fishing/native-new-mexico-fish/gila-trout-recovery-angling/",
+      "scope": "main"
+    },
+    {
+      "text": "license vendors",
+      "url": "/fishing/licenses-permits/fishing-license-vendor-list/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Fishing Licenses & Permits",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Licenses, Stamps and Validations: Online and Over-the-Counter",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Habitat Management & Access Validation",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Habitat Stamp",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Second Rod Validation",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Gila Trout Fishing Permit Free for Select Locations",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "c17b5bdfda08c6edff61ba0d9b327b92c1784f691d23e5847798b209da50074f",
+  "response_snapshot": "evidence/raw/nm/20261220T082506-c17b5bdf.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:25:06Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/nm/20261220T082506-c17b5bdf.json"
+}

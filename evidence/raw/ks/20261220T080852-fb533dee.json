@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "ks",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/kansas",
+  "final_url": "https://www.usa.gov/states/kansas",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Kansas | USAGov Lock Warning",
+  "h1": "Kansas",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Kansas",
+      "url": "https://portal.kansas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Laura Kelly",
+      "url": "https://www.governor.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Kelly",
+      "url": "https://www.governor.ks.gov/contact/contact",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://www.agriculture.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department for Children and Families",
+      "url": "https://www.dcf.ks.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://www.ag.ks.gov/divisions/public-protection/consumer-protection",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://www.doc.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://portal.kansas.gov/government/county-list/",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - District of Kansas",
+      "url": "https://www.justice.gov/usao-ks",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.ksde.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections",
+      "url": "https://sos.ks.gov/elections/elections.html",
+      "scope": "main"
+    },
+    {
+      "text": "Division of Emergency Management",
+      "url": "https://www.kansastag.gov/101/KDEM",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health and Environment",
+      "url": "https://www.kdhe.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://www.ksrevenue.gov/dovindex.html",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.ag.ks.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Kansas",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "fb533dee0e19b1a39086ce08f746cabbb3888c6e85ab9424ddeb248de5c29b6b",
+  "response_snapshot": "evidence/raw/ks/20261220T080852-fb533dee.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:52Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ks/20261220T080852-fb533dee.json"
+}

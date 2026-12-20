@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "ia",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://www.iowaworks.gov/vosnet/default.aspx",
+  "final_url": "https://www.iowaworks.gov/vosnet/default.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "_Incapsula_Resource signature"
+  ],
+  "response_sha256": "2f7b6f2e902a795d01da7b613d7e75b79f648339abfab05d0e8cde2fe1942b2d",
+  "response_snapshot": "evidence/raw/ia/20261220T082254-2f7b6f2e.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:22:54Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "_Incapsula_Resource signature",
+  "capture_id": "evidence/raw/ia/20261220T082254-2f7b6f2e.json"
+}

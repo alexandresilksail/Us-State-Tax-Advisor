@@ -1,0 +1,166 @@
+{
+  "jurisdiction": "me",
+  "category": "tax",
+  "requested_url": "https://apps1.web.maine.gov/online/bmv/rapid-renewal/",
+  "final_url": "https://apps1.web.maine.gov/online/bmv/rapid-renewal/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Rapid Renewal | Vehicle & Trailer Registration Renewal Service",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Skip to step",
+      "url": "#page-step",
+      "scope": "body"
+    },
+    {
+      "text": "Maine.gov",
+      "url": "http://www.maine.gov",
+      "scope": "body"
+    },
+    {
+      "text": "Vehicle & Trailer Renewal",
+      "url": "/online/bmv/rapid-renewal/index.html",
+      "scope": "body"
+    },
+    {
+      "text": "Motor Vehicle Branch Office",
+      "url": "https://www.maine.gov/sos/bmv/locations/index.html",
+      "scope": "body"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "faq-reservation.html",
+      "scope": "body"
+    },
+    {
+      "text": "participating municipalities",
+      "url": "participating.shtml",
+      "scope": "body"
+    },
+    {
+      "text": "technical support",
+      "url": "http://www.maine.gov/portal/contact/contactus.html",
+      "scope": "body"
+    },
+    {
+      "text": "frequently asked questions about vehicles",
+      "url": "faq-vehicles.html",
+      "scope": "body"
+    },
+    {
+      "text": "frequently asked questions about trailers",
+      "url": "faq-trailers.html",
+      "scope": "body"
+    },
+    {
+      "text": "rapidrenewaladmin@informe.org",
+      "url": "mailto:rapidrenewaladmin@informe.org",
+      "scope": "body"
+    },
+    {
+      "text": "Vanity Plate Search & Order",
+      "url": "/online/bmv/vanity/",
+      "scope": "body"
+    },
+    {
+      "text": "Driver's License & ID Card Renewal",
+      "url": "http://www.maine.gov/online/bmv/dlr/",
+      "scope": "body"
+    },
+    {
+      "text": "Replace a Registration",
+      "url": "https://apps1.web.maine.gov/cgi-bin/online/bmv/drrnew/index.pl",
+      "scope": "body"
+    },
+    {
+      "text": "Bureau of Motor Vehicles",
+      "url": "http://www.maine.gov/sos/bmv/",
+      "scope": "body"
+    },
+    {
+      "text": "Site Policies",
+      "url": "http://www.maine.gov/portal/policies/index.html",
+      "scope": "body"
+    },
+    {
+      "text": "Contact Us",
+      "url": "http://www.maine.gov/sos/contact/",
+      "scope": "body"
+    },
+    {
+      "text": "Technical Support",
+      "url": "http://www.maine.gov/portal/contact/contactus.html",
+      "scope": "body"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Maine.gov",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Vehicle & Trailer Renewal",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Who CANNOT use this service",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "What you will need",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Get Help",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Need a Renewal Reminder?",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Related Services",
+      "scope": "body"
+    },
+    {
+      "level": 4,
+      "text": "Credits",
+      "scope": "body"
+    },
+    {
+      "level": 4,
+      "text": "Information",
+      "scope": "body"
+    },
+    {
+      "level": 4,
+      "text": "Support",
+      "scope": "body"
+    },
+    {
+      "level": 4,
+      "text": "Transaction Security",
+      "scope": "body"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "6743be2d861b07cdb1ee492615bdaa41a511d435856cad0c491154ca00814a48",
+  "response_snapshot": "evidence/raw/me/20261220T082916-6743be2d.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:29:16Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/me/20261220T082916-6743be2d.json"
+}

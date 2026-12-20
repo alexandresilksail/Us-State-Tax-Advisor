@@ -1,0 +1,30 @@
+{
+  "jurisdiction": "la",
+  "category": "industry regulator",
+  "requested_url": "https://www.expresslane.org/",
+  "final_url": "https://expresslane.la.gov/",
+  "redirect_chain": [
+    {
+      "from": "https://www.expresslane.org/",
+      "status": 302,
+      "to": "https://expresslane.la.gov/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Louisiana Office of Motor Vehicles",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "8de3507319c66fa06b236840785535fedc75eb8232ef85010ca68ee502f97cc9",
+  "response_snapshot": "evidence/raw/la/20261220T082007-8de35073.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:20:07Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/la/20261220T082007-8de35073.json"
+}

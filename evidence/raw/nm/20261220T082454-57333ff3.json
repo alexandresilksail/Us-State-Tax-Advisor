@@ -1,0 +1,377 @@
+{
+  "jurisdiction": "nm",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://www.dws.state.nm.us/Unemployment",
+  "final_url": "https://www.dws.nm.gov/Unemployment",
+  "redirect_chain": [
+    {
+      "from": "https://www.dws.state.nm.us/Unemployment",
+      "status": 301,
+      "to": "https://www.dws.nm.gov/Unemployment"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "New Mexico Department of Workforce Solutions > Unemployment",
+  "h1": "Unemployment",
+  "meta_description": "The New Mexico Department of Workforce Solutions is a World-Class, market-driven workforce delivery system that prepares New Mexico job seekers to meet current and emerging needs of New Mexico businesses; and insures that every New Mexico citizen who needs a job will have one; and every business who needs an employee will find one with the necessary skills and work readiness to allow New Mexico businesses to compete in a global economy.",
+  "links": [
+    {
+      "text": "Here",
+      "url": "https://www.dws.nm.gov/en-us/Unemployment/Overpayment-on-CARES-Act-Programs",
+      "scope": "body"
+    },
+    {
+      "text": "Unemployment",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment",
+      "scope": "body"
+    },
+    {
+      "text": "Learn More",
+      "url": "https://www.dws.nm.gov/UIQuickFacts",
+      "scope": "body"
+    },
+    {
+      "text": "Learn More",
+      "url": "/Job-Seekers",
+      "scope": "body"
+    },
+    {
+      "text": "Learn More",
+      "url": "https://www.dws.nm.gov/correspondence",
+      "scope": "body"
+    },
+    {
+      "text": "1-877-664-6984",
+      "url": "tel:18776646984",
+      "scope": "body"
+    },
+    {
+      "text": "New Mexico Workforce Connection website",
+      "url": "https://www.jobs.dws.nm.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Learn more about filing and certifying for unemployment benefits online",
+      "url": "https://www.dws.nm.gov/NMJobs",
+      "scope": "body"
+    },
+    {
+      "text": "www.jobs.dws.nm.gov",
+      "url": "http://www.jobs.dws.nm.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "America's Job Center New Mexico",
+      "url": "/Officelocations",
+      "scope": "body"
+    },
+    {
+      "text": "What you should know about UI",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment/10-Things-You-Should-Know-About-Filing-Your-UI-Claim",
+      "scope": "body"
+    },
+    {
+      "text": "UI Tax & Claims Info",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment/UI-Tax-Claims-Info",
+      "scope": "body"
+    },
+    {
+      "text": "How Do I...",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment/Unemployment-for-an-Individual/How-Do-I",
+      "scope": "body"
+    },
+    {
+      "text": "Work Search Requirement Information",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment/Unemployment-for-an-Individual/Work-Search-Requirement-Information",
+      "scope": "body"
+    },
+    {
+      "text": "Treasury Offset Program (TOP)",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment/Treasury-Offset-Program-TOP",
+      "scope": "body"
+    },
+    {
+      "text": "Unemployment Tax Forms (1099)",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment/Unemployment-for-an-Individual/Unemployment-Tax-Forms-1099",
+      "scope": "body"
+    },
+    {
+      "text": "Appeal Hearing Information",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment/Appeal-Hearing-Information",
+      "scope": "body"
+    },
+    {
+      "text": "Overpayment on CARES Act Programs",
+      "url": "https://www.dws.nm.gov/en-us/Unemployment/Overpayment-on-CARES-Act-Programs",
+      "scope": "body"
+    },
+    {
+      "text": "Unemployment Records Release Information",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment/Unemployment-Records-Release-Information",
+      "scope": "body"
+    },
+    {
+      "text": "Unemployment Insurance Practice Manual",
+      "url": "/LinkClick.aspx?fileticket=dK8Tew-6fCQ%3d&tabid=239&portalid=0&language=en-US",
+      "scope": "body"
+    },
+    {
+      "text": "NM UI Statutes and Regulations",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment/NM-UI-Statutes-and-Regulations",
+      "scope": "body"
+    },
+    {
+      "text": "Apply for Benefits",
+      "url": "/MyWorkforceConnection",
+      "scope": "body"
+    },
+    {
+      "text": "Weekly Certification",
+      "url": "/MyWorkforceConnection",
+      "scope": "body"
+    },
+    {
+      "text": "UI Benefit Payment Options",
+      "url": "/UI-Benefit-Payment-Options",
+      "scope": "body"
+    },
+    {
+      "text": "Disaster Unemployment Assistance",
+      "url": "https://www.dws.nm.gov/DUA",
+      "scope": "body"
+    },
+    {
+      "text": "Job Scam Warning",
+      "url": "/Job-Scam-Warning",
+      "scope": "body"
+    },
+    {
+      "text": "Fraud Alert - PDF",
+      "url": "/Portals/0/DM/UI/USDOL_Fraud_Warning.pdf",
+      "scope": "body"
+    },
+    {
+      "text": "Alerta de Fraude - PDF",
+      "url": "/Portals/0/DM/UI/USDOL_Alerta_de_Fraude.pdf",
+      "scope": "body"
+    },
+    {
+      "text": "Work Search Log",
+      "url": "/LinkClick.aspx?fileticket=PlMXeHNDKQE%3d&tabid=226&portalid=0&language=en-US",
+      "scope": "body"
+    },
+    {
+      "text": "(Español)",
+      "url": "/LinkClick.aspx?fileticket=4ZWXNSxVoxU%3d&tabid=227&portalid=0&language=en-US",
+      "scope": "body"
+    },
+    {
+      "text": "Alternative Assistance",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment/Unemployment-for-an-Individual/Alternative-Assistance",
+      "scope": "body"
+    },
+    {
+      "text": "What Your Unemployment Insurance Letters Mean",
+      "url": "https://www.dws.nm.gov/correspondence",
+      "scope": "body"
+    },
+    {
+      "text": "UI Program Overview",
+      "url": "/LinkClick.aspx?fileticket=G_I81NvtyAo%3d&tabid=235&portalid=0&language=en-US",
+      "scope": "body"
+    },
+    {
+      "text": "(Español)",
+      "url": "/LinkClick.aspx?fileticket=nmqoxbGd1nc%3d&tabid=236&portalid=0&language=en-US",
+      "scope": "body"
+    },
+    {
+      "text": "UI Handbook",
+      "url": "/LinkClick.aspx?fileticket=kOvSZNsywwU%3d&tabid=233&portalid=0&language=en-US",
+      "scope": "body"
+    },
+    {
+      "text": "(Español)",
+      "url": "/LinkClick.aspx?fileticket=23NVMmaELP0%3d&tabid=234&portalid=0&language=en-US",
+      "scope": "body"
+    },
+    {
+      "text": "UI Quick Facts",
+      "url": "/LinkClick.aspx?fileticket=6ii3m-SoUHE%3d&tabid=237&portalid=0&language=en-US",
+      "scope": "body"
+    },
+    {
+      "text": "(Español)",
+      "url": "/LinkClick.aspx?fileticket=U5iONwnYh3M%3d&tabid=238&portalid=0&language=en-US",
+      "scope": "body"
+    },
+    {
+      "text": "employer tax rates",
+      "url": "/UI-Tax-Information",
+      "scope": "body"
+    },
+    {
+      "text": "Informational Videos",
+      "url": "https://www.dws.nm.gov/en-us/Unemployment-Insurance/UI-Information/What-You-Should-Know-About-UI/UI-Taxes",
+      "scope": "body"
+    },
+    {
+      "text": "UI Tax & Claims System",
+      "url": "https://ui.dws.nm.gov/Employer/Core/Login.ASPX",
+      "scope": "body"
+    },
+    {
+      "text": "UI Employer Handbook",
+      "url": "https://www.dws.nm.gov/LinkClick.aspx?fileticket=LArJDEtT6Rk%3d&tabid=290&portalid=0&language=en-US",
+      "scope": "body"
+    },
+    {
+      "text": "Unemployment Insurance Tax Information",
+      "url": "/UI-Tax-Information",
+      "scope": "body"
+    },
+    {
+      "text": "What You Should Know About UI",
+      "url": "http://www.dws.nm.gov/en-us/Unemployment/10-Things-You-Should-Know-About-Filing-Your-UI-Claim",
+      "scope": "body"
+    },
+    {
+      "text": "Employer Industry Rates",
+      "url": "https://www.dws.nm.gov/Unemployment/Unemployment-for-a-Business/Unemployment-Insurance-Tax-Information/How-UI-Tax-Rates-Are-Calculated",
+      "scope": "body"
+    },
+    {
+      "text": "Info About 2019 Employer Tax Rates",
+      "url": "https://www.dws.nm.gov/Portals/0/DM/UI/Employer_Rate_Flyer11192018.pdf",
+      "scope": "body"
+    },
+    {
+      "text": "Treasury Offset Program (TOP)",
+      "url": "/Unemployment/Treasury-Offset-Program-TOP",
+      "scope": "body"
+    },
+    {
+      "text": "Appeal Hearing Information",
+      "url": "/Unemployment/Appeal-Hearing-Information",
+      "scope": "body"
+    },
+    {
+      "text": "Unemployment Records Release Information",
+      "url": "/Unemployment/Appeal-Hearing-Information",
+      "scope": "body"
+    },
+    {
+      "text": "New Mexico Unemployment Insurance Statutes and Regulations",
+      "url": "/Unemployment/NM-UI-Statutes-and-Regulations",
+      "scope": "body"
+    },
+    {
+      "text": "Unemployment Forms",
+      "url": "/Unemployment/Unemployment-for-a-Business/Unemployment-Forms",
+      "scope": "body"
+    },
+    {
+      "text": "(Español)",
+      "url": "https://nmdws-cms-t-vip/LinkClick.aspx?fileticket=nmqoxbGd1nc%3d&tabid=236&portalid=0&language=en-US",
+      "scope": "body"
+    },
+    {
+      "text": "Unemployment Insurance Practice Manual",
+      "url": "/Portals/0/DM/UI/PracticeManual/UI_Practice_Manual_2016_0401.pdf?ver=2016-04-01-103012-000",
+      "scope": "body"
+    },
+    {
+      "text": "Information about Misclassification",
+      "url": "/en-us/Misclassification",
+      "scope": "body"
+    },
+    {
+      "text": "UI Handbook",
+      "url": "https://www.dws.nm.gov/Portals/0/NM_UI_Employer_Handbook.pdf?ver=2019-08-02-170353-330",
+      "scope": "body"
+    },
+    {
+      "text": "Contact us",
+      "url": "https://nmdws-cms-t-vip/Contact",
+      "scope": "body"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Please note:",
+      "scope": "body"
+    },
+    {
+      "level": 1,
+      "text": "Unemployment",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Unemployment Information for an Individual",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Unemployment Information for Businesses",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Applications Developer?",
+      "scope": "body"
+    },
+    {
+      "level": 4,
+      "text": "Develop, create, and modify general computer applications software or specialized utility programs. Analyze user needs and develop software solutions. Design software or customize software for client use with the aim of optimizing operational efficiency.",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Plumber?",
+      "scope": "body"
+    },
+    {
+      "level": 4,
+      "text": "Assemble, install, alter, and repair pipelines or pipe systems that carry water, steam, air, or other liquids or gases. May install heating and cooling equipment and mechanical control systems.",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Ironworker?",
+      "scope": "body"
+    },
+    {
+      "level": 4,
+      "text": "Raise, place, and unite iron or steel girders, columns, and other structural members to form completed structures or structural frameworks. May erect metal storage tanks and assemble prefabricated metal buildings.",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Electrician?",
+      "scope": "body"
+    },
+    {
+      "level": 4,
+      "text": "Perform preliminary work with the material and tools of the trade; residential and commercial rough wiring and finish work including the installation of various kinds of wires, cables, and conduits per the National Electrical Code; industrial lighting and service installation; motors controls and installation including emergency generators, relays, and timing devices.",
+      "scope": "body"
+    },
+    {
+      "level": 4,
+      "text": "Can't find what you're looking for?",
+      "scope": "body"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "57333ff30f950038f6dd1d3a700a1aaef37f767ac4b4a8c624da940d4f228572",
+  "response_snapshot": "evidence/raw/nm/20261220T082454-57333ff3.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:24:54Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/nm/20261220T082454-57333ff3.json"
+}

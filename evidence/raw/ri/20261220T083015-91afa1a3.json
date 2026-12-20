@@ -1,0 +1,171 @@
+{
+  "jurisdiction": "ri",
+  "category": "business filing",
+  "requested_url": "https://www.sos.ri.gov/divisions/business-services/ri-business",
+  "final_url": "https://www.sos.ri.gov/divisions/business-services/ri-business",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "RI Business - Rhode Island - Gregg M. Amore",
+  "h1": "RI Department of State",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Business Services",
+      "url": "/divisions/business-services",
+      "scope": "nav"
+    },
+    {
+      "text": "Elections and Voting",
+      "url": "https://vote.sos.ri.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Open Government",
+      "url": "/divisions/open-government-center",
+      "scope": "nav"
+    },
+    {
+      "text": "Civics and Education",
+      "url": "/divisions/civics-and-education",
+      "scope": "nav"
+    },
+    {
+      "text": "News and Highlights",
+      "url": "/news-and-events",
+      "scope": "nav"
+    },
+    {
+      "text": "Notary / Apostilles",
+      "url": "/Divisions/NotaryPublic/NotaryJPApostille",
+      "scope": "nav"
+    },
+    {
+      "text": "State Archives",
+      "url": "/divisions/state-archives",
+      "scope": "nav"
+    },
+    {
+      "text": "Rules and Regulations",
+      "url": "/divisions/open-government-center/rules-and-regulations",
+      "scope": "nav"
+    },
+    {
+      "text": "State Library",
+      "url": "/divisions/civics-and-education/state-library",
+      "scope": "nav"
+    },
+    {
+      "text": "Frequent Filers",
+      "url": "/divisions/frequent-filers",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://forms.sos.ri.gov/Contactus",
+      "scope": "nav"
+    },
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "RI Business",
+      "url": "/divisions/business-services/ri-business",
+      "scope": "nav"
+    },
+    {
+      "text": "Foreign Businesses",
+      "url": "/divisions/business-services/foreign-business",
+      "scope": "main"
+    },
+    {
+      "text": "Rhode Island Trade Names",
+      "url": "/divisions/business-services/ri-trade-names",
+      "scope": "main"
+    },
+    {
+      "text": "Leer en español",
+      "url": "/divisions/business-services/información-para-los-negocios-de-rhode-island",
+      "scope": "main"
+    },
+    {
+      "text": "interactive RI Business Assistant tool",
+      "url": "/divisions/business-services/business-assistant",
+      "scope": "main"
+    },
+    {
+      "text": "Plan",
+      "url": "/divisions/business-services/business-basics",
+      "scope": "main"
+    },
+    {
+      "text": "Start",
+      "url": "/divisions/business-services/ri-business/start-your-rhode-island-business",
+      "scope": "main"
+    },
+    {
+      "text": "Maintain & Update",
+      "url": "/divisions/business-services/ri-business/maintain-your-business",
+      "scope": "main"
+    },
+    {
+      "text": "Close",
+      "url": "/divisions/business-services/ri-business/close-your-rhode-island-business",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "RI Department of State",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Information for Incorporated Rhode Island Businesses",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "This information is intended for those looking to incorporate a Rhode Island business or keep their existing incorporated business in good standing. Out of state businesses should refer to our resources for Foreign Businesses page. Those looking to register a Trade Name or “DBA” should refer to our resources for Rhode Island Trade Names . Leer en español",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Would a checklist help?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Plan",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Start",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Maintain & Update",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Close",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "91afa1a329a51fb26948c5dd773fea7244c8a29bcadd2282ba3974bd15a1f9d0",
+  "response_snapshot": "evidence/raw/ri/20261220T083015-91afa1a3.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:30:15Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ri/20261220T083015-91afa1a3.json"
+}

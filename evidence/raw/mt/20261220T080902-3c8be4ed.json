@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "mt",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/montana",
+  "final_url": "https://www.usa.gov/states/montana",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Montana | USAGov Lock Warning",
+  "h1": "Montana",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana",
+      "url": "https://mt.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Greg Gianforte",
+      "url": "https://governor.mt.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Gianforte",
+      "url": "https://governor.mt.gov/Contact/",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://agr.mt.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Child and Family Services",
+      "url": "https://dphhs.mt.gov/familysupports",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Consumer Protection",
+      "url": "https://dojmt.gov/office-of-consumer-protection/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://cor.mt.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.mtcounties.org/counties/contact-a-county/",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - District of Montana",
+      "url": "https://www.justice.gov/usao-mt",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Public Instruction",
+      "url": "https://opi.mt.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections and Voter Services",
+      "url": "https://sosmt.gov/elections/",
+      "scope": "main"
+    },
+    {
+      "text": "Disaster and Emergency Services",
+      "url": "https://des.mt.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Public Health",
+      "url": "https://dphhs.mt.gov/publichealthinthe406",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://mvdmt.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Attorney General",
+      "url": "https://dojmt.gov/attorney-generals-office/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Montana",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "3c8be4edd7b00cee8e75da43d27c02c7fdb387d1c3fca73c72d4c78208c2fae2",
+  "response_snapshot": "evidence/raw/mt/20261220T080902-3c8be4ed.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:02Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mt/20261220T080902-3c8be4ed.json"
+}

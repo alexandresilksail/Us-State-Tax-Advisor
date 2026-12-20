@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "ak",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/alaska",
+  "final_url": "https://www.usa.gov/states/alaska",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Alaska | USAGov Lock Warning",
+  "h1": "Alaska",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Alaska homepage",
+      "url": "https://alaska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Mike Dunleavy",
+      "url": "https://gov.alaska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Dunleavy",
+      "url": "https://gov.alaska.gov/contact/",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Natural Resources - Division of Agriculture",
+      "url": "https://dnr.alaska.gov/ag/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Family and Community Services",
+      "url": "https://dfcs.alaska.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection Unit",
+      "url": "https://www.law.alaska.gov/department/civil/consumer/cpindex.html",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://doc.alaska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Alaska communities",
+      "url": "https://alaska.gov/communit.html",
+      "scope": "main"
+    },
+    {
+      "text": "District Attorneys",
+      "url": "https://www.law.alaska.gov/department/about.html#dao",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education and Early Development",
+      "url": "https://education.alaska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Division of Elections",
+      "url": "https://www.elections.alaska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Division of Homeland Security and Emergency Management",
+      "url": "https://ready.alaska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://health.alaska.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Division of Motor Vehicles",
+      "url": "https://dmv.alaska.gov/home/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Law",
+      "url": "https://law.alaska.gov/department/about.html",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Alaska",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "699099530f2f48c1971e026b705f991726cd13e91787fc7ee8de9208c3d4d69f",
+  "response_snapshot": "evidence/raw/ak/20261220T080914-69909953.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:14Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ak/20261220T080914-69909953.json"
+}

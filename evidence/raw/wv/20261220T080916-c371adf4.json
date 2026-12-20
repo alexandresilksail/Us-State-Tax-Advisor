@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "wv",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/west-virginia",
+  "final_url": "https://www.usa.gov/states/west-virginia",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "West Virginia | USAGov Lock Warning",
+  "h1": "West Virginia",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "West Virginia",
+      "url": "https://www.wv.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Patrick Morrisey",
+      "url": "https://governor.wv.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Morrisey",
+      "url": "https://wv.accessgov.com/governor/Forms/Page/submitcomment-governor/contact-governor/0",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://agriculture.wv.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Social Services",
+      "url": "https://dhhr.wv.gov/POS/Pages/AllProgams.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://ago.wv.gov/consumerprotection/pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Division of Corrections and Rehabilitation",
+      "url": "https://dcr.wv.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.wv.gov/local/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Prosecuting Attorneys Institute",
+      "url": "https://pai.wv.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://wvde.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections Division",
+      "url": "https://sos.wv.gov/elections/pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management",
+      "url": "https://emd.wv.gov/Pages/default.aspx#",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health and Human Resources",
+      "url": "https://dhhr.wv.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://transportation.wv.gov/dmv/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://ago.wv.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "West Virginia",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "c371adf4e91fa1c4f43b9bc8d0164f1b45ff28634c3f304446a520efc2b026e0",
+  "response_snapshot": "evidence/raw/wv/20261220T080916-c371adf4.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:16Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/wv/20261220T080916-c371adf4.json"
+}

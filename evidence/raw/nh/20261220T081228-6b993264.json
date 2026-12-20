@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "nh",
+  "category": "business portal",
+  "requested_url": "https://www.nh.gov/index.htm",
+  "final_url": "https://www.nh.gov/index.htm",
+  "redirect_chain": [],
+  "http_status": 403,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "HTTP 403"
+  ],
+  "response_sha256": "6b9932647e1d162e128ddbb9518e02841256d44282849a55a9a2759fffb397db",
+  "response_snapshot": "evidence/raw/nh/20261220T081228-6b993264.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:12:28Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt unrestricted (HTTP 403)",
+  "tls_retry": "not-needed",
+  "error": "HTTP 403",
+  "capture_id": "evidence/raw/nh/20261220T081228-6b993264.json"
+}

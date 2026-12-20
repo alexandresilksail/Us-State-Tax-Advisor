@@ -1,0 +1,96 @@
+{
+  "jurisdiction": "al",
+  "category": "business portal",
+  "requested_url": "https://www.alabama.gov/",
+  "final_url": "https://www.alabama.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Alabama.gov | The Official Website of the State of Alabama",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Contact Us",
+      "url": "https://inform.alabama.gov/agencies",
+      "scope": "main"
+    },
+    {
+      "text": "eGovernment",
+      "url": "http://www.egov.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor",
+      "url": "http://governor.alabama.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Alabama.Travel",
+      "url": "http://alabama.travel/",
+      "scope": "main"
+    },
+    {
+      "text": "Alapark",
+      "url": "http://www.alapark.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Made In Alabama",
+      "url": "http://madeinalabama.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Outdoor Alabama",
+      "url": "http://outdooralabama.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Attorney General",
+      "url": "https://www.alabamaag.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "House of Representatives",
+      "url": "http://www.legislature.state.al.us/aliswww/ISD/Splash_House.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Legislative Calendar",
+      "url": "http://alisondb.legislature.state.al.us/alison/SESSReportsList.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Legislature Web Site",
+      "url": "http://www.legislature.state.al.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Senate",
+      "url": "http://www.legislature.state.al.us/aliswww/ISD/Splash_Senate.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Treasurer",
+      "url": "http://treasury.alabama.gov/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Awards",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "a12331501f8dfec07b00a0b398b9a92032a6a3fce3474586337ae3cd63f8a2d9",
+  "response_snapshot": "evidence/raw/al/20261220T081512-a1233150.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:15:12Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/al/20261220T081512-a1233150.json"
+}

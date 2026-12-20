@@ -1,0 +1,111 @@
+{
+  "jurisdiction": "la",
+  "category": "business portal",
+  "requested_url": "https://www.louisiana.gov/",
+  "final_url": "https://www.louisiana.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Louisiana.gov - The official website of Louisiana",
+  "h1": "",
+  "meta_description": "Louisiana’s state government website provides a gateway to services provided by the executive, legislative and judicial branches.",
+  "links": [
+    {
+      "text": "Online Services",
+      "url": "/online-services/",
+      "scope": "nav"
+    },
+    {
+      "text": "Jobs",
+      "url": "/jobs/",
+      "scope": "nav"
+    },
+    {
+      "text": "Government",
+      "url": "/government/",
+      "scope": "nav"
+    },
+    {
+      "text": "Business",
+      "url": "/business/",
+      "scope": "nav"
+    },
+    {
+      "text": "Visit",
+      "url": "/visit/",
+      "scope": "nav"
+    },
+    {
+      "text": "Drivers Licenses",
+      "url": "https://www.expresslane.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Demographics & Geography",
+      "url": "/demographics-and-geography/",
+      "scope": "main"
+    },
+    {
+      "text": "Hunting and Fishing",
+      "url": "http://www.wlf.louisiana.gov/licenses-and-permits",
+      "scope": "main"
+    },
+    {
+      "text": "Unclaimed Property",
+      "url": "https://louisiana.findyourunclaimedproperty.com/",
+      "scope": "main"
+    },
+    {
+      "text": "State Agency Directory",
+      "url": "/government/agency-directory/",
+      "scope": "main"
+    },
+    {
+      "text": "Local Louisiana Discover more about each of Louisiana's 64 parishes, including statistics, local contact information, and organization.",
+      "url": "/local-louisiana/",
+      "scope": "main"
+    },
+    {
+      "text": "For State Employees Access resources and helpful information regarding your employment with Louisiana state government.",
+      "url": "/for-state-employees/",
+      "scope": "main"
+    },
+    {
+      "text": "Organizational Chart Understand the hierarchy of Louisiana's government with the help of visual models.",
+      "url": "/government/executive-branch-cabinet/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 4,
+      "text": "Drivers Licenses",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Demographics & Geography",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Hunting and Fishing",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Unclaimed Property",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "63163b1b665342d2294a9cdb8c6c62af320970cae5f534d7cdebc0da084201df",
+  "response_snapshot": "evidence/raw/la/20261220T081040-63163b1b.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:10:40Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/la/20261220T081040-63163b1b.json"
+}

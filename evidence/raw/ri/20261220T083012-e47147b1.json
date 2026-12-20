@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "ri",
+  "category": "business filing",
+  "requested_url": "https://www.ri.gov/taxation/BAR/",
+  "final_url": "https://www.ri.gov/taxation/BAR/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Business Registration",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Tax Portal",
+      "url": "https://taxportal.ri.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Click here to view and print a blank copy of this form in PDF format",
+      "url": "/taxation/BAR/assets/BAR_2024-0f89117d70c65f7907130a612bf59768ff6b0e0a0e5048832053717a51e6b4fb.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Adobe Reader",
+      "url": "https://get.adobe.com/reader/",
+      "scope": "main"
+    },
+    {
+      "text": "Begin",
+      "url": "/taxation/BAR/users/sign_in",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Welcome to the RI Division of Taxation Combined Online Registration Service",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "IMPORTANT NOTICE:",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "e47147b157935fcdc92d5d55e6774419d67eed4a1ba43f3bab72289e4d2b83ea",
+  "response_snapshot": "evidence/raw/ri/20261220T083012-e47147b1.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:30:12Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ri/20261220T083012-e47147b1.json"
+}

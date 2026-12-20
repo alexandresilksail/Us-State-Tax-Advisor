@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "hi",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/hawaii",
+  "final_url": "https://www.usa.gov/states/hawaii",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Hawaii | USAGov Lock Warning",
+  "h1": "Hawaii",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Hawaii",
+      "url": "https://portal.ehawaii.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Josh Green",
+      "url": "https://governor.hawaii.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Green",
+      "url": "https://governor.hawaii.gov/contact-us/contact-the-governor/",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://hdoa.hawaii.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Human Services",
+      "url": "https://humanservices.hawaii.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Consumer Protection",
+      "url": "https://cca.hawaii.gov/ocp/",
+      "scope": "main"
+    },
+    {
+      "text": "Corrections Division",
+      "url": "https://dcr.hawaii.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://portal.ehawaii.gov/government/county-governments/",
+      "scope": "main"
+    },
+    {
+      "text": "District Attorneys",
+      "url": "https://www.courts.state.hi.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.hawaiipublicschools.org/Pages/Home.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Elections",
+      "url": "https://elections.hawaii.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management Agency",
+      "url": "https://dod.hawaii.gov/hiema/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://health.hawaii.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://hidot.hawaii.gov/driverslicense/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://ag.hawaii.gov/contact-us/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Hawaii",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "31952e8ea3ebb24ecb4a339865062cf28766dc52a296756e72a85f39f345c309",
+  "response_snapshot": "evidence/raw/hi/20261220T080912-31952e8e.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:12Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/hi/20261220T080912-31952e8e.json"
+}

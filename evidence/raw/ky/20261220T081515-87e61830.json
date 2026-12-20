@@ -1,0 +1,146 @@
+{
+  "jurisdiction": "ky",
+  "category": "business portal",
+  "requested_url": "https://www.kentucky.gov/Pages/home.aspx",
+  "final_url": "https://www.kentucky.gov/Pages/home.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Welcome",
+  "h1": "Welcome",
+  "meta_description": "Kentucky.gov is the official website of the Commonwealth of Kentucky",
+  "links": [
+    {
+      "text": "Flood Resources Find Flood Information & Resources",
+      "url": "https://governor.ky.gov/flood-resources",
+      "scope": "main"
+    },
+    {
+      "text": "Tornado Resources Find Tornado Information & Resources",
+      "url": "https://governor.ky.gov/tornadoresources",
+      "scope": "main"
+    },
+    {
+      "text": "Our Economy’s on Fire Find out all the great reasons to do business in Kentucky",
+      "url": "https://ced.ky.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "National Human Trafficking Hotline Get Help. Report a Tip. Request Services.",
+      "url": "http://humantraffickinghotline.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Looking for a government agency? Search our listing.",
+      "url": "/government/Pages/agency.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Andy Beshear Governor",
+      "url": "/government/Pages/AgencyProfile.aspx?Title=Governor",
+      "scope": "main"
+    },
+    {
+      "text": "Want local information? Find your county here.",
+      "url": "/government/Pages/local.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "View All Services",
+      "url": "/Services/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "News and Updates",
+      "url": "/Pages/news.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Jacqueline Coleman Lieutenant ​​Governor",
+      "url": "/government/Pages/AgencyProfile.aspx?Title=Lieutenant+Governor",
+      "scope": "main"
+    },
+    {
+      "text": "Michael Adams Secretary of State",
+      "url": "/government/Pages/AgencyProfile.aspx?Title=Secretary+of+State",
+      "scope": "main"
+    },
+    {
+      "text": "Russell Coleman Attorney General",
+      "url": "/government/Pages/AgencyProfile.aspx?Title=Kentucky+Attorney+General",
+      "scope": "main"
+    },
+    {
+      "text": "Allison Ball State Auditor",
+      "url": "/government/Pages/AgencyProfile.aspx?Title=Auditor+of+Public+Accounts",
+      "scope": "main"
+    },
+    {
+      "text": "Mark Metcalf Treasurer",
+      "url": "/government/Pages/AgencyProfile.aspx?Title=Kentucky+State+Treasury",
+      "scope": "main"
+    },
+    {
+      "text": "Jonathan Shell Agriculture Commissioner",
+      "url": "/government/Pages/AgencyProfile.aspx?Title=Kentucky+Department+of+Agriculture",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Welcome",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "​​​​​​​​Featured ​Ite​ms",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Flood Resources",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Tornado Resources",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Our Economy’s on Fire",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "National Human Trafficking Hotline",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Trending ​Services​",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "​Today in Kentucky",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Elected ​Officials",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "87e6183022c97ea76034812abf0e0d1e3cb7edd7c27b246a60a01d9e60d17050",
+  "response_snapshot": "evidence/raw/ky/20261220T081515-87e61830.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:15:15Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ky/20261220T081515-87e61830.json"
+}

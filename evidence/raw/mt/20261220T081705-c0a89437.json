@@ -1,0 +1,516 @@
+{
+  "jurisdiction": "mt",
+  "category": "business portal",
+  "requested_url": "https://mt.gov/",
+  "final_url": "https://mt.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "MT.gov - Official State Website",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Employment",
+      "url": "employment.html",
+      "scope": "nav"
+    },
+    {
+      "text": "State Careers",
+      "url": "https://statecareers.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Job Seeker Resources",
+      "url": "https://dli.mt.gov/job-seeker/",
+      "scope": "nav"
+    },
+    {
+      "text": "Information And Resources",
+      "url": "https://wsd.dli.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Job Service Resources",
+      "url": "https://www.unemployment.gov/entry?state=MT",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana State Job Listings Search listings of current state job openings and apply online!",
+      "url": "https://statecareers.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Residents",
+      "url": "residents/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Interact With Your State Government",
+      "url": "https://my.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Employment Opportunities",
+      "url": "https://statecareers.mt.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Find And Share Your Favorite Places",
+      "url": "https://www.getlostmt.com",
+      "scope": "nav"
+    },
+    {
+      "text": "Voter Information",
+      "url": "https://sosmt.gov/elections/voter-file/",
+      "scope": "nav"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://dojmt.gov/office-of-consumer-protection/",
+      "scope": "nav"
+    },
+    {
+      "text": "Information Security",
+      "url": "https://doa.mt.gov/SITSD/cybersecurity",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Newspapers",
+      "url": "residents/state_newspapers.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana TV Stations",
+      "url": "https://en.wikipedia.org/wiki/List_of_television_stations_in_Montana",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Radio Stations",
+      "url": "https://en.wikipedia.org/wiki/List_of_radio_stations_in_Montana",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Magazines",
+      "url": "https://www.w3newspapers.com/usa/montana-magazines",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Newsroom",
+      "url": "https://news.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Association Of Realtors",
+      "url": "https://www.montanarealtors.org",
+      "scope": "nav"
+    },
+    {
+      "text": "Homeownership Programs",
+      "url": "https://housing.mt.gov/Homeownership/",
+      "scope": "nav"
+    },
+    {
+      "text": "Driver Services",
+      "url": "https://mvdmt.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Income Tax Information",
+      "url": "https://mtrevenue.gov/taxes/",
+      "scope": "nav"
+    },
+    {
+      "text": "Census Information",
+      "url": "https://ceic.mt.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Cadastral Mapping Application Find Montana land information on public and private property.",
+      "url": "//svc.mt.gov/msl/mtcadastral/",
+      "scope": "nav"
+    },
+    {
+      "text": "Business",
+      "url": "business/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana's Business Portal",
+      "url": "https://business.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Small Business Development Center",
+      "url": "https://sbdc.mt.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Secretary Of State Business Services",
+      "url": "https://sosmt.gov/business/",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana World Trade Center",
+      "url": "https://www.mwtc.org",
+      "scope": "nav"
+    },
+    {
+      "text": "Workforce Services Division",
+      "url": "https://wsd.dli.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "U.S. Small Business Administration",
+      "url": "https://www.sba.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "U.S. Bureau Of Labor Statistics For Montana",
+      "url": "https://stats.bls.gov/eag/eag.mt.htm",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Grant And Loan Portal",
+      "url": "https://fundingmt.org/",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Online Services",
+      "url": "https://my.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Onestop Vendor Information",
+      "url": "https://vendor.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Business Tax Information",
+      "url": "https://revenue.mt.gov/taxes/#businessTaxes",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Office Of Tourism And Business Development",
+      "url": "https://marketmt.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Film Office",
+      "url": "https://www.montanafilm.com",
+      "scope": "nav"
+    },
+    {
+      "text": "Made In Montana",
+      "url": "https://www.madeinmontanausa.com",
+      "scope": "nav"
+    },
+    {
+      "text": "Online Services",
+      "url": "https://my.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Government",
+      "url": "government.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Agency Websites",
+      "url": "govt/agencylisting.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Employee Access",
+      "url": "employee/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Code Annotated (MCA)",
+      "url": "https://archive.legmt.gov/bills/mca/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Administrative Rules Of Montana (ARM)",
+      "url": "https://rules.mt.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Capitol Complex Map",
+      "url": "govt/capitolcomplexmap.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Executive Orders",
+      "url": "https://gov.mt.gov/Documents/GovernorsOffice/executiveorders/",
+      "scope": "nav"
+    },
+    {
+      "text": "Agency Telephone Listings",
+      "url": "https://directory.mt.gov/govt/state-dir/agency/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Telephone Numbers By City",
+      "url": "https://directory.mt.gov/govt/state-dir/city/",
+      "scope": "nav"
+    },
+    {
+      "text": "Toll-Free Telephone Numbers",
+      "url": "https://directory.mt.gov/govt/state-dir/tollfree",
+      "scope": "nav"
+    },
+    {
+      "text": "State Employee Directory Search",
+      "url": "https://svc.mt.gov/doa/pubdir/",
+      "scope": "nav"
+    },
+    {
+      "text": "Social Media Index",
+      "url": "SocialMedia.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Ecalendar",
+      "url": "https://app.mt.gov/cal/html/event/statewide?viewtype=2",
+      "scope": "nav"
+    },
+    {
+      "text": "Statewide Elected Officials",
+      "url": "govt/elected_officials.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Political Parties",
+      "url": "https://sosmt.gov/elections/parties/",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Constitution",
+      "url": "https://archive.legmt.gov/bills/mca/title_0000/chapters_index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Supreme Court Opinions",
+      "url": "https://supremecourtdocket.mt.gov/search",
+      "scope": "nav"
+    },
+    {
+      "text": "Attorney General Opinions",
+      "url": "https://dojmt.gov/attorney-generals-office/attorney-general-opinions/",
+      "scope": "nav"
+    },
+    {
+      "text": "Former Governors",
+      "url": "https://formergovernors.mt.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "eCalendar View the calendar for state government events.",
+      "url": "https://app.mt.gov/cal/html/event/statewide?viewtype=2",
+      "scope": "nav"
+    },
+    {
+      "text": "Visiting",
+      "url": "visiting.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Official State Travel Site",
+      "url": "https://www.visitmt.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Parks",
+      "url": "https://stateparks.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "National Parks",
+      "url": "https://www.nps.gov/state/mt/index.htm?program=parks",
+      "scope": "nav"
+    },
+    {
+      "text": "Hunting And Fishing",
+      "url": "https://fwp.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Recreation",
+      "url": "https://fwp.mt.gov/recreation",
+      "scope": "nav"
+    },
+    {
+      "text": "On The Lewis And Clark Trail",
+      "url": "https://www.visitmt.com/things-to-do/history/lewis-and-clark-trail.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Maps",
+      "url": "https://mdt.mt.gov/publications/maps.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Road Conditions",
+      "url": "https://mdt.mt.gov/travinfo/",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Historical Society",
+      "url": "https://mhs.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Heritage Commission",
+      "url": "https://montanaheritagecommission.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Winter Recreation",
+      "url": "https://www.visitmt.com/things-to-do/winter-activities",
+      "scope": "nav"
+    },
+    {
+      "text": "Visit Montana Montana represents the wild, the untamed, the natural. See what Montana has to offer.",
+      "url": "https://www.visitmt.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "About Montana",
+      "url": "about_montana.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Kids Site",
+      "url": "https://montanakids.com",
+      "scope": "nav"
+    },
+    {
+      "text": "Census & Economic Information Center",
+      "url": "https://ceic.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Library Directory",
+      "url": "https://mslservices.mt.gov/aspen/",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Legislature Facts And Statistics",
+      "url": "https://www.legmt.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Visit Montana",
+      "url": "https://www.visitmt.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "Education",
+      "url": "education.html",
+      "scope": "nav"
+    },
+    {
+      "text": "K – 12 Education",
+      "url": "https://www.opi.mt.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana University System",
+      "url": "https://applymontana.mus.edu/colleges/choosing-a-college/explore-all-colleges/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana School For The Deaf & Blind",
+      "url": "https://www.msdbmustangs.org/",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Digital Academy",
+      "url": "https://montanadigitalacademy.org",
+      "scope": "nav"
+    },
+    {
+      "text": "Early Childhood Services Bureau",
+      "url": "https://dphhs.mt.gov/ecfsd/childcare/",
+      "scope": "nav"
+    },
+    {
+      "text": "Board Of Public Education",
+      "url": "https://bpe.mt.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Board Of Regents",
+      "url": "https://mus.edu/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Commissioner Of Higher Education",
+      "url": "https://mus.edu/che/",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana State Library",
+      "url": "https://msl.mt.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Historical Society Research Center",
+      "url": "https://mhs.mt.gov/research/",
+      "scope": "nav"
+    },
+    {
+      "text": "Montana Youth Challenge Academy",
+      "url": "https://www.mycacademy.org/",
+      "scope": "nav"
+    },
+    {
+      "text": "Library Directory Find information about Montana's Libraries.",
+      "url": "https://msl.mt.gov/",
+      "scope": "nav"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Navigation Menu",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Montana State Job Listings Search listings of current state job openings and apply online!",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Montana Cadastral Mapping Application Find Montana land information on public and private property.",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "eCalendar View the calendar for state government events.",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Visit Montana Montana represents the wild, the untamed, the natural. See what Montana has to offer.",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Library Directory Find information about Montana's Libraries.",
+      "scope": "nav"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "c0a89437b39cd08e1c12d4e2aeab28203685593c3da9d6d201d9db0173ab829a",
+  "response_snapshot": "evidence/raw/mt/20261220T081705-c0a89437.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:17:05Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mt/20261220T081705-c0a89437.json"
+}

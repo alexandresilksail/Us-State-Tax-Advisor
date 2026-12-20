@@ -1,0 +1,321 @@
+{
+  "jurisdiction": "in",
+  "category": "business portal",
+  "requested_url": "https://www.in.gov/core/index.html",
+  "final_url": "https://www.in.gov/core/index.html",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "IN.gov | The Official Website of the State of Indiana",
+  "h1": "Core Main Banner Content",
+  "meta_description": "A State that Works. IN.gov is the official website of the State of Indiana and your place to find information, services, news and events related to Indiana government.",
+  "links": [
+    {
+      "text": "Terms & Conditions",
+      "url": "./ai-terms-and-conditions.html",
+      "scope": "main"
+    },
+    {
+      "text": "Looking for IN.gov Search?",
+      "url": "./results.html?collection=global-collection&profile=_default&query=",
+      "scope": "main"
+    },
+    {
+      "text": "View More Popular Topics",
+      "url": "./promotion-items.html",
+      "scope": "main"
+    },
+    {
+      "text": "View All Indiana Services",
+      "url": "./online_services.html",
+      "scope": "main"
+    },
+    {
+      "text": "Bureau of Motor Vehicles",
+      "url": "https://www.in.gov/bmv/",
+      "scope": "main"
+    },
+    {
+      "text": "Fish and Wildlife",
+      "url": "https://www.in.gov/dnr/fish-and-wildlife/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://www.in.gov/health/",
+      "scope": "main"
+    },
+    {
+      "text": "Transportation",
+      "url": "https://www.in.gov/indot/",
+      "scope": "main"
+    },
+    {
+      "text": "Camping",
+      "url": "https://indianastateparks.reserveamerica.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Professional Licenses",
+      "url": "https://www.in.gov/pla/license/",
+      "scope": "main"
+    },
+    {
+      "text": "Courts and Justice",
+      "url": "https://www.in.gov/courts/",
+      "scope": "main"
+    },
+    {
+      "text": "View All News & Events",
+      "url": "https://events.in.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "View Your Local Officials",
+      "url": "https://iga.in.gov/information/find-legislators",
+      "scope": "main"
+    },
+    {
+      "text": "Visit the Governor's Homepage",
+      "url": "https://www.in.gov/gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Instagram Link",
+      "url": "https://www.instagram.com/governorbraun/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Youtube Link",
+      "url": "https://youtube.com/@GovBraun",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Facebook Link",
+      "url": "https://www.facebook.com/GovernorBraun",
+      "scope": "main"
+    },
+    {
+      "text": "Governor X Link",
+      "url": "https://x.com/GovBraun",
+      "scope": "main"
+    },
+    {
+      "text": "Visit the Lieutenant Governor's Homepage",
+      "url": "http://www.in.gov/lg/",
+      "scope": "main"
+    },
+    {
+      "text": "Lt. Governor Youtube Link",
+      "url": "https://www.youtube.com/@LGMicahBeckwith",
+      "scope": "main"
+    },
+    {
+      "text": "Lt. Governor Facebook Link",
+      "url": "https://www.facebook.com/profile.php?id=61570112549148",
+      "scope": "main"
+    },
+    {
+      "text": "Lt. Governor X Link",
+      "url": "https://x.com/LGMicahBeckwith",
+      "scope": "main"
+    },
+    {
+      "text": "Visit Secretary of State's Homepage",
+      "url": "http://www.in.gov/sos/",
+      "scope": "main"
+    },
+    {
+      "text": "SOS Facebook Link",
+      "url": "https://www.facebook.com/cdiegomorales/",
+      "scope": "main"
+    },
+    {
+      "text": "SOS X Link",
+      "url": "https://x.com/cdiegomorales",
+      "scope": "main"
+    },
+    {
+      "text": "Visit the Comptroller's Homepage",
+      "url": "http://www.in.gov/comptroller/",
+      "scope": "main"
+    },
+    {
+      "text": "Comptroller Facebook Link",
+      "url": "https://www.facebook.com/profile.php?id=61554107222597&sk=about",
+      "scope": "main"
+    },
+    {
+      "text": "Comptroller X Link",
+      "url": "https://x.com/Comp_Nieshalla",
+      "scope": "main"
+    },
+    {
+      "text": "Visit the Treasurer of State's Homepage",
+      "url": "http://www.in.gov/tos/",
+      "scope": "main"
+    },
+    {
+      "text": "TOS Facebook Link",
+      "url": "https://www.facebook.com/profile.php?id=100088910901987",
+      "scope": "main"
+    },
+    {
+      "text": "TOS X Link",
+      "url": "https://x.com/TOS_Elliott",
+      "scope": "main"
+    },
+    {
+      "text": "Visit the Attorney General's Homepage",
+      "url": "http://www.in.gov/attorneygeneral/",
+      "scope": "main"
+    },
+    {
+      "text": "Youtube Link",
+      "url": "http://www.youtube.com/user/INAttorneyGeneral",
+      "scope": "main"
+    },
+    {
+      "text": "Facebook Link",
+      "url": "https://www.facebook.com/agtoddrokita/",
+      "scope": "main"
+    },
+    {
+      "text": "ATG X Link",
+      "url": "https://x.com/agtoddrokita",
+      "scope": "main"
+    },
+    {
+      "text": "Read the Ask Indiana Terms & Conditions",
+      "url": "./ai-terms-and-conditions.html",
+      "scope": "main"
+    },
+    {
+      "text": "Rate your experience , provide feedback",
+      "url": "https://in.accessgov.com/core/Forms/Page/core/ai-chatbot-feedback/",
+      "scope": "main"
+    },
+    {
+      "text": "Having Trouble? Try IN.gov Search instead.",
+      "url": "./results.html?collection=global-collection&profile=_default&query=",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Core Main Banner Content",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Welcome to Indiana",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "IN.gov Popular Topics",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Popular Topics",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "Online Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Indiana Services & Agencies",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Bureau of Motor Vehicles",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Fish and Wildlife",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Department of Health",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Transportation",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Camping",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Professional Licenses",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Courts and Justice",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "IN.gov News & Events",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Indiana News & Events",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "Governor Braun and Elected Officials Content",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Indiana State Officials",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "A Word From Governor Braun",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "IN.gov Info",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Recent Interactions",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Ask Indiana",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "c10489ff947d2ada2e484ce3b0b62d3893bb0f27c02b856df7614239e2bd817f",
+  "response_snapshot": "evidence/raw/in/20261220T081502-c10489ff.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:15:02Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/in/20261220T081502-c10489ff.json"
+}

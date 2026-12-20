@@ -1,0 +1,212 @@
+{
+  "jurisdiction": "mo",
+  "category": "business filing",
+  "requested_url": "https://sos.mo.gov",
+  "final_url": "https://www.sos.mo.gov/",
+  "redirect_chain": [
+    {
+      "from": "https://sos.mo.gov",
+      "status": 301,
+      "to": "https://www.sos.mo.gov/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Missouri Secretary of State",
+  "h1": "Missouri Secretary of State Homepage",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Register to Vote",
+      "url": "https://www.sos.mo.gov/elections/goVoteMissouri/register",
+      "scope": "body"
+    },
+    {
+      "text": "Start a Business",
+      "url": "//www.sos.mo.gov/business/corporations/startbusiness",
+      "scope": "body"
+    },
+    {
+      "text": "Contact your local Election Authority",
+      "url": "/elections/goVoteMissouri/localelectionauthority",
+      "scope": "body"
+    },
+    {
+      "text": "Voting Information",
+      "url": "https://www.sos.mo.gov/elections/goVoteMissouri",
+      "scope": "body"
+    },
+    {
+      "text": "Safe at Home",
+      "url": "//www.sos.mo.gov/business/safeathome",
+      "scope": "body"
+    },
+    {
+      "text": "Executive Orders",
+      "url": "https://www.sos.mo.gov/library/reference/orders/default",
+      "scope": "body"
+    },
+    {
+      "text": "Media Toolkit",
+      "url": "https://www.sos.mo.gov/mediatoolkit",
+      "scope": "body"
+    },
+    {
+      "text": "Check Voter Registration",
+      "url": "//s1.sos.mo.gov/elections/voterlookup/",
+      "scope": "body"
+    },
+    {
+      "text": "Register to Vote",
+      "url": "//www.sos.mo.gov/elections/goVoteMissouri/register",
+      "scope": "body"
+    },
+    {
+      "text": "Voting Information",
+      "url": "https://voteroutreach.sos.mo.gov/portal/",
+      "scope": "body"
+    },
+    {
+      "text": "Business Services",
+      "url": "//www.sos.mo.gov/business",
+      "scope": "body"
+    },
+    {
+      "text": "Elections & Voting",
+      "url": "//www.sos.mo.gov/elections/",
+      "scope": "body"
+    },
+    {
+      "text": "Investor Protection & Securities",
+      "url": "//www.sos.mo.gov/securities",
+      "scope": "body"
+    },
+    {
+      "text": "State Library",
+      "url": "//www.sos.mo.gov/library",
+      "scope": "body"
+    },
+    {
+      "text": "Records & Archives",
+      "url": "//www.sos.mo.gov/records",
+      "scope": "body"
+    },
+    {
+      "text": "Administrative Rules",
+      "url": "//www.sos.mo.gov/adrules",
+      "scope": "body"
+    },
+    {
+      "text": "Publications & Forms",
+      "url": "//www.sos.mo.gov/pubs",
+      "scope": "body"
+    },
+    {
+      "text": "Search for a Business",
+      "url": "https://bsd.sos.mo.gov/BusinessEntity/BESearch.aspx?SearchType=0",
+      "scope": "body"
+    },
+    {
+      "text": "Click to Read More",
+      "url": "/sosbio",
+      "scope": "body"
+    },
+    {
+      "text": "sos.mo.gov",
+      "url": "https://www.sos.mo.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Internet Privacy Policy",
+      "url": "https://www.sos.mo.gov/ipolicy",
+      "scope": "body"
+    },
+    {
+      "text": "Bid Opportunities",
+      "url": "https://www.sos.mo.gov/fiscal",
+      "scope": "body"
+    },
+    {
+      "text": "Proposed Rules",
+      "url": "https://www.sos.mo.gov/ProposedRules",
+      "scope": "body"
+    },
+    {
+      "text": "Periodic Rule Review",
+      "url": "https://www.sos.mo.gov/CMSImages/SOSMain/SOSRuleReview.pdf",
+      "scope": "body"
+    },
+    {
+      "text": "Voter ID",
+      "url": "https://www.sos.mo.gov/voterid",
+      "scope": "body"
+    },
+    {
+      "text": "Missouri State Government",
+      "url": "https://www.mo.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Employment",
+      "url": "https://www.sos.mo.gov/hr/jobs",
+      "scope": "body"
+    },
+    {
+      "text": "Directions",
+      "url": "https://www.sos.mo.gov/directions",
+      "scope": "body"
+    },
+    {
+      "text": "Site Map",
+      "url": "https://www.sos.mo.gov/sitemap",
+      "scope": "body"
+    },
+    {
+      "text": "Employee Access",
+      "url": "https://mail.sos.mo.gov/owa/",
+      "scope": "body"
+    },
+    {
+      "text": "(573) 751-4936",
+      "url": "tel:5737514936",
+      "scope": "body"
+    },
+    {
+      "text": "[email protected]",
+      "url": "/cdn-cgi/l/email-protection#acdfc3dfc1cdc5c2ecdfc3df82c1c382cbc3da",
+      "scope": "body"
+    },
+    {
+      "text": "Branch Offices",
+      "url": "https://www.sos.mo.gov/business/corporations/contact#branch",
+      "scope": "body"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Missouri Secretary of State Homepage",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Quick Links",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "About Denny Hoskins",
+      "scope": "body"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "27d93416e8b5faeef6eb6c3ddef88ab90a33db539fb01e75b8fdc464cdaae0eb",
+  "response_snapshot": "evidence/raw/mo/20261220T082054-27d93416.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:20:54Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mo/20261220T082054-27d93416.json"
+}

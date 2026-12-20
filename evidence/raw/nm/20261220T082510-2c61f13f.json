@@ -1,0 +1,626 @@
+{
+  "jurisdiction": "nm",
+  "category": "industry regulator",
+  "requested_url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/renew-a-driving-credential/",
+  "final_url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/renew-a-driving-credential/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Renew a Driving Credential | Motor Vehicle Division NM",
+  "h1": "Renew a Driving Credential",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "https://www.mvd.newmexico.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Driver’s Licenses / IDs",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/",
+      "scope": "main"
+    },
+    {
+      "text": "Driver’s Licenses & IDs",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/",
+      "scope": "main"
+    },
+    {
+      "text": "Home",
+      "url": "https://www.mvd.newmexico.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Maps & Locations",
+      "url": "https://www.mvd.newmexico.gov/maps-and-locations/",
+      "scope": "main"
+    },
+    {
+      "text": "Location Events & Closings",
+      "url": "https://www.mvd.newmexico.gov/location-events-and-closings/",
+      "scope": "main"
+    },
+    {
+      "text": "Helpful Information and Resources",
+      "url": "https://www.mvd.newmexico.gov/resources/",
+      "scope": "main"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "https://www.mvd.newmexico.gov/resources/frequently-asked-questions/",
+      "scope": "main"
+    },
+    {
+      "text": "Driver’s License Information",
+      "url": "/nm-drivers-licenses-ids/resources-forms-and-information/",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Vehicle Information",
+      "url": "/commercial/resources-and-information/",
+      "scope": "main"
+    },
+    {
+      "text": "Public Notice of Title VI Rights",
+      "url": "https://www.mvd.newmexico.gov/wp-content/uploads/2025/09/Publice-Notice-of-Title-VI-Program-Rights.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "MVD Procedures Manuals",
+      "url": "https://www.mvd.newmexico.gov/resources/mvd-procedures-manuals/",
+      "scope": "main"
+    },
+    {
+      "text": "Download Manuals",
+      "url": "https://www.mvd.newmexico.gov/resources/mvd-procedures-manuals/download-manuals/",
+      "scope": "main"
+    },
+    {
+      "text": "Vehicle Procedures Manual",
+      "url": "https://www.mvd.newmexico.gov/resources/mvd-procedures-manuals/vehicle-procedures-manual/",
+      "scope": "main"
+    },
+    {
+      "text": "Driver Procedures Manual",
+      "url": "https://www.mvd.newmexico.gov/resources/mvd-procedures-manuals/driver-procedures-manual/",
+      "scope": "main"
+    },
+    {
+      "text": "Forms",
+      "url": "https://www.mvd.newmexico.gov/forms/",
+      "scope": "main"
+    },
+    {
+      "text": "Search All Forms",
+      "url": "/forms/",
+      "scope": "main"
+    },
+    {
+      "text": "Most Popular Forms",
+      "url": "https://www.mvd.newmexico.gov/forms/most-popular-forms/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.mvd.newmexico.gov/contact-us/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Us Form",
+      "url": "/contact-us/",
+      "scope": "main"
+    },
+    {
+      "text": "About MVD",
+      "url": "https://www.mvd.newmexico.gov/contact-us/about-mvd/",
+      "scope": "main"
+    },
+    {
+      "text": "Mission Statement",
+      "url": "https://www.mvd.newmexico.gov/contact-us/mission-statement/",
+      "scope": "main"
+    },
+    {
+      "text": "Customer Bill of Rights",
+      "url": "https://www.mvd.newmexico.gov/contact-us/customer-bill-of-rights/",
+      "scope": "main"
+    },
+    {
+      "text": "MVD Location Events & Closings",
+      "url": "/location-events-and-closings/",
+      "scope": "main"
+    },
+    {
+      "text": "Media Center",
+      "url": "#",
+      "scope": "main"
+    },
+    {
+      "text": "Latest Press Releases",
+      "url": "https://www.mvd.newmexico.gov/contact-us/press-room/",
+      "scope": "main"
+    },
+    {
+      "text": "News Archive",
+      "url": "https://www.mvd.newmexico.gov/news-archive/",
+      "scope": "main"
+    },
+    {
+      "text": "Website Feedback",
+      "url": "https://www.mvd.newmexico.gov/contact-us/feedback/",
+      "scope": "main"
+    },
+    {
+      "text": "Privacy & Security",
+      "url": "https://www.mvd.newmexico.gov/contact-us/privacy-and-security/",
+      "scope": "main"
+    },
+    {
+      "text": "Overview",
+      "url": "/contact-us/privacy-and-security/",
+      "scope": "main"
+    },
+    {
+      "text": "Fraud",
+      "url": "https://www.mvd.newmexico.gov/contact-us/privacy-and-security/fraud/",
+      "scope": "main"
+    },
+    {
+      "text": "Site Policies",
+      "url": "https://www.mvd.newmexico.gov/contact-us/site-policies/",
+      "scope": "main"
+    },
+    {
+      "text": "Accessibility",
+      "url": "https://www.mvd.newmexico.gov/contact-us/accessibility-policy/",
+      "scope": "main"
+    },
+    {
+      "text": "This Google™ translation feature is provided for informational purposes only.",
+      "url": "https://www.mvd.newmexico.gov/translation-disclaimer/",
+      "scope": "main"
+    },
+    {
+      "text": "MVD Procedure Manuals",
+      "url": "https://www.mvd.newmexico.gov/manuals/",
+      "scope": "main"
+    },
+    {
+      "text": "Online Services",
+      "url": "https://eservices.mvd.newmexico.gov/eTapestry/_/",
+      "scope": "main"
+    },
+    {
+      "text": "Purchase a Driver Record",
+      "url": "https://secure.mvd.newmexico.gov/RenewalServices/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Eservices",
+      "url": "https://eservices.mvd.newmexico.gov/eTapestry/_/%20",
+      "scope": "main"
+    },
+    {
+      "text": "Vehicles",
+      "url": "https://www.mvd.newmexico.gov/vehicles/",
+      "scope": "main"
+    },
+    {
+      "text": "Vehicle Registration",
+      "url": "https://www.mvd.newmexico.gov/vehicles/vehicle-registration/",
+      "scope": "main"
+    },
+    {
+      "text": "Register Your Vehicle",
+      "url": "https://www.mvd.newmexico.gov/vehicles/vehicle-registration/register-your-vehicle/",
+      "scope": "main"
+    },
+    {
+      "text": "Renew a Vehicle Registration",
+      "url": "https://www.mvd.newmexico.gov/vehicles/vehicle-registration/renew-a-vehicle-registration/",
+      "scope": "main"
+    },
+    {
+      "text": "Vehicle Titles",
+      "url": "https://www.mvd.newmexico.gov/vehicles/vehicle-registration/vehicle-titles/",
+      "scope": "main"
+    },
+    {
+      "text": "How to Title a Vehicle",
+      "url": "https://www.mvd.newmexico.gov/vehicles/vehicle-registration/how-to-title-a-vehicle/",
+      "scope": "main"
+    },
+    {
+      "text": "Buying a Vehicle",
+      "url": "https://www.mvd.newmexico.gov/vehicles/vehicle-registration/buying-a-vehicle/",
+      "scope": "main"
+    },
+    {
+      "text": "Insurance",
+      "url": "https://www.mvd.newmexico.gov/vehicles/insurance/",
+      "scope": "main"
+    },
+    {
+      "text": "License Plates",
+      "url": "https://www.mvd.newmexico.gov/vehicles/license-plates/",
+      "scope": "main"
+    },
+    {
+      "text": "Standard Plates",
+      "url": "https://www.mvd.newmexico.gov/vehicles/license-plates/standard-plates/",
+      "scope": "main"
+    },
+    {
+      "text": "Personalized Plates",
+      "url": "https://www.mvd.newmexico.gov/vehicles/license-plates/personalized-plates/",
+      "scope": "main"
+    },
+    {
+      "text": "Collegiate Plates",
+      "url": "https://www.mvd.newmexico.gov/vehicles/license-plates/collegiate-plates/",
+      "scope": "main"
+    },
+    {
+      "text": "Handicapped Plates",
+      "url": "https://www.mvd.newmexico.gov/vehicles/license-plates/handicapped-plates/",
+      "scope": "main"
+    },
+    {
+      "text": "Historical Plates and Vintage Plates",
+      "url": "https://www.mvd.newmexico.gov/vehicles/license-plates/historical-plates-and-vintage-plates/",
+      "scope": "main"
+    },
+    {
+      "text": "Military and Veterans",
+      "url": "https://www.mvd.newmexico.gov/vehicles/license-plates/military-and-veterans/",
+      "scope": "main"
+    },
+    {
+      "text": "Organizations and Causes",
+      "url": "https://www.mvd.newmexico.gov/vehicles/license-plates/organizations-and-causes/",
+      "scope": "main"
+    },
+    {
+      "text": "Police Firefighters and EMT Plates",
+      "url": "https://www.mvd.newmexico.gov/vehicles/license-plates/police-firefighters-and-emt-plates/",
+      "scope": "main"
+    },
+    {
+      "text": "Motorcycle Plates",
+      "url": "https://www.mvd.newmexico.gov/vehicles/license-plates/motorcycle-plates/",
+      "scope": "main"
+    },
+    {
+      "text": "Emission Testing",
+      "url": "https://www.mvd.newmexico.gov/vehicles/emission-testing/",
+      "scope": "main"
+    },
+    {
+      "text": "Boats & ATVs",
+      "url": "https://www.mvd.newmexico.gov/vehicles/boats-and-atvs/",
+      "scope": "main"
+    },
+    {
+      "text": "Vehicle Definitions",
+      "url": "https://www.mvd.newmexico.gov/vehicles/vehicle-definitions/",
+      "scope": "main"
+    },
+    {
+      "text": "Parking Placards",
+      "url": "https://www.mvd.newmexico.gov/vehicles/parking-placards/",
+      "scope": "main"
+    },
+    {
+      "text": "Nontraditional Communication Registry",
+      "url": "https://www.mvd.newmexico.gov/nontraditional-communication-registry/",
+      "scope": "main"
+    },
+    {
+      "text": "REAL ID INFO",
+      "url": "https://realid.mvd.newmexico.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Driving Credentials",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/",
+      "scope": "main"
+    },
+    {
+      "text": "Apply for a Learner’s Permit",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-learners-permit/",
+      "scope": "main"
+    },
+    {
+      "text": "Drivers Education Info",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-learners-permit/drivers-educational-info/",
+      "scope": "main"
+    },
+    {
+      "text": "Apply for a New Driving Credential",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-new-driving-credential/",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Drivers",
+      "url": "https://realfile.tax.newmexico.gov/CDL%20Acceptable%20Documents-Real%20ID%20-03.2026.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "List of Acceptable Documents for Real ID Issuance",
+      "url": "/wp-content/uploads/2020/12/REALID-acceptable-docs-2.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "List of Acceptable Documents for Standard Driver’s License",
+      "url": "https://www.mvd.newmexico.gov/wp-content/uploads/2023/05/RevisedStandardacceptabledocs3.10.23.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Reinstate a Suspended License",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/reinstate-a-suspended-license/",
+      "scope": "main"
+    },
+    {
+      "text": "Replace a Lost or Stolen Driving Credential",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/replace-a-lost-or-stolen-driving-credential/",
+      "scope": "main"
+    },
+    {
+      "text": "Renew a Driving Credential",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/renew-a-driving-credential/",
+      "scope": "main"
+    },
+    {
+      "text": "Where’s My License?",
+      "url": "https://eservices.mvd.newmexico.gov/eTapestry/_/",
+      "scope": "main"
+    },
+    {
+      "text": "ID Cards",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/id-cards/",
+      "scope": "main"
+    },
+    {
+      "text": "Mobile ID",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/new-mexico-mobile-id/",
+      "scope": "main"
+    },
+    {
+      "text": "Manuals",
+      "url": "https://www.mvd.newmexico.gov/resources/mvd-procedures-manuals/",
+      "scope": "main"
+    },
+    {
+      "text": "Military",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/military/",
+      "scope": "main"
+    },
+    {
+      "text": "Veteran Designation",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/veteran-designation/",
+      "scope": "main"
+    },
+    {
+      "text": "Heroes to Highways",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/heroes-to-highways/",
+      "scope": "main"
+    },
+    {
+      "text": "Change Your Address",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/change-your-address/",
+      "scope": "main"
+    },
+    {
+      "text": "DWI Information",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/dwi-information/",
+      "scope": "main"
+    },
+    {
+      "text": "General DWI Information",
+      "url": "/nm-drivers-licenses-ids/dwi-information/",
+      "scope": "main"
+    },
+    {
+      "text": "Navigating the DWI Process",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/dwi-information/what-to-do-after-a-dwi/",
+      "scope": "main"
+    },
+    {
+      "text": "How to Get an Interlock and Interlock Driver’s license",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/dwi-information/how-to-get-an-interlock/",
+      "scope": "main"
+    },
+    {
+      "text": "Ready for Reinstatement",
+      "url": "https://www.mvd.newmexico.gov/ready-for-reinstatement/",
+      "scope": "main"
+    },
+    {
+      "text": "New Mexico Resident Reinstatement",
+      "url": "https://www.mvd.newmexico.gov/dwi-first-steps/",
+      "scope": "main"
+    },
+    {
+      "text": "Out of State Resident: Reinstatement",
+      "url": "https://www.mvd.newmexico.gov/out-of-state-resident-reinstatement/",
+      "scope": "main"
+    },
+    {
+      "text": "Transferring to New Mexico with DWI",
+      "url": "https://www.mvd.newmexico.gov/out-of-state-transfer-with-a-dwi/",
+      "scope": "main"
+    },
+    {
+      "text": "DWI FAQ",
+      "url": "https://www.mvd.newmexico.gov/dwi-faq/",
+      "scope": "main"
+    },
+    {
+      "text": "Drivers Forms",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-forms/",
+      "scope": "main"
+    },
+    {
+      "text": "Report Fraud",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/report-fraud/",
+      "scope": "main"
+    },
+    {
+      "text": "Resources, Forms & Information",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/resources-forms-and-information/",
+      "scope": "main"
+    },
+    {
+      "text": "Vulnerable Road Users",
+      "url": "https://www.mvd.newmexico.gov/vulnerable-road-users/",
+      "scope": "main"
+    },
+    {
+      "text": "Pay Taxes / WD permits",
+      "url": "https://tap.state.nm.us/Tap/_/",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial",
+      "url": "https://www.mvd.newmexico.gov/commercial/",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Driver’s Licenses (CDL)",
+      "url": "https://www.mvd.newmexico.gov/commercial/commercial-drivers-licenses-cdl/",
+      "scope": "main"
+    },
+    {
+      "text": "Driver Medical Conditions",
+      "url": "https://www.mvd.newmexico.gov/commercial/commercial-drivers-licenses-cdl/driver-medical-conditions/",
+      "scope": "main"
+    },
+    {
+      "text": "Hazardous Material Endorsement",
+      "url": "https://www.mvd.newmexico.gov/commercial/commercial-drivers-licenses-cdl/hazardous-material-endorsement/",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Vehicles",
+      "url": "https://www.mvd.newmexico.gov/commercial/commercial-vehicles/",
+      "scope": "main"
+    },
+    {
+      "text": "Weight Distance",
+      "url": "https://www.mvd.newmexico.gov/commercial/commercial-vehicles/weight-distance/",
+      "scope": "main"
+    },
+    {
+      "text": "E-Permits",
+      "url": "https://tap.state.nm.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Fuels Tax",
+      "url": "https://www.mvd.newmexico.gov/commercial/commercial-vehicles/fuels-tax/",
+      "scope": "main"
+    },
+    {
+      "text": "International Registration Plan (IRP)",
+      "url": "https://www.mvd.newmexico.gov/commercial/commercial-vehicles/international-registration-plan-irp/",
+      "scope": "main"
+    },
+    {
+      "text": "Ports of Entry Information",
+      "url": "https://www.mvd.newmexico.gov/commercial/commercial-vehicles/ports-of-entry-information/",
+      "scope": "main"
+    },
+    {
+      "text": "Resources and Information",
+      "url": "https://www.mvd.newmexico.gov/commercial/resources-and-information/",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Driver or Vehicle forms and Manuals",
+      "url": "https://www.mvd.newmexico.gov/commercial/commercial-forms/",
+      "scope": "main"
+    },
+    {
+      "text": "Dealers / Recycle / Partners",
+      "url": "https://www.mvd.newmexico.gov/dealers-auto-recyclers/",
+      "scope": "main"
+    },
+    {
+      "text": "MVD Related Businesses",
+      "url": "https://www.mvd.newmexico.gov/dealers-auto-recyclers/mvd-related-businesses/",
+      "scope": "main"
+    },
+    {
+      "text": "List of Automobile Recyclers",
+      "url": "https://eservices.mvd.newmexico.gov/partner/_/",
+      "scope": "main"
+    },
+    {
+      "text": "List of Dealers",
+      "url": "https://eservices.mvd.newmexico.gov/partner/_/",
+      "scope": "main"
+    },
+    {
+      "text": "List of MVD Partners",
+      "url": "https://eservices.mvd.newmexico.gov/partner/_/",
+      "scope": "main"
+    },
+    {
+      "text": "Driver’s Exam",
+      "url": "https://eservices.mvd.newmexico.gov/eTapestry/?link=ExamSession",
+      "scope": "main"
+    },
+    {
+      "text": "Record Request Services",
+      "url": "https://www.mvd.newmexico.gov/dealers-auto-recyclers/access-to-nm-driver-and-vehicle-data/",
+      "scope": "main"
+    },
+    {
+      "text": "Record Request Services",
+      "url": "/dealers-auto-recyclers/access-to-nm-driver-and-vehicle-data/",
+      "scope": "main"
+    },
+    {
+      "text": "Click Here",
+      "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-new-driving-credential/",
+      "scope": "main"
+    },
+    {
+      "text": "here",
+      "url": "https://eservices.mvd.newmexico.gov/eTapestry/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 4,
+      "text": "Secondary",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Primary",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "Renew a Driving Credential",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "All persons driving a motor vehicle on New Mexico highways and roadways are required to be licensed.",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "2c61f13f2d14bc07198bda32200575510f7e81ce7e5e48fe5c4731b4de51c1c1",
+  "response_snapshot": "evidence/raw/nm/20261220T082510-2c61f13f.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:25:10Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/nm/20261220T082510-2c61f13f.json"
+}

@@ -1,0 +1,146 @@
+{
+  "jurisdiction": "nm",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/new-mexico",
+  "final_url": "https://www.usa.gov/states/new-mexico",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "New Mexico | USAGov Lock Warning",
+  "h1": "New Mexico",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "New Mexico",
+      "url": "https://www.nm.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Michelle Lujan Grisham",
+      "url": "https://www.governor.state.nm.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Lujan Grisham",
+      "url": "https://www.governor.state.nm.us/contact-the-governor/",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://nmdeptag.nmsu.edu/",
+      "scope": "main"
+    },
+    {
+      "text": "Human Services Department",
+      "url": "https://www.hca.nm.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://nmdoj.gov/about-the-office/consumer-affairs/#consumer-protection",
+      "scope": "main"
+    },
+    {
+      "text": "Corrections Department",
+      "url": "https://www.cd.nm.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "District Attorneys Association",
+      "url": "https://www.nmdas.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Public Education Department",
+      "url": "https://webnew.ped.state.nm.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Voting and Elections",
+      "url": "https://www.sos.nm.gov/voting-and-elections/voter-information-portal-nmvote-org/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Homeland Security & Emergency Management",
+      "url": "https://www.dhsem.nm.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Heatlh",
+      "url": "https://www.nmhealth.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://www.mvd.newmexico.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://nmdoj.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "New Mexico",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "ae0f8172e3c52b6f04ade6c2ca7a1c8640c16e02fd73a10389963b0d0a00ed75",
+  "response_snapshot": "evidence/raw/nm/20261220T080858-ae0f8172.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:58Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/nm/20261220T080858-ae0f8172.json"
+}

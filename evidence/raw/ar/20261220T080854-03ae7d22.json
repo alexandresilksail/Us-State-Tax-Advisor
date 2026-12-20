@@ -1,0 +1,146 @@
+{
+  "jurisdiction": "ar",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/arkansas",
+  "final_url": "https://www.usa.gov/states/arkansas",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Arkansas | USAGov Lock Warning",
+  "h1": "Arkansas",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Arkansas",
+      "url": "https://portal.arkansas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Sarah Huckabee Sanders",
+      "url": "https://governor.arkansas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Sanders",
+      "url": "https://governor.arkansas.gov/online-services/contact-the-governor/",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://www.agriculture.arkansas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Human Services",
+      "url": "https://humanservices.arkansas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection Division",
+      "url": "https://arkansasag.gov/divisions/public-protection/consumer-protection/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://doc.arkansas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://portal.arkansas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://ade.arkansas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections, Secretary of State",
+      "url": "https://www.sos.arkansas.gov/elections",
+      "scope": "main"
+    },
+    {
+      "text": "Division of Emergency Management",
+      "url": "https://www.dps.arkansas.gov/emergency-management/adem/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://www.healthy.arkansas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicle",
+      "url": "https://www.dfa.arkansas.gov/motor-vehicle",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://arkansasag.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Arkansas",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "03ae7d22d50d082e44f0f1b5eba2f156bd666a59bf6803b9b460fdf5ca0445b3",
+  "response_snapshot": "evidence/raw/ar/20261220T080854-03ae7d22.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:54Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ar/20261220T080854-03ae7d22.json"
+}

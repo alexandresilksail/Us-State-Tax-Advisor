@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "ks",
+  "category": "local",
+  "requested_url": "https://www.kansas.gov/propertytax/",
+  "final_url": "https://www.kansas.gov/propertytax/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Kansas Property Tax Payment",
+  "h1": "Kansas Property Tax Payment",
+  "meta_description": "Kansas.gov Application",
+  "links": [
+    {
+      "text": "Kansas Property Tax Payment",
+      "url": "/propertytax/",
+      "scope": "main"
+    },
+    {
+      "text": "Home",
+      "url": "/propertytax/home",
+      "scope": "main"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/propertytax/faq",
+      "scope": "main"
+    },
+    {
+      "text": "Contact",
+      "url": "/propertytax/contact",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Kansas Property Tax Payment",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Welcome to Kansas Property Tax Payment",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "You will need:",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Confirm County Selection",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "a4892f8eda86bae2209eb0d545c6fa15bc351c7cdb372f8583c1d374f9580f93",
+  "response_snapshot": "evidence/raw/ks/20261220T082401-a4892f8e.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:24:01Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ks/20261220T082401-a4892f8e.json"
+}

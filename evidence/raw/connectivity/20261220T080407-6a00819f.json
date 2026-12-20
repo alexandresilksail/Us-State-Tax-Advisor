@@ -1,0 +1,271 @@
+{
+  "jurisdiction": "connectivity",
+  "category": "test",
+  "requested_url": "https://www.usa.gov/",
+  "final_url": "https://www.usa.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Making government services easier to find | USAGov Lock Warning",
+  "h1": "Making government services easier to find",
+  "meta_description": "Find government benefits, services, agencies, and information at USA.gov. Contact elected officials. Learn about passports, Social Security, taxes, and more.",
+  "links": [
+    {
+      "text": "Complete the FAFSA",
+      "url": "/fafsa",
+      "scope": "main"
+    },
+    {
+      "text": "Get or renew a passport",
+      "url": "/passport",
+      "scope": "main"
+    },
+    {
+      "text": "Get housing help",
+      "url": "/housing-help",
+      "scope": "main"
+    },
+    {
+      "text": "Find unclaimed money",
+      "url": "/unclaimed-money",
+      "scope": "main"
+    },
+    {
+      "text": "Jump to all topics and services",
+      "url": "#all-topics-header",
+      "scope": "main"
+    },
+    {
+      "text": "Find benefits",
+      "url": "/benefit-finder",
+      "scope": "main"
+    },
+    {
+      "text": "The U.S. and its government Learn about U.S. laws, history, and more. Buy government property. Contact elected officials and federal agencies.",
+      "url": "/about-the-us",
+      "scope": "main"
+    },
+    {
+      "text": "Complaints File complaints involving government agencies, telemarketers, products and services, travel, housing, and banking.",
+      "url": "/complaints",
+      "scope": "main"
+    },
+    {
+      "text": "Disability services Find government benefits and programs for people with disabilities and their families.",
+      "url": "/disability-services",
+      "scope": "main"
+    },
+    {
+      "text": "Disasters and emergencies Learn about disaster assistance and find government benefits for other emergencies.",
+      "url": "/disasters-and-emergencies",
+      "scope": "main"
+    },
+    {
+      "text": "Education Learn about Federal Student Aid and studying in the U.S. Find early intervention, special education, and Head Start programs.",
+      "url": "/education",
+      "scope": "main"
+    },
+    {
+      "text": "Government benefits Find government programs that may help pay for food, housing, health care, and more.",
+      "url": "/benefits",
+      "scope": "main"
+    },
+    {
+      "text": "Health Get information about health insurance. Find help for mental health and other medical conditions, testing, and paying medical bills.",
+      "url": "/health",
+      "scope": "main"
+    },
+    {
+      "text": "Housing help Learn about rental and buyer assistance programs. Find emergency housing and avoid eviction.",
+      "url": "/housing-help",
+      "scope": "main"
+    },
+    {
+      "text": "Immigration and U.S. citizenship Learn about U.S. residency, Green Cards, citizenship requirements, and related issues.",
+      "url": "/immigration-and-citizenship",
+      "scope": "main"
+    },
+    {
+      "text": "Jobs, labor laws, and unemployment Get resources for finding a job. Learn about unemployment insurance and important labor laws.",
+      "url": "/jobs-labor-laws-unemployment",
+      "scope": "main"
+    },
+    {
+      "text": "Laws and legal issues Learn how to replace vital records, get child support enforcement, find legal help, and more.",
+      "url": "/laws-and-legal-issues",
+      "scope": "main"
+    },
+    {
+      "text": "Military and veterans Learn how to join the military. Find benefits and services as a member or veteran, including how to apply for housing, financial, health, and other support.",
+      "url": "/military-and-veterans",
+      "scope": "main"
+    },
+    {
+      "text": "Money and credit Find government grants, loans, and unclaimed money. Learn about taxes. Get credit reports and scores.",
+      "url": "/money",
+      "scope": "main"
+    },
+    {
+      "text": "Scams and fraud Learn about identity theft, Social Security scams, and how to report scams and fraud.",
+      "url": "/scams-and-fraud",
+      "scope": "main"
+    },
+    {
+      "text": "Small business Learn how to start, fund, and manage your own business. Understand how to get import and export licenses.",
+      "url": "/small-business",
+      "scope": "main"
+    },
+    {
+      "text": "Taxes Learn about filing federal income tax. Find out how to pay, how to check your refund, and more.",
+      "url": "/taxes",
+      "scope": "main"
+    },
+    {
+      "text": "Travel Learn about passports, travel documents for minors, and travel to, from, and within the U.S.",
+      "url": "/travel",
+      "scope": "main"
+    },
+    {
+      "text": "Voting and elections Find out how to register to vote, where your voting location is, how presidential elections work, and more about voting in the United States.",
+      "url": "/voting-and-elections",
+      "scope": "main"
+    },
+    {
+      "text": "Life events Discover government benefits and services to help you and your family through every stage of life.",
+      "url": "/life-events",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Making government services easier to find",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "How do I ...",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Government benefits and financial assistance",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "All topics and services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "The U.S. and its government",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Complaints",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Disability services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Disasters and emergencies",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Education",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Government benefits",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Health",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Housing help",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Immigration and U.S. citizenship",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Jobs, labor laws, and unemployment",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Laws and legal issues",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Military and veterans",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Money and credit",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Scams and fraud",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Small business",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Taxes",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Travel",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Voting and elections",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Life events",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "6a00819fb1c30e4dbd099021924d0f5ea45c628a7001056bb434f304aad868a2",
+  "response_snapshot": "evidence/raw/connectivity/20261220T080407-6a00819f.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:04:07Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/connectivity/20261220T080407-6a00819f.json"
+}

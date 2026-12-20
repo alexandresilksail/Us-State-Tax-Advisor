@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "id",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/idaho",
+  "final_url": "https://www.usa.gov/states/idaho",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Idaho | USAGov Lock Warning",
+  "h1": "Idaho",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Idaho",
+      "url": "https://www.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Brad Little",
+      "url": "https://gov.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Little",
+      "url": "https://gov.idaho.gov/contact/contact-us/",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://agri.idaho.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Children & Family Services",
+      "url": "https://healthandwelfare.idaho.gov/services-programs/children-families",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection Division",
+      "url": "https://www.ag.idaho.gov/consumer-protection/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Correction",
+      "url": "https://www.idoc.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://idaho.gov/counties/",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - District of Idaho",
+      "url": "https://www.justice.gov/usao-id",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.sde.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Election and voting information",
+      "url": "https://voteidaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Emergency Management",
+      "url": "https://ioem.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health and Welfare",
+      "url": "https://healthandwelfare.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://itd.idaho.gov/itddmv/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.ag.idaho.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Idaho",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "b77999895c409859147b8b2407a90aceaf242fb161c955eb1d25ebcba1989df3",
+  "response_snapshot": "evidence/raw/id/20261220T080900-b7799989.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:00Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/id/20261220T080900-b7799989.json"
+}

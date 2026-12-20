@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "ne",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/nebraska",
+  "final_url": "https://www.usa.gov/states/nebraska",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Nebraska | USAGov Lock Warning",
+  "h1": "Nebraska",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Nebraska",
+      "url": "https://www.nebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Jim Pillen",
+      "url": "https://governor.nebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Pillen",
+      "url": "https://governor.nebraska.gov/contact-governor",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture",
+      "url": "https://nda.nebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Children and Family Services",
+      "url": "https://dhhs.ne.gov/Pages/Children-and-Family-Services.aspx#",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection Division",
+      "url": "https://protectthegoodlife.nebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Correctional Services",
+      "url": "https://www.corrections.nebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.nebraska.gov/attractions/city-county/",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - District of Nebraska",
+      "url": "https://www.justice.gov/usao-ne",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Education",
+      "url": "https://www.education.ne.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections and Voting",
+      "url": "https://www.nebraska.gov/featured/elections-voting/",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management Agency",
+      "url": "https://nema.nebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Public Health",
+      "url": "https://dhhs.ne.gov/Pages/public-health.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://dmv.nebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://ago.nebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Nebraska",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "ad90dfa20254b7986b813ffdf4ec6a2aeed16836ff0ccb8748bf607a3c9fca64",
+  "response_snapshot": "evidence/raw/ne/20261220T080856-ad90dfa2.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:56Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ne/20261220T080856-ad90dfa2.json"
+}

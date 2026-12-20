@@ -1,0 +1,166 @@
+{
+  "jurisdiction": "connectivity",
+  "category": "navigation",
+  "requested_url": "https://www.usa.gov/state-local-governments",
+  "final_url": "https://www.usa.gov/state-local-governments",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "State and local governments | USAGov Lock Warning",
+  "h1": "State and local governments",
+  "meta_description": "Contact your state for drivers license services, birth certificates, family and health services, state and local officials, election offices, and more.",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments Find out how to contact your state or territory, its governor, and major state agencies.",
+      "url": "/state-governments",
+      "scope": "main"
+    },
+    {
+      "text": "State governors Get contact information for your state's governor or the mayor of the District of Columbia.",
+      "url": "/state-governor",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments Find contact information for local governments by state.",
+      "url": "/local-governments",
+      "scope": "main"
+    },
+    {
+      "text": "Find and contact elected officials Get the names and contact information for your federal, state, and local elected officials.",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "State and local election offices Find and contact your state or local election office for help with registering and voting.",
+      "url": "/state-election-office",
+      "scope": "main"
+    },
+    {
+      "text": "State motor vehicle services Learn how to get or renew your driver's license, register your car, get Real ID, and other DMV services.",
+      "url": "/state-motor-vehicle-services",
+      "scope": "main"
+    },
+    {
+      "text": "State consumer protection offices Find your state's consumer protection office for help with business complaints, scams, and more.",
+      "url": "/state-consumer",
+      "scope": "main"
+    },
+    {
+      "text": "State social service agencies Contact your state social service agency for information about state benefit programs and more.",
+      "url": "/state-social-services",
+      "scope": "main"
+    },
+    {
+      "text": "State attorneys general Find your attorney general, the top legal officer in your state or territory.",
+      "url": "/state-attorney-general",
+      "scope": "main"
+    },
+    {
+      "text": "State departments of corrections Contact your state department of corrections about state and local prisons and prisoners.",
+      "url": "/state-corrections",
+      "scope": "main"
+    },
+    {
+      "text": "State health departments Contact your state health department for health information, COVID-19 facts, vital records, and more.",
+      "url": "/state-health",
+      "scope": "main"
+    },
+    {
+      "text": "State emergency management agencies Find your state's emergency management agency.",
+      "url": "/state-emergency-management",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "State and local governments",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State governments",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State governors",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Local governments",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Find and contact elected officials",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State and local election offices",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State motor vehicle services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State consumer protection offices",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State social service agencies",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State attorneys general",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State departments of corrections",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State health departments",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State emergency management agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "a425d5a8e8887304da0962a779e51d2c30fc6127dd582cd0f2cbc3f8dd559f6a",
+  "response_snapshot": "evidence/raw/connectivity/20261220T080547-a425d5a8.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:05:47Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/connectivity/20261220T080547-a425d5a8.json"
+}

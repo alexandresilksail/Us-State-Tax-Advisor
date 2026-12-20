@@ -1,0 +1,251 @@
+{
+  "jurisdiction": "ok",
+  "category": "business portal",
+  "requested_url": "https://oklahoma.gov/",
+  "final_url": "https://oklahoma.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Oklahoma.gov Home",
+  "h1": "Oklahoma Popular Services",
+  "meta_description": "Welcome to Oklahoma's Official Web Site",
+  "links": [
+    {
+      "text": "TOP.OK.GOV",
+      "url": "/top.html",
+      "scope": "main"
+    },
+    {
+      "text": "File Your Taxes",
+      "url": "https://oklahoma.gov/tax",
+      "scope": "main"
+    },
+    {
+      "text": "Visit Service OK",
+      "url": "/service/popular-services/real-id-checklist.html",
+      "scope": "main"
+    },
+    {
+      "text": "Visit Wildlife",
+      "url": "https://www.wildlifedepartment.com/licensing",
+      "scope": "main"
+    },
+    {
+      "text": "Visit Service OK",
+      "url": "https://oklahoma.gov/service/popular-services/vehicle-renewal.html",
+      "scope": "main"
+    },
+    {
+      "text": "Visit Health",
+      "url": "/health/services/birth-and-death-certificates.html",
+      "scope": "main"
+    },
+    {
+      "text": "Learn More",
+      "url": "/ai.html",
+      "scope": "main"
+    },
+    {
+      "text": "Learn More",
+      "url": "/omes/learnai.html",
+      "scope": "main"
+    },
+    {
+      "text": "Travel OK",
+      "url": "https://www.travelok.com/",
+      "scope": "main"
+    },
+    {
+      "text": "OK Commerce",
+      "url": "https://www.okcommerce.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Job Openings",
+      "url": "/omes/omes-careers/how-to-apply.html",
+      "scope": "main"
+    },
+    {
+      "text": "Travel OK",
+      "url": "https://www.travelok.com/state-parks",
+      "scope": "main"
+    },
+    {
+      "text": "#3 FOR MOST AFFORDABLE HOUSING? Incredibly affordable housing is just another benefit of living in Oklahoma.",
+      "url": "https://www.usnews.com/news/best-states/rankings/opportunity/affordability",
+      "scope": "main"
+    },
+    {
+      "text": "#1 CITY PARK IN THE NATION? Yes, the Gathering Place, a new riverfront park in Tulsa #1. Don’t believe us? Just ask USA Today.",
+      "url": "https://www.10best.com/awards/travel/best-city-park-2020",
+      "scope": "main"
+    },
+    {
+      "text": "Find an Elected Official",
+      "url": "http://www.oklegislature.gov/FindMyLegislature.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Find A Local Agency",
+      "url": "/stateagency.html",
+      "scope": "main"
+    },
+    {
+      "text": "Look Up Open Data",
+      "url": "https://data.ok.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Capitol Tour Requests",
+      "url": "/arts/visit-the-oklahoma-state-capitol.html",
+      "scope": "main"
+    },
+    {
+      "text": "View J. Kevin Stitt",
+      "url": "/governor.html",
+      "scope": "main"
+    },
+    {
+      "text": "View Matt Pinnell",
+      "url": "/ltgovpinnell.html",
+      "scope": "main"
+    },
+    {
+      "text": "Learn More",
+      "url": "https://www.oscn.net",
+      "scope": "main"
+    },
+    {
+      "text": "Learn More",
+      "url": "http://www.oklegislature.gov",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Oklahoma Popular Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "TOP.OK.GOV",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "File Your Taxes",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "REAL ID",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Hunting or Fishing License",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Oklahoma Car Tag Renewal",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Birth or Death Certificate",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Enabling Accountable Innovation for Public Value",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Jump-start your journey into AI – start mastering the future today!",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Popular Resources",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Travel in Oklahoma",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Businesses & Communities",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Work for the State",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Oklahoma State Parks",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "The Sooner State",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "#3 FOR MOST AFFORDABLE HOUSING? Incredibly affordable housing is just another benefit of living in Oklahoma.",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "#1 CITY PARK IN THE NATION? Yes, the Gathering Place, a new riverfront park in Tulsa #1. Don’t believe us? Just ask USA Today.",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "12 ECOREGIONS IN YOUR OWN HOME STATE? With 12 ecoregions, we have the most per mile in America according to the EPA...Imagine That!",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Oklahoma Government",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Lt. Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Judicial",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Legislative",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "9beea3ef608d498cb430e17c7b186aa1b75e4a05719f31b03484a4f8984bcc90",
+  "response_snapshot": "evidence/raw/ok/20261220T081051-9beea3ef.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:10:51Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ok/20261220T081051-9beea3ef.json"
+}

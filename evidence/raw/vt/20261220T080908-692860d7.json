@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "vt",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/vermont",
+  "final_url": "https://www.usa.gov/states/vermont",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Vermont | USAGov Lock Warning",
+  "h1": "Vermont",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Vermont",
+      "url": "https://www.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Phil Scott",
+      "url": "https://governor.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Scott",
+      "url": "https://governor.vermont.gov/contact",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Agency of Agriculture Food & Markets",
+      "url": "https://agriculture.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Agency of Human Services",
+      "url": "https://humanservices.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Assistance Program",
+      "url": "https://ago.vermont.gov/cap",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://doc.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.vermont.gov/towns-and-Cities#gsc.tab=0",
+      "scope": "main"
+    },
+    {
+      "text": "The United States Attorney's Office - District of Vermont",
+      "url": "https://www.justice.gov/usao-vt",
+      "scope": "main"
+    },
+    {
+      "text": "Agency of Education",
+      "url": "https://education.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections Division",
+      "url": "https://sos.vermont.gov/elections/",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management",
+      "url": "https://vem.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health",
+      "url": "https://www.healthvermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicles",
+      "url": "https://dmv.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://ago.vermont.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Vermont",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "692860d767c849e8966090f0056e4fbe699e388b62c98394dc7e0f7b216351d6",
+  "response_snapshot": "evidence/raw/vt/20261220T080908-692860d7.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:09:08Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/vt/20261220T080908-692860d7.json"
+}

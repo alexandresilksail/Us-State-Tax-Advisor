@@ -1,0 +1,351 @@
+{
+  "jurisdiction": "connectivity",
+  "category": "navigation",
+  "requested_url": "https://www.usa.gov/state-governments",
+  "final_url": "https://www.usa.gov/state-governments",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "State governments | USAGov Lock Warning",
+  "h1": "State governments",
+  "meta_description": "Find your state or territory website for information on officials, elections, social services, motor vehicles, health, and more.",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State and local governments",
+      "url": "/state-local-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Alabama (AL)",
+      "url": "/states/alabama",
+      "scope": "main"
+    },
+    {
+      "text": "Alaska (AK)",
+      "url": "/states/alaska",
+      "scope": "main"
+    },
+    {
+      "text": "American Samoa (AS)",
+      "url": "/states/american-samoa",
+      "scope": "main"
+    },
+    {
+      "text": "Arizona (AZ)",
+      "url": "/states/arizona",
+      "scope": "main"
+    },
+    {
+      "text": "Arkansas (AR)",
+      "url": "/states/arkansas",
+      "scope": "main"
+    },
+    {
+      "text": "California (CA)",
+      "url": "/states/california",
+      "scope": "main"
+    },
+    {
+      "text": "Colorado (CO)",
+      "url": "/states/colorado",
+      "scope": "main"
+    },
+    {
+      "text": "Connecticut (CT)",
+      "url": "/states/connecticut",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware (DE)",
+      "url": "/states/delaware",
+      "scope": "main"
+    },
+    {
+      "text": "District of Columbia (DC)",
+      "url": "/states/district-of-columbia",
+      "scope": "main"
+    },
+    {
+      "text": "Federated States of Micronesia (FM)",
+      "url": "/states/federated-states-of-micronesia",
+      "scope": "main"
+    },
+    {
+      "text": "Florida (FL)",
+      "url": "/states/florida",
+      "scope": "main"
+    },
+    {
+      "text": "Georgia (GA)",
+      "url": "/states/georgia",
+      "scope": "main"
+    },
+    {
+      "text": "Guam (GU)",
+      "url": "/states/guam",
+      "scope": "main"
+    },
+    {
+      "text": "Hawaii (HI)",
+      "url": "/states/hawaii",
+      "scope": "main"
+    },
+    {
+      "text": "Idaho (ID)",
+      "url": "/states/idaho",
+      "scope": "main"
+    },
+    {
+      "text": "Illinois (IL)",
+      "url": "/states/illinois",
+      "scope": "main"
+    },
+    {
+      "text": "Indiana (IN)",
+      "url": "/states/indiana",
+      "scope": "main"
+    },
+    {
+      "text": "Iowa (IA)",
+      "url": "/states/iowa",
+      "scope": "main"
+    },
+    {
+      "text": "Kansas (KS)",
+      "url": "/states/kansas",
+      "scope": "main"
+    },
+    {
+      "text": "Kentucky (KY)",
+      "url": "/states/kentucky",
+      "scope": "main"
+    },
+    {
+      "text": "Louisiana (LA)",
+      "url": "/states/louisiana",
+      "scope": "main"
+    },
+    {
+      "text": "Maine (ME)",
+      "url": "/states/maine",
+      "scope": "main"
+    },
+    {
+      "text": "Maryland (MD)",
+      "url": "/states/maryland",
+      "scope": "main"
+    },
+    {
+      "text": "Massachusetts (MA)",
+      "url": "/states/massachusetts",
+      "scope": "main"
+    },
+    {
+      "text": "Michigan (MI)",
+      "url": "/states/michigan",
+      "scope": "main"
+    },
+    {
+      "text": "Minnesota (MN)",
+      "url": "/states/minnesota",
+      "scope": "main"
+    },
+    {
+      "text": "Mississippi (MS)",
+      "url": "/states/mississippi",
+      "scope": "main"
+    },
+    {
+      "text": "Missouri (MO)",
+      "url": "/states/missouri",
+      "scope": "main"
+    },
+    {
+      "text": "Montana (MT)",
+      "url": "/states/montana",
+      "scope": "main"
+    },
+    {
+      "text": "Nebraska (NE)",
+      "url": "/states/nebraska",
+      "scope": "main"
+    },
+    {
+      "text": "Nevada (NV)",
+      "url": "/states/nevada",
+      "scope": "main"
+    },
+    {
+      "text": "New Hampshire (NH)",
+      "url": "/states/new-hampshire",
+      "scope": "main"
+    },
+    {
+      "text": "New Jersey (NJ)",
+      "url": "/states/new-jersey",
+      "scope": "main"
+    },
+    {
+      "text": "New Mexico (NM)",
+      "url": "/states/new-mexico",
+      "scope": "main"
+    },
+    {
+      "text": "New York (NY)",
+      "url": "/states/new-york",
+      "scope": "main"
+    },
+    {
+      "text": "North Carolina (NC)",
+      "url": "/states/north-carolina",
+      "scope": "main"
+    },
+    {
+      "text": "North Dakota (ND)",
+      "url": "/states/north-dakota",
+      "scope": "main"
+    },
+    {
+      "text": "Northern Mariana Islands (MP)",
+      "url": "/states/northern-mariana-islands",
+      "scope": "main"
+    },
+    {
+      "text": "Ohio (OH)",
+      "url": "/states/ohio",
+      "scope": "main"
+    },
+    {
+      "text": "Oklahoma (OK)",
+      "url": "/states/oklahoma",
+      "scope": "main"
+    },
+    {
+      "text": "Oregon (OR)",
+      "url": "/states/oregon",
+      "scope": "main"
+    },
+    {
+      "text": "Pennsylvania (PA)",
+      "url": "/states/pennsylvania",
+      "scope": "main"
+    },
+    {
+      "text": "Puerto Rico (PR)",
+      "url": "/states/puerto-rico",
+      "scope": "main"
+    },
+    {
+      "text": "Republic of Palau (PW)",
+      "url": "/states/republic-of-palau",
+      "scope": "main"
+    },
+    {
+      "text": "Republic of the Marshall Islands (MH)",
+      "url": "/states/republic-of-the-marshall-islands",
+      "scope": "main"
+    },
+    {
+      "text": "Rhode Island (RI)",
+      "url": "/states/rhode-island",
+      "scope": "main"
+    },
+    {
+      "text": "South Carolina (SC)",
+      "url": "/states/south-carolina",
+      "scope": "main"
+    },
+    {
+      "text": "South Dakota (SD)",
+      "url": "/states/south-dakota",
+      "scope": "main"
+    },
+    {
+      "text": "Tennessee (TN)",
+      "url": "/states/tennessee",
+      "scope": "main"
+    },
+    {
+      "text": "Texas (TX)",
+      "url": "/states/texas",
+      "scope": "main"
+    },
+    {
+      "text": "U.S. Virgin Islands (VI)",
+      "url": "/states/u-s-virgin-islands",
+      "scope": "main"
+    },
+    {
+      "text": "Utah (UT)",
+      "url": "/states/utah",
+      "scope": "main"
+    },
+    {
+      "text": "Vermont (VT)",
+      "url": "/states/vermont",
+      "scope": "main"
+    },
+    {
+      "text": "Virginia (VA)",
+      "url": "/states/virginia",
+      "scope": "main"
+    },
+    {
+      "text": "Washington (WA)",
+      "url": "/states/washington",
+      "scope": "main"
+    },
+    {
+      "text": "West Virginia (WV)",
+      "url": "/states/west-virginia",
+      "scope": "main"
+    },
+    {
+      "text": "Wisconsin (WI)",
+      "url": "/states/wisconsin",
+      "scope": "main"
+    },
+    {
+      "text": "Wyoming (WY)",
+      "url": "/states/wyoming",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "State governments",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Select or type your state or territory:",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "06b74146217f9e1bc018147b9b1a58008cec70ab73f296348dfd588bdfbda8a6",
+  "response_snapshot": "evidence/raw/connectivity/20261220T080637-06b74146.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:06:37Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/connectivity/20261220T080637-06b74146.json"
+}

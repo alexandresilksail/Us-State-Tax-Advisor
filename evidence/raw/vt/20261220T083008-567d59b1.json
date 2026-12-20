@@ -1,0 +1,35 @@
+{
+  "jurisdiction": "vt",
+  "category": "industry regulator",
+  "requested_url": "https://permitnavigator.my.vermont.gov/s/",
+  "final_url": "https://permitnavigator.my.vermont.gov/s/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "DEC Permit Navigator",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "×",
+      "url": "#",
+      "scope": "body"
+    },
+    {
+      "text": "Refresh",
+      "url": "?",
+      "scope": "body"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "567d59b175bd3013fe340e3e686338aecff76ab5b09ba78be37a5e0f1f2932cb",
+  "response_snapshot": "evidence/raw/vt/20261220T083008-567d59b1.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:30:08Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/vt/20261220T083008-567d59b1.json"
+}

@@ -1,0 +1,251 @@
+{
+  "jurisdiction": "ne",
+  "category": "business portal",
+  "requested_url": "https://www.nebraska.gov/",
+  "final_url": "https://www.nebraska.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home | Nebraska.gov",
+  "h1": "",
+  "meta_description": "The Official Nebraska Government Website, Nebraska.gov is your link to all resources, news, statistics, & online services in the state of Nebraska.  We enable citizens and businesses to interact with government, securely and efficiently.",
+  "links": [
+    {
+      "text": "Subscriber Portal",
+      "url": "https://www.nebraska.gov/subscriber/",
+      "scope": "main"
+    },
+    {
+      "text": "Courts",
+      "url": "https://www.nebraska.gov/featured/courts-legal/",
+      "scope": "main"
+    },
+    {
+      "text": "Find a Job",
+      "url": "https://neworks.nebraska.gov/vosnet/Default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Executive Branch",
+      "url": "https://www.nebraska.gov/government/executive-branch/",
+      "scope": "main"
+    },
+    {
+      "text": "Vehicle Registration",
+      "url": "https://dmv.nebraska.gov/services",
+      "scope": "main"
+    },
+    {
+      "text": "Hunting & Fishing",
+      "url": "https://outdoornebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Birth Certificate",
+      "url": "https://dhhs.ne.gov/Pages/vital-records.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Property Taxes",
+      "url": "https://revenue.nebraska.gov/about/frequently-asked-questions/nebraska-property-assessment-faqs",
+      "scope": "main"
+    },
+    {
+      "text": "Voter Registration",
+      "url": "https://www.nebraska.gov/apps-sos-voter-registration/",
+      "scope": "main"
+    },
+    {
+      "text": "Trip Ideas",
+      "url": "https://visitnebraska.com/trip-ideas",
+      "scope": "main"
+    },
+    {
+      "text": "Child Support",
+      "url": "https://childsupport.nebraska.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Concealed Carry",
+      "url": "https://statepatrol.nebraska.gov/services/concealed-handgun-permits",
+      "scope": "main"
+    },
+    {
+      "text": "View all agencies",
+      "url": "https://www.nebraska.gov/agencies/",
+      "scope": "main"
+    },
+    {
+      "text": "View all services",
+      "url": "https://www.nebraska.gov/services/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact NE.gov",
+      "url": "https://www.nebraska.gov/contact/",
+      "scope": "main"
+    },
+    {
+      "text": "Contact an Agency",
+      "url": "https://www.nebraska.gov/contact/#agency-info",
+      "scope": "main"
+    },
+    {
+      "text": "Government Directory",
+      "url": "https://ne-directory.ne.gov/contact/welcome.xhtml",
+      "scope": "main"
+    },
+    {
+      "text": "Government Questions",
+      "url": "https://www.nebraska.gov/contact/#government-info",
+      "scope": "main"
+    },
+    {
+      "text": "NE.gov Tech Support",
+      "url": "https://www.nebraska.gov/contact/#tech-info",
+      "scope": "main"
+    },
+    {
+      "text": "Site Map",
+      "url": "https://www.nebraska.gov/site-map/",
+      "scope": "main"
+    },
+    {
+      "text": "Policies",
+      "url": "https://www.nebraska.gov/policies/",
+      "scope": "main"
+    },
+    {
+      "text": "See more news",
+      "url": "https://governor.nebraska.gov/press-releases",
+      "scope": "main"
+    },
+    {
+      "text": "See more events",
+      "url": "https://www.nebraska.gov/calendar/index.cgi",
+      "scope": "main"
+    },
+    {
+      "text": "Live Communities, education, health & more",
+      "url": "https://www.nebraska.gov/attractions/city-county/",
+      "scope": "main"
+    },
+    {
+      "text": "Work Careers, job resources & workforce support",
+      "url": "https://www.nebraska.gov/employment/find-job/",
+      "scope": "main"
+    },
+    {
+      "text": "Visit Events, attractions & travel information",
+      "url": "https://visitnebraska.com/",
+      "scope": "main"
+    },
+    {
+      "text": "Jim Pillen Governor Jim Pillen is the 41st Governor of Nebraska, sworn into office in January 2023. A lifelong Nebraskan, veterinarian, and farmer, he is focused on cutting taxes, strengthening agriculture, and investing in education.",
+      "url": "https://governor.nebraska.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Joe Kelly Lieutenant Governor Joe Kelly serves as Nebraska's Lieutenant Governor. A former United States Attorney for the District of Nebraska, he brings decades of public service and legal leadership to the office.",
+      "url": "https://ltgov.nebraska.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Robert Evnen Secretary of State",
+      "url": "https://sos.nebraska.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Mike Hilgers Attorney General",
+      "url": "https://ago.nebraska.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Mike Foley State Auditor",
+      "url": "https://auditors.nebraska.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Joey Spellerberg State Treasurer",
+      "url": "https://treasurer.nebraska.gov",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "What’s happening in Nebraska",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Public Calendar",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Explore Nebraska",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Live",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Work",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Visit",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Nebraska State Officials",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Jim Pillen",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Joe Kelly",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Robert Evnen",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Mike Hilgers",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Mike Foley",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Joey Spellerberg",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "8732b2c70aa90fb0f713da784edf76025f68183ec5310e8c8c9e801e6c2fd4c7",
+  "response_snapshot": "evidence/raw/ne/20261220T081550-8732b2c7.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:15:50Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ne/20261220T081550-8732b2c7.json"
+}

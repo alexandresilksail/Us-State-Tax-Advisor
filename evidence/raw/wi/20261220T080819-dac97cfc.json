@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "wi",
+  "category": "business portal",
+  "requested_url": "https://www.usa.gov/states/wisconsin",
+  "final_url": "https://www.usa.gov/states/wisconsin",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Wisconsin | USAGov Lock Warning",
+  "h1": "Wisconsin",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "The U.S. and its government",
+      "url": "/about-the-us",
+      "scope": "nav"
+    },
+    {
+      "text": "State governments",
+      "url": "/state-governments",
+      "scope": "nav"
+    },
+    {
+      "text": "Wisconsin",
+      "url": "https://www.wisconsin.gov/Pages/Home.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Governor Tony Evers",
+      "url": "https://evers.wi.gov/pages/home.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Governor Evers",
+      "url": "https://evers.wi.gov/Pages/connect.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Find the names and contact information for your elected officials",
+      "url": "/elected-officials",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Agriculture, Trade and Consumer Protection",
+      "url": "https://datcp.wi.gov/Pages/Homepage.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Children and Families",
+      "url": "https://dcf.wisconsin.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Consumer Protection",
+      "url": "https://datcp.wi.gov/Pages/Programs_Services/ConsumerProtection.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Corrections",
+      "url": "https://doc.wi.gov/Pages/Home.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Local governments",
+      "url": "https://www.wicounties.org/the-counties/",
+      "scope": "main"
+    },
+    {
+      "text": "District Attorney Office Addresses by County",
+      "url": "https://dait.wi.gov/Pages/da-offices.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Public Instruction",
+      "url": "https://dpi.wi.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Elections and Voting",
+      "url": "https://myvote.wi.gov/en-us/",
+      "scope": "main"
+    },
+    {
+      "text": "Emergency Management",
+      "url": "https://wem.wi.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Health Services",
+      "url": "https://www.dhs.wisconsin.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Department of Motor Vehicles",
+      "url": "https://wisconsindot.gov/Pages/online-srvcs/external/dmv.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Office of the Attorney General",
+      "url": "https://www.doj.state.wi.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Top",
+      "url": "#main-content",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Wisconsin",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State government website",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Governor",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Congress members",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "State agencies",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "dac97cfce021e21bd7ce6a56f3f8053f00adc17b2c1729419f375b9ab02b73bd",
+  "response_snapshot": "evidence/raw/wi/20261220T080819-dac97cfc.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:08:19Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/wi/20261220T080819-dac97cfc.json"
+}

@@ -1,0 +1,40 @@
+{
+  "jurisdiction": "nm",
+  "category": "tax",
+  "requested_url": "https://tap.state.nm.us/tap/_",
+  "final_url": "https://tap.state.nm.us/tap/?Check=1",
+  "redirect_chain": [
+    {
+      "from": "https://tap.state.nm.us/tap/_",
+      "status": 307,
+      "to": "https://tap.state.nm.us/tap/_/"
+    },
+    {
+      "from": "https://tap.state.nm.us/tap/_/",
+      "status": 302,
+      "to": "https://tap.state.nm.us/tap/"
+    },
+    {
+      "from": "https://tap.state.nm.us/tap/",
+      "status": 302,
+      "to": "https://tap.state.nm.us/tap/?Check=1"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Taxpayer Access Point - State of New Mexico",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "e99bc718f33697c42850453ca5f03cd4876afa22efef0dc65cb26ebb1afd7b2a",
+  "response_snapshot": "evidence/raw/nm/20261220T082431-e99bc718.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-20T08:24:31Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/nm/20261220T082431-e99bc718.json"
+}
