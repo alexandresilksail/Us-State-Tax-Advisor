@@ -1,4 +1,6 @@
-# GA: kept scaffold
+# GA attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, attempted the Georgia Secretary of State corporations page. An anti-bot challenge prevented review of the service list. GA remains scaffold.
 
@@ -9,7 +11,7 @@ On 2026-12-15, attempted the Georgia Secretary of State corporations page. An an
 
 ## Current capture records
 
-# GA capture attempts
+# GA attempts
 
 Evidence records are listed from capture JSON. Blocked or incomplete pages are not verified inventory evidence.
 
@@ -23,7 +25,7 @@ Attempt records: 3; statuses: blocked=3
 
 ## attempt-report.py output
 
-# Capture attempt report for GA
+# GA attempts
 
 Total captures: 3
 

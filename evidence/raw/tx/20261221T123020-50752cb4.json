@@ -1,0 +1,1396 @@
+{
+  "jurisdiction": "tx",
+  "category": "tax",
+  "requested_url": "https://comptroller.texas.gov/taxes/",
+  "final_url": "https://comptroller.texas.gov/taxes/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Texas Taxes",
+  "h1": "taxes",
+  "meta_description": "The Texas Comptroller's office collects more than 60 taxes and fees. Most importantly, we have expert advice for Texas taxpayers.",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "Taxes",
+      "url": "/taxes/",
+      "scope": "nav"
+    },
+    {
+      "text": "Taxes Home",
+      "url": "/taxes/",
+      "scope": "nav"
+    },
+    {
+      "text": "Sales Tax",
+      "url": "/taxes/sales/",
+      "scope": "nav"
+    },
+    {
+      "text": "Sales Tax Permit Application",
+      "url": "/taxes/permit/",
+      "scope": "nav"
+    },
+    {
+      "text": "Franchise Tax",
+      "url": "/taxes/franchise/",
+      "scope": "nav"
+    },
+    {
+      "text": "Search Account Status",
+      "url": "/taxes/franchise/coas-instructions.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Terminate or Reinstate a Business",
+      "url": "/taxes/franchise/reinstate-terminate.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Motor Vehicle Taxes and Surcharges",
+      "url": "/taxes/motor-vehicle/",
+      "scope": "nav"
+    },
+    {
+      "text": "Property Tax Assistance",
+      "url": "/taxes/property-tax/",
+      "scope": "nav"
+    },
+    {
+      "text": "All Taxes and Fees",
+      "url": "/taxes/a-to-z.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Information by Topic",
+      "url": "/taxes/topics/",
+      "scope": "nav"
+    },
+    {
+      "text": "Penalty Waivers",
+      "url": "/taxes/waivers/",
+      "scope": "nav"
+    },
+    {
+      "text": "Exempt Organizations",
+      "url": "/taxes/exempt/",
+      "scope": "nav"
+    },
+    {
+      "text": "General Information Letters and Private Letter Rulings",
+      "url": "/taxes/letters-rulings/",
+      "scope": "nav"
+    },
+    {
+      "text": "Refund Information",
+      "url": "/taxes/refunds/",
+      "scope": "nav"
+    },
+    {
+      "text": "Publications",
+      "url": "/taxes/publications/",
+      "scope": "nav"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/taxes/faqs/",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Training Resources",
+      "url": "/taxes/training/",
+      "scope": "nav"
+    },
+    {
+      "text": "Other Tax-Related Sites",
+      "url": "/taxes/other-sites.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Audit",
+      "url": "/taxes/audit/",
+      "scope": "nav"
+    },
+    {
+      "text": "File and Pay",
+      "url": "/taxes/file-pay/",
+      "scope": "nav"
+    },
+    {
+      "text": "About Webfile",
+      "url": "/taxes/file-pay/about-webfile.php",
+      "scope": "nav"
+    },
+    {
+      "text": "eSystems/Webfile Login",
+      "url": "https://security.app.cpa.state.tx.us/",
+      "scope": "nav"
+    },
+    {
+      "text": "Webfile Videos",
+      "url": "/taxes/file-pay/about-webfile.php#videos",
+      "scope": "nav"
+    },
+    {
+      "text": "EDI Filing",
+      "url": "/taxes/file-pay/edi/",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms",
+      "url": "/taxes/forms/",
+      "scope": "nav"
+    },
+    {
+      "text": "Due Dates",
+      "url": "/taxes/file-pay/due-dates.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Make Account Changes",
+      "url": "/web-forms/manage-account/",
+      "scope": "nav"
+    },
+    {
+      "text": "Virtual Field Office",
+      "url": "/taxes/file-pay/virtual-field-office.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Rules by Subject Matter",
+      "url": "/taxes/resources/rule-index.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Search Texas Laws",
+      "url": "http://www.statutes.legis.state.tx.us/",
+      "scope": "nav"
+    },
+    {
+      "text": "Texas Tax Code",
+      "url": "http://www.statutes.legis.state.tx.us/?link=TX",
+      "scope": "nav"
+    },
+    {
+      "text": "Rules – Texas Administrative Code",
+      "url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?interface=VIEW_TAC",
+      "scope": "nav"
+    },
+    {
+      "text": "State Tax Automated Research (STAR) System",
+      "url": "https://star.comptroller.texas.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Practitioners' Corner",
+      "url": "/taxes/practitioners-corner.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Transparency",
+      "url": "/transparency/",
+      "scope": "nav"
+    },
+    {
+      "text": "Transparency Home",
+      "url": "/transparency/",
+      "scope": "nav"
+    },
+    {
+      "text": ".st1{fill:#FFFFFF;} Revenue and Spending",
+      "url": "/transparency/revenue/",
+      "scope": "nav"
+    },
+    {
+      "text": "Contracts",
+      "url": "/transparency/revenue/contracts.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Monthly Revenue Watch",
+      "url": "/transparency/revenue/watch/",
+      "scope": "nav"
+    },
+    {
+      "text": "Severance Taxes",
+      "url": "/transparency/revenue/severance.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Sources of Revenue Guide",
+      "url": "/transparency/revenue/sources.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Taxes of Texas: A Field Guide (PDF)",
+      "url": "/transparency/revenue/docs/96-1774.pdf",
+      "scope": "nav"
+    },
+    {
+      "text": ".st1{fill:#FFFFFF;} Budget and Finance",
+      "url": "/transparency/budget/",
+      "scope": "nav"
+    },
+    {
+      "text": "Financial Reports and Forecasts",
+      "url": "/transparency/reports/",
+      "scope": "nav"
+    },
+    {
+      "text": "Budget Process Primer",
+      "url": "/transparency/budget/primer.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Texas Investments",
+      "url": "/transparency/budget/investments.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Understanding the ACFR",
+      "url": "/transparency/budget/acfr-faq.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Cash Report and ACFR (PDF)",
+      "url": "/transparency/budget/docs/cash-and-acfr.pdf",
+      "scope": "nav"
+    },
+    {
+      "text": "Open Data Tools and Information",
+      "url": "/transparency/open-data/",
+      "scope": "nav"
+    },
+    {
+      "text": "Analysis and Reports",
+      "url": "/transparency/reports/",
+      "scope": "nav"
+    },
+    {
+      "text": "Dashboards",
+      "url": "/transparency/open-data/dashboards.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Pension Search Tool",
+      "url": "/application.php/pension",
+      "scope": "nav"
+    },
+    {
+      "text": "Search Datasets",
+      "url": "/transparency/open-data/search-datasets/",
+      "scope": "nav"
+    },
+    {
+      "text": "Secure Information and File Transfer (SIFT)",
+      "url": "https://data-secure.comptroller.texas.gov/home/login",
+      "scope": "nav"
+    },
+    {
+      "text": "All Reports (XLSX)",
+      "url": "/transparency/local/docs/all-reports.xlsx",
+      "scope": "nav"
+    },
+    {
+      "text": "Local Governments",
+      "url": "/transparency/local/",
+      "scope": "nav"
+    },
+    {
+      "text": "Local Government Bond, Tax, and Project Database",
+      "url": "/transparency/local/hb103/",
+      "scope": "nav"
+    },
+    {
+      "text": "Eminent Domain",
+      "url": "/transparency/local/eminent-domain/",
+      "scope": "nav"
+    },
+    {
+      "text": "Hotel Occupancy Tax",
+      "url": "/transparency/local/hotel-reporting/",
+      "scope": "nav"
+    },
+    {
+      "text": "Local Government Debt",
+      "url": "/transparency/local/hb1378/",
+      "scope": "nav"
+    },
+    {
+      "text": "Sheriffs' and Constables' Fees",
+      "url": "/transparency/local/sheriffs/",
+      "scope": "nav"
+    },
+    {
+      "text": "SPD Financials and Taxes",
+      "url": "/transparency/local/sb625/",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Allocation Summaries",
+      "url": "/transparency/local/allocations/",
+      "scope": "nav"
+    },
+    {
+      "text": "Transparency Stars",
+      "url": "/transparency/local/stars/",
+      "scope": "nav"
+    },
+    {
+      "text": "Reports and Tools",
+      "url": "/transparency/local/reports-tools.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Economy",
+      "url": "/economy/",
+      "scope": "nav"
+    },
+    {
+      "text": "Economy Home",
+      "url": "/economy/",
+      "scope": "nav"
+    },
+    {
+      "text": "Fiscal Notes",
+      "url": "/economy/fiscal-notes/",
+      "scope": "nav"
+    },
+    {
+      "text": "Latest Articles",
+      "url": "/economy/fiscal-notes/",
+      "scope": "nav"
+    },
+    {
+      "text": "Economics",
+      "url": "/economy/fiscal-notes/economics/",
+      "scope": "nav"
+    },
+    {
+      "text": "Government",
+      "url": "/economy/fiscal-notes/government/",
+      "scope": "nav"
+    },
+    {
+      "text": "Infrastructure",
+      "url": "/economy/fiscal-notes/infrastructure/",
+      "scope": "nav"
+    },
+    {
+      "text": "Industry",
+      "url": "/economy/fiscal-notes/industry/",
+      "scope": "nav"
+    },
+    {
+      "text": "About Fiscal Notes",
+      "url": "/economy/fiscal-notes/about/",
+      "scope": "nav"
+    },
+    {
+      "text": "Archive",
+      "url": "/economy/fiscal-notes/about/archive.php",
+      "scope": "nav"
+    },
+    {
+      "text": "In Depth",
+      "url": "/economy/in-depth/",
+      "scope": "nav"
+    },
+    {
+      "text": "TexStats Dashboards",
+      "url": "/transparency/open-data/dashboards/texstats.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Regional Economic Analysis",
+      "url": "/economy/economic-data/regions/",
+      "scope": "nav"
+    },
+    {
+      "text": "Economic Forecasts",
+      "url": "/transparency/reports/forecasts/",
+      "scope": "nav"
+    },
+    {
+      "text": "Key Economic Indicators",
+      "url": "/economy/key-indicators/",
+      "scope": "nav"
+    },
+    {
+      "text": "Economic Data (Good for Texas Tours)",
+      "url": "/economy/economic-data/",
+      "scope": "nav"
+    },
+    {
+      "text": "Special Reports",
+      "url": "/economy/in-depth/special-reports/",
+      "scope": "nav"
+    },
+    {
+      "text": "Economic Development",
+      "url": "/economy/development/",
+      "scope": "nav"
+    },
+    {
+      "text": "Property Tax Programs",
+      "url": "/economy/development/prop-tax/",
+      "scope": "nav"
+    },
+    {
+      "text": "Sales Tax Programs",
+      "url": "/economy/development/sales-tax/",
+      "scope": "nav"
+    },
+    {
+      "text": "Grants and Special Assessments",
+      "url": "/economy/development/grants/",
+      "scope": "nav"
+    },
+    {
+      "text": "Search Tools and Data",
+      "url": "/economy/development/search-tools/",
+      "scope": "nav"
+    },
+    {
+      "text": ".st0 { fill: #9e8317; } Public Safety Grants",
+      "url": "/economy/development/grants/",
+      "scope": "nav"
+    },
+    {
+      "text": "Rural Law Enforcement",
+      "url": "/economy/development/grants/rural/",
+      "scope": "nav"
+    },
+    {
+      "text": "Sheriff Immigration Law Enforcement",
+      "url": "/economy/development/grants/sb8/",
+      "scope": "nav"
+    },
+    {
+      "text": "Rural Ambulance Service",
+      "url": "/economy/development/grants/ambulance/",
+      "scope": "nav"
+    },
+    {
+      "text": "Purchasing",
+      "url": "/purchasing/",
+      "scope": "nav"
+    },
+    {
+      "text": "Purchasing Home",
+      "url": "/purchasing/",
+      "scope": "nav"
+    },
+    {
+      "text": "Statewide Contracts",
+      "url": "/purchasing/contracts/",
+      "scope": "nav"
+    },
+    {
+      "text": "Search Statewide Contracts",
+      "url": "/purchasing/contracts/search.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Contract Development",
+      "url": "/purchasing/contracts/development.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Contract Management",
+      "url": "/purchasing/contracts/management.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Procurement Oversight & Delegation",
+      "url": "/purchasing/contracts/pod/",
+      "scope": "nav"
+    },
+    {
+      "text": "Open Market Requisitions",
+      "url": "/purchasing/contracts/omr.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Texas Multiple Award Schedule (TXMAS)",
+      "url": "/purchasing/contracts/txmas/",
+      "scope": "nav"
+    },
+    {
+      "text": "Texas SmartBuy",
+      "url": "http://www.txsmartbuy.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "DIR (Technology) Contracts",
+      "url": "http://dir.texas.gov/View-Contracts-And-Services/Landing.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Vendor Resources",
+      "url": "/purchasing/vendor/",
+      "scope": "nav"
+    },
+    {
+      "text": "Vendor Information Center",
+      "url": "/purchasing/vendor/information.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Centralized Master Bidders List (CMBL)",
+      "url": "/purchasing/vendor/cmbl/",
+      "scope": "nav"
+    },
+    {
+      "text": "Veteran Heroes United in Business (VetHUB)",
+      "url": "/purchasing/vendor/hub/",
+      "scope": "nav"
+    },
+    {
+      "text": "Modify CMBL Profile",
+      "url": "/purchasing/vendor/registration/modify.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Electronic State Business Daily (ESBD)",
+      "url": "http://www.txsmartbuy.gov/esbd",
+      "scope": "nav"
+    },
+    {
+      "text": "Government Resources",
+      "url": "/purchasing/programs/",
+      "scope": "nav"
+    },
+    {
+      "text": "Need Help? Contact the Outreach Team",
+      "url": "/purchasing/contact/outreach.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Vendor Performance Tracking System (VPTS)",
+      "url": "/purchasing/programs/vendor-performance-tracking/",
+      "scope": "nav"
+    },
+    {
+      "text": "Texas SmartBuy Membership Program",
+      "url": "/purchasing/members/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Payment and Travel Card",
+      "url": "/purchasing/programs/charge-card/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Travel Management",
+      "url": "/purchasing/programs/travel-management/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Mail Services",
+      "url": "/purchasing/programs/mail/",
+      "scope": "nav"
+    },
+    {
+      "text": "Vehicle and Fleet Management",
+      "url": "/purchasing/programs/ovfm/",
+      "scope": "nav"
+    },
+    {
+      "text": "Retail Fuel Card",
+      "url": "/purchasing/programs/travel-management/fuel-card/",
+      "scope": "nav"
+    },
+    {
+      "text": "Procurement Resources",
+      "url": "/purchasing/resources.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Publications and Forms",
+      "url": "/purchasing/publications/",
+      "scope": "nav"
+    },
+    {
+      "text": "Texas Procurement and Contract Management Guide",
+      "url": "/purchasing/publications/procurement-contract.php",
+      "scope": "nav"
+    },
+    {
+      "text": "State Print Services",
+      "url": "/purchasing/programs/print-services.php",
+      "scope": "nav"
+    },
+    {
+      "text": "NIGP Commodity Book",
+      "url": "/purchasing/nigp/",
+      "scope": "nav"
+    },
+    {
+      "text": "Search for CMBL Vendors",
+      "url": "https://mycpa.cpa.state.tx.us/tpasscmblsearch/index.jsp",
+      "scope": "nav"
+    },
+    {
+      "text": "Statutes and Procedures",
+      "url": "/purchasing/publications/statutes-procedures.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Year-End Purchasing Procedures",
+      "url": "/purchasing/publications/fiscal-year-end-procedures.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Grant Management",
+      "url": "/purchasing/grant-management/",
+      "scope": "nav"
+    },
+    {
+      "text": ".st0{fill-rule:evenodd;clip-rule:evenodd;} Training and Policy Development",
+      "url": "/purchasing/training/",
+      "scope": "nav"
+    },
+    {
+      "text": "Purchasing/Contract Development (CTCD)",
+      "url": "/purchasing/training/purchasing-personnel/",
+      "scope": "nav"
+    },
+    {
+      "text": "Contract Manager (CTCM)",
+      "url": "/purchasing/training/contract-manager/",
+      "scope": "nav"
+    },
+    {
+      "text": "Certification",
+      "url": "/purchasing/training/certification-testing.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Continuing Education",
+      "url": "/purchasing/training/continuing-education/",
+      "scope": "nav"
+    },
+    {
+      "text": "Training and Policy Development FAQ",
+      "url": "/purchasing/training/training-policy-development-faq.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Programs",
+      "url": "/programs/",
+      "scope": "nav"
+    },
+    {
+      "text": "Programs Home",
+      "url": "/programs/",
+      "scope": "nav"
+    },
+    {
+      "text": "Law Enforcement Operations",
+      "url": "/programs/law-enforcement-ops/",
+      "scope": "nav"
+    },
+    {
+      "text": "Education Savings Accounts",
+      "url": "https://educationfreedom.texas.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Unclaimed Property",
+      "url": "https://claimittexas.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Tobacco Enforcement",
+      "url": "/programs/tobacco/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Energy Conservation Office",
+      "url": "/programs/seco/",
+      "scope": "nav"
+    },
+    {
+      "text": "Treasury and Financial Systems",
+      "url": "/programs/systems/",
+      "scope": "nav"
+    },
+    {
+      "text": "Texas Broadband Development Office",
+      "url": "/programs/broadband/",
+      "scope": "nav"
+    },
+    {
+      "text": "Statewide Opioid Settlement Initiatives",
+      "url": "/programs/opioid-council/",
+      "scope": "nav"
+    },
+    {
+      "text": "Judiciary",
+      "url": "/programs/judiciary/",
+      "scope": "nav"
+    },
+    {
+      "text": "Natural Resources",
+      "url": "/programs/natural-resources/",
+      "scope": "nav"
+    },
+    {
+      "text": "Educational Opportunities and Investment",
+      "url": "/programs/education/",
+      "scope": "nav"
+    },
+    {
+      "text": "About",
+      "url": "/about/",
+      "scope": "nav"
+    },
+    {
+      "text": "About Home",
+      "url": "/about/",
+      "scope": "nav"
+    },
+    {
+      "text": "News and Media",
+      "url": "/about/media-center/",
+      "scope": "nav"
+    },
+    {
+      "text": "News Releases",
+      "url": "/about/media-center/news/",
+      "scope": "nav"
+    },
+    {
+      "text": "Comunicados de Prensa",
+      "url": "/about/media-center/news/espanol/",
+      "scope": "nav"
+    },
+    {
+      "text": "Executive Orders",
+      "url": "/about/media-center/executive-orders/",
+      "scope": "nav"
+    },
+    {
+      "text": "About the Agency",
+      "url": "/about/mission/",
+      "scope": "nav"
+    },
+    {
+      "text": "About the Comptroller",
+      "url": "/about/bio.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Infographics",
+      "url": "/about/media-center/infographics/",
+      "scope": "nav"
+    },
+    {
+      "text": "Video Library",
+      "url": "/about/media-center/videos/",
+      "scope": "nav"
+    },
+    {
+      "text": "Media Kits",
+      "url": "/about/media-center/media-kit/",
+      "scope": "nav"
+    },
+    {
+      "text": "Career Center",
+      "url": "/about/careers/",
+      "scope": "nav"
+    },
+    {
+      "text": "Job Opportunities",
+      "url": "/about/careers/opportunities.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Applying and Interviewing",
+      "url": "/about/careers/applying.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Internship Program",
+      "url": "/about/careers/internship.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Returnship Program",
+      "url": "/about/careers/returnship.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Benefits",
+      "url": "/about/careers/benefits.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Careers with CPA",
+      "url": "/about/careers/cpa.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Professional Development",
+      "url": "/about/careers/development.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Career Center FAQs",
+      "url": "/about/careers/capps-faq.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/about/contact/",
+      "scope": "nav"
+    },
+    {
+      "text": "Locations and Hours",
+      "url": "/about/contact/locations.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Toll-free Numbers",
+      "url": "/about/contact/",
+      "scope": "nav"
+    },
+    {
+      "text": "Agency Phone Directory",
+      "url": "/about/agency-directory/",
+      "scope": "nav"
+    },
+    {
+      "text": "Email Assistance",
+      "url": "/about/contact/",
+      "scope": "nav"
+    },
+    {
+      "text": "Online Help",
+      "url": "/about/contact/",
+      "scope": "nav"
+    },
+    {
+      "text": "Policies and Portals",
+      "url": "/about/policies/",
+      "scope": "nav"
+    },
+    {
+      "text": "Agency Calendar",
+      "url": "/about/holidays.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Customer Service",
+      "url": "/about/contact/customer-service.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Links",
+      "url": "/about/policies/links.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Open Records",
+      "url": "/about/policies/open-records/",
+      "scope": "nav"
+    },
+    {
+      "text": "Privacy and Security",
+      "url": "/about/policies/privacy.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Rule Summaries",
+      "url": "/about/policies/rules.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Social Media",
+      "url": "/about/policies/privacy.php#smedia-heading",
+      "scope": "nav"
+    },
+    {
+      "text": "Telework Plan",
+      "url": "/about/policies/telework.php",
+      "scope": "nav"
+    },
+    {
+      "text": "Vote on Cost-Saving Ideas",
+      "url": "/about/ecsi/",
+      "scope": "nav"
+    },
+    {
+      "text": "Vulnerability Disclosure",
+      "url": "/about/policies/security.php",
+      "scope": "nav"
+    },
+    {
+      "text": "taxes",
+      "url": "/taxes/",
+      "scope": "main"
+    },
+    {
+      "text": "100 separate taxes, fees, assessments",
+      "url": "/taxes/a-to-z.php",
+      "scope": "main"
+    },
+    {
+      "text": "Scam Alert: Fake texts and emails claiming your Texas franchise tax report is overdue.",
+      "url": "/taxes/franchise/alerts/2026/",
+      "scope": "main"
+    },
+    {
+      "text": "Postal Service Policy Change Affects Postmark Timing",
+      "url": "/taxes/file-pay/usps-policy-change.php",
+      "scope": "main"
+    },
+    {
+      "text": "U.S. Government Ends Penny Production",
+      "url": "/taxes/sales/pennies.php",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Policy News, July 2026",
+      "url": "/taxes/tax-policy-news/2026-july.php",
+      "scope": "main"
+    },
+    {
+      "text": "Help Videos.",
+      "url": "/taxes/file-pay/about-webfile.php",
+      "scope": "main"
+    },
+    {
+      "text": "Taxes Home",
+      "url": "/taxes/",
+      "scope": "main"
+    },
+    {
+      "text": "Sales Tax",
+      "url": "/taxes/sales/",
+      "scope": "main"
+    },
+    {
+      "text": "Sales Tax Permit Application",
+      "url": "/taxes/permit/",
+      "scope": "main"
+    },
+    {
+      "text": "Franchise Tax",
+      "url": "/taxes/franchise/",
+      "scope": "main"
+    },
+    {
+      "text": "Search Account Status",
+      "url": "/taxes/franchise/coas-instructions.php",
+      "scope": "main"
+    },
+    {
+      "text": "Terminate or Reinstate a Business",
+      "url": "/taxes/franchise/reinstate-terminate.php",
+      "scope": "main"
+    },
+    {
+      "text": "Motor Vehicle Taxes and Surcharges",
+      "url": "/taxes/motor-vehicle/",
+      "scope": "main"
+    },
+    {
+      "text": "Property Tax Assistance",
+      "url": "/taxes/property-tax/",
+      "scope": "main"
+    },
+    {
+      "text": "All Taxes and Fees",
+      "url": "/taxes/a-to-z.php",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Information by Topic",
+      "url": "/taxes/topics/",
+      "scope": "main"
+    },
+    {
+      "text": "Penalty Waivers",
+      "url": "/taxes/waivers/",
+      "scope": "main"
+    },
+    {
+      "text": "Exempt Organizations",
+      "url": "/taxes/exempt/",
+      "scope": "main"
+    },
+    {
+      "text": "General Information Letters and Private Letter Rulings",
+      "url": "/taxes/letters-rulings/",
+      "scope": "main"
+    },
+    {
+      "text": "Refund Information",
+      "url": "/taxes/refunds/",
+      "scope": "main"
+    },
+    {
+      "text": "Publications",
+      "url": "/taxes/publications/",
+      "scope": "main"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/taxes/faqs/",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Training Resources",
+      "url": "/taxes/training/",
+      "scope": "main"
+    },
+    {
+      "text": "Other Tax-Related Sites",
+      "url": "/taxes/other-sites.php",
+      "scope": "main"
+    },
+    {
+      "text": "Audit",
+      "url": "/taxes/audit/",
+      "scope": "main"
+    },
+    {
+      "text": "File and Pay",
+      "url": "/taxes/file-pay/",
+      "scope": "main"
+    },
+    {
+      "text": "About Webfile",
+      "url": "/taxes/file-pay/about-webfile.php",
+      "scope": "main"
+    },
+    {
+      "text": "eSystems/Webfile Login",
+      "url": "https://security.app.cpa.state.tx.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Webfile Videos",
+      "url": "/taxes/file-pay/about-webfile.php#videos",
+      "scope": "main"
+    },
+    {
+      "text": "EDI Filing",
+      "url": "/taxes/file-pay/edi/",
+      "scope": "main"
+    },
+    {
+      "text": "Forms",
+      "url": "/taxes/forms/",
+      "scope": "main"
+    },
+    {
+      "text": "Due Dates",
+      "url": "/taxes/file-pay/due-dates.php",
+      "scope": "main"
+    },
+    {
+      "text": "Make Account Changes",
+      "url": "/web-forms/manage-account/",
+      "scope": "main"
+    },
+    {
+      "text": "Virtual Field Office",
+      "url": "/taxes/file-pay/virtual-field-office.php",
+      "scope": "main"
+    },
+    {
+      "text": "Rules by Subject Matter",
+      "url": "/taxes/resources/rule-index.php",
+      "scope": "main"
+    },
+    {
+      "text": "Search Texas Laws",
+      "url": "http://www.statutes.legis.state.tx.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Texas Tax Code",
+      "url": "http://www.statutes.legis.state.tx.us/?link=TX",
+      "scope": "main"
+    },
+    {
+      "text": "Rules – Texas Administrative Code",
+      "url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?interface=VIEW_TAC",
+      "scope": "main"
+    },
+    {
+      "text": "State Tax Automated Research (STAR) System",
+      "url": "https://star.comptroller.texas.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Practitioners' Corner",
+      "url": "/taxes/practitioners-corner.php",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Taxes Home",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Texas Taxes",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Taxpayer Resources",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "File and Pay",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Tax Rules and Laws",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Transparency Home",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Revenue and Spending",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Budget and Finance",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Open Data Tools and Information",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Local Governments",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Economy Home",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Fiscal Notes",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "In Depth",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Economic Development",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Public Safety Grants",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Purchasing Home",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Statewide Contracts",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Vendor Resources",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Government Resources",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Procurement Resources",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Training and Policy Development",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Programs Home",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Law Enforcement Operations",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Education Savings Accounts",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Unclaimed Property",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Tobacco Enforcement",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "State Energy Conservation Office",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Treasury and Financial Systems",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Texas Broadband Development Office",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Statewide Opioid Settlement Initiatives",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Judiciary",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Natural Resources",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Educational Opportunities and Investment",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "About Home",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "News and Media",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Career Center",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Contact Us",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Policies and Portals",
+      "scope": "nav"
+    },
+    {
+      "level": 1,
+      "text": "taxes",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "News and Announcements",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Scam Alert: Fake texts and emails claiming your Texas franchise tax report is overdue.",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Postal Service Policy Change Affects Postmark Timing",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "U.S. Government Ends Penny Production",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Tax Policy News, July 2026",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Taxes Home",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Texas Taxes",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Taxpayer Resources",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "File and Pay",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Tax Rules and Laws",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "50752cb4b172f379ef1145ad9cade8402de734d5c9fd2f8659a6d46aad7f5009",
+  "response_snapshot": "evidence/raw/tx/20261221T123020-50752cb4.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:30:20Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/tx/20261221T123020-50752cb4.json"
+}

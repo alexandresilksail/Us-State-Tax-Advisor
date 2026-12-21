@@ -9,9 +9,13 @@ import json
 import re
 import subprocess
 import unicodedata
+import sys
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlparse
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from evidence_constants import CATEGORY_KEYWORDS, relevant_categories, relevant_to_category
 
 STATUSES = {"scaffold", "routing", "research", "complete"}
 COVERAGE = {"专题级", "导航级", "未覆盖"}
@@ -179,6 +183,20 @@ def capture_services(capture):
     items += [item.get("text", "") for item in capture.get("headings", []) if isinstance(item, dict)]
     items += [capture.get("h1", ""), capture.get("page_title", "")]
     return {norm(item) for item in items if item}
+
+
+def active_capture_files(root, sid):
+    raw = root / "evidence" / "raw" / sid
+    captures = []
+    if raw.is_dir():
+        for capture_path in raw.glob("*.json"):
+            try:
+                capture = json.loads(capture_path.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            if not capture.get("superseded_by"):
+                captures.append((capture_path, capture))
+    return captures
 
 
 def capture_parser_module(root):
@@ -392,12 +410,7 @@ def validate_status_reasons(root, entries, errors):
         unknown = set(reasons) - STATUS_REASON_CODES
         if unknown:
             errors.append("{} has invalid reason code(s): {}".format(sid, ", ".join(sorted(str(x) for x in unknown))))
-        raw = root / "evidence" / "raw" / sid
-        captures = []
-        if raw.is_dir():
-            for capture_path in raw.glob("*.json"):
-                try: captures.append(json.loads(capture_path.read_text(encoding="utf-8")))
-                except Exception: continue
+        captures = [capture for _path, capture in active_capture_files(root, sid)]
         status_counts = Counter(str(item.get("capture_status", "error")) for item in captures)
         expected_count_keys = {"captured", "blocked", "no-content", "http-error", "error"}
         row_counts = row.get("capture_counts")
@@ -414,8 +427,10 @@ def validate_status_reasons(root, entries, errors):
             if any(row_counts.get(key) != value for key, value in normalized_counts.items()):
                 errors.append("{} status capture_counts contradict attempt-report.py capture data".format(sid))
         attempts_path = root / "docs" / "batch-notes" / "attempts" / (sid + ".md")
-        if row.get("attempted") != bool(captures or (attempts_path.is_file() and attempts_path.read_text(encoding="utf-8-sig").strip())):
-            errors.append("{} attempted field contradicts captures and attempts record".format(sid))
+        count = len(captures)
+        expected_band = "0" if count == 0 else "1–5" if count <= 5 else "6–15" if count <= 15 else "≥16"
+        if row.get("attempted") != expected_band:
+            errors.append("{} attempted capture band contradicts captures and attempts record".format(sid))
         capture_dates = []
         for capture in captures:
             try:
@@ -426,7 +441,8 @@ def validate_status_reasons(root, entries, errors):
                 continue
         if row.get("last_capture_date", "") != (max(capture_dates) if capture_dates else ""):
             errors.append("{} last_capture_date contradicts UTC capture timestamps".format(sid))
-        expected_covered = {item.get("category") for item in captures if item.get("capture_status") == "captured" and item.get("category") in INVENTORY_CATEGORIES}
+        related = relevant_categories(captures)
+        expected_covered = {category for category, urls in related.items() if urls}
         covered = row.get("categories_covered")
         if not isinstance(covered, list) or set(covered) != expected_covered:
             errors.append("{} categories_covered contradicts captured evidence".format(sid))
@@ -553,15 +569,33 @@ def validate(root, previous_ref=None):
         if status in {"routing","research","complete"}:
             if len(inv)<minimum: errors.append("{} inventory below min_inventory_rows {}".format(sid,minimum))
             seen_cats=set()
+            seen_category_urls={}
+            seen_url_category={}
             for n,row in enumerate(inv,1):
                 expected_fields = 7 if profile.get("evidence_schema_version") == 2 else 6
                 if len(row)!=expected_fields: errors.append("{} inventory row {} needs {} evidence fields for schema {}".format(sid,n,expected_fields,profile.get("evidence_schema_version"))); continue
                 if expected_fields == 7:
                     category,title,url,date,services,evidence,capture_id=row
                     validate_capture_row(root,sid,row,n,errors)
+                    try:
+                        capture = json.loads((root / Path(capture_id)).read_text(encoding="utf-8"))
+                        if evidence.lower() == "verified" and not relevant_to_category(capture, category):
+                            errors.append("{} inventory row {} is not relevant to category {}".format(sid, n, category))
+                        effective_url = capture.get("final_url") or url
+                        prior_category = seen_url_category.get(effective_url)
+                        if prior_category and prior_category != category:
+                            errors.append("{} inventory URL cannot count for multiple categories: {}".format(sid, url))
+                        seen_url_category[effective_url] = category
+                    except Exception:
+                        pass
                 else:
                     category,title,url,date,services,evidence=row
                 seen_cats.add(category); host=urlparse(url).hostname
+                if expected_fields == 7:
+                    category_url = url.rstrip(".,;")
+                    if category_url in seen_category_urls.setdefault(category, set()):
+                        errors.append("{} inventory duplicate URL within category {}".format(sid, category))
+                    seen_category_urls[category].add(category_url)
                 if category not in INVENTORY_CATEGORIES: errors.append("{} inventory row {} invalid Category".format(sid,n))
                 if not title.strip() or not good_date(date) or not services.strip() or evidence.lower()!="verified" or re.search(r"placeholder|official service \d+|todo|待核实", title, re.I): errors.append("{} inventory row {} evidence incomplete or placeholder".format(sid,n))
                 if "single-service" not in services.lower() and len([item for item in services.split(";") if item.strip()]) < 2: errors.append("{} inventory row {} Services observed needs two semicolon-separated items or single-service".format(sid,n))
@@ -636,30 +670,33 @@ def validate(root, previous_ref=None):
     if attempts_dir.is_dir():
         for attempt_file in sorted(attempts_dir.glob("*.md")):
             attempt_text = attempt_file.read_text(encoding="utf-8-sig")
-            match=re.search(r"(?im)^#\s+([a-z]{2})\s*:\s*kept scaffold\b",attempt_text)
+            match=re.search(r"(?im)^#\s+([a-z]{2})\s+attempts\s*$",attempt_text)
             if not match: continue
             sid=match.group(1).lower()
-            raw=root/"evidence"/"raw"/sid
+            disposition_match = re.search(r"(?im)^Disposition:\s*(in-progress|exhausted)\s*$", attempt_text)
+            if not disposition_match:
+                errors.append("{} attempts requires Disposition: in-progress or exhausted".format(sid))
+                continue
+            disposition = disposition_match.group(1).lower()
+            if not re.search(r"(?im)^Next action:\s*\S", attempt_text):
+                errors.append("{} in-progress attempts require a next_action".format(sid))
+            if disposition == "in-progress":
+                continue
             totals={category:0 for category in INVENTORY_CATEGORIES}
             total=0
             captures=[]
-            if raw.is_dir():
-                for capture_path in raw.glob("*.json"):
-                    try:
-                        capture=json.loads(capture_path.read_text(encoding="utf-8"))
-                    except Exception as exc:
-                        errors.append("{} attempt capture invalid {}: {}".format(sid,capture_path.name,exc)); continue
-                    total+=1
-                    if capture.get("category") in totals: totals[capture["category"]]+=1
-                    captures.append(capture)
+            for capture_path, capture in active_capture_files(root, sid):
+                total+=1
+                if capture.get("category") in totals: totals[capture["category"]]+=1
+                captures.append(capture)
             if total<16:
-                errors.append("{} kept scaffold requires at least 16 capture attempts; found {}".format(sid,total))
+                errors.append("{} exhausted attempts requires at least 16 capture attempts; found {}".format(sid,total))
             for category,count in sorted(totals.items()):
                 if count<2:
-                    errors.append("{} kept scaffold requires at least 2 captures for category {}; found {}".format(sid,category,count))
+                    errors.append("{} exhausted attempts requires at least 2 captures for category {}; found {}".format(sid,category,count))
             report_marker = "## attempt-report.py output"
             if report_marker not in attempt_text:
-                errors.append("{} kept scaffold attempts must include pasted attempt-report.py output".format(sid))
+                errors.append("{} exhausted attempts must include pasted attempt-report.py output".format(sid))
             else:
                 try:
                     expected_report = attempt_report_module(root).build_report(root, sid).strip()

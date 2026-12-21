@@ -1,0 +1,90 @@
+{
+  "jurisdiction": "wy",
+  "category": "business portal",
+  "requested_url": "https://sos.wyo.gov/Services/GeneralInformation.aspx",
+  "final_url": "https://sos.wyo.gov/Services/GeneralInformation.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Wyoming Secretary of State",
+  "h1": "",
+  "meta_description": "Wyoming Secretary of State",
+  "links": [
+    {
+      "text": "Services Home",
+      "url": "https://sos.wyo.gov/Services/Default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Administrative Rules System",
+      "url": "https://rules.wyo.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Apostilles/Authentications",
+      "url": "https://sos.wyo.gov/Services/Authentication.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Bucking Horse & Rider",
+      "url": "https://sos.wyo.gov/Services/BHR.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "General Information",
+      "url": "https://sos.wyo.gov/Services/GeneralInformation.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Great Seal",
+      "url": "https://sos.wyo.gov/Services/GreatSeal.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Historical Information",
+      "url": "https://sos.wyo.gov/Services/HistoricalInfo.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Statutory Notices",
+      "url": "https://sos.wyo.gov/Services/StatutoryNotices.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Notary Public",
+      "url": "https://sos.wyo.gov/Services/Notaries.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Publications",
+      "url": "https://sos.wyo.gov/Services/PublicationsHome.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Student's Corner",
+      "url": "https://sos.wyo.gov/Services/StudentHome.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "FAQs - Fiscal",
+      "url": "https://sos.wyo.gov/faqs.aspx?root=FISC",
+      "scope": "main"
+    },
+    {
+      "text": "50 States' Information",
+      "url": "https://sos.wyo.gov/AboutUs/SOS50.aspx",
+      "scope": "main"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "fbcf82e90a4219344ebdc077ec8dc6dcba6c0a1e0ec2d6e7adb083d3c6deedef",
+  "response_snapshot": "evidence/raw/wy/20261221T124410-fbcf82e9.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:44:10Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/wy/20261221T124410-fbcf82e9.json"
+}

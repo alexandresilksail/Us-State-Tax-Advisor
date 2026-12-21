@@ -1,0 +1,246 @@
+{
+  "jurisdiction": "ca",
+  "category": "tax",
+  "requested_url": "https://www.ftb.ca.gov/file/business/index.html",
+  "final_url": "https://www.ftb.ca.gov/file/business/index.html",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Business filing information | FTB.ca.gov",
+  "h1": "Business Filing information",
+  "meta_description": "Information businesses use for filing.",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "File",
+      "url": "/file/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Personal",
+      "url": "/file/personal/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Business",
+      "url": "/file/business/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Ways to file",
+      "url": "/file/ways-to-file/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "When to file",
+      "url": "/file/when-to-file/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "After you file",
+      "url": "/file/after-you-file/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "If you did not file",
+      "url": "/file/did-not-file/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Business help",
+      "url": "/help/business/index.html",
+      "scope": "nav"
+    },
+    {
+      "text": "Doing business in California",
+      "url": "/file/business/doing-business-in-california.html",
+      "scope": "main"
+    },
+    {
+      "text": "California group nonresident tax return (composite)",
+      "url": "/file/business/california-group-nonresident-tax-return.html",
+      "scope": "main"
+    },
+    {
+      "text": "Guidance for issuing and reporting information returns",
+      "url": "/file/business/information-returns.html",
+      "scope": "main"
+    },
+    {
+      "text": "Charities and nonprofits",
+      "url": "/file/business/types/charities-nonprofits/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Corporations",
+      "url": "/file/business/types/corporations/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Limited Liability Company (LLC)",
+      "url": "/file/business/types/limited-liability-company/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Partnerships",
+      "url": "/file/business/types/partnerships.html",
+      "scope": "main"
+    },
+    {
+      "text": "Sole proprietorships",
+      "url": "/file/business/types/sole-proprietorship.html",
+      "scope": "main"
+    },
+    {
+      "text": "Cannabis",
+      "url": "/file/business/industries/cannabis.html",
+      "scope": "main"
+    },
+    {
+      "text": "Gig economy",
+      "url": "/file/business/industries/gig-economy.html",
+      "scope": "main"
+    },
+    {
+      "text": "Self-employed",
+      "url": "/file/personal/filing-situations/self-employed.html",
+      "scope": "main"
+    },
+    {
+      "text": "Income types for businesses",
+      "url": "/file/business/income/income-for-businesses.html",
+      "scope": "main"
+    },
+    {
+      "text": "Apportionment and allocation",
+      "url": "/file/business/income/apportionment-and-allocation.html",
+      "scope": "main"
+    },
+    {
+      "text": "Disaster loss",
+      "url": "/file/business/deductions/disaster-loss.html",
+      "scope": "main"
+    },
+    {
+      "text": "Net operating loss",
+      "url": "/file/business/deductions/net-operating-loss.html",
+      "scope": "main"
+    },
+    {
+      "text": "Paycheck Protection Program Loan Forgiveness",
+      "url": "/file/business/deductions/paycheck-protection-program-loan-forgiveness.html",
+      "scope": "main"
+    },
+    {
+      "text": "Business tax rates",
+      "url": "/file/business/tax-rates.html",
+      "scope": "main"
+    },
+    {
+      "text": "Overview",
+      "url": "/file/business/credits/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "California Competes Tax Credit",
+      "url": "/file/business/credits/california-competes-tax-credit.html",
+      "scope": "main"
+    },
+    {
+      "text": "California research",
+      "url": "/file/business/credits/california-research.html",
+      "scope": "main"
+    },
+    {
+      "text": "Credit assignments",
+      "url": "/file/business/credits/credit-assignments.html",
+      "scope": "main"
+    },
+    {
+      "text": "Homeless Hiring Tax Credit",
+      "url": "/file/business/credits/homeless-hiring-tax-credit/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Main Street Small Business Tax Credit II",
+      "url": "/file/business/credits/main-street-small-business-tax-credit-II.html",
+      "scope": "main"
+    },
+    {
+      "text": "Motion picture and TV credit",
+      "url": "/file/business/credits/motion-picture-tv-credit.html",
+      "scope": "main"
+    },
+    {
+      "text": "New employment credit",
+      "url": "/file/business/credits/new-employment-credit/index.html",
+      "scope": "main"
+    },
+    {
+      "text": "Pass-through entity elective tax",
+      "url": "/file/business/credits/pass-through-entity-elective-tax/index.html",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Related content",
+      "scope": "nav"
+    },
+    {
+      "level": 1,
+      "text": "Business Filing information",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Filing requirement",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Business types",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Industries",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Income",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Deductions",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Tax rates",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Credits",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "eafbcf963c43b6dc2e343b4a44886a559a890a53c172cd0b11cc5454c04e8167",
+  "response_snapshot": "evidence/raw/ca/20261221T124439-eafbcf96.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:44:39Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ca/20261221T124439-eafbcf96.json"
+}

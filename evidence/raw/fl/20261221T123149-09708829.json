@@ -1,0 +1,376 @@
+{
+  "jurisdiction": "fl",
+  "category": "tax",
+  "requested_url": "https://floridarevenue.com/taxes/taxesfees/Pages/fuel.aspx",
+  "final_url": "https://floridarevenue.com/taxes/taxesfees/Pages/fuel.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Florida Dept. of Revenue - Fuel Tax Florida ​Fuel Tax​​​​​",
+  "h1": "Florida ​Fuel Tax​​​​​",
+  "meta_description": "Florida Department of Revenue - The Florida Department of Revenue has three primary lines of business: (1) Administer tax law for 36 taxes and fees, processing nearly $37.5 billion and more than 10 million tax filings annually; (2) Enforce child support law on behalf of about 1,025,000 children with $1.26 billion collected in FY 06/07; (3) Oversee property tax administration involving 10.9 million parcels of property worth $2.4 trillion.",
+  "links": [
+    {
+      "text": "Privacy Notice - Disclaimer",
+      "url": "/Pages/privacy.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/taxes/Pages/gta_contact.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Distributio​n Data",
+      "url": "/DataPortal/Pages/TaxResearch.aspx#ui-id-1",
+      "scope": "nav"
+    },
+    {
+      "text": "Taxes and Fees or Refunds",
+      "url": "/taxes/taxesfees/Pages/default.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Update Account Information",
+      "url": "https://taxapp.floridarevenue.com/TaxInquiry/",
+      "scope": "nav"
+    },
+    {
+      "text": "Fuel and Pollutant Taxes Forms and Publications",
+      "url": "/Pages/forms_index.aspx#fuel",
+      "scope": "nav"
+    },
+    {
+      "text": "Fuel Tax Frequently Asked Questions",
+      "url": "/faq/Pages/FAQSearch.aspx?Cat=4&Subcat=35",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Information Publications",
+      "url": "/taxes/tips/Pages/default.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Law Library",
+      "url": "/TaxLaw/Pages/results.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Florida Department of Highway Safety and Motor Vehicles - International Fuel Tax Agreement",
+      "url": "https://www.flhsmv.gov/driver-licenses-id-cards/commercial-motor-vehicle-drivers/international-fuel-tax-agreement/",
+      "scope": "nav"
+    },
+    {
+      "text": "Florida Department of Highway Safety and Motor Vehicles - International Registration Plan",
+      "url": "https://www.flhsmv.gov/driver-licenses-id-cards/commercial-motor-vehicle-drivers/international-registration-plan/",
+      "scope": "nav"
+    },
+    {
+      "text": "Florida Department of Environmental Protection Storage Tank​​ Contaminated Facility Name and Address Search",
+      "url": "https://prodapps.dep.state.fl.us/www_stcm/reports/Stcm02",
+      "scope": "nav"
+    },
+    {
+      "text": "Internal Revenue Service - Terminal Control Number/Terminal Locations Directory",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/terminal-control-number-tcn-terminal-locations-directory",
+      "scope": "nav"
+    },
+    {
+      "text": "Blender",
+      "url": "/taxes/taxesfees/Pages/blender.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Exporter",
+      "url": "/taxes/taxesfees/Pages/exporter.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Local Government User",
+      "url": "/taxes/taxesfees/Pages/local_government_user.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Mass Transit System Provider",
+      "url": "/taxes/taxesfees/Pages/mass_transit.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Petroleum Carrier",
+      "url": "/taxes/taxesfees/Pages/petroleum_carrier.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Pollutants",
+      "url": "/taxes/taxesfees/Pages/pollutants.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Retail Dealer and Reseller",
+      "url": "/taxes/taxesfees/Pages/dealers_resellers.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Retailer of Natural Gas Fuels",
+      "url": "/taxes/taxesfees/Pages/retailer_natural_gas_fuels.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Terminal Operator",
+      "url": "/taxes/taxesfees/Pages/terminal_operator.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Terminal Supplier",
+      "url": "/taxes/taxesfees/Pages/terminal_supplier.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Wholesaler/Importer",
+      "url": "/taxes/taxesfees/Pages/wholesaler_importer.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Registration Package for Motor Fuel and/or Pollutants Registrants (Form GT-400401 )",
+      "url": "/Forms_library/current/gt400401.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "update your account online",
+      "url": "https://taxapp.floridarevenue.com/TaxInquiry",
+      "scope": "main"
+    },
+    {
+      "text": "Florida Temporary Fuel Tax Application (Form DR-156T )",
+      "url": "/Forms_library/current/dr156t.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "motor_fuel@floridarevenue.com",
+      "url": "mailto:motor_fuel@floridarevenue.com",
+      "scope": "main"
+    },
+    {
+      "text": "Wholesaler/Importer Fuel Tax Return (Form DR-309632 )",
+      "url": "/Forms_library/current/dr309632.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Petroleum Carrier Information Return (Form DR-309637 )",
+      "url": "/Forms_library/current/dr309637.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Exporter Fuel Tax Return (Form DR-309638 )",
+      "url": "/Forms_library/current/dr309638.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Pollutants Tax Return (Form DR-904 )",
+      "url": "/Forms_library/current/dr904.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Fuel and Pollutants Taxes forms and publications",
+      "url": "/Pages/forms_index.aspx#fuel",
+      "scope": "main"
+    },
+    {
+      "text": "refunds",
+      "url": "/taxes/taxesfees/Pages/fuel_tax_refunds.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "​Active Fuel Licenses",
+      "url": "/taxes/taxesfees/Pages/fuel_active.aspx?Filter=1",
+      "scope": "main"
+    },
+    {
+      "text": "Inactive and Canceled Fuel Licenses",
+      "url": "/taxes/taxesfees/Pages/fuel_inactive.aspx?Filter=1",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Information Publications",
+      "url": "/taxes/tips/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "2027 Fuel Tax Rate Charts",
+      "url": "/taxes/Documents/fuel_charts/26B05-04_chart.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2026 Fuel Tax Rate Charts",
+      "url": "/taxes/Documents/fuel_charts/25B05-05_chart.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2025 Fuel Tax Rate Charts",
+      "url": "/taxes/Documents/fuel_charts/24B05-05_chart.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2024 (10/01/24 - 12/31/24) Fuel Tax Rate Charts",
+      "url": "/taxes/Documents/fuel_charts/24B05-02_chart.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "2024 (1/1/24 - 9/30/24) Fuel Tax Rate Charts",
+      "url": "/taxes/Documents/fuel_charts/23B05-03_chart.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "12/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Dec_2026.xlsx",
+      "scope": "main"
+    },
+    {
+      "text": "11/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Nov_2026.xlsx",
+      "scope": "main"
+    },
+    {
+      "text": "10/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Oct_2026.xlsx",
+      "scope": "main"
+    },
+    {
+      "text": "09/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Sep_2026.xlsx",
+      "scope": "main"
+    },
+    {
+      "text": "08/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Aug_2026.xlsx",
+      "scope": "main"
+    },
+    {
+      "text": "07/2026 Tank Facility Data",
+      "url": "/taxes/Documents/dep/DOR_Petroleum_Product_Facilities_Jul_2026.xlsx",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Important Information",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Quick Links",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Resources",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "External Resources",
+      "scope": "nav"
+    },
+    {
+      "level": 1,
+      "text": "Florida ​Fuel Tax​​​​​",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Registration and Account Changes",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "When to Notify the Department",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Retailer of Natural Gas",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Local Government User and Mass Transit System Provider",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Background Check",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Bond Requirement",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Temporary Fuel Tax License Issued During a Disaster or Declared State of Emergency",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Obtaining a Temporary Fuel Tax License",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Extending a Temporary Fuel Tax License",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Filing a Return with the Department",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Tax Incentives for Businesses",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Flight Training Schools",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Tax on Fuel",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Fuel Tax Refunds",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Active, Inactive and Canceled Licenses",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Fuel Tax Rate Charts",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Florida Department of Environmental Protection Tank Facility Database",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "09708829b5a2bb02cb7da146fbd0c5abeae971570b10a23e899e48dd7b29c395",
+  "response_snapshot": "evidence/raw/fl/20261221T123149-09708829.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:49Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261221T123149-09708829.json"
+}

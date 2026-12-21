@@ -1,0 +1,106 @@
+{
+  "jurisdiction": "fl",
+  "category": "industry regulator",
+  "requested_url": "https://floridarevenue.com/taxes/compliance/Pages/wholesale_reporting.aspx",
+  "final_url": "https://floridarevenue.com/taxes/compliance/Pages/wholesale_reporting.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Florida Dept. of Revenue - Report Requirement for Sellers of Alcoholic Beverages and/or Tobacco Products to Florida Retailers Report Requirement for Sellers of Alcoholic Beverages or Tobacco Products to Florida Retailers",
+  "h1": "Report Requirement for Sellers of Alcoholic Beverages or Tobacco Products to Florida Retailers",
+  "meta_description": "Florida Department of Revenue - The Florida Department of Revenue has three primary lines of business: (1) Administer tax law for 36 taxes and fees, processing nearly $37.5 billion and more than 10 million tax filings annually; (2) Enforce child support law on behalf of about 1,025,000 children with $1.26 billion collected in FY 06/07; (3) Oversee property tax administration involving 10.9 million parcels of property worth $2.4 trillion.",
+  "links": [
+    {
+      "text": "Privacy Notice - Disclaimer",
+      "url": "/Pages/privacy.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/taxes/Pages/gta_contact.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Alcoholic Beverage License Approvals",
+      "url": "/taxes/compliance/Pages/ablicenseapproval.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Florida Wholesaler/Distributor Reporting System",
+      "url": "/taxes/eservices/Pages/abtlogin.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Import File Information for Taxpayers",
+      "url": "/taxes/eservices/Pages/importinfo.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Taxes and Fees or Refunds",
+      "url": "/taxes/taxesfees/Pages/default.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Florida Wholesaler/Distributor Reporting System",
+      "url": "/taxes/eservices/Pages/abtlogin.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Import File Information for Taxpayers",
+      "url": "/taxes/eservices/Pages/importinfo.aspx",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Important Information",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Quick Links",
+      "scope": "nav"
+    },
+    {
+      "level": 1,
+      "text": "Report Requirement for Sellers of Alcoholic Beverages or Tobacco Products to Florida Retailers",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "How is a seller defined under Section 212.133, Florida Statutes (F.S.)?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Why do sellers have to report?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "What if I don't sell to retailers?",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "What are the reporting requirements?",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "How does this affect retailers?",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "2bdace680f8daa9c69644c4288f9b0c5f86f5191cb903d63cbbb656b1f4d8bdc",
+  "response_snapshot": "evidence/raw/fl/20261221T123147-2bdace68.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:47Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261221T123147-2bdace68.json"
+}

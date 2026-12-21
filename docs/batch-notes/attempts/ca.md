@@ -1,4 +1,6 @@
-# CA: kept scaffold
+# CA attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, opened the Secretary of State business entities page, the FTB business filing page, and the CDTFA online services overview. Their titles were captured in `batch-01.md`. Only business filing and tax categories are evidenced, with service-list capture incomplete. The required inventory breadth is not met, so CA remains scaffold. No local-layer or special-regime claim was made.
 
@@ -15,7 +17,7 @@ On 2026-12-15, opened the Secretary of State business entities page, the FTB bus
 
 ## Current capture records
 
-# CA current capture attempts
+# CA attempts
 
 This section is generated from `evidence/raw` records created by the capture utility. It records attempts and does not promote blocked or incomplete pages to verified inventory evidence.
 
@@ -38,7 +40,7 @@ Attempt records: 12; statuses: blocked=11, captured=1
 
 ## attempt-report.py output
 
-# Capture attempt report for CA
+# CA attempts
 
 Total captures: 12
 

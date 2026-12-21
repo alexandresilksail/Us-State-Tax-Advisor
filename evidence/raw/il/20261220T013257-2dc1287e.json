@@ -16,5 +16,6 @@
   "robots_status": "robots.txt could not be checked: RemoteDisconnected",
   "tls_retry": "not-needed",
   "error": "robots.txt could not be checked: RemoteDisconnected",
-  "capture_id": "evidence/raw/il/20261220T013257-2dc1287e.json"
+  "capture_id": "evidence/raw/il/20261220T013257-2dc1287e.json",
+  "superseded_by": "evidence/raw/il/20261221T124442-46a09537.json"
 }

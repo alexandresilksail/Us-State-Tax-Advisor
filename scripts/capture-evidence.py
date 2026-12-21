@@ -294,6 +294,7 @@ def capture(url, sid, category, root, timeout=20, sleep_fn=time.sleep, opener_fa
         "capture_status": "error",
         "robots_status": "unchecked",
         "tls_retry": "not-needed",
+        "superseded_by": "",
         "error": "",
     }
     allowed, robots_note = robots_allowed(url, timeout, sleep_fn)

@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "md",
+  "category": "business portal",
+  "requested_url": "https://egov.maryland.gov/BusinessExpress",
+  "final_url": "https://egov.maryland.gov/BusinessExpress",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Register Your Business Online | Maryland.gov",
+  "h1": "",
+  "meta_description": "Easy online tools to register and start a business in Maryland, register a trade name in Maryland and establish tax accounts in Maryland.",
+  "links": [
+    {
+      "text": "Search for a Business",
+      "url": "/BusinessExpress/EntitySearch/Search",
+      "scope": "main"
+    },
+    {
+      "text": "Order Business Documents & Certificates of Status",
+      "url": "/BusinessExpress/EntitySearch/Search",
+      "scope": "main"
+    },
+    {
+      "text": "Register a New Business, Trade Name or Tax Account",
+      "url": "/BusinessExpress/UBD/Create",
+      "scope": "main"
+    },
+    {
+      "text": "Manage Change, Cancel, Revive and Manage Existing Businesses",
+      "url": "/BusinessExpress/Account/Logon?searchAction=Resolution",
+      "scope": "main"
+    },
+    {
+      "text": "File Annual Report & Personal Property Tax Returns, Late Penalty Payments",
+      "url": "/BusinessExpress/Home/GoToPPF",
+      "scope": "main"
+    },
+    {
+      "text": "Business FAQs",
+      "url": "/BusinessExpress/Home/faq",
+      "scope": "main"
+    },
+    {
+      "text": "» Forgot Username?",
+      "url": "/BusinessExpress/Account/RemindUserName",
+      "scope": "main"
+    },
+    {
+      "text": "» Forgot Password?",
+      "url": "https://egov.maryland.gov/Accounts/resetpassword.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Create User Account",
+      "url": "/BusinessExpress/Account/Register",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Notice Close alert",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Log In",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Create User Account",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "2acb4d729b7c7cd7d5a17ea659878856b612800c587d53465952e678ec061d53",
+  "response_snapshot": "evidence/raw/md/20261221T123109-2acb4d72.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:09Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/md/20261221T123109-2acb4d72.json"
+}

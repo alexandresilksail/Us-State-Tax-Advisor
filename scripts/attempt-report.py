@@ -4,6 +4,10 @@ import argparse
 import json
 from collections import Counter, defaultdict
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from evidence_constants import relevant_categories
 
 CATEGORIES = (
     "business filing",
@@ -23,6 +27,8 @@ def build_report(root: Path, sid: str) -> str:
     if raw.is_dir():
         for path in sorted(raw.glob("*.json")):
             item = json.loads(path.read_text(encoding="utf-8"))
+            if item.get("superseded_by"):
+                continue
             category = str(item.get("category", "unknown"))
             status = str(item.get("capture_status", "unknown"))
             counts[category][status] += 1

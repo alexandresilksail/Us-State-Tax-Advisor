@@ -1,4 +1,6 @@
-# TN: kept scaffold
+# TN attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, attempted the Tennessee Secretary of State business services page. Redirect handling failed, so the page was not verified. TN remains scaffold.
 
@@ -9,7 +11,7 @@ On 2026-12-15, attempted the Tennessee Secretary of State business services page
 
 ## Current capture records
 
-# TN capture attempts
+# TN attempts
 
 Evidence records are listed from capture JSON. Blocked or incomplete pages are not verified inventory evidence.
 
@@ -27,7 +29,7 @@ Attempt records: 7; statuses: blocked=2, captured=5
 
 ## attempt-report.py output
 
-# Capture attempt report for TN
+# TN attempts
 
 Total captures: 7
 

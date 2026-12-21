@@ -281,5 +281,6 @@
   "robots_status": "robots.txt permits this path",
   "tls_retry": "not-needed",
   "error": "",
-  "capture_id": "evidence/raw/wy/20261220T011229-77e31f1e.json"
+  "capture_id": "evidence/raw/wy/20261220T011229-77e31f1e.json",
+  "superseded_by": "evidence/raw/wy/20261221T124407-b723b2c1.json"
 }

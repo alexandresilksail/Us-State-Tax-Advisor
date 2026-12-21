@@ -1,0 +1,251 @@
+{
+  "jurisdiction": "de",
+  "category": "business filing",
+  "requested_url": "https://corp.delaware.gov/",
+  "final_url": "https://corp.delaware.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Division of Corporations - State of Delaware -",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Listen",
+      "url": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=7262&lang=en_us&readid=readSpeak_test&url=",
+      "scope": "main"
+    },
+    {
+      "text": "Vídeo en español",
+      "url": "/video-en-espanol/",
+      "scope": "main"
+    },
+    {
+      "text": "Important Information Regarding Division of Operations",
+      "url": "/operations/",
+      "scope": "main"
+    },
+    {
+      "text": "Annual Reports and Taxes",
+      "url": "/paytaxes/",
+      "scope": "main"
+    },
+    {
+      "text": "Regulations",
+      "url": "/agency-regulations/",
+      "scope": "main"
+    },
+    {
+      "text": "My eCorp Business Services",
+      "url": "https://icis.corp.delaware.gov/ecorp2/",
+      "scope": "main"
+    },
+    {
+      "text": "Important Updates",
+      "url": "/important-updates/",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate Transparency Act",
+      "url": "https://corp.delaware.gov/corporate-transparency-act/",
+      "scope": "main"
+    },
+    {
+      "text": "Pay Quarterly Estimated Taxes",
+      "url": "/quarterly-estimated-tax-instructions/",
+      "scope": "main"
+    },
+    {
+      "text": "File a UCC",
+      "url": "/ucc/",
+      "scope": "main"
+    },
+    {
+      "text": "Electronic Filing and Certificate Request Service",
+      "url": "https://corp.delaware.gov/document-upload-service-information/",
+      "scope": "main"
+    },
+    {
+      "text": "Pay LLC/LP/GP Tax",
+      "url": "/alt-entitytaxinstructions/",
+      "scope": "main"
+    },
+    {
+      "text": "Check Entity Status",
+      "url": "/onlinestatus/",
+      "scope": "main"
+    },
+    {
+      "text": "Search for a Business Entity",
+      "url": "https://icis.corp.delaware.gov/Ecorp/EntitySearch/NameSearch.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "File Annual Franchise Tax Report",
+      "url": "/paytaxes/",
+      "scope": "main"
+    },
+    {
+      "text": "Check Entity Name Availability",
+      "url": "https://icis.corp.delaware.gov/Ecorp/NameReserv/NameReservation.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Validate a Certificate",
+      "url": "/authver/",
+      "scope": "main"
+    },
+    {
+      "text": "Get Corporate Forms",
+      "url": "/corpforms/",
+      "scope": "main"
+    },
+    {
+      "text": "Get Corporate Fees",
+      "url": "/fee/",
+      "scope": "main"
+    },
+    {
+      "text": "UCC Forms and Fees",
+      "url": "/ucc/",
+      "scope": "main"
+    },
+    {
+      "text": "How to Form a New Business Entity",
+      "url": "/howtoform/",
+      "scope": "main"
+    },
+    {
+      "text": "Details on How to Submit an Order",
+      "url": "/regguide/",
+      "scope": "main"
+    },
+    {
+      "text": "Find Out How to Expedite Your Order",
+      "url": "/expserv/",
+      "scope": "main"
+    },
+    {
+      "text": "Order a Good Standing Certificate",
+      "url": "/directweb/",
+      "scope": "main"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/faqs/",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Laws",
+      "url": "/delaw/",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents",
+      "url": "/agents/",
+      "scope": "main"
+    },
+    {
+      "text": "Trademarks & Service Marks",
+      "url": "/trademark/",
+      "scope": "main"
+    },
+    {
+      "text": "Certificates & Apostilles",
+      "url": "/apost_info/",
+      "scope": "main"
+    },
+    {
+      "text": "Service of Process",
+      "url": "/sop/",
+      "scope": "main"
+    },
+    {
+      "text": "Related Websites",
+      "url": "/links/",
+      "scope": "main"
+    },
+    {
+      "text": "Adoption of Transparency and Sustainability Standards",
+      "url": "https://corp.delaware.gov/adoption-transparency-sustainability-standards/",
+      "scope": "main"
+    },
+    {
+      "text": "corporate laws",
+      "url": "/delaw/",
+      "scope": "main"
+    },
+    {
+      "text": "Judiciary",
+      "url": "https://courts.delaware.gov/chancery/",
+      "scope": "main"
+    },
+    {
+      "text": "government",
+      "url": "https://www.delaware.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "staff",
+      "url": "/contact/",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Corporate Law",
+      "url": "https://corplaw.delaware.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Download the Why Corporations Choose Delaware PDF",
+      "url": "https://corpfiles.delaware.gov/pdfs/whycorporations_english.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Explore the Top Reasons",
+      "url": "http://corplaw.delaware.gov",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "The Delaware Advantage",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Featured Resources",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Forms & Fees",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Information",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Why Incorporate in Delaware?",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "d9f87e80b68811575ccb9756fcbf4a901023ef68bef415e79072cba6dc35fe4d",
+  "response_snapshot": "evidence/raw/de/20261221T123023-d9f87e80.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:30:23Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261221T123023-d9f87e80.json"
+}

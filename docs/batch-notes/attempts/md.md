@@ -1,4 +1,6 @@
-# MD: kept scaffold
+# MD attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, opened Maryland Business Express. The visible title was “Register Your Business Online | Maryland.gov”. Only one category page was captured, below the required inventory breadth. MD remains scaffold.
 
@@ -9,7 +11,7 @@ On 2026-12-15, opened Maryland Business Express. The visible title was “Regist
 
 ## Current capture records
 
-# MD capture attempts
+# MD attempts
 
 Evidence records are listed from capture JSON. Blocked or incomplete pages are not verified inventory evidence.
 
@@ -26,7 +28,7 @@ Attempt records: 6; statuses: blocked=1, captured=5
 
 ## attempt-report.py output
 
-# Capture attempt report for MD
+# MD attempts
 
 Total captures: 6
 

@@ -1,4 +1,6 @@
-# NC: kept scaffold
+# NC attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, opened the North Carolina Secretary of State Business Registration page. The visible title was “Business Registration”. Only one category page was captured, below the required inventory breadth. NC remains scaffold.
 
@@ -9,7 +11,7 @@ On 2026-12-15, opened the North Carolina Secretary of State Business Registratio
 
 ## Current capture records
 
-# NC capture attempts
+# NC attempts
 
 Evidence records are listed from capture JSON. Blocked or incomplete pages are not verified inventory evidence.
 
@@ -23,7 +25,7 @@ Attempt records: 3; statuses: blocked=3
 
 ## attempt-report.py output
 
-# Capture attempt report for NC
+# NC attempts
 
 Total captures: 3
 

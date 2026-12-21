@@ -1,0 +1,396 @@
+{
+  "jurisdiction": "fl",
+  "category": "local",
+  "requested_url": "https://floridarevenue.com/Pages/info_localgovt.aspx",
+  "final_url": "https://floridarevenue.com/Pages/info_localgovt.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Florida Dept. of Revenue - Local Government Officials",
+  "h1": "​​​​​​​Information for Local Government Officials",
+  "meta_description": "Florida Department of Revenue - The Florida Department of Revenue has three primary lines of business: (1) Administer tax law for 36 taxes and fees, processing nearly $37.5 billion and more than 10 million tax filings annually; (2) Enforce child support law on behalf of about 1,025,000 children with $1.26 billion collected in FY 06/07; (3) Oversee property tax administration involving 10.9 million parcels of property worth $2.4 trillion.",
+  "links": [
+    {
+      "text": "Turn on more accessible mode",
+      "url": "#",
+      "scope": "body"
+    },
+    {
+      "text": "Turn off more accessible mode",
+      "url": "#",
+      "scope": "body"
+    },
+    {
+      "text": "Skip to Main Content",
+      "url": "#content",
+      "scope": "body"
+    },
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "body"
+    },
+    {
+      "text": "Child Support",
+      "url": "/childsupport",
+      "scope": "body"
+    },
+    {
+      "text": "Property Tax",
+      "url": "/property",
+      "scope": "body"
+    },
+    {
+      "text": "General Tax",
+      "url": "/taxes",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Data",
+      "url": "/dataPortal",
+      "scope": "body"
+    },
+    {
+      "text": "Contact",
+      "url": "/Pages/contact.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Businesses and Employers",
+      "url": "/Pages/info_business.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Individuals and Families",
+      "url": "/Pages/info_individuals.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Industry Professionals",
+      "url": "/Pages/info_industrypro.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Local Government Officials",
+      "url": "/Pages/info_localgovt.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Employment Opportunities",
+      "url": "/sites/careers",
+      "scope": "body"
+    },
+    {
+      "text": "About Us",
+      "url": "/Pages/about_us.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Accessibility",
+      "url": "/Pages/communication_assistance.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Forms and Publications",
+      "url": "/Pages/forms_index.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/FAQ/Pages/FAQSearch.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Fuel Tax Temporary License",
+      "url": "/taxes/taxesfees/Pages/fuel.aspx#temp",
+      "scope": "body"
+    },
+    {
+      "text": "Media",
+      "url": "/Pages/media.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Open Government and Public Records Requests",
+      "url": "/opengovt",
+      "scope": "body"
+    },
+    {
+      "text": "Proposed Rules",
+      "url": "/rules",
+      "scope": "body"
+    },
+    {
+      "text": "Public Meetings",
+      "url": "/opengovt/Pages/meetings.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Regulatory Plans",
+      "url": "/Pages/regulatory_plans.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Law Library",
+      "url": "/taxlaw",
+      "scope": "body"
+    },
+    {
+      "text": "Surveys",
+      "url": "/Pages/survey.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Taxpayer’s Bill of Rights",
+      "url": "/Pages/taxpayers_bill_of_rights.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Data",
+      "url": "/dataportal",
+      "scope": "body"
+    },
+    {
+      "text": "Emergency and Disaster Information",
+      "url": "/emdisaster",
+      "scope": "body"
+    },
+    {
+      "text": "Florida Delinquent Taxpayers",
+      "url": "/taxes/compliance/Pages/delinquent_taxpayer.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Florida's Taxpayers' Rights Advocate",
+      "url": "/Pages/taxpayers_rights_advocate.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Report Tax Violations and Rewards Program",
+      "url": "/taxes/compliance/Pages/violations.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Incentives for Businesses",
+      "url": "/taxes/taxesfees/Pages/tax_incentives.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Verifying Department Contact",
+      "url": "/Pages/fraud.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Florida's Minimum Wage",
+      "url": "http://www.floridajobs.org/business-growth-and-partnerships/for-employers/display-posters-and-required-notices",
+      "scope": "body"
+    },
+    {
+      "text": "MyFlorida Agency Directory",
+      "url": "https://dos.myflorida.com/library-archives/research/florida-information/government/state-resources/state-agency-homepages/",
+      "scope": "body"
+    },
+    {
+      "text": "Internal Revenue Service",
+      "url": "https://www.irs.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Address/Jurisdiction Database",
+      "url": "https://pointmatch.floridarevenue.com/Default.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Clerk of Court Remittances",
+      "url": "/taxes/eservices/Pages/ccrrs.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Fuel Tax Refunds",
+      "url": "/taxes/taxesfees/Pages/fuel_tax_refunds.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Local Government Communication Services Tax Information Sharing System",
+      "url": "https://taxapps.floridarevenue.com/CSTInfoSharing/",
+      "scope": "body"
+    },
+    {
+      "text": "Local Option Taxes",
+      "url": "/taxes/taxesfees/Pages/local_option.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Medicaid Reimbursement Remittances",
+      "url": "/taxes/eservices/Pages/mrrs.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Municipal Public Service Tax (MPST)",
+      "url": "/taxes/governments/Pages/mpst.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Red Light Camera Remittances",
+      "url": "/taxes/eservices/Pages/rlcrs.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Registration Information Sharing and Exchange (RISE) Program",
+      "url": "/taxes/governments/Pages/rise.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Revenue Confirmation Online",
+      "url": "https://taxapps.floridarevenue.com/RevenueConfirmationOnline/",
+      "scope": "body"
+    },
+    {
+      "text": "Revenue Sharing",
+      "url": "/taxes/governments/Pages/revenue_sharing.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Sales Tax Exemption Certificates",
+      "url": "/taxes/businesses/Pages/sales_cex.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax and Interest Rates",
+      "url": "/taxes/taxesfees/Pages/tax_interest_rates.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Collector Remittances",
+      "url": "/taxes/eservices/Pages/tcrrs.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Data",
+      "url": "/taxes/Pages/archive/distributions.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Forms for County Officials",
+      "url": "/property/Pages/Forms.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Exemptions",
+      "url": "/property/Pages/Taxpayers_Exemptions.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Property Tax Legislation",
+      "url": "/rules/Pages/default.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Property Valuations and Tax Data Books",
+      "url": "/property/Pages/DataPortal.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Publications and Data",
+      "url": "/property",
+      "scope": "body"
+    },
+    {
+      "text": "Training",
+      "url": "/property/Pages/Cofficial_Training.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Truth in Millage and Maximum Millage Limitation",
+      "url": "/property/Pages/TRIM.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Value Adjustment Board",
+      "url": "/property/Pages/VAB.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "More information for County Officials",
+      "url": "/property/Pages/Cofficial.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Questions and Answers",
+      "url": "/FAQ",
+      "scope": "body"
+    },
+    {
+      "text": "Report Technical Problems",
+      "url": "/tech-problems",
+      "scope": "body"
+    },
+    {
+      "text": "Help with Downloading Files",
+      "url": "/Pages/viewers.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Browser Security",
+      "url": "/Pages/browser.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Privacy Notice",
+      "url": "/Pages/privacy.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Employment",
+      "url": "/sites/careers",
+      "scope": "body"
+    },
+    {
+      "text": "View Full Site",
+      "url": "#",
+      "scope": "body"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Information for...",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Quick Links",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Resources",
+      "scope": "body"
+    },
+    {
+      "level": 1,
+      "text": "​​​​​​​Information for Local Government Officials",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "General Tax ​Administration",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Property Tax Oversight",
+      "scope": "body"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "091112725997775728bffbc370b220918832ae2b5bdd63a378b77a5475660831",
+  "response_snapshot": "evidence/raw/fl/20261221T123139-09111272.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:39Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261221T123139-09111272.json"
+}

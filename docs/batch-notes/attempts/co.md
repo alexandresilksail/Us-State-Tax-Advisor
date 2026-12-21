@@ -1,4 +1,6 @@
-# CO: kept scaffold
+# CO attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, attempted the Colorado Secretary of State business page. An anti-bot challenge prevented review of the service list. CO remains scaffold.
 
@@ -9,7 +11,7 @@ On 2026-12-15, attempted the Colorado Secretary of State business page. An anti-
 
 ## Current capture records
 
-# CO capture attempts
+# CO attempts
 
 Evidence records are listed from capture JSON. Blocked or incomplete pages are not verified inventory evidence.
 
@@ -23,7 +25,7 @@ Attempt records: 3; statuses: blocked=3
 
 ## attempt-report.py output
 
-# Capture attempt report for CO
+# CO attempts
 
 Total captures: 3
 

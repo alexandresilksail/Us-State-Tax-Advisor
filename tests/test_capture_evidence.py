@@ -15,6 +15,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location("capture_evidence", ROOT / "scripts" / "capture-evidence.py")
 capture_module = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(capture_module)
+CONSTANTS_SPEC = importlib.util.spec_from_file_location("evidence_constants", ROOT / "scripts" / "evidence_constants.py")
+evidence_constants = importlib.util.module_from_spec(CONSTANTS_SPEC)
+CONSTANTS_SPEC.loader.exec_module(evidence_constants)
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -142,6 +145,15 @@ class CaptureEvidenceTests(unittest.TestCase):
     def test_generic_challenge_word_does_not_block_normal_page(self):
         item = capture_module.capture(self.base + "/challenge-word", "dc", "tax", self.root, sleep_fn=lambda _seconds: None)
         self.assertEqual(item["capture_status"], "captured")
+
+    def test_category_relevance_rejects_governor_for_tax_and_accepts_tax_page(self):
+        governor = {"page_title": "Latest News | Office of the Governor", "h1": "Latest News", "links": [{"text": "Contact the Governor"}], "headings": []}
+        tax_page = {"page_title": "Department of Revenue Tax Services", "h1": "Tax Services", "links": [], "headings": []}
+        self.assertFalse(evidence_constants.relevant_to_category(governor, "tax"))
+        self.assertTrue(evidence_constants.relevant_to_category(tax_page, "tax"))
+
+    def test_category_keyword_sets_have_at_least_six_terms(self):
+        self.assertTrue(all(len(terms) >= 6 for terms in evidence_constants.CATEGORY_KEYWORDS.values()))
 
     def test_div_layout_falls_back_and_extracts_h2(self):
         item = capture_module.capture(self.base + "/div-layout", "dc", "tax", self.root, sleep_fn=lambda _seconds: None)

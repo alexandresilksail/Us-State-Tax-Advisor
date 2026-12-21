@@ -1,0 +1,51 @@
+{
+  "jurisdiction": "mi",
+  "category": "tax",
+  "requested_url": "https://www.michigan.gov/taxtrib/tribunal-information",
+  "final_url": "https://www.michigan.gov/taxtrib/tribunal-information",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "About the Tribunal",
+  "h1": "About the Tribunal",
+  "meta_description": "About the Tribunal",
+  "links": [
+    {
+      "text": "Google Chrome",
+      "url": "https://www.google.com/chrome/?brand=FHFK&gclid=Cj0KCQiAk53-BRD0ARIsAJuNhptcTc4l_Kn-u3t6asbRCm-d_Uk2smxuQk1Vt_2ZS6cGVaUNkX29yREaAu8xEALw_wcB&gclsrc=aw.ds",
+      "scope": "main"
+    },
+    {
+      "text": "Safari",
+      "url": "https://www.apple.com/safari/",
+      "scope": "main"
+    },
+    {
+      "text": "Microsoft Edge",
+      "url": "https://www.microsoft.com/en-us/edge",
+      "scope": "main"
+    },
+    {
+      "text": "Firefox",
+      "url": "https://www.mozilla.org/en-US/firefox/new/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "About the Tribunal",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "1d95e90cdd940a9d319ecf4c033c0d1d8b1b17f23c042db773d89281473990e3",
+  "response_snapshot": "evidence/raw/mi/20261221T124516-1d95e90c.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:45:16Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mi/20261221T124516-1d95e90c.json"
+}

@@ -1,4 +1,6 @@
-# PA: kept scaffold
+# PA attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, attempted the Pennsylvania Department of State corporations URL. It returned a 404 page, so no service inventory was accepted. PA remains scaffold.
 
@@ -9,7 +11,7 @@ On 2026-12-15, attempted the Pennsylvania Department of State corporations URL. 
 
 ## Current capture records
 
-# PA capture attempts
+# PA attempts
 
 Evidence records are listed from capture JSON. Blocked or incomplete pages are not verified inventory evidence.
 
@@ -23,7 +25,7 @@ Attempt records: 3; statuses: blocked=2, http-error=1
 
 ## attempt-report.py output
 
-# Capture attempt report for PA
+# PA attempts
 
 Total captures: 3
 

@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "fl",
+  "category": "charity",
+  "requested_url": "https://www.myfloridalegal.com/",
+  "final_url": "https://www.myfloridalegal.com/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home | My Florida Legal",
+  "h1": "",
+  "meta_description": "Home My Florida Legal",
+  "links": [
+    {
+      "text": "Current page 1",
+      "url": "?page=0",
+      "scope": "nav"
+    },
+    {
+      "text": "Page 2",
+      "url": "?page=1",
+      "scope": "nav"
+    },
+    {
+      "text": "Page 3",
+      "url": "?page=2",
+      "scope": "nav"
+    },
+    {
+      "text": "Next page ››",
+      "url": "?page=1",
+      "scope": "nav"
+    },
+    {
+      "text": "Last page Last »",
+      "url": "?page=4",
+      "scope": "nav"
+    }
+  ],
+  "headings": [
+    {
+      "level": 4,
+      "text": "Pagination",
+      "scope": "nav"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "e971d32dcf948dca4f5aff20e8760bd3a10e882f0f6e50e385954f37e7593683",
+  "response_snapshot": "evidence/raw/fl/20261221T124520-e971d32d.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:45:20Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261221T124520-e971d32d.json"
+}

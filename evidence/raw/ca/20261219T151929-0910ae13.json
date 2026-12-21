@@ -16,5 +16,6 @@
   "robots_status": "robots.txt permits this path",
   "tls_retry": "not-needed",
   "error": "anti-bot marker: akamai",
-  "capture_id": "evidence/raw/ca/20261219T151929-0910ae13.json"
+  "capture_id": "evidence/raw/ca/20261219T151929-0910ae13.json",
+  "superseded_by": "evidence/raw/ca/20261221T124439-eafbcf96.json"
 }

@@ -1,0 +1,252 @@
+{
+  "jurisdiction": "md",
+  "category": "tax",
+  "requested_url": "https://egov.maryland.gov/BusinessExpress/Home/GoToPPF",
+  "final_url": "https://egov.maryland.gov/BusinessExpress/Account/LogOn?ReturnUrl=%2fBusinessExpress%2fHome%2fFilings%3fSelectedAccountHomeTab%3dPPF&SelectedAccountHomeTab=PPF",
+  "redirect_chain": [
+    {
+      "from": "https://egov.maryland.gov/BusinessExpress/Home/GoToPPF",
+      "status": 302,
+      "to": "https://egov.maryland.gov/BusinessExpress/Home/Filings?SelectedAccountHomeTab=PPF"
+    },
+    {
+      "from": "https://egov.maryland.gov/BusinessExpress/Home/Filings?SelectedAccountHomeTab=PPF",
+      "status": 302,
+      "to": "https://egov.maryland.gov/BusinessExpress/Account/LogOn?ReturnUrl=%2fBusinessExpress%2fHome%2fFilings%3fSelectedAccountHomeTab%3dPPF&SelectedAccountHomeTab=PPF"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Register Your Business Online | Maryland.gov",
+  "h1": "",
+  "meta_description": "Easy online tools to register and start a business in Maryland, register a trade name in Maryland and establish tax accounts in Maryland.",
+  "links": [
+    {
+      "text": "Fee Schedule",
+      "url": "/BusinessExpress/Payment/FeesSchedule",
+      "scope": "main"
+    },
+    {
+      "text": "What types of businesses can I register online?",
+      "url": "#/",
+      "scope": "main"
+    },
+    {
+      "text": "Maryland Department of Assessments and Taxation",
+      "url": "https://dat.maryland.gov/Pages/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Can I register or renew a Trade Name online?",
+      "url": "#/",
+      "scope": "main"
+    },
+    {
+      "text": "Trademarks and Servicemarks FAQ",
+      "url": "https://sos.maryland.gov/Pages/Trademarks/TrademarkFAQ.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "What other filings can I submit online?",
+      "url": "#/",
+      "scope": "main"
+    },
+    {
+      "text": "Can I use my own documentation when filing online?",
+      "url": "#/",
+      "scope": "main"
+    },
+    {
+      "text": "What changes to my business can I make online?",
+      "url": "#/",
+      "scope": "main"
+    },
+    {
+      "text": "Maryland State Department of Assessments and Taxation’s Forms and Applications",
+      "url": "https://dat.maryland.gov/Pages/sdatforms.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Do I need to file an Annual Report?",
+      "url": "#/",
+      "scope": "main"
+    },
+    {
+      "text": "Do I need to file a Personal Property Tax Return?",
+      "url": "#/",
+      "scope": "main"
+    },
+    {
+      "text": "paper forms",
+      "url": "https://dat.maryland.gov/Pages/sdatforms.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "sdat.cscc@maryland.gov",
+      "url": "mailto:sdat.cscc@maryland.gov",
+      "scope": "main"
+    },
+    {
+      "text": "sdat.persprop@maryland.gov",
+      "url": "sdat.persprop@maryland.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Can I file my Annual Report/Personal Property Tax Return online?",
+      "url": "#/",
+      "scope": "main"
+    },
+    {
+      "text": "Download Annual Report and Personal Property Tax Return forms here.",
+      "url": "https://dat.maryland.gov/Pages/sdatforms.aspx#BPP",
+      "scope": "main"
+    },
+    {
+      "text": "Can I file my Annual Report/Personal Property Tax Return for prior years?",
+      "url": "#/",
+      "scope": "main"
+    },
+    {
+      "text": "Download Annual Report and/or Personal Property Tax Return forms here",
+      "url": "http://www.dat.maryland.gov/Pages/sdatforms.aspx#BPP",
+      "scope": "main"
+    },
+    {
+      "text": "online entity search",
+      "url": "/BusinessExpress/EntitySearch/Search",
+      "scope": "main"
+    },
+    {
+      "text": "Good Standing Checklist",
+      "url": "https://dat.maryland.gov/Documents/Accessible%20Documents/Charter%20-%20Resource%20Docs/SDAT%20Good%20Standing%20Checklist_0726-A.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Can I pay a late filing penalty online?",
+      "url": "#/",
+      "scope": "main"
+    },
+    {
+      "text": "Forfeited status",
+      "url": "https://dat.maryland.gov/businesses/SiteAssets/Pages/default/What%20it%20means%20when%20a%20business%20is%20Not%20in%20Good%20Standing%20or%20Forfeited%20-%20Entity%20Status_1126-A.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "State of Maryland Central Collection Unit website",
+      "url": "https://www.velocitypayment.com/vbills/bankofamerica/mdccu/login.go",
+      "scope": "main"
+    },
+    {
+      "text": "sdat.forfeiture@maryland.gov",
+      "url": "mailto:sdat.forfeiture@maryland.gov",
+      "scope": "main"
+    },
+    {
+      "text": "» Forgot Username?",
+      "url": "/BusinessExpress/Account/RemindUserName",
+      "scope": "main"
+    },
+    {
+      "text": "» Forgot Password?",
+      "url": "https://egov.maryland.gov/Accounts/resetpassword.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Create User Account",
+      "url": "/BusinessExpress/Account/Register",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Notice Close alert",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Online Filing Log in or create a user account to proceed",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Common Filing Questions",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "What types of businesses can I register online?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Can I register or renew a Trade Name online?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "What other filings can I submit online?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Can I use my own documentation when filing online?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "What changes to my business can I make online?",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Annual Report/Personal Property Questions",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Do I need to file an Annual Report?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Do I need to file a Personal Property Tax Return?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Can I file my Annual Report/Personal Property Tax Return online?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Can I file my Annual Report/Personal Property Tax Return for prior years?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Can I pay a late filing penalty online?",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Log In",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Create User Account",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "1b5e1e14c56eb87b6b5c543ecceab967c15e4125e2d4099716b50d57620d8f7b",
+  "response_snapshot": "evidence/raw/md/20261221T123115-1b5e1e14.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:15Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/md/20261221T123115-1b5e1e14.json"
+}

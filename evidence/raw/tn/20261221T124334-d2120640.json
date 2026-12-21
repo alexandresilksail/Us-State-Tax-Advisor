@@ -1,0 +1,156 @@
+{
+  "jurisdiction": "tn",
+  "category": "charity",
+  "requested_url": "https://sos.tn.gov/charities",
+  "final_url": "https://sos.tn.gov/charities",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Charities | Tennessee Secretary of State",
+  "h1": "Charities",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Skip to main content",
+      "url": "#main-content",
+      "scope": "body"
+    },
+    {
+      "text": "Charitable Entity Search",
+      "url": "https://tncab.tnsos.gov/registered-charities-search",
+      "scope": "body"
+    },
+    {
+      "text": "Register or Renew a Charity Online",
+      "url": "https://tncab.tnsos.gov/portal",
+      "scope": "body"
+    },
+    {
+      "text": "Apply for a Gaming Event",
+      "url": "https://tncab.tnsos.gov/portal",
+      "scope": "body"
+    },
+    {
+      "text": "Search for Gaming Events",
+      "url": "https://tncab.tnsos.gov/portal/charity-event-search",
+      "scope": "body"
+    },
+    {
+      "text": "File a Nonprofit Complaint",
+      "url": "https://tncab.tnsos.gov/portal/Workflow/Run?workflowId=g46fa9c8e-44a2-46d3-b887-51a694975986&typeName=File%20Complaint%20on%20a%20Charity&ewd=6gWiWwQpz9SX5Ml4LD%2b9PpBMxgEsE%2fMCSPO01p1hCz7IyALbucEpIR%2fJKnERUIMroU131A%3d%3d&additionalData=e30%3D",
+      "scope": "body"
+    },
+    {
+      "text": "How to Use the New Charity & Business Filing System",
+      "url": "/charities/pages/how-to-use-the-charity-business-filing-system",
+      "scope": "body"
+    },
+    {
+      "text": "Disaster Relief Fundraising",
+      "url": "/charities/pages/disaster-relief-fundraising",
+      "scope": "body"
+    },
+    {
+      "text": "Charitable Organizations Helpful Links",
+      "url": "/charities/pages/charitable-organizations-helpful-links",
+      "scope": "body"
+    },
+    {
+      "text": "File & Search Athlete Agents",
+      "url": "/charities/pages/file-search-athlete-agents",
+      "scope": "body"
+    },
+    {
+      "text": "Professional Solicitors",
+      "url": "https://tncab.tnsos.gov/portal/professional-solicitor-search",
+      "scope": "body"
+    },
+    {
+      "text": "Charitable Gaming Event FAQs",
+      "url": "/charities/guides/charitable-gaming-event-faqs",
+      "scope": "body"
+    },
+    {
+      "text": "Understanding Donation Bins",
+      "url": "/charities/guides/understanding-donation-bins",
+      "scope": "body"
+    },
+    {
+      "text": "File a Notice of Establishment of Catastrophic Illness Trust",
+      "url": "https://tncab.tnsos.gov/portal",
+      "scope": "body"
+    },
+    {
+      "text": "Secretary of State Tre Hargett Gives Tips to Avoid Scams and Encourages Tennesseans to Give Wisely this ‘Giving Tuesday’",
+      "url": "/press-releases/secretary-of-state-tre-hargett-gives-tips-to-avoid-scams-and-encourages-tennesseans",
+      "scope": "body"
+    },
+    {
+      "text": "Secretary Hargett Reminds Tennesseans to Give Wisely and Avoid Charity Scams",
+      "url": "/charities/press-releases/secretary-hargett-reminds-tennesseans-to-give-wisely-and-avoid-charity",
+      "scope": "body"
+    },
+    {
+      "text": "Secretary of State Tre Hargett Warns Tennesseans About Donation Scams Claiming to Support Tornado and Flood Victims",
+      "url": "/newsroom/press-releases/secretary-of-state-tre-hargett-warns-tennesseans-about-donation-scams",
+      "scope": "body"
+    },
+    {
+      "text": "Forms",
+      "url": "/charities/services/charity-forms",
+      "scope": "body"
+    },
+    {
+      "text": "Guides",
+      "url": "/charities/guides",
+      "scope": "body"
+    },
+    {
+      "text": "FAQs",
+      "url": "/charities/faqs",
+      "scope": "body"
+    },
+    {
+      "text": "Services",
+      "url": "/charities/services",
+      "scope": "body"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Charities",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Charities News",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Secretary of State Tre Hargett Gives Tips to Avoid Scams and Encourages Tennesseans to Give Wisely this ‘Giving Tuesday’",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Secretary Hargett Reminds Tennesseans to Give Wisely and Avoid Charity Scams",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Secretary of State Tre Hargett Warns Tennesseans About Donation Scams Claiming to Support Tornado and Flood Victims",
+      "scope": "body"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "d2120640c625a5d9db9aa7c554c7354e83c0dc38c3b873cbf770d44429cc089a",
+  "response_snapshot": "evidence/raw/tn/20261221T124334-d2120640.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:43:34Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/tn/20261221T124334-d2120640.json"
+}

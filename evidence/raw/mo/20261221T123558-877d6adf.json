@@ -1,0 +1,27 @@
+{
+  "jurisdiction": "mo",
+  "category": "tax",
+  "requested_url": "https://mytax.mo.gov/rptp/portal/home/1099g-inquiry/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQwNjAw9nA38DcICTQwCgZRfsJeZgYGLuX44WIEBDuBooB9FjH48CqLwGx-uHwVWYmxh4OzuYWDk5R4abGTg6O8YahLm6AVkmUAV4DGjIDc0wiDTUREAzYWZHQ!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
+  "final_url": "https://mytax.mo.gov/rptp/portal/home/1099g-inquiry/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQwNjAw9nA38DcICTQwCgZRfsJeZgYGLuX44WIEBDuBooB9FjH48CqLwGx-uHwVWYmxh4OzuYWDk5R4abGTg6O8YahLm6AVkmUAV4DGjIDc0wiDTUREAzYWZHQ!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
+  "redirect_chain": [],
+  "http_status": null,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "robots policy: robots.txt could not be checked: URLError"
+  ],
+  "response_sha256": "",
+  "response_snapshot": "",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:35:58Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt could not be checked: URLError",
+  "tls_retry": "not-needed",
+  "error": "robots.txt could not be checked: URLError",
+  "capture_id": "evidence/raw/mo/20261221T123558-877d6adf.json",
+  "superseded_by": "evidence/raw/mo/20261221T123839-f6246dbe.json"
+}

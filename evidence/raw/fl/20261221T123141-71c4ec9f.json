@@ -1,0 +1,177 @@
+{
+  "jurisdiction": "fl",
+  "category": "tax",
+  "requested_url": "https://floridarevenue.com/taxes/",
+  "final_url": "https://floridarevenue.com/taxes/Pages/default.aspx",
+  "redirect_chain": [
+    {
+      "from": "https://floridarevenue.com/taxes/",
+      "status": 302,
+      "to": "https://floridarevenue.com/taxes/Pages/default.aspx"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Florida Dept. of Revenue - General Tax Administration General Tax Administration Accordion",
+  "h1": "",
+  "meta_description": "Florida Department of Revenue - The Florida Department of Revenue has three primary lines of business: (1) Administer tax law for 36 taxes and fees, processing nearly $37.5 billion and more than 10 million tax filings annually; (2) Enforce child support law on behalf of about 1,025,000 children with $1.26 billion collected in FY 06/07; (3) Oversee property tax administration involving 10.9 million parcels of property worth $2.4 trillion.",
+  "links": [
+    {
+      "text": "Businesses and Employers",
+      "url": "/Pages/info_business.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Individuals and Families",
+      "url": "/Pages/info_individuals.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Industry Professionals",
+      "url": "/Pages/info_industrypro.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Local Government Officials",
+      "url": "/Pages/info_localgovt.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "About General Tax",
+      "url": "/taxes/Pages/gta_about_us.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "1099-K Re​porting",
+      "url": "/taxes/compliance/Pages/reporting1099k.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Alcoholic Beverage License Approvals",
+      "url": "/taxes/compliance/Pages/ablicenseapproval.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Alcoholic Beverage or Tobacco Produ​​cts Reporting",
+      "url": "/taxes/compliance/Pages/wholesale_reporting.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Disaster Planning for Tax Documents",
+      "url": "/taxes/businesses/Pages/disaster.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Fuel Tax Temporary License",
+      "url": "/taxes/taxesfees/Pages/fuel.aspx#temp",
+      "scope": "nav"
+    },
+    {
+      "text": "Help Us Improve the General Tax Administration Website",
+      "url": "https://gta-websurvey.questionpro.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Frequently Asked Questions",
+      "url": "/faq/pages/faqsearch.aspx?keywords=&cat=4&subcat=0",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Incentives for Businesses",
+      "url": "/taxes/taxesfees/Pages/tax_incentives.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Update Account Information",
+      "url": "https://taxapp.floridarevenue.com/TaxInquiry/",
+      "scope": "nav"
+    },
+    {
+      "text": "Audit - What to Expect",
+      "url": "/taxes/compliance/Pages/audit.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Florida Delinquent Taxpayers",
+      "url": "/taxes/compliance/Pages/delinquent_taxpayer.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Florida's ​New Hire Reporting Center",
+      "url": "https://servicesforemployers.floridarevenue.com/Pages/home.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms and Publications",
+      "url": "/Pages/forms_index.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Mobile Apps",
+      "url": "/pages/mobile.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Public Meetings",
+      "url": "/opengovt/Pages/meetings.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Data",
+      "url": "/dataPortal/Pages/default.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Law Library",
+      "url": "/TaxLaw/Pages/results.aspx",
+      "scope": "nav"
+    },
+    {
+      "text": "Florida Department of State (SUNBIZ)",
+      "url": "https://dos.fl.gov/sunbiz/",
+      "scope": "nav"
+    },
+    {
+      "text": "Internal Revenue Service",
+      "url": "https://www.irs.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Agency Directory",
+      "url": "https://dos.fl.gov/library-archives/research/florida-information/government/state-resources/state-agency-homepages/",
+      "scope": "nav"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Information for...",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Quick Links",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "Resources",
+      "scope": "nav"
+    },
+    {
+      "level": 2,
+      "text": "External Resources",
+      "scope": "nav"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "71c4ec9f8c2f3f94911135ddb3eb7cf70a8c8978f5629822cd536e686baacdff",
+  "response_snapshot": "evidence/raw/fl/20261221T123141-71c4ec9f.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:41Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261221T123141-71c4ec9f.json"
+}

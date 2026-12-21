@@ -16,5 +16,6 @@
   "robots_status": "robots.txt unavailable with HTTP 403",
   "tls_retry": "not-needed",
   "error": "robots.txt unavailable with HTTP 403",
-  "capture_id": "evidence/raw/ga/20261219T152013-163ac95b.json"
+  "capture_id": "evidence/raw/ga/20261219T152013-163ac95b.json",
+  "superseded_by": "evidence/raw/ga/20261221T124316-c4e047a4.json"
 }

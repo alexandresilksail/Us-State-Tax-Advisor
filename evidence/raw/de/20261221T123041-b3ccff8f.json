@@ -1,0 +1,871 @@
+{
+  "jurisdiction": "de",
+  "category": "business filing",
+  "requested_url": "https://corp.delaware.gov/agents/",
+  "final_url": "https://corp.delaware.gov/agents/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "List of Delaware Registered Agents - Division of Corporations - State of Delaware",
+  "h1": "",
+  "meta_description": "This list of Registered Agents is provided solely as a convenience to our website users. The State of Delaware makes no representations or warrantees regarding the agents on this list. Registered Agents are not regulated by the State of Delaware.",
+  "links": [
+    {
+      "text": "8 Del. C. § 132",
+      "url": "http://delcode.delaware.gov/title8/c001/sc03/index.shtml#P21_1010",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'A'",
+      "url": "#custom-collapse-0-0",
+      "scope": "main"
+    },
+    {
+      "text": "A Best Registered Agent LLC",
+      "url": "#custom-modal-0",
+      "scope": "main"
+    },
+    {
+      "text": "A Better Registered Agent, Inc.",
+      "url": "#custom-modal-1",
+      "scope": "main"
+    },
+    {
+      "text": "A Registered Agent, Inc.",
+      "url": "#custom-modal-2",
+      "scope": "main"
+    },
+    {
+      "text": "A-1 Incorporators LLC",
+      "url": "#custom-modal-3",
+      "scope": "main"
+    },
+    {
+      "text": "AAA-Self Filer's Incorporation Services, Corp.",
+      "url": "#custom-modal-4",
+      "scope": "main"
+    },
+    {
+      "text": "Accumera LLC",
+      "url": "#custom-modal-5",
+      "scope": "main"
+    },
+    {
+      "text": "Acme Filings Corp.",
+      "url": "#custom-modal-6",
+      "scope": "main"
+    },
+    {
+      "text": "Advance Corporate Service, Inc.",
+      "url": "#custom-modal-7",
+      "scope": "main"
+    },
+    {
+      "text": "Advantage Delaware LLC",
+      "url": "#custom-modal-8",
+      "scope": "main"
+    },
+    {
+      "text": "Aero Incorporate Inc.",
+      "url": "#custom-modal-9",
+      "scope": "main"
+    },
+    {
+      "text": "Agents and Corporations, Inc.",
+      "url": "#custom-modal-10",
+      "scope": "main"
+    },
+    {
+      "text": "Agents for Delaware Corporations, Inc.",
+      "url": "#custom-modal-11",
+      "scope": "main"
+    },
+    {
+      "text": "Agents of Delaware, Inc.",
+      "url": "#custom-modal-12",
+      "scope": "main"
+    },
+    {
+      "text": "American Incorporators Ltd.",
+      "url": "#custom-modal-13",
+      "scope": "main"
+    },
+    {
+      "text": "Americhoice Incorporators Ltd.",
+      "url": "#custom-modal-14",
+      "scope": "main"
+    },
+    {
+      "text": "Aradel, Inc.",
+      "url": "#custom-modal-15",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'B'",
+      "url": "#custom-collapse-0-1",
+      "scope": "main"
+    },
+    {
+      "text": "Best Delaware Registered Agent LLC",
+      "url": "#custom-modal-16",
+      "scope": "main"
+    },
+    {
+      "text": "Business Filings Incorporated",
+      "url": "#custom-modal-17",
+      "scope": "main"
+    },
+    {
+      "text": "Business Incorporators, Inc.",
+      "url": "#custom-modal-18",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'C'",
+      "url": "#custom-collapse-0-2",
+      "scope": "main"
+    },
+    {
+      "text": "Capitol Corporate Services, Inc.",
+      "url": "#custom-modal-19",
+      "scope": "main"
+    },
+    {
+      "text": "Capitol Services, Inc.",
+      "url": "#custom-modal-20",
+      "scope": "main"
+    },
+    {
+      "text": "Cheapest Delaware Registered Agent LLC",
+      "url": "#custom-modal-21",
+      "scope": "main"
+    },
+    {
+      "text": "Cogency Global Inc.",
+      "url": "#custom-modal-22",
+      "scope": "main"
+    },
+    {
+      "text": "Cooch & Taylor, A Professional Association",
+      "url": "#custom-modal-23",
+      "scope": "main"
+    },
+    {
+      "text": "Corp 2000",
+      "url": "#custom-modal-24",
+      "scope": "main"
+    },
+    {
+      "text": "Corp1, Inc.",
+      "url": "#custom-modal-25",
+      "scope": "main"
+    },
+    {
+      "text": "CorpAmerica, Inc.",
+      "url": "#custom-modal-26",
+      "scope": "main"
+    },
+    {
+      "text": "Corpomax Inc.",
+      "url": "#custom-modal-27",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate Consulting Ltd.",
+      "url": "#custom-modal-28",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate Creations Network Inc.",
+      "url": "#custom-modal-29",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate Filing Solutions LLC",
+      "url": "#custom-modal-30",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate Service Bureau, Inc.",
+      "url": "#custom-modal-31",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate Systems LLC",
+      "url": "#custom-modal-32",
+      "scope": "main"
+    },
+    {
+      "text": "Corporation Guarantee & Trust Company",
+      "url": "#custom-modal-33",
+      "scope": "main"
+    },
+    {
+      "text": "Corporation Service Company",
+      "url": "#custom-modal-34",
+      "scope": "main"
+    },
+    {
+      "text": "Corporations & Companies, Inc. (CorpCo)",
+      "url": "#custom-modal-35",
+      "scope": "main"
+    },
+    {
+      "text": "Corporations USA, LLC",
+      "url": "#custom-modal-36",
+      "scope": "main"
+    },
+    {
+      "text": "The Company Corporation",
+      "url": "#custom-modal-37",
+      "scope": "main"
+    },
+    {
+      "text": "The Corporation Trust Company",
+      "url": "#custom-modal-38",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'D'",
+      "url": "#custom-collapse-0-3",
+      "scope": "main"
+    },
+    {
+      "text": "Dash Incorporators LLC",
+      "url": "#custom-modal-39",
+      "scope": "main"
+    },
+    {
+      "text": "DCG Services, Inc.",
+      "url": "#custom-modal-40",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Business Incorporators, Inc.",
+      "url": "#custom-modal-41",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Corporate Agents, Inc.",
+      "url": "#custom-modal-42",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Corporate Headquarters LLC",
+      "url": "#custom-modal-43",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Corporate Registry, Inc.",
+      "url": "#custom-modal-44",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Corporate Services Inc.",
+      "url": "#custom-modal-45",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Corporation Organizers, Inc.",
+      "url": "#custom-modal-46",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Corporations LLC",
+      "url": "#custom-modal-47",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Entity Services LLC",
+      "url": "#custom-modal-48",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Incorporating Agents, Inc.",
+      "url": "#custom-modal-49",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Incorporating Services, Ltd.",
+      "url": "#custom-modal-50",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Registered Agent Service LLC",
+      "url": "#custom-modal-51",
+      "scope": "main"
+    },
+    {
+      "text": "Delaware Registered Agents & Incorporators, LLC",
+      "url": "#custom-modal-52",
+      "scope": "main"
+    },
+    {
+      "text": "Diamond State Corporate Agents",
+      "url": "#custom-modal-53",
+      "scope": "main"
+    },
+    {
+      "text": "Diversified Corporate Services Int'l, Inc.",
+      "url": "#custom-modal-54",
+      "scope": "main"
+    },
+    {
+      "text": "The Delaware Corporation Agency, Inc.",
+      "url": "#custom-modal-55",
+      "scope": "main"
+    },
+    {
+      "text": "The Delaware Registered Agent Company LLC",
+      "url": "#custom-modal-56",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'E'",
+      "url": "#custom-collapse-0-4",
+      "scope": "main"
+    },
+    {
+      "text": "E-Government LLC",
+      "url": "#custom-modal-57",
+      "scope": "main"
+    },
+    {
+      "text": "eResidentAgent, Inc.",
+      "url": "#custom-modal-58",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'F'",
+      "url": "#custom-collapse-0-5",
+      "scope": "main"
+    },
+    {
+      "text": "First Corporate Solutions, Inc.",
+      "url": "#custom-modal-59",
+      "scope": "main"
+    },
+    {
+      "text": "First State Corporate Services, Inc.",
+      "url": "#custom-modal-60",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'G'",
+      "url": "#custom-collapse-0-6",
+      "scope": "main"
+    },
+    {
+      "text": "GenPro Consulting (America) Inc.",
+      "url": "#custom-modal-61",
+      "scope": "main"
+    },
+    {
+      "text": "GKL Registered Agents of DE, Inc.",
+      "url": "#custom-modal-62",
+      "scope": "main"
+    },
+    {
+      "text": "Global Corporate Services, Inc.",
+      "url": "#custom-modal-63",
+      "scope": "main"
+    },
+    {
+      "text": "Gold-In (USA) Co., Ltd.",
+      "url": "#custom-modal-64",
+      "scope": "main"
+    },
+    {
+      "text": "Gust Delaware, Inc.",
+      "url": "#custom-modal-65",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'H'",
+      "url": "#custom-collapse-0-7",
+      "scope": "main"
+    },
+    {
+      "text": "Harvard Business Services, Inc.",
+      "url": "#custom-modal-66",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'I'",
+      "url": "#custom-collapse-0-8",
+      "scope": "main"
+    },
+    {
+      "text": "Inc. Plan (USA)",
+      "url": "#custom-modal-67",
+      "scope": "main"
+    },
+    {
+      "text": "Incorp Services, Inc.",
+      "url": "#custom-modal-68",
+      "scope": "main"
+    },
+    {
+      "text": "Incorporate247, Inc.",
+      "url": "#custom-modal-69",
+      "scope": "main"
+    },
+    {
+      "text": "Incorporating Services, Ltd.",
+      "url": "#custom-modal-70",
+      "scope": "main"
+    },
+    {
+      "text": "The Incorporating Company LLC",
+      "url": "#custom-modal-71",
+      "scope": "main"
+    },
+    {
+      "text": "The Incorporators Ltd.",
+      "url": "#custom-modal-72",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'J'",
+      "url": "#custom-collapse-0-9",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'K'",
+      "url": "#custom-collapse-0-10",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter L'",
+      "url": "#custom-collapse-0-11",
+      "scope": "main"
+    },
+    {
+      "text": "LegalCorp Solutions, LLC",
+      "url": "#custom-modal-73",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'M'",
+      "url": "#custom-collapse-0-12",
+      "scope": "main"
+    },
+    {
+      "text": "Maples Fiduciary Services (Delaware) Inc.",
+      "url": "#custom-modal-74",
+      "scope": "main"
+    },
+    {
+      "text": "MK Consulting I, Inc.",
+      "url": "#custom-modal-75",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'N'",
+      "url": "#custom-collapse-0-13",
+      "scope": "main"
+    },
+    {
+      "text": "National Registered Agents, Inc.",
+      "url": "#custom-modal-76",
+      "scope": "main"
+    },
+    {
+      "text": "Northwest Registered Agent Service, Inc.",
+      "url": "#custom-modal-77",
+      "scope": "main"
+    },
+    {
+      "text": "NRAI Services, LLC",
+      "url": "#custom-modal-78",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'O'",
+      "url": "#custom-collapse-0-14",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'P'",
+      "url": "#custom-collapse-0-15",
+      "scope": "main"
+    },
+    {
+      "text": "P & P Aviation, Inc.",
+      "url": "#custom-modal-79",
+      "scope": "main"
+    },
+    {
+      "text": "Paracorp Incorporated",
+      "url": "#custom-modal-80",
+      "scope": "main"
+    },
+    {
+      "text": "Platinum Filings LLC",
+      "url": "#custom-modal-81",
+      "scope": "main"
+    },
+    {
+      "text": "Professional Corporation Agents, Inc.",
+      "url": "#custom-modal-82",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'Q'",
+      "url": "#custom-collapse-0-16",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'R'",
+      "url": "#custom-collapse-0-17",
+      "scope": "main"
+    },
+    {
+      "text": "L. Vincent Ramunno",
+      "url": "#custom-modal-83",
+      "scope": "main"
+    },
+    {
+      "text": "Real-Corp Services, Inc.",
+      "url": "#custom-modal-84",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agent Solutions, Inc.",
+      "url": "#custom-modal-85",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents Legal Services, LLC",
+      "url": "#custom-modal-86",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents, Ltd.",
+      "url": "#custom-modal-87",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Office Service Company",
+      "url": "#custom-modal-88",
+      "scope": "main"
+    },
+    {
+      "text": "Resident Agents Inc.",
+      "url": "#custom-modal-89",
+      "scope": "main"
+    },
+    {
+      "text": "RL&F Service Corp.",
+      "url": "#custom-modal-90",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'S'",
+      "url": "#custom-collapse-0-18",
+      "scope": "main"
+    },
+    {
+      "text": "Charles Snyderman, P.A.",
+      "url": "#custom-modal-91",
+      "scope": "main"
+    },
+    {
+      "text": "Schmittinger & Rodriguez, P.A.",
+      "url": "#custom-modal-92",
+      "scope": "main"
+    },
+    {
+      "text": "Sealight (Delaware) Limited",
+      "url": "#custom-modal-93",
+      "scope": "main"
+    },
+    {
+      "text": "Stellar Corporate Services LLC",
+      "url": "#custom-modal-94",
+      "scope": "main"
+    },
+    {
+      "text": "State Street Corporate LLC",
+      "url": "#custom-modal-95",
+      "scope": "main"
+    },
+    {
+      "text": "Social Enterprises LLC",
+      "url": "#custom-modal-96",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'T'",
+      "url": "#custom-collapse-0-19",
+      "scope": "main"
+    },
+    {
+      "text": "Telos Legal Corp.",
+      "url": "#custom-modal-97",
+      "scope": "main"
+    },
+    {
+      "text": "Tighe & Cottrell, P.A.",
+      "url": "#custom-modal-98",
+      "scope": "main"
+    },
+    {
+      "text": "TRAC - The Registered Agent Company",
+      "url": "#custom-modal-99",
+      "scope": "main"
+    },
+    {
+      "text": "Tunnell & Raysor, P.A.",
+      "url": "#custom-modal-100",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'U'",
+      "url": "#custom-collapse-0-20",
+      "scope": "main"
+    },
+    {
+      "text": "United Agent Group Inc.",
+      "url": "#custom-modal-101",
+      "scope": "main"
+    },
+    {
+      "text": "United Corporate Services, Inc.",
+      "url": "#custom-modal-102",
+      "scope": "main"
+    },
+    {
+      "text": "Universal Registered Agents, Inc.",
+      "url": "#custom-modal-103",
+      "scope": "main"
+    },
+    {
+      "text": "URS Agents, LLC",
+      "url": "#custom-modal-104",
+      "scope": "main"
+    },
+    {
+      "text": "USA Corporate Services, Inc.",
+      "url": "#custom-modal-105",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'V'",
+      "url": "#custom-collapse-0-21",
+      "scope": "main"
+    },
+    {
+      "text": "VALIS Group Inc.",
+      "url": "#custom-modal-106",
+      "scope": "main"
+    },
+    {
+      "text": "Van Buren Financial Group, LLC",
+      "url": "#custom-modal-107",
+      "scope": "main"
+    },
+    {
+      "text": "Vcorp Services, LLC",
+      "url": "#custom-modal-108",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'W'",
+      "url": "#custom-collapse-0-22",
+      "scope": "main"
+    },
+    {
+      "text": "Raymond R. Williams, III.",
+      "url": "#custom-modal-109",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'X'",
+      "url": "#custom-collapse-0-23",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'Y'",
+      "url": "#custom-collapse-0-24",
+      "scope": "main"
+    },
+    {
+      "text": "YCS&T Services LLC",
+      "url": "#custom-modal-110",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with the letter 'Z'",
+      "url": "#custom-collapse-0-25",
+      "scope": "main"
+    },
+    {
+      "text": "Zenbusiness Inc.",
+      "url": "#custom-modal-111",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agents beginning with '0-9'",
+      "url": "#custom-collapse-0-26",
+      "scope": "main"
+    },
+    {
+      "text": "8 Del. C.§132(g)",
+      "url": "http://delcode.delaware.gov/title8/c001/sc03/index.shtml#P21_1010",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agent Listing Standards",
+      "url": "https://corpfiles.delaware.gov/agtwebreq.pdf",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Agents “A”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “B”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “C”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “D”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “E”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “F”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “G”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “H”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “I”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “J”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “K”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “L”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “M”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “N”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “O”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “P”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “Q”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “R”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “S”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “T”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “U”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “V”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “W”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “X”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “Y”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “Z”",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Agents “0-9”",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "b3ccff8f5e24d24ca3a977a4351267cb703a32d89db9de2fd986815f88d5eff1",
+  "response_snapshot": "evidence/raw/de/20261221T123041-b3ccff8f.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:30:41Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261221T123041-b3ccff8f.json"
+}

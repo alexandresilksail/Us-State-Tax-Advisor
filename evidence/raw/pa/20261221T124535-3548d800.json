@@ -1,0 +1,90 @@
+{
+  "jurisdiction": "pa",
+  "category": "business filing",
+  "requested_url": "https://www.pa.gov/agencies/dos/programs/corporations",
+  "final_url": "https://www.pa.gov/agencies/dos/programs/corporations",
+  "redirect_chain": [],
+  "http_status": 404,
+  "page_title": "404 | Commonwealth of Pennsylvania",
+  "h1": "",
+  "meta_description": "We're sorry, we can't find the page you're looking for. The site administrator may have removed it, changed its location, or made it otherwise unavailable. Visit our homepage for helpful tools and res...",
+  "links": [
+    {
+      "text": "Services",
+      "url": "/services",
+      "scope": "nav"
+    },
+    {
+      "text": "Agency Directory",
+      "url": "/agencies",
+      "scope": "nav"
+    },
+    {
+      "text": "The Governor",
+      "url": "/governor",
+      "scope": "nav"
+    },
+    {
+      "text": "Lt. Governor",
+      "url": "/ltgovernor",
+      "scope": "nav"
+    },
+    {
+      "text": "Legislation",
+      "url": "https://www.palegis.us/",
+      "scope": "nav"
+    },
+    {
+      "text": "Courts",
+      "url": "https://www.pacourts.us/",
+      "scope": "nav"
+    },
+    {
+      "text": "State House",
+      "url": "https://www.palegis.us/house",
+      "scope": "nav"
+    },
+    {
+      "text": "State Senate",
+      "url": "https://www.palegis.us/senate",
+      "scope": "nav"
+    },
+    {
+      "text": "Attorney General",
+      "url": "https://www.attorneygeneral.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Auditor General",
+      "url": "https://www.paauditor.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Treasurer",
+      "url": "https://www.patreasury.gov/",
+      "scope": "nav"
+    },
+    {
+      "text": "Visit PA",
+      "url": "https://visitpa.com/",
+      "scope": "nav"
+    },
+    {
+      "text": "News",
+      "url": "https://pacast.com/",
+      "scope": "nav"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "3548d8007d37381ca61b54d0eb5d74a2cc517532b95d7638d962efc3b258f308",
+  "response_snapshot": "evidence/raw/pa/20261221T124535-3548d800.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:45:35Z",
+  "capture_status": "http-error",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/pa/20261221T124535-3548d800.json"
+}

@@ -1,0 +1,121 @@
+{
+  "jurisdiction": "mi",
+  "category": "tax",
+  "requested_url": "https://www.michigan.gov/taxes/business-taxes/clearance",
+  "final_url": "https://www.michigan.gov/taxes/business-taxes/clearance",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Tax Clearance",
+  "h1": "Tax Clearance",
+  "meta_description": "Tax Clearance",
+  "links": [
+    {
+      "text": "Google Chrome",
+      "url": "https://www.google.com/chrome/?brand=FHFK&gclid=Cj0KCQiAk53-BRD0ARIsAJuNhptcTc4l_Kn-u3t6asbRCm-d_Uk2smxuQk1Vt_2ZS6cGVaUNkX29yREaAu8xEALw_wcB&gclsrc=aw.ds",
+      "scope": "main"
+    },
+    {
+      "text": "Safari",
+      "url": "https://www.apple.com/safari/",
+      "scope": "main"
+    },
+    {
+      "text": "Microsoft Edge",
+      "url": "https://www.microsoft.com/en-us/edge",
+      "scope": "main"
+    },
+    {
+      "text": "Firefox",
+      "url": "https://www.mozilla.org/en-US/firefox/new/",
+      "scope": "main"
+    },
+    {
+      "text": "Business Taxes",
+      "url": "/taxes/business-taxes",
+      "scope": "nav"
+    },
+    {
+      "text": "Tax Clearance",
+      "url": "",
+      "scope": "nav"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/taxes/business-taxes/clearance/questions/tax-clearance-frequently-asked-questions",
+      "scope": "main"
+    },
+    {
+      "text": "Forms and Instructions",
+      "url": "/taxes/business-taxes/clearance/forms/tax-clearance-forms",
+      "scope": "main"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/taxes/business-taxes/clearance/contact/contact-tax-clearance",
+      "scope": "main"
+    },
+    {
+      "text": "Establishing a New Business",
+      "url": "/taxes/business-taxes/clearance/accordion/tax-related/establishing-a-new-business",
+      "scope": "main"
+    },
+    {
+      "text": "Selling or Closing Your Business",
+      "url": "/taxes/business-taxes/clearance/accordion/tax-related/selling-or-closing-your-business",
+      "scope": "main"
+    },
+    {
+      "text": "Resources for Establishing, Selling or Purchasing a Business",
+      "url": "/taxes/business-taxes/clearance/accordion/tax-related/resources-for-establishing-selling-or-purchasing-a-business",
+      "scope": "main"
+    },
+    {
+      "text": "Purchasing a Business - Successor Liability",
+      "url": "/taxes/business-taxes/clearance/accordion/tax-related/purchasing-a-business-successor-liability",
+      "scope": "main"
+    },
+    {
+      "text": "5156, Request for Tax Clearance Certificate or Tax Status Letter",
+      "url": "/taxes/-/media/Project/Websites/treasury/Forms/Misc/5156.pdf?rev=c86b1c7a8503442b89da9cda6e3b5d36&hash=F5A108FDC6B46E87AC3F62C6B539F389",
+      "scope": "main"
+    },
+    {
+      "text": "163, Notice of Change or Discontinuance (PDF)",
+      "url": "/taxes/-/media/Project/Websites/taxes/Forms/CIT/163.pdf?rev=28f4367a4eab4a5eb1e1f0bacc9678f7&hash=E820487591391D83206FACF440438B8B",
+      "scope": "main"
+    },
+    {
+      "text": "Unemployment Insurance Agency",
+      "url": "https://www.michigan.gov/leo/bureaus-agencies/uia",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Tax Clearance",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Tax Related Obligations",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Tax Clearance Requests",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "74066deb91e2c08cf221b96201aede42b61e240b4c5810ff9639e5d9bce856eb",
+  "response_snapshot": "evidence/raw/mi/20261221T124513-74066deb.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:45:13Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mi/20261221T124513-74066deb.json"
+}

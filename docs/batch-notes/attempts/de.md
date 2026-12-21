@@ -1,4 +1,6 @@
-# DE: kept scaffold
+# DE attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, opened the Delaware Division of Corporations page. Only a business filing entry is evidenced and service-list capture is incomplete. The required inventory breadth is not met, so DE remains scaffold. No local-layer or special-regime claim was made.
 
@@ -11,7 +13,7 @@ On 2026-12-15, opened the Delaware Division of Corporations page. Only a busines
 
 ## Current capture records
 
-# DE current capture attempts
+# DE attempts
 
 This section is generated from `evidence/raw` records created by the capture utility. It records attempts and does not promote blocked or incomplete pages to verified inventory evidence.
 
@@ -59,7 +61,7 @@ Attempt records: 37; statuses: blocked=6, captured=31
 
 ## attempt-report.py output
 
-# Capture attempt report for DE
+# DE attempts
 
 Total captures: 37
 

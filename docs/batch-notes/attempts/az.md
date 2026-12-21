@@ -1,4 +1,6 @@
-# AZ: kept scaffold
+# AZ attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, opened the Arizona Corporation Commission Corporations page. HTML was returned, but the command output did not reliably capture its complete title and service list. One page also falls below the required inventory breadth. AZ remains scaffold.
 
@@ -9,7 +11,7 @@ On 2026-12-15, opened the Arizona Corporation Commission Corporations page. HTML
 
 ## Current capture records
 
-# AZ capture attempts
+# AZ attempts
 
 Evidence records are listed from capture JSON. Blocked or incomplete pages are not verified inventory evidence.
 
@@ -23,7 +25,7 @@ Attempt records: 3; statuses: blocked=3
 
 ## attempt-report.py output
 
-# Capture attempt report for AZ
+# AZ attempts
 
 Total captures: 3
 

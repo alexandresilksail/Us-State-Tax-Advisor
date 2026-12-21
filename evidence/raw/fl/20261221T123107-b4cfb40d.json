@@ -1,0 +1,355 @@
+{
+  "jurisdiction": "fl",
+  "category": "business portal",
+  "requested_url": "https://dos.fl.gov/sunbiz/",
+  "final_url": "https://dos.fl.gov/sunbiz/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Division of Corporations - Florida Department of State",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Corporations",
+      "url": "/sunbiz/",
+      "scope": "nav"
+    },
+    {
+      "text": "Arts & Culture",
+      "url": "/cultural/",
+      "scope": "nav"
+    },
+    {
+      "text": "Elections",
+      "url": "/elections/",
+      "scope": "nav"
+    },
+    {
+      "text": "Historical Resources",
+      "url": "/historical/",
+      "scope": "nav"
+    },
+    {
+      "text": "Library and Information Services",
+      "url": "/library-archives/",
+      "scope": "nav"
+    },
+    {
+      "text": "About Us",
+      "url": "/sunbiz/about-us/",
+      "scope": "nav"
+    },
+    {
+      "text": "Division Overview",
+      "url": "/sunbiz/about-us/division-overview/",
+      "scope": "nav"
+    },
+    {
+      "text": "Media Relations and Legislative Affairs",
+      "url": "/sunbiz/about-us/media-relations-and-legislative-affairs/",
+      "scope": "nav"
+    },
+    {
+      "text": "Division FAQs",
+      "url": "/sunbiz/about-us/faqs/",
+      "scope": "nav"
+    },
+    {
+      "text": "Consumer Notices",
+      "url": "/sunbiz/about-us/consumer-notices/",
+      "scope": "nav"
+    },
+    {
+      "text": "Yearly Statistics",
+      "url": "/sunbiz/about-us/yearly-statistics/",
+      "scope": "nav"
+    },
+    {
+      "text": "Search Records",
+      "url": "/sunbiz/search/",
+      "scope": "nav"
+    },
+    {
+      "text": "Start a Business",
+      "url": "/sunbiz/start-business/",
+      "scope": "nav"
+    },
+    {
+      "text": "General Information & Available Resources",
+      "url": "/sunbiz/start-business/know-before-starting/",
+      "scope": "nav"
+    },
+    {
+      "text": "Types of Business Entities/Structures",
+      "url": "/sunbiz/start-business/corporate-structure/",
+      "scope": "nav"
+    },
+    {
+      "text": "Start E-Filing",
+      "url": "/sunbiz/start-business/efile/",
+      "scope": "nav"
+    },
+    {
+      "text": "Limited Liability Company",
+      "url": "/sunbiz/start-business/efile/fl-llc/",
+      "scope": "nav"
+    },
+    {
+      "text": "Profit Corporation",
+      "url": "/sunbiz/start-business/efile/fl-profit-corporation/",
+      "scope": "nav"
+    },
+    {
+      "text": "Non-Profit Corporation",
+      "url": "/sunbiz/start-business/efile/fl-nonprofit-corporation/",
+      "scope": "nav"
+    },
+    {
+      "text": "Limited Partnership",
+      "url": "/sunbiz/start-business/efile/fl-limited-partnership/",
+      "scope": "nav"
+    },
+    {
+      "text": "Fictitious Name Registration",
+      "url": "/sunbiz/start-business/efile/fl-fictitious-name-registration/",
+      "scope": "nav"
+    },
+    {
+      "text": "Manage/Change Existing Business",
+      "url": "/sunbiz/manage-business/",
+      "scope": "nav"
+    },
+    {
+      "text": "Manage/Change with E-Filing",
+      "url": "/sunbiz/manage-business/efile/",
+      "scope": "nav"
+    },
+    {
+      "text": "File Annual Report",
+      "url": "/sunbiz/manage-business/efile/annual-report/",
+      "scope": "nav"
+    },
+    {
+      "text": "File Reinstatement",
+      "url": "/sunbiz/manage-business/efile/reinstatement/",
+      "scope": "nav"
+    },
+    {
+      "text": "Fictitious Name Renewal",
+      "url": "/sunbiz/manage-business/efile/fictitious-name-renewal/",
+      "scope": "nav"
+    },
+    {
+      "text": "Dissolve or Withdraw a Business",
+      "url": "/sunbiz/manage-business/dissolve-withdraw-business/",
+      "scope": "nav"
+    },
+    {
+      "text": "File Corporation Dissolution",
+      "url": "/sunbiz/manage-business/dissolve-withdraw-business/efile-corporation-dissolution/",
+      "scope": "nav"
+    },
+    {
+      "text": "File LLC Dissolution",
+      "url": "/sunbiz/manage-business/dissolve-withdraw-business/efile-llc-dissolution/",
+      "scope": "nav"
+    },
+    {
+      "text": "File Foreign Entity Withdrawal",
+      "url": "/sunbiz/manage-business/dissolve-withdraw-business/efile-foreign-entity-withdrawal/",
+      "scope": "nav"
+    },
+    {
+      "text": "Certification",
+      "url": "/sunbiz/manage-business/certification/",
+      "scope": "nav"
+    },
+    {
+      "text": "Order Certificate of Status",
+      "url": "/sunbiz/manage-business/certification/certificate-status-efile/",
+      "scope": "nav"
+    },
+    {
+      "text": "Check Certificate of Status",
+      "url": "https://services.sunbiz.org/Filings/CertificateOfStatus/CertificateAuthentication",
+      "scope": "nav"
+    },
+    {
+      "text": "Update Your Information",
+      "url": "/sunbiz/manage-business/update-information/",
+      "scope": "nav"
+    },
+    {
+      "text": "Reprint Check Voucher",
+      "url": "/sunbiz/manage-business/reprint-check-voucher/",
+      "scope": "nav"
+    },
+    {
+      "text": "Mind Your Sunbizness!",
+      "url": "/sunbiz/manage-business/mind-your-sunbizness/",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms & Fees",
+      "url": "/sunbiz/forms/",
+      "scope": "nav"
+    },
+    {
+      "text": "Corporations",
+      "url": "/sunbiz/forms/corporations/",
+      "scope": "nav"
+    },
+    {
+      "text": "Limited Liability Company",
+      "url": "/sunbiz/forms/limited-liability-company/",
+      "scope": "nav"
+    },
+    {
+      "text": "Partnerships",
+      "url": "/sunbiz/forms/partnerships/",
+      "scope": "nav"
+    },
+    {
+      "text": "Fictitious Name",
+      "url": "/sunbiz/forms/fictitious-name/",
+      "scope": "nav"
+    },
+    {
+      "text": "Judgment Lien",
+      "url": "/sunbiz/forms/judgment-lien/",
+      "scope": "nav"
+    },
+    {
+      "text": "E-File Judgment Lien",
+      "url": "/sunbiz/forms/judgment-lien/efile/",
+      "scope": "nav"
+    },
+    {
+      "text": "Trademark and Service Mark",
+      "url": "/sunbiz/forms/trademark-and-service-mark/",
+      "scope": "nav"
+    },
+    {
+      "text": "Cable Franchise",
+      "url": "/sunbiz/forms/cable-franchise/",
+      "scope": "nav"
+    },
+    {
+      "text": "Miscellaneous Forms",
+      "url": "/sunbiz/forms/miscellaneous-forms/",
+      "scope": "nav"
+    },
+    {
+      "text": "Fees",
+      "url": "/sunbiz/forms/fees/",
+      "scope": "nav"
+    },
+    {
+      "text": "LLC Fees",
+      "url": "/sunbiz/forms/fees/llc-fees/",
+      "scope": "nav"
+    },
+    {
+      "text": "LP Fees",
+      "url": "/sunbiz/forms/fees/lp-fees/",
+      "scope": "nav"
+    },
+    {
+      "text": "Corporate Fees",
+      "url": "/sunbiz/forms/fees/corporate-fees/",
+      "scope": "nav"
+    },
+    {
+      "text": "Authentications, Notaries & Other Services",
+      "url": "/sunbiz/other-services/",
+      "scope": "nav"
+    },
+    {
+      "text": "Authentications (Apostilles & Notarial Certifications)",
+      "url": "/sunbiz/other-services/apostille-notarial-certification/",
+      "scope": "nav"
+    },
+    {
+      "text": "Notaries",
+      "url": "/sunbiz/other-services/notaries/",
+      "scope": "nav"
+    },
+    {
+      "text": "Remote Online Notary Public (RON)",
+      "url": "/sunbiz/other-services/notaries/remote-online-notary-public/",
+      "scope": "nav"
+    },
+    {
+      "text": "Notary Processors",
+      "url": "/sunbiz/other-services/notaries/notary-processors/",
+      "scope": "nav"
+    },
+    {
+      "text": "Downloading Notary Forms",
+      "url": "/sunbiz/other-services/notaries/notary-forms/",
+      "scope": "nav"
+    },
+    {
+      "text": "Civil Law Notary",
+      "url": "/sunbiz/other-services/notaries/civil-law-notary/",
+      "scope": "nav"
+    },
+    {
+      "text": "Remote Online Notary Public Education Providers",
+      "url": "/sunbiz/other-services/notaries/remote-online-notary-public-education-providers/",
+      "scope": "nav"
+    },
+    {
+      "text": "Beneficial Ownership Information",
+      "url": "/sunbiz/other-services/reporting-of-beneficial-ownership-information/",
+      "scope": "nav"
+    },
+    {
+      "text": "Service of Process Online",
+      "url": "/sunbiz/other-services/service-of-process-online/",
+      "scope": "nav"
+    },
+    {
+      "text": "Subpoenas, Exemption and Public Records Requests",
+      "url": "/sunbiz/other-services/subpoenas-and-public-records-exemption-requests/",
+      "scope": "nav"
+    },
+    {
+      "text": "Data Downloads",
+      "url": "/sunbiz/other-services/data-downloads/",
+      "scope": "nav"
+    },
+    {
+      "text": "Prepaid Sunbiz E-File Account",
+      "url": "/sunbiz/other-services/sunbiz-efile-account/",
+      "scope": "nav"
+    },
+    {
+      "text": "Florida Statutes",
+      "url": "http://www.leg.state.fl.us/index.cfm?Mode=View%20Statutes&Submenu=1&Tab=statutes",
+      "scope": "nav"
+    },
+    {
+      "text": "UCC Information",
+      "url": "/sunbiz/other-services/ucc-information/",
+      "scope": "nav"
+    },
+    {
+      "text": "Help & Quick Links",
+      "url": "/sunbiz/help-quick-links/",
+      "scope": "nav"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "b4cfb40dbbbd0c5d0a42b4708c1be833195b15242fbb547ed2f6e3507a666387",
+  "response_snapshot": "evidence/raw/fl/20261221T123107-b4cfb40d.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:07Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261221T123107-b4cfb40d.json"
+}

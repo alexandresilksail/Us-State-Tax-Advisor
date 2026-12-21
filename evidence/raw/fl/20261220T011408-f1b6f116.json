@@ -16,5 +16,6 @@
   "robots_status": "robots.txt absent (HTTP 404)",
   "tls_retry": "not-needed",
   "error": "anti-bot marker: cloudflare",
-  "capture_id": "evidence/raw/fl/20261220T011408-f1b6f116.json"
+  "capture_id": "evidence/raw/fl/20261220T011408-f1b6f116.json",
+  "superseded_by": "evidence/raw/fl/20261221T123105-f1b6f116.json"
 }

@@ -55,6 +55,7 @@ class PackageTests(unittest.TestCase):
             (root / "references" / "catalogs").mkdir(parents=True)
             shutil.copy(ROOT / "scripts" / "build-package.py", root / "scripts" / "build-package.py")
             shutil.copy(ROOT / "scripts" / "validate.py", root / "scripts" / "validate.py")
+            shutil.copy(ROOT / "scripts" / "evidence_constants.py", root / "scripts" / "evidence_constants.py")
             fixture_version = skill_version()
             (root / "SKILL.md").write_text(
                 "---\nname: us-state-tax-advisor\ndescription: Route jurisdiction tax questions.\nmetadata:\n  version: {}\n  author: Fixture\n  display_name_zh: Fixture\n  display_name_en: Fixture\n---\nExample.\n".format(fixture_version),

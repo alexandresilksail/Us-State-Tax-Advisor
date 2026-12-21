@@ -1,0 +1,236 @@
+{
+  "jurisdiction": "nc",
+  "category": "business filing",
+  "requested_url": "https://www.sosnc.gov/divisions/business_registration",
+  "final_url": "https://www.sosnc.gov/divisions/business_registration",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Business Registration Lock",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "Rural RISE NC",
+      "url": "/rural_rise",
+      "scope": "main"
+    },
+    {
+      "text": "North Carolina Scam Alert",
+      "url": "/divisions/business_registration/alerts",
+      "scope": "main"
+    },
+    {
+      "text": "[email protected]",
+      "url": "/cdn-cgi/l/email-protection",
+      "scope": "main"
+    },
+    {
+      "text": "❮",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "❯",
+      "url": "",
+      "scope": "main"
+    },
+    {
+      "text": "Register Your New Business",
+      "url": "/online_filing/filing/creation",
+      "scope": "main"
+    },
+    {
+      "text": "File Your Business Annual Report",
+      "url": "/online_services/search/by_title/search_Annual_Report",
+      "scope": "main"
+    },
+    {
+      "text": "Reinstate Your Dissolved Business",
+      "url": "/divisions/business_registration/Reinstatement_and_Requalification",
+      "scope": "main"
+    },
+    {
+      "text": "Find Business Resources Rural RISE NC",
+      "url": "/rural_rise",
+      "scope": "main"
+    },
+    {
+      "text": "Online Business Services",
+      "url": "/divisions/business_registration/online_business_services",
+      "scope": "main"
+    },
+    {
+      "text": "Business Registration Manual",
+      "url": "https://www.sosnc.gov/manual/Business_Registration/Title",
+      "scope": "main"
+    },
+    {
+      "text": "Misleading Mailings",
+      "url": "/divisions/business_registration/alerts",
+      "scope": "main"
+    },
+    {
+      "text": "Service of Process",
+      "url": "/divisions/business_registration/service_of_process",
+      "scope": "main"
+    },
+    {
+      "text": "Search for Assumed Names(Doing Business As/DBA).",
+      "url": "/online_services/assumed_name/search",
+      "scope": "main"
+    },
+    {
+      "text": "Search for new companies and changes.",
+      "url": "/online_services/search/by_title/search_Business_Registration_changes",
+      "scope": "main"
+    },
+    {
+      "text": "Data Subscription Services.",
+      "url": "/online_services/data_subscriptions",
+      "scope": "main"
+    },
+    {
+      "text": "Forms/Fees",
+      "url": "/forms/by_title/_Business_Registration",
+      "scope": "main"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/home/BRD_FAQ",
+      "scope": "main"
+    },
+    {
+      "text": "File an Annual Report",
+      "url": "/divisions/business_registration/annual_report",
+      "scope": "main"
+    },
+    {
+      "text": "Basics of Launching a North Carolina Business",
+      "url": "https://www.sosnc.gov/manual/Launching_A_Business",
+      "scope": "main"
+    },
+    {
+      "text": "Reports & Listings",
+      "url": "/divisions/business_registration/reports_and_listings",
+      "scope": "main"
+    },
+    {
+      "text": "Register a Foreign Business in NC",
+      "url": "https://www.sosnc.gov/manual/Register_A_Foreign_Business",
+      "scope": "main"
+    },
+    {
+      "text": "Registered Agent Information and Links",
+      "url": "/divisions/business_registration/registered_agent_links",
+      "scope": "main"
+    },
+    {
+      "text": "Order Certified Documents",
+      "url": "/divisions/business_registration/certified_documents",
+      "scope": "main"
+    },
+    {
+      "text": "Professional Entities",
+      "url": "https://www.sosnc.gov/manual/Launching_A_Business/Professional_Entities_Structure",
+      "scope": "main"
+    },
+    {
+      "text": "Beneficial Ownership Information Reporting",
+      "url": "/divisions/business_registration/beneficial_ownership_information_reporting",
+      "scope": "main"
+    },
+    {
+      "text": "Closing a Business",
+      "url": "/divisions/business_registration/we_are_closed",
+      "scope": "main"
+    },
+    {
+      "text": "Assumed Business Names",
+      "url": "/divisions/business_registration/assumed_business_names",
+      "scope": "main"
+    },
+    {
+      "text": "Statutes, Rules, and Legislation",
+      "url": "/divisions/business_registration/legislation",
+      "scope": "main"
+    },
+    {
+      "text": "File Tip or Complaint",
+      "url": "/divisions/business_registration/tip_and_complaint",
+      "scope": "main"
+    },
+    {
+      "text": "[email protected]",
+      "url": "/cdn-cgi/l/email-protection#7b1814090b12151d143b0814081518551c140d",
+      "scope": "main"
+    },
+    {
+      "text": "[email protected]",
+      "url": "/cdn-cgi/l/email-protection#5d3c2f34333b321d2e322e333e733a322b",
+      "scope": "main"
+    },
+    {
+      "text": "[email protected]",
+      "url": "/cdn-cgi/l/email-protection#432d2c372a202603302c302d206d242c35",
+      "scope": "main"
+    },
+    {
+      "text": "[email protected]",
+      "url": "/cdn-cgi/l/email-protection#3744584777445844595419505841",
+      "scope": "main"
+    },
+    {
+      "text": "919-814-5400",
+      "url": "tel:919-814-5400",
+      "scope": "main"
+    },
+    {
+      "text": "919-814-5399",
+      "url": "tel:919-814-5399",
+      "scope": "main"
+    },
+    {
+      "text": "919 814-5394",
+      "url": "tel:919-814-5394",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Important Links",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Browse Business Registration",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "What We Do",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Contact Business Registration",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "fc730fcd2b41b8becef16d43c9fc810e6112c927e6a6c1689891a08ba008a4c7",
+  "response_snapshot": "evidence/raw/nc/20261221T124553-fc730fcd.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:45:53Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/nc/20261221T124553-fc730fcd.json"
+}

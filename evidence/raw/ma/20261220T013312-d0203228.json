@@ -16,5 +16,6 @@
   "robots_status": "robots.txt permits this path",
   "tls_retry": "not-needed",
   "error": "",
-  "capture_id": "evidence/raw/ma/20261220T013312-d0203228.json"
+  "capture_id": "evidence/raw/ma/20261220T013312-d0203228.json",
+  "superseded_by": "evidence/raw/ma/20261221T124541-d0203228.json"
 }

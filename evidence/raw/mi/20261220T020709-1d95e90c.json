@@ -146,5 +146,6 @@
   "robots_status": "robots.txt permits this path",
   "tls_retry": "not-needed",
   "error": "",
-  "capture_id": "evidence/raw/mi/20261220T020709-1d95e90c.json"
+  "capture_id": "evidence/raw/mi/20261220T020709-1d95e90c.json",
+  "superseded_by": "evidence/raw/mi/20261221T124516-1d95e90c.json"
 }

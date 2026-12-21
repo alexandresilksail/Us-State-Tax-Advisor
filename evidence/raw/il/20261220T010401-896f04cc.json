@@ -16,5 +16,6 @@
   "robots_status": "robots.txt could not be checked: TimeoutError",
   "tls_retry": "not-needed",
   "error": "robots.txt could not be checked: TimeoutError",
-  "capture_id": "evidence/raw/il/20261220T010401-896f04cc.json"
+  "capture_id": "evidence/raw/il/20261220T010401-896f04cc.json",
+  "superseded_by": "evidence/raw/il/20261221T124442-46a09537.json"
 }

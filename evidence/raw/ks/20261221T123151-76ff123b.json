@@ -1,0 +1,27 @@
+{
+  "jurisdiction": "ks",
+  "category": "industry regulator",
+  "requested_url": "https://license.gooutdoorskansas.com/Licensing/CustomerLookup.aspx",
+  "final_url": "https://license.gooutdoorskansas.com/Licensing/CustomerLookup.aspx",
+  "redirect_chain": [],
+  "http_status": null,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "robots policy: robots.txt could not be checked: URLError"
+  ],
+  "response_sha256": "",
+  "response_snapshot": "",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:51Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt could not be checked: URLError",
+  "tls_retry": "not-needed",
+  "error": "robots.txt could not be checked: URLError",
+  "capture_id": "evidence/raw/ks/20261221T123151-76ff123b.json",
+  "superseded_by": "evidence/raw/ks/20261221T123551-5c8f9f29.json"
+}

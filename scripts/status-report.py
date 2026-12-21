@@ -4,9 +4,13 @@ import argparse
 import importlib.util
 import json
 import re
+import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from evidence_constants import CATEGORY_KEYWORDS, relevant_categories, relevant_to_category
 
 CATEGORIES = (
     "business filing",
@@ -66,7 +70,8 @@ def capture_records(root: Path, sid: str):
                 item = json.loads(path.read_text(encoding="utf-8"))
                 if isinstance(item, dict):
                     item["_path"] = path.relative_to(root).as_posix()
-                    records.append(item)
+                    if not item.get("superseded_by"):
+                        records.append(item)
             except (OSError, ValueError, json.JSONDecodeError):
                 records.append({"capture_status": "error", "category": "unknown", "_path": path.relative_to(root).as_posix(), "error": "invalid capture JSON"})
     return records
@@ -158,7 +163,7 @@ def yaml_lines(rows):
     for row in rows:
         lines.append("  - id: " + yaml_quote(row["id"]))
         lines.append("    pack_status: " + yaml_quote(row["pack_status"]))
-        lines.append("    attempted: " + ("true" if row["attempted"] else "false"))
+        lines.append("    attempted: " + yaml_quote(row["attempt_band"]))
         lines.append("    last_capture_date: " + (yaml_quote(row["last_capture_date"]) if row["last_capture_date"] else "\"\""))
         lines.append("    capture_counts:")
         for key in COUNT_KEYS:
@@ -200,7 +205,8 @@ def build_data(root: Path, existing_reasons=None):
                     dates.append(date_value.astimezone(timezone.utc).date().isoformat())
             except ValueError:
                 continue
-        covered = sorted({str(record.get("category")) for record in records if record.get("capture_status") == "captured" and record.get("category") in CATEGORIES}, key=CATEGORIES.index)
+        related = relevant_categories(records)
+        covered = [category for category in CATEGORIES if related.get(category)]
         log_text = attempt_text(root, sid)
         missing = [category for category in CATEGORIES if category not in covered]
         old_action = str(prior.get(sid, {}).get("next_action", "")).strip()
@@ -221,6 +227,7 @@ def build_data(root: Path, existing_reasons=None):
             "id": sid,
             "pack_status": status,
             "attempted": bool(records or log_text.strip()),
+            "attempt_band": ("0" if not records else "1–5" if len(records) <= 5 else "6–15" if len(records) <= 15 else "≥16"),
             "last_capture_date": max(dates) if dates else "",
             "capture_counts": capture_counts,
             "categories_covered": covered,
@@ -252,13 +259,13 @@ def build_markdown(root: Path, rows, batches):
                 total += sum(row["capture_counts"].values())
                 batch_counts.update(row["capture_counts"])
         lines.append("| {} | {} | {} | {} | {} | {} | {} |".format(batch, total, *(batch_counts[key] for key in COUNT_KEYS)))
-    lines.extend(["", "## Jurisdiction details", "", "| Jurisdiction | Status | Attempted | Captures | captured / blocked / no-content | Categories | Reason codes | Next action |", "|---|---|---|---:|---|---:|---|---|"])
+    lines.extend(["", "## Jurisdiction details", "", "| Jurisdiction | Status | Attempted capture band | Raw active captures | captured / blocked / no-content | Relevant categories | Reason codes | Next action |", "|---|---|---|---:|---|---:|---|---|"])
     for row in sorted(rows, key=lambda item: item["id"]):
         counts = row["capture_counts"]
         reasons = ", ".join(row["reason_codes"]) or "—"
         action = row["next_action"].replace("|", "\\|")
         lines.append("| {} | {} | {} | {} | {} / {} / {} | {}/7 | {} | {} |".format(
-            row["id"].upper(), row["pack_status"], "yes" if row["attempted"] else "no",
+            row["id"].upper(), row["pack_status"], row["attempt_band"],
             sum(counts.values()), counts["captured"], counts["blocked"], counts["no-content"],
             len(row["categories_covered"]), reasons, action,
         ))

@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "de",
+  "category": "business portal",
+  "requested_url": "https://www.delaware.gov/",
+  "final_url": "https://www.delaware.gov/",
+  "redirect_chain": [],
+  "http_status": null,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "robots policy: robots.txt could not be checked: URLError"
+  ],
+  "response_sha256": "",
+  "response_snapshot": "",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:44:25Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt could not be checked: URLError",
+  "tls_retry": "not-needed",
+  "error": "robots.txt could not be checked: URLError",
+  "capture_id": "evidence/raw/de/20261221T124425-aaab0fa4.json"
+}

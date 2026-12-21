@@ -16,5 +16,6 @@
   "robots_status": "robots.txt could not be checked: URLError",
   "tls_retry": "not-needed",
   "error": "robots.txt could not be checked: URLError",
-  "capture_id": "evidence/raw/az/20261219T151727-1ff51296.json"
+  "capture_id": "evidence/raw/az/20261219T151727-1ff51296.json",
+  "superseded_by": "evidence/raw/az/20261221T123017-4d06b464.json"
 }

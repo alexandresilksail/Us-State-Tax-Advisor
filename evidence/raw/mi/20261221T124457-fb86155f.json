@@ -1,0 +1,251 @@
+{
+  "jurisdiction": "mi",
+  "category": "industry regulator",
+  "requested_url": "https://www.michigan.gov/cra",
+  "final_url": "https://www.michigan.gov/cra",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Cannabis Regulatory Agency",
+  "h1": "Cannabis Regulatory Agency",
+  "meta_description": "Marijuana Regulatory Agency",
+  "links": [
+    {
+      "text": "Google Chrome",
+      "url": "https://www.google.com/chrome/?brand=FHFK&gclid=Cj0KCQiAk53-BRD0ARIsAJuNhptcTc4l_Kn-u3t6asbRCm-d_Uk2smxuQk1Vt_2ZS6cGVaUNkX29yREaAu8xEALw_wcB&gclsrc=aw.ds",
+      "scope": "main"
+    },
+    {
+      "text": "Safari",
+      "url": "https://www.apple.com/safari/",
+      "scope": "main"
+    },
+    {
+      "text": "Microsoft Edge",
+      "url": "https://www.microsoft.com/en-us/edge",
+      "scope": "main"
+    },
+    {
+      "text": "Firefox",
+      "url": "https://www.mozilla.org/en-US/firefox/new/",
+      "scope": "main"
+    },
+    {
+      "text": "MEDICAL MARIJUANA FACILITIES LICENSING",
+      "url": "/cra/sections/mmfl",
+      "scope": "main"
+    },
+    {
+      "text": "ADULT-USE MARIJUANA",
+      "url": "/cra/sections/adult-use",
+      "scope": "main"
+    },
+    {
+      "text": "MEDICAL MARIJUANA PROGRAM (PATIENTS/CAREGIVERS)",
+      "url": "/cra/sections/mmp",
+      "scope": "main"
+    },
+    {
+      "text": "SOCIAL EQUITY PROGRAM",
+      "url": "/cra/sections/social-equity-program",
+      "scope": "main"
+    },
+    {
+      "text": "HEMP PROCESSING",
+      "url": "/cra/sections/hemp-processing",
+      "scope": "main"
+    },
+    {
+      "text": "ENFORCEMENT DIVISION",
+      "url": "/cra/sections/enforcement-division",
+      "scope": "main"
+    },
+    {
+      "text": "LAWS, RULES & OTHER RESOURCES",
+      "url": "/cra/laws-rules-other",
+      "scope": "main"
+    },
+    {
+      "text": "TRIBAL STATE AGREEMENTS IN MICHIGAN",
+      "url": "/cra/tribal-state-agreements-in-michigan",
+      "scope": "main"
+    },
+    {
+      "text": "VERIFY A LICENSE",
+      "url": "/cra/verify-a-license-1",
+      "scope": "main"
+    },
+    {
+      "text": "Applying for an Adult Use License (Start Here)",
+      "url": "/cra/sections/adult-use/adult-use-paper-applications-forms-and-resources",
+      "scope": "main"
+    },
+    {
+      "text": "Bulletins",
+      "url": "/cra/bulletins",
+      "scope": "main"
+    },
+    {
+      "text": "File a Complaint",
+      "url": "/cra/file-a-complaint",
+      "scope": "main"
+    },
+    {
+      "text": "Grant Information",
+      "url": "/cra/grants",
+      "scope": "main"
+    },
+    {
+      "text": "Disciplinary Actions",
+      "url": "/cra/disciplinary-actions",
+      "scope": "main"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/cra/faq",
+      "scope": "main"
+    },
+    {
+      "text": "Annual Financial Statements",
+      "url": "/cra/sections/annual-financial-statements",
+      "scope": "main"
+    },
+    {
+      "text": "Panel, Public Hearing and Workgroup Information",
+      "url": "/cra/public-hearing",
+      "scope": "main"
+    },
+    {
+      "text": "Online License Applications",
+      "url": "https://aca-prod.accela.com/MIMM/Login.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "In-Person Payments",
+      "url": "/cra/in-person-payments",
+      "scope": "main"
+    },
+    {
+      "text": "Licensing & Statistical Reports",
+      "url": "/cra/resources/cannabis-regulatory-agency-licensing-reports",
+      "scope": "main"
+    },
+    {
+      "text": "Calendar of Events",
+      "url": "/cra/resources/agency-event-page",
+      "scope": "main"
+    },
+    {
+      "text": "Video Library",
+      "url": "/cra/resources/video-library",
+      "scope": "main"
+    },
+    {
+      "text": "Veterans Resources",
+      "url": "/cra/resources/veterans-resources",
+      "scope": "main"
+    },
+    {
+      "text": "EGLE: Cannabis Environmental Regulatory Information",
+      "url": "https://www.michigan.gov/egle/regulatory-assistance/compliance-assistance/cannabis",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Cannabis Regulatory Agency",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "The Cannabis Regulatory Agency will establish Michigan as the national model for a regulatory program that stimulates business growth while preserving safe consumer access to cannabis.",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Applying for an Adult Use License (Start Here)",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Bulletins",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "File a Complaint",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Grant Information",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Disciplinary Actions",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Frequently Asked Questions",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Annual Financial Statements",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Panel, Public Hearing and Workgroup Information",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Online License Applications",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "In-Person Payments",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Licensing & Statistical Reports",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Calendar of Events",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Video Library",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Veterans Resources",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "EGLE: Cannabis Environmental Regulatory Information",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "fb86155f472c67b45f56d6e58cbbfafdc942095c3aaf0e41e39b1e5958473ff1",
+  "response_snapshot": "evidence/raw/mi/20261221T124457-fb86155f.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:44:57Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mi/20261221T124457-fb86155f.json"
+}

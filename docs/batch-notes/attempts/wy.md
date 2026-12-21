@@ -1,4 +1,6 @@
-# WY: kept scaffold
+# WY attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, attempted the Wyoming Secretary of State business page. The response contained page HTML, but status, title, and first-level services were not reliably extracted. WY remains scaffold.
 
@@ -8,7 +10,7 @@ No URL was carried forward from the repository's historical record for this juri
 
 ## Current capture records
 
-# WY current capture attempts
+# WY attempts
 
 This section is generated from `evidence/raw` records created by the capture utility. It records attempts and does not promote blocked or incomplete pages to verified inventory evidence.
 
@@ -56,7 +58,7 @@ Attempt records: 37; statuses: captured=37
 
 ## attempt-report.py output
 
-# Capture attempt report for WY
+# WY attempts
 
 Total captures: 37
 

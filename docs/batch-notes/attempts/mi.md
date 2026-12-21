@@ -1,4 +1,6 @@
-# MI: kept scaffold
+# MI attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, opened the Michigan Corporations page. HTML was returned, but the command output did not reliably capture its complete title and service list. One page also falls below the required inventory breadth. MI remains scaffold.
 
@@ -9,7 +11,7 @@ On 2026-12-15, opened the Michigan Corporations page. HTML was returned, but the
 
 ## Current capture records
 
-# MI capture attempts
+# MI attempts
 
 Evidence records are listed from capture JSON. Blocked or incomplete pages are not verified inventory evidence.
 
@@ -31,7 +33,7 @@ Attempt records: 11; statuses: blocked=4, captured=7
 
 ## attempt-report.py output
 
-# Capture attempt report for MI
+# MI attempts
 
 Total captures: 11
 

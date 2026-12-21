@@ -1,0 +1,135 @@
+{
+  "jurisdiction": "fl",
+  "category": "business portal",
+  "requested_url": "https://dos.fl.gov/library-archives/research/florida-information/government/state-resources/state-agency-homepages/",
+  "final_url": "https://dos.fl.gov/library-archives/research/florida-information/government/state-resources/state-agency-homepages/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "State Agency Homepages - Division of Library and Information Services - Florida Department of State",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Corporations",
+      "url": "/sunbiz/",
+      "scope": "nav"
+    },
+    {
+      "text": "Arts & Culture",
+      "url": "/cultural/",
+      "scope": "nav"
+    },
+    {
+      "text": "Elections",
+      "url": "/elections/",
+      "scope": "nav"
+    },
+    {
+      "text": "Historical Resources",
+      "url": "/historical/",
+      "scope": "nav"
+    },
+    {
+      "text": "Library and Information Services",
+      "url": "/library-archives/",
+      "scope": "nav"
+    },
+    {
+      "text": "About Us",
+      "url": "/library-archives/about-us/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Library of Florida",
+      "url": "/library-archives/about-us/about-the-state-library-of-florida/",
+      "scope": "nav"
+    },
+    {
+      "text": "Library Policies & Fees",
+      "url": "/library-archives/about-us/about-the-state-library-of-florida/library-policies-and-fees/",
+      "scope": "nav"
+    },
+    {
+      "text": "Library Mission Statement",
+      "url": "/library-archives/about-us/about-the-state-library-of-florida/library-mission-statement/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Archives of Florida",
+      "url": "/library-archives/about-us/about-the-state-archives-of-florida/",
+      "scope": "nav"
+    },
+    {
+      "text": "Florida Electronic Library",
+      "url": "/library-archives/about-us/fel/",
+      "scope": "nav"
+    },
+    {
+      "text": "Friends of the State Library & Archives",
+      "url": "/library-archives/about-us/friends/",
+      "scope": "nav"
+    },
+    {
+      "text": "State Library Council",
+      "url": "/library-archives/about-us/state-library-council/",
+      "scope": "nav"
+    },
+    {
+      "text": "Images From the Division",
+      "url": "/library-archives/about-us/images/",
+      "scope": "nav"
+    },
+    {
+      "text": "Research",
+      "url": "/library-archives/research/",
+      "scope": "nav"
+    },
+    {
+      "text": "Archives",
+      "url": "/library-archives/archives/",
+      "scope": "nav"
+    },
+    {
+      "text": "Records Management",
+      "url": "/library-archives/records-management/",
+      "scope": "nav"
+    },
+    {
+      "text": "Library Development",
+      "url": "/library-archives/library-development/",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/library-archives/contact-us/",
+      "scope": "nav"
+    },
+    {
+      "text": "Library & Archives",
+      "url": "/library-archives/contact-us/contact-the-library-and-archives/",
+      "scope": "nav"
+    },
+    {
+      "text": "Library Development",
+      "url": "/library-archives/contact-us/contact-library-development/",
+      "scope": "nav"
+    },
+    {
+      "text": "Social Media Posting Policy",
+      "url": "/library-archives/contact-us/policy/",
+      "scope": "nav"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "f1b6f116b68bde8198db9e3c60295150a354e89c1940eec1ca4522c679da5f60",
+  "response_snapshot": "evidence/raw/fl/20261221T123105-f1b6f116.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:05Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261221T123105-f1b6f116.json"
+}

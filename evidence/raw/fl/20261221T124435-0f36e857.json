@@ -1,0 +1,196 @@
+{
+  "jurisdiction": "fl",
+  "category": "labor/UI/workers comp",
+  "requested_url": "https://www.floridajobs.org/",
+  "final_url": "https://www.floridajobs.org/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Home",
+  "h1": "Florida Commerce Homepage",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Target Industries",
+      "url": "/target-industries",
+      "scope": "main"
+    },
+    {
+      "text": "Business Growth",
+      "url": "/business-growth",
+      "scope": "main"
+    },
+    {
+      "text": "Workforce Resources",
+      "url": "/workforce-resources",
+      "scope": "main"
+    },
+    {
+      "text": "Community Development",
+      "url": "/community-development",
+      "scope": "main"
+    },
+    {
+      "text": "Rural",
+      "url": "/rural",
+      "scope": "main"
+    },
+    {
+      "text": "Small Business",
+      "url": "/small-business",
+      "scope": "main"
+    },
+    {
+      "text": "Military & Defense",
+      "url": "/military-defense",
+      "scope": "main"
+    },
+    {
+      "text": "Disaster Recovery",
+      "url": "/disaster-recovery",
+      "scope": "main"
+    },
+    {
+      "text": "SecureFlorida",
+      "url": "/secure-florida",
+      "scope": "main"
+    },
+    {
+      "text": "Workforce Data",
+      "url": "/economic-data",
+      "scope": "main"
+    },
+    {
+      "text": "Stakeholder Toolkit",
+      "url": "/rural/stakeholder-toolkit",
+      "scope": "main"
+    },
+    {
+      "text": "Partner Resources",
+      "url": "/partner-resources",
+      "scope": "main"
+    },
+    {
+      "text": "Claimants",
+      "url": "https://reconnect.commerce.fl.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Employers",
+      "url": "https://employers.connect.myflorida.com/Employer/Core/Login.ASPX",
+      "scope": "main"
+    },
+    {
+      "text": "The Shipbuilding and Defense Industrial Base Apprenticeship Incentive Fund",
+      "url": "/workforce-resources/ApprenticeshipIncentiveFund",
+      "scope": "main"
+    },
+    {
+      "text": "Disaster Unemployment Assistance",
+      "url": "/workforce-resources/reemployment-assistance/claimants/disaster-unemployment-assistance",
+      "scope": "main"
+    },
+    {
+      "text": "FDOT: SunTrax Air",
+      "url": "https://suntraxfl.com/suntrax-air/advanced-air-mobility/",
+      "scope": "main"
+    },
+    {
+      "text": "USDOL Pay-for-Performance Program",
+      "url": "/workforce-resources/workforce-programs/registered-apprenticeships-program",
+      "scope": "main"
+    },
+    {
+      "text": "Spirit Airlines Response",
+      "url": "/workforce-resources/job-assistance/spirit-airlines-response",
+      "scope": "main"
+    },
+    {
+      "text": "Opportunity Zones Program",
+      "url": "/community-development/opportunity-zones-program",
+      "scope": "main"
+    },
+    {
+      "text": "Newsroom",
+      "url": "/news",
+      "scope": "main"
+    },
+    {
+      "text": "Public Notices",
+      "url": "/news?category=public-notice",
+      "scope": "main"
+    },
+    {
+      "text": "State Small Business Credit Initiative",
+      "url": "/small-business/State-Small-Business-Credit-Initiative",
+      "scope": "main"
+    },
+    {
+      "text": "Talent Pipeline Portal",
+      "url": "/military-defense/Talent-Pipeline-portal",
+      "scope": "main"
+    },
+    {
+      "text": "FLWINS",
+      "url": "https://customer.flwins.fl.gov/flwins/s/?language=en_US",
+      "scope": "main"
+    },
+    {
+      "text": "Incentives and Grants",
+      "url": "/rural/incentives-and-grants",
+      "scope": "main"
+    },
+    {
+      "text": "Get Help",
+      "url": "/get-help",
+      "scope": "main"
+    },
+    {
+      "text": "Read More Read More FloridaCommerce Announces Disaster Unemployment Assistance is Now Available to Floridians in Seminole and Volusia Counties Impacted by November 16 Severe Storms and Flooding",
+      "url": "https://floridajobs.org/news/detail/2026/12/08/floridacommerce-announces-disaster-unemployment-assistance-is-now-available-to-floridians-in-seminole-and-volusia-counties-impacted-by-november-16-severe-storms-and-flooding",
+      "scope": "main"
+    },
+    {
+      "text": "Read More Read More FloridaCommerce Announces Disaster Unemployment Assistance is Available to Floridians Impacted by October and November Severe Storms and Flooding",
+      "url": "https://floridajobs.org/news/detail/2026/12/02/floridacommerce-announces-disaster-unemployment-assistance-is-available-to-floridians-impacted-by-october-and-november-severe-storms-and-flooding",
+      "scope": "main"
+    },
+    {
+      "text": "Read More Read More FloridaCommerce Activates the Florida Small Business Emergency Bridge Loan Program, Making $10 Million Available for Businesses Impacted by the 2026 Fall Flooding",
+      "url": "https://floridajobs.org/news/detail/2026/11/23/floridacommerce-activates-the-florida-small-business-emergency-bridge-loan-program--making--10-million-available-for-businesses-impacted-by-the-2026-fall-flooding",
+      "scope": "main"
+    },
+    {
+      "text": "Read More Read More FloridaCommerce Announces Funding is Available Through the Small Cities Community Development Block Grant Program",
+      "url": "https://floridajobs.org/news/detail/2026/11/05/floridacommerce-announces-available-funding-small-cities-community-development-block-grant",
+      "scope": "main"
+    },
+    {
+      "text": "View All",
+      "url": "/news",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Florida Commerce Homepage",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Our Partners",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "0f36e857cdb12f59e9203a92968fe79f75f8ec3e75f800280c990e07bdf933e5",
+  "response_snapshot": "evidence/raw/fl/20261221T124435-0f36e857.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:44:35Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261221T124435-0f36e857.json"
+}

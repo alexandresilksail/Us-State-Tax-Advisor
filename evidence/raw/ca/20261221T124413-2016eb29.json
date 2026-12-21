@@ -1,0 +1,227 @@
+{
+  "jurisdiction": "ca",
+  "category": "tax",
+  "requested_url": "https://www.cdtfa.ca.gov/services/",
+  "final_url": "https://cdtfa.ca.gov/services/",
+  "redirect_chain": [
+    {
+      "from": "https://www.cdtfa.ca.gov/services/",
+      "status": 301,
+      "to": "https://cdtfa.ca.gov/services/"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Online Services — Overview",
+  "h1": "Online Services Overview",
+  "meta_description": "We offer a variety of online services that make completing your CDTFA business easy and efficient. Using our online services, you can file a return, make a payment, submit a claim for refund, file an appeal and much more.",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "Overview",
+      "url": "/services/",
+      "scope": "nav"
+    },
+    {
+      "text": "Registration",
+      "url": "/services/registration.htm",
+      "scope": "nav"
+    },
+    {
+      "text": "File a Return",
+      "url": "/services/file-a-return.htm",
+      "scope": "nav"
+    },
+    {
+      "text": "Return Prepayments",
+      "url": "/services/make-a-prepayment.htm",
+      "scope": "nav"
+    },
+    {
+      "text": "Payments",
+      "url": "/services/make-a-payment.htm",
+      "scope": "nav"
+    },
+    {
+      "text": "Request Relief",
+      "url": "/services/request-relief.htm",
+      "scope": "nav"
+    },
+    {
+      "text": "Payment Plan",
+      "url": "/services/online-services-payment-plan.htm",
+      "scope": "nav"
+    },
+    {
+      "text": "Additional Topics",
+      "url": "/services/additional-topics.htm",
+      "scope": "nav"
+    },
+    {
+      "text": "Resources",
+      "url": "/services/resources.htm",
+      "scope": "nav"
+    },
+    {
+      "text": "Video Tutorials",
+      "url": "/video-resources.htm",
+      "scope": "nav"
+    },
+    {
+      "text": "Español",
+      "url": "/services-spanish/",
+      "scope": "main"
+    },
+    {
+      "text": "Log In",
+      "url": "https://onlineservices.cdtfa.ca.gov/_/",
+      "scope": "main"
+    },
+    {
+      "text": "Sign Up Now",
+      "url": "https://onlineservices.cdtfa.ca.gov/eserv/?Link=RegLanding",
+      "scope": "main"
+    },
+    {
+      "text": "publication 63, Cigarette Distributor Licensing and Tax Stamp Guide",
+      "url": "/formspubs/pub63.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Order Cigarette Stamps Online Now",
+      "url": "https://onlineservices.cdtfa.ca.gov/_/",
+      "scope": "main"
+    },
+    {
+      "text": "Verify a Permit, License, or Account Now",
+      "url": "https://onlineservices.cdtfa.ca.gov/?Link=PermitSearch",
+      "scope": "main"
+    },
+    {
+      "text": "Electronic Funds Transfer (EFT) Information",
+      "url": "/services/eft.htm",
+      "scope": "main"
+    },
+    {
+      "text": "Direct Transmit Program",
+      "url": "/services/direct-transmit.htm",
+      "scope": "main"
+    },
+    {
+      "text": "Online Filing Service Providers",
+      "url": "/services/online-filing-service-providers.htm",
+      "scope": "main"
+    },
+    {
+      "text": "Obtaining a Seller's Permit",
+      "url": "/taxes-and-fees/faqseller.htm",
+      "scope": "main"
+    },
+    {
+      "text": "Temporary Seller’s Permits",
+      "url": "/industry/temporary-sellers/",
+      "scope": "main"
+    },
+    {
+      "text": "Special Taxes and Fees",
+      "url": "/taxes-and-fees/stfprograms.htm",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Guide for New Permit and License Holders",
+      "url": "/industry/new-permit-and-license-holders/",
+      "scope": "main"
+    },
+    {
+      "text": "Publication 73, Your California Seller's Permit",
+      "url": "/formspubs/pub73.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "Publication 74, Closing Out Your Account",
+      "url": "/formspubs/pub74/",
+      "scope": "main"
+    },
+    {
+      "text": "Publication 77, Out-of-State Sellers: Do You Need to Register with California?",
+      "url": "/formspubs/pub77/",
+      "scope": "main"
+    },
+    {
+      "text": "Governor's Office of Business and Economic Development",
+      "url": "https://business.ca.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "CalGold",
+      "url": "https://www.calgold.ca.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "California Business Portal",
+      "url": "https://calosba.ca.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Resources",
+      "url": "/services/resources.htm",
+      "scope": "main"
+    },
+    {
+      "text": "Tutorial videos",
+      "url": "/video-resources.htm",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Online Services Overview",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Register for an Online Services Profile",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Cigarette Tax Stamp Program",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Permit, License, or Account Verification",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Other Online Services",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Additional Guides and Publications",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Where can I find more information?",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "2016eb29a2ef08cbc2b0b1a049313a732b3126defb53b2762c37f2e2e1e4bf90",
+  "response_snapshot": "evidence/raw/ca/20261221T124413-2016eb29.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:44:13Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/ca/20261221T124413-2016eb29.json"
+}

@@ -1,0 +1,401 @@
+{
+  "jurisdiction": "mi",
+  "category": "business portal",
+  "requested_url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/michigan-business-roadmap",
+  "final_url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/michigan-business-roadmap",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Michigan Business Roadmap",
+  "h1": "Michigan Business Roadmap",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Google Chrome",
+      "url": "https://www.google.com/chrome/?brand=FHFK&gclid=Cj0KCQiAk53-BRD0ARIsAJuNhptcTc4l_Kn-u3t6asbRCm-d_Uk2smxuQk1Vt_2ZS6cGVaUNkX29yREaAu8xEALw_wcB&gclsrc=aw.ds",
+      "scope": "main"
+    },
+    {
+      "text": "Safari",
+      "url": "https://www.apple.com/safari/",
+      "scope": "main"
+    },
+    {
+      "text": "Microsoft Edge",
+      "url": "https://www.microsoft.com/en-us/edge",
+      "scope": "main"
+    },
+    {
+      "text": "Firefox",
+      "url": "https://www.mozilla.org/en-US/firefox/new/",
+      "scope": "main"
+    },
+    {
+      "text": "Bureaus",
+      "url": "/lara/bureau-list",
+      "scope": "nav"
+    },
+    {
+      "text": "Corporations, Securities & Commercial Licensing",
+      "url": "/lara/bureau-list/cscl",
+      "scope": "nav"
+    },
+    {
+      "text": "Corporations Division",
+      "url": "/lara/bureau-list/cscl/corps",
+      "scope": "nav"
+    },
+    {
+      "text": "Michigan Business Roadmap",
+      "url": "",
+      "scope": "nav"
+    },
+    {
+      "text": "START NOW",
+      "url": "/lara/bureau-list/cscl/corps/michigan-business-roadmap/start-a-business",
+      "scope": "main"
+    },
+    {
+      "text": "Michigan Small Business Development Center",
+      "url": "https://michigansbdc.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Small Business Association of Michigan",
+      "url": "https://www.sbam.org/",
+      "scope": "main"
+    },
+    {
+      "text": "Michigan Economic Development Corporation",
+      "url": "https://www.michiganbusiness.org/",
+      "scope": "main"
+    },
+    {
+      "text": "contact the IRS",
+      "url": "https://www.irs.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "APPLY NOW",
+      "url": "https://www.irs.gov/charities-non-profits/applying-for-tax-exempt-status",
+      "scope": "main"
+    },
+    {
+      "text": "here",
+      "url": "https://www.michigan.gov/taxes/business-taxes/sales-use-tax/information/exemptions-faq",
+      "scope": "main"
+    },
+    {
+      "text": "Get Certified Copies or Certificates",
+      "url": "https://mibusinessregistry.lara.state.mi.us/verifycertificate",
+      "scope": "main"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "https://www.michigan.gov/taxes/business-taxes",
+      "scope": "main"
+    },
+    {
+      "text": "City Tax Forms",
+      "url": "https://www.michigan.gov/taxes/citytax/what-cities-impose-an-income-tax",
+      "scope": "main"
+    },
+    {
+      "text": "REGISTER NOW",
+      "url": "https://miwam.unemployment.state.mi.us/mip/ereg/_/",
+      "scope": "main"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "https://www.michigan.gov/leo/bureaus-agencies/wdca",
+      "scope": "main"
+    },
+    {
+      "text": "LEARN",
+      "url": "https://unclaimedproperty.michigan.gov/app/reporting-guidelines",
+      "scope": "main"
+    },
+    {
+      "text": "MORE",
+      "url": "https://unclaimedproperty.michigan.gov/app/reporting-guidelines",
+      "scope": "main"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "https://www.michigan.gov/lara/bureau-list/bpl",
+      "scope": "main"
+    },
+    {
+      "text": "www.michigan.gov/lara/bureau-list/bpl",
+      "url": "https://www.michigan.gov/lara/bureau-list/bpl",
+      "scope": "main"
+    },
+    {
+      "text": "www.michigan.gov/lara/bureau-list/bpl/miplus-assistant",
+      "url": "https://www.michigan.gov/lara/bureau-list/bpl/miplus-assistant",
+      "scope": "main"
+    },
+    {
+      "text": "Accela Citizen Access",
+      "url": "https://aca-prod.accela.com/MILARA/GeneralProperty/PropertyLookUp.aspx?isLicensee=Y&TabName=APO",
+      "scope": "main"
+    },
+    {
+      "text": "www.michigan.gov/som/government/state-license-search",
+      "url": "https://www.michigan.gov/som/government/state-license-search",
+      "scope": "main"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "https://www.michigan.gov/leo/workplace-and-labor",
+      "scope": "main"
+    },
+    {
+      "text": "(click here)",
+      "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.michigan.gov%2Fleo%2Fbureaus-agencies%2FMIOSHA%2F&data=05%7C02%7CRakowskiS%40michigan.gov%7Cbe6f8e22d126412673f208dc39fa6a3e%7Cd5fb7087377742ad966a892ef47225d1%7C0%7C0%7C638448994887233701%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=nNUN83%2BxUgGmxuCmNCzBJkbpgttd61g39UZPtE9Rcew%3D&reserved=0",
+      "scope": "main"
+    },
+    {
+      "text": "Click here to request Consultative Assistance.",
+      "url": "https://www.michigan.gov/leo/bureaus-agencies/miosha/cet/consultative-services",
+      "scope": "main"
+    },
+    {
+      "text": "(click here)",
+      "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.michigan.gov%2Fleo%2Fbureaus-agencies%2Fber%2FWage-and-Hour&data=05%7C02%7CRakowskiS%40michigan.gov%7Cbe6f8e22d126412673f208dc39fa6a3e%7Cd5fb7087377742ad966a892ef47225d1%7C0%7C0%7C638448994887251793%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=b6K71bj0JrmTYZasG4b%2BbuNdfo%2Fvt5bnkgGwtLt%2BO2E%3D&reserved=0",
+      "scope": "main"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "/lara/bureau-list/cscl/corps/michigan-business-roadmap/annual-reports-and-annual-statements",
+      "scope": "main"
+    },
+    {
+      "text": "Report/Statement Due Dates",
+      "url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/michigan-business-roadmap/annual-reports-and-annual-statements",
+      "scope": "main"
+    },
+    {
+      "text": "I'm Ready to File the Annual Report or Annual Statement",
+      "url": "https://mibusinessregistry.lara.state.mi.us/",
+      "scope": "main"
+    },
+    {
+      "text": "michigansbdc.org/get-started/business-consulting/request/#03",
+      "url": "https://michigansbdc.org/get-started/business-consulting/request/#03",
+      "scope": "main"
+    },
+    {
+      "text": "www.sbam.org",
+      "url": "http://www.sbam.org/",
+      "scope": "main"
+    },
+    {
+      "text": "michiganbusiness.org",
+      "url": "https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.michiganbusiness.org%2F&data=05%7C01%7CBrightJ1%40michigan.gov%7C95f5382e2ba04e3f5b5308dbc450f1d7%7Cd5fb7087377742ad966a892ef47225d1%7C0%7C0%7C638319624149716601%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=IIPukm8ygtS%2B6LiP2Mdeed6FhU7C57nbi1IAvjh1kJY%3D&reserved=0",
+      "scope": "main"
+    },
+    {
+      "text": "www.sba.gov",
+      "url": "http://www.sba.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "www.michigan.gov/lara/bureau-list/cscl/corps/forms/corporations-division-publications",
+      "url": "http://www.michigan.gov/lara/bureau-list/cscl/corps/forms/corporations-division-publications",
+      "scope": "main"
+    },
+    {
+      "text": "www.michigan.gov/treasury",
+      "url": "http://www.michigan.gov/treasury",
+      "scope": "main"
+    },
+    {
+      "text": "www.irs.gov",
+      "url": "http://www.irs.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "www.michigan.gov/uia",
+      "url": "http://www.michigan.gov/uia",
+      "scope": "main"
+    },
+    {
+      "text": "www.michigan.gov/wca",
+      "url": "http://www.michigan.gov/wca",
+      "scope": "main"
+    },
+    {
+      "text": "www.bid4michigan.com",
+      "url": "http://www.bid4michigan.com/",
+      "scope": "main"
+    },
+    {
+      "text": "www.michigan.gov/statelicensesearch",
+      "url": "http://www.michigan.gov/statelicensesearch",
+      "scope": "main"
+    },
+    {
+      "text": "www.michiganadvantage.org",
+      "url": "https://www.michiganbusiness.org/",
+      "scope": "main"
+    },
+    {
+      "text": "www.michigan.gov/corporations",
+      "url": "http://www.michigan.gov/corporations",
+      "scope": "main"
+    },
+    {
+      "text": "www.uspto.gov",
+      "url": "http://www.uspto.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "here",
+      "url": "https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/poster-wage-and-hour-posting-requirements-for-employers",
+      "scope": "main"
+    },
+    {
+      "text": "LEARN MORE",
+      "url": "https://www.cisa.gov/cyber-guidance-small-businesses",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Michigan Business Roadmap",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Michigan Business Roadmap",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Step 1: File with the Corporations Division",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "START NOW",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Step 2: Obtain a Federal Identification Number",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Step 3: Apply for Tax Exempt Status",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "APPLY NOW",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Step 4: Open a Business Bank Account",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Step 5: Register with the Michigan Department of Treasury",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "LEARN MORE",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Step 6: Register your business for Michigan Unemployment Insurance Agency (UIA)",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "REGISTER NOW",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Step 7: Insurance and filing requirements for Workers' Disability Compensation Agency",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Step 8: Report Unclaimed Property",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Step 9: Obtain Required Licenses and Permits",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Step 10: Labor and Workforce",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Step 11: Submit Your Annual Report or Annual Statement",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "GET EXPERT ADVICE",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Expert Advice for Small Businesses",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Resources and Contact Information",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "BUSINESS SECURITY",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "AVOID BUSINESS SCAMS",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Prevent Business ID Theft",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Ensure Cybersecurity",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Disclaimer: This website is an overview for informational purposes only, and it should not be interpreted as legal advice. To fully understand the legal, business, tax, and financial obligations for a business, please consult with an attorney, accountant, or other professional.",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "3cab94715986ca452dd1463acec997fbf11819a3d46800453c30a9d2cead3942",
+  "response_snapshot": "evidence/raw/mi/20261221T124500-3cab9471.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:45:00Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mi/20261221T124500-3cab9471.json"
+}

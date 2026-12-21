@@ -1,0 +1,211 @@
+{
+  "jurisdiction": "mi",
+  "category": "local",
+  "requested_url": "https://www.michigan.gov/lara/bureau-list/lcc/local-gov-law-enforce",
+  "final_url": "https://www.michigan.gov/lara/bureau-list/lcc/local-gov-law-enforce",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Local Government & Law Enforcement Resources",
+  "h1": "Local Government & Law Enforcement Resources",
+  "meta_description": "Local Government & Law Enforcement Resources",
+  "links": [
+    {
+      "text": "Google Chrome",
+      "url": "https://www.google.com/chrome/?brand=FHFK&gclid=Cj0KCQiAk53-BRD0ARIsAJuNhptcTc4l_Kn-u3t6asbRCm-d_Uk2smxuQk1Vt_2ZS6cGVaUNkX29yREaAu8xEALw_wcB&gclsrc=aw.ds",
+      "scope": "main"
+    },
+    {
+      "text": "Safari",
+      "url": "https://www.apple.com/safari/",
+      "scope": "main"
+    },
+    {
+      "text": "Microsoft Edge",
+      "url": "https://www.microsoft.com/en-us/edge",
+      "scope": "main"
+    },
+    {
+      "text": "Firefox",
+      "url": "https://www.mozilla.org/en-US/firefox/new/",
+      "scope": "main"
+    },
+    {
+      "text": "Bureaus",
+      "url": "/lara/bureau-list",
+      "scope": "nav"
+    },
+    {
+      "text": "Liquor Control Commission",
+      "url": "/lara/bureau-list/lcc",
+      "scope": "nav"
+    },
+    {
+      "text": "Local Government & Law Enforcement Resources",
+      "url": "",
+      "scope": "nav"
+    },
+    {
+      "text": "Images of License and Permit Documents",
+      "url": "/lara/bureau-list/lcc/local-gov-law-enforce/sample-license-images",
+      "scope": "main"
+    },
+    {
+      "text": "Brief Description of All License and Permit Types",
+      "url": "/lara/bureau-list/lcc/faq/all-mlcc-licenses-permits",
+      "scope": "main"
+    },
+    {
+      "text": "Search For Licenses By Local Governmental Unit",
+      "url": "https://customers.mlcc.michigan.gov/SoM_ActiveEscrowLicenseList",
+      "scope": "main"
+    },
+    {
+      "text": "Listing of Active, Conditional, and Escrowed Licenses",
+      "url": "/lara/-/media/Project/Websites/lara/lcc/License-Lists/Master-License-List.xlsx?rev=74d95178026e474d9f1661bde2610789&hash=53496E6FB89C3CF0410D01B99F7178D9",
+      "scope": "main"
+    },
+    {
+      "text": "Local Governmental Unit Quota Search",
+      "url": "https://customers.mlcc.michigan.gov/SoM_LGUs",
+      "scope": "main"
+    },
+    {
+      "text": "License Request Status Search",
+      "url": "https://customers.mlcc.michigan.gov/SoM_ApplicationStatusCheck",
+      "scope": "main"
+    },
+    {
+      "text": "Local Governmental Unit / Law Enforcement Approval Charts",
+      "url": "/lara/bureau-list/lcc/faq/retailer-faq/on-off-premises-approval-chart",
+      "scope": "main"
+    },
+    {
+      "text": "Local Governmental Unit Approval Form (LCC-106)",
+      "url": "/lara/-/media/Project/Websites/lara/lcc/General-Forms/Local-Government-Approval-Form-LCC106.pdf?rev=a74c21d100b543daa3b0f2f14f351857&hash=11728692C1B81F3FF8AC99CF49961E93",
+      "scope": "main"
+    },
+    {
+      "text": "Local Governmental Unit Sunday Sales Opt-Out List",
+      "url": "/lara/bureau-list/lcc/licensing-list/sunday-sales-opt-out",
+      "scope": "main"
+    },
+    {
+      "text": "Requirements for Social Districts and Social District Permits",
+      "url": "/lara/bureau-list/lcc/faq/social-districts",
+      "scope": "main"
+    },
+    {
+      "text": "MCL 436.1551",
+      "url": "http://legislature.mi.gov/doc.aspx?mcl-436-1551",
+      "scope": "main"
+    },
+    {
+      "text": "List of Social Districts Established by Local Governmental Units",
+      "url": "/lara/bureau-list/lcc/faq/social-districts/social-district-lgus",
+      "scope": "main"
+    },
+    {
+      "text": "List of Social District Permits Issued to Licensees Sorted by Local Governmental Unit",
+      "url": "/lara/-/media/Project/Websites/lara/lcc/License-Lists/Social-District-Permit-List.xlsx?rev=42c79435c9ce4b7fa91f50eaea38d8ea&hash=857A2D57CC8EC0CE1F2265432D2A131F",
+      "scope": "main"
+    },
+    {
+      "text": "MCL 436.2101",
+      "url": "http://legislature.mi.gov/doc.aspx?mcl-436-2101",
+      "scope": "main"
+    },
+    {
+      "text": "Certificate of Board of Canvassers on Referendum on Sale of Spirits",
+      "url": "/lara/-/media/Project/Websites/lara/lcc/General-Forms/County-Board-of-Canvasser-Form.pdf?rev=a471ccee69b246fba67560746a6a6151&hash=A92E6454377E342D42A068496C8E7E6B",
+      "scope": "main"
+    },
+    {
+      "text": "Certification of Legislative Body on Sale of Spirits",
+      "url": "/lara/-/media/Project/Websites/lara/lcc/General-Forms/lguform.pdf?rev=bae7f3cc98ac47649e7166ff1aafaec4&hash=801D2B33B29B70EC04AD7341738084AD",
+      "scope": "main"
+    },
+    {
+      "text": "MCL 436.1501(2)",
+      "url": "http://legislature.mi.gov/doc.aspx?mcl-436-1501",
+      "scope": "main"
+    },
+    {
+      "text": "Law Enforcement Inspection Form",
+      "url": "/lara/-/media/Project/Websites/lara/lcc/General-Forms/Law_Enforcement_Inspection_Form.pdf?rev=d959be298c9d47cab4256db695f32caf&hash=E60060922B72C71E2A8821ED89F2D1A3",
+      "scope": "main"
+    },
+    {
+      "text": "Law Enforcement Violation Report Form (LCC-600)",
+      "url": "/lara/-/media/Project/Websites/lara/lcc/General-Forms/LCC-600-Violation-Report-Form-with-Instructions.pdf?rev=ebe62e85b6e644f9bb9974792f2a1423&hash=77BA0D4EF81AA91E0241C8DA7FD1FF73",
+      "scope": "main"
+    },
+    {
+      "text": "Report of Passed Control Buy Operations (LCC-602)",
+      "url": "/lara/-/media/Project/Websites/lara/lcc/General-Forms/Report-of-Passed-Controlled-Buy-Operations-LCC602.pdf?rev=37a5020534864521b8bb83eb70d06663&hash=818D594F204479C708F40BB14A30B12C",
+      "scope": "main"
+    },
+    {
+      "text": "Common Liquor Code Violations",
+      "url": "/lara/bureau-list/lcc/enf-viol/common-violations",
+      "scope": "main"
+    },
+    {
+      "text": "Alcoholic Beverage Consumption and Sampling in Unlicensed Premises",
+      "url": "/lara/bureau-list/lcc/enf-viol/consumption-on-unlicensed-premises",
+      "scope": "main"
+    },
+    {
+      "text": "Law Grant Payments to Local Governmental Units",
+      "url": "/lara/bureau-list/lcc/financial-management-division-reports/grant-payments",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Local Government & Law Enforcement Resources",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Local Government & Law Enforcement Resources",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Licensing",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Legalization of Sale of Spirits for On Premises Consumption",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Objections to Renewals by Local Governmental Unit",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Enforcement",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Finance",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "46cee9256f582f7f198d093ecf01a5d47e7b43442685b0cc4547453f6e64174c",
+  "response_snapshot": "evidence/raw/mi/20261221T124503-46cee925.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:45:03Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mi/20261221T124503-46cee925.json"
+}

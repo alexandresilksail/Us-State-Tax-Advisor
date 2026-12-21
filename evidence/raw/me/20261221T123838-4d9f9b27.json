@@ -1,0 +1,26 @@
+{
+  "jurisdiction": "me",
+  "category": "industry regulator",
+  "requested_url": "https://moses.informe.org/cgi-bin/online/moses_v3/index",
+  "final_url": "https://moses.informe.org/cgi-bin/online/moses_v3/index",
+  "redirect_chain": [],
+  "http_status": null,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "robots policy: robots.txt could not be checked: URLError"
+  ],
+  "response_sha256": "",
+  "response_snapshot": "",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:38:38Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt could not be checked: URLError",
+  "tls_retry": "not-needed",
+  "error": "robots.txt could not be checked: URLError",
+  "capture_id": "evidence/raw/me/20261221T123838-4d9f9b27.json"
+}

@@ -1,0 +1,231 @@
+{
+  "jurisdiction": "az",
+  "category": "business filing",
+  "requested_url": "https://azcc.gov/corporations",
+  "final_url": "https://azcc.gov/corporations",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Corporation Division | Arizona Corporation Commission",
+  "h1": "Corporations Division",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Home",
+      "url": "/corporations/home",
+      "scope": "nav"
+    },
+    {
+      "text": "Determining Distinguishability",
+      "url": "/corporations/determining-distinguishability",
+      "scope": "nav"
+    },
+    {
+      "text": "Fee and Payment Info",
+      "url": "/corporations/fee-and-payment-info",
+      "scope": "nav"
+    },
+    {
+      "text": "Notices/Alerts",
+      "url": "/corporations/notices",
+      "scope": "nav"
+    },
+    {
+      "text": "Accelerated Services",
+      "url": "/corporations/accelerated-services",
+      "scope": "nav"
+    },
+    {
+      "text": "Forms",
+      "url": "/corporations/forms",
+      "scope": "nav"
+    },
+    {
+      "text": "Start a Business",
+      "url": "/corporations/10-steps-to-starting-a-business-in-arizona",
+      "scope": "main"
+    },
+    {
+      "text": "FAQs",
+      "url": "/faqs/BusinessServicesFAQs",
+      "scope": "main"
+    },
+    {
+      "text": "ABC",
+      "url": "https://ArizonaBusinessCenter.azcc.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Search Corporations and LLCs",
+      "url": "https://ArizonaBusinessCenter.azcc.gov/businesssearch",
+      "scope": "main"
+    },
+    {
+      "text": "Reserve a Business Name",
+      "url": "https://ArizonaBusinessCenter.azcc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Start a New Corporation or LLC",
+      "url": "https://ArizonaBusinessCenter.azcc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "File an Annual Report",
+      "url": "https://ArizonaBusinessCenter.azcc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Make Changes to Your Business",
+      "url": "https://ArizonaBusinessCenter.azcc.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "View Recently Approved Businesses",
+      "url": "https://ArizonaBusinessCenter.azcc.gov/publicnotice",
+      "scope": "main"
+    },
+    {
+      "text": "Schedule of Corporations Fees (pdf)",
+      "url": "/docs/default-source/corps-files/fee-schedules/fee-schedule-corporations6def4cc74b1a47129d16c2b1c3851bda.pdf?sfvrsn=2d6fbddb_5",
+      "scope": "main"
+    },
+    {
+      "text": "Schedule of LLC Fees (pdf)",
+      "url": "/docs/default-source/corps-files/fee-schedules/fee-schedule-llcs646a1cd0d6b24246ab2253aecbc3ab40.pdf?sfvrsn=debb38e6_5",
+      "scope": "main"
+    },
+    {
+      "text": "Corporations Forms",
+      "url": "/corporations/forms/corporation-forms",
+      "scope": "main"
+    },
+    {
+      "text": "LLC Forms",
+      "url": "/corporations/forms/llc-forms",
+      "scope": "main"
+    },
+    {
+      "text": "Book an Appointment",
+      "url": "https://arizonabusinesscenter.azcc.gov/booking/public-engage/bookingportal/appointment",
+      "scope": "main"
+    },
+    {
+      "text": "Obtain a Trademark or Trade Name",
+      "url": "https://azsos.gov/business/tntm",
+      "scope": "main"
+    },
+    {
+      "text": "Pay Business Tax",
+      "url": "https://aztaxes.gov/Home/Page",
+      "scope": "main"
+    },
+    {
+      "text": "Learn About Business One Stop",
+      "url": "https://businessonestop.az.gov/",
+      "scope": "main"
+    },
+    {
+      "text": "Processing Times",
+      "url": "https://arizonabusinesscenter.azcc.gov/processingTimes",
+      "scope": "main"
+    },
+    {
+      "text": "BOI Information",
+      "url": "https://www.fincen.gov/boi",
+      "scope": "main"
+    },
+    {
+      "text": "ABC TIP SHEET (pdf)",
+      "url": "/docs/default-source/corps-files/consumer-alerts/abc-tip-sheet.pdf?sfvrsn=4b7bd187_2",
+      "scope": "main"
+    },
+    {
+      "text": "How to Protect Your Business",
+      "url": "/corporations/how-to-protect-my-business",
+      "scope": "main"
+    },
+    {
+      "text": "Book Appointment",
+      "url": "https://arizonabusinesscenter.azcc.gov/booking/public-engage/bookingportal/appointment",
+      "scope": "main"
+    },
+    {
+      "text": "answers@azcc.gov",
+      "url": "mailto:answers@azcc.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Learn More",
+      "url": "https://businessonestop.az.gov/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Corporations Division",
+      "scope": "main"
+    },
+    {
+      "level": 1,
+      "text": "(Business Services)",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Empowering Arizona Business",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Contact the Corporations Division",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Book Appointment",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Address:",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Phone:",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Email:",
+      "scope": "main"
+    },
+    {
+      "level": 4,
+      "text": "Examination Fax:",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Feedback Form",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Arizona Business One Stop",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "4d06b464ced32cc51623c5f92a8e19a4a17912386de22758560c16f3aae9e495",
+  "response_snapshot": "evidence/raw/az/20261221T123017-4d06b464.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:30:17Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt unrestricted (HTTP 404)",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/az/20261221T123017-4d06b464.json"
+}

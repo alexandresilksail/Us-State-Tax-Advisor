@@ -302,5 +302,6 @@
   "robots_status": "robots.txt permits this path",
   "tls_retry": "not-needed",
   "error": "",
-  "capture_id": "evidence/raw/mi/20261220T020652-fb86155f.json"
+  "capture_id": "evidence/raw/mi/20261220T020652-fb86155f.json",
+  "superseded_by": "evidence/raw/mi/20261221T124457-fb86155f.json"
 }

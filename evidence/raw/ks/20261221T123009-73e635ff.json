@@ -1,0 +1,32 @@
+{
+  "jurisdiction": "ks",
+  "category": "charity",
+  "requested_url": "https://ag.ks.gov/home",
+  "final_url": "https://www.ag.ks.gov/home",
+  "redirect_chain": [
+    {
+      "from": "https://ag.ks.gov/home",
+      "status": 301,
+      "to": "https://www.ag.ks.gov/home"
+    }
+  ],
+  "http_status": 403,
+  "page_title": "",
+  "h1": "",
+  "meta_description": "",
+  "links": [],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [
+    "HTTP 403"
+  ],
+  "response_sha256": "73e635ffe4fc5cc6c74cd952eadb882bba3f64ccdb8084d28d338c51b945bb8a",
+  "response_snapshot": "evidence/raw/ks/20261221T123009-73e635ff.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:30:09Z",
+  "capture_status": "blocked",
+  "robots_status": "robots.txt unrestricted (HTTP 403)",
+  "tls_retry": "not-needed",
+  "error": "HTTP 403",
+  "capture_id": "evidence/raw/ks/20261221T123009-73e635ff.json"
+}

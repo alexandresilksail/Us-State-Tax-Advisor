@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "md",
+  "category": "business filing",
+  "requested_url": "https://egov.maryland.gov/BusinessExpress/EntitySearch/Search",
+  "final_url": "https://egov.maryland.gov/BusinessExpress/EntitySearch/Search",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Register Your Business Online | Maryland.gov",
+  "h1": "",
+  "meta_description": "Easy online tools to register and start a business in Maryland, register a trade name in Maryland and establish tax accounts in Maryland.",
+  "links": [
+    {
+      "text": "How do I reinstate my business?",
+      "url": "https://dat.maryland.gov/businesses/SiteAssets/Pages/default/What%20it%20means%20when%20a%20business%20is%20Not%20in%20Good%20Standing%20or%20Forfeited%20-%20Entity%20Status_1126-A.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "sdat.goodstanding@maryland.gov",
+      "url": "mailto:sdat.goodstanding@maryland.gov",
+      "scope": "main"
+    },
+    {
+      "text": "sdat.charterhelp@maryland.gov",
+      "url": "mailto:sdat.charterhelp@maryland.gov",
+      "scope": "main"
+    },
+    {
+      "text": "sdat.tradenamehelp@maryland.gov",
+      "url": "mailto:sdat.tradenamehelp@maryland.gov",
+      "scope": "main"
+    },
+    {
+      "text": "Back",
+      "url": "javascript:history.go(-1)",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Find a business",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Notice",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Don’t see your business?",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "This business must be Active",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Resident Agent",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Trade Name Not Eligible for Renewal",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Trade Name Not In Active Status",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "16ad83930305a008a76b0d20fbc5457393b69de5b87fae86740b38f7f4190374",
+  "response_snapshot": "evidence/raw/md/20261221T123113-16ad8393.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:13Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/md/20261221T123113-16ad8393.json"
+}

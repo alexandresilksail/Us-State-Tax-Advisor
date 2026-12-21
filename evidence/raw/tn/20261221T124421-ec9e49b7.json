@@ -1,0 +1,176 @@
+{
+  "jurisdiction": "tn",
+  "category": "tax",
+  "requested_url": "https://www.comptroller.tn.gov/",
+  "final_url": "https://www.comptroller.tn.gov/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Comptroller of the Treasury - Comptroller.TN.gov",
+  "h1": "Comptroller of the Treasury Home",
+  "meta_description": "Tennessee Comptroller of the Treasury - Comptroller.TN.gov",
+  "links": [
+    {
+      "text": "Top Workplace in the USA The Comptroller's Office is one of the nation's best places to work according to USA Today!",
+      "url": "/careers.html",
+      "scope": "main"
+    },
+    {
+      "text": "Mapping Tennessee Comptroller Investigations Click below to view an interactive map detailing our investigations of fraud, waste, and abuse.",
+      "url": "/office-functions/investigations/mapping-tennessee-investigations.html",
+      "scope": "main"
+    },
+    {
+      "text": "Online Utility Training The Comptroller's Office now offers free online utility training for board members who oversee a water and/or wastewater system.",
+      "url": "/boards/utilities/utility-training/online-utility-training.html",
+      "scope": "main"
+    },
+    {
+      "text": "Make Government Work Better.",
+      "url": "https://www.youtube.com/watch?v=LNbVk6y01t8",
+      "scope": "main"
+    },
+    {
+      "text": "Tennessee Property Assessment Data",
+      "url": "https://assessment.cot.tn.gov/RE_Assessment/",
+      "scope": "main"
+    },
+    {
+      "text": "Find an Audit or Report",
+      "url": "/advanced-search.html",
+      "scope": "main"
+    },
+    {
+      "text": "Office of Open Records Counsel Inquiry",
+      "url": "/office-functions/open-records-counsel/submit-an-inquiry.html",
+      "scope": "main"
+    },
+    {
+      "text": "Where the Money Goes",
+      "url": "/office-functions/la/e-services/tag-tableau.html",
+      "scope": "main"
+    },
+    {
+      "text": "Careers",
+      "url": "/careers.html",
+      "scope": "main"
+    },
+    {
+      "text": "Investor Updates",
+      "url": "/office-functions/sgf/investor-information/investor-updates.html",
+      "scope": "main"
+    },
+    {
+      "text": "COVID Exemption",
+      "url": "https://comptroller.tn.gov/covidexemption.html",
+      "scope": "main"
+    },
+    {
+      "text": "Report Fraud, Waste, & Abuse",
+      "url": "/office-functions/investigations/fraud-waste-and-abuse.html",
+      "scope": "main"
+    },
+    {
+      "text": "Christmas Eve",
+      "url": "/events/2026/12/24/christmas-eve.html",
+      "scope": "main"
+    },
+    {
+      "text": "Christmas Day",
+      "url": "/events/2026/12/25/christmas-day.html",
+      "scope": "main"
+    },
+    {
+      "text": "New Year's Eve",
+      "url": "/events/2026/12/31/new-year-s-eve-.html",
+      "scope": "main"
+    },
+    {
+      "text": "View All Events",
+      "url": "/events.html",
+      "scope": "main"
+    },
+    {
+      "text": "Joint Capital Tourism Board Determines $124.7 Million in Excess Revenues to Support Tourism in Nashville",
+      "url": "/news/2026/12/14/joint-capital-tourism-board-determines--124-7-million--in-excess-revenues-to-support-tourism-in-nashvi.html",
+      "scope": "main"
+    },
+    {
+      "text": "Former West Tennessee Criminal Investigators Association Treasurer Indicted After Misappropriating More Than $25,000",
+      "url": "/news/2026/12/2/former-west-tennessee-criminal-investigators-association-treasurer-indicted-after-misappropriating-more-than--25-000.html",
+      "scope": "main"
+    },
+    {
+      "text": "Former Tullahoma Elementary School PTO President Misappropriated More Than $57,000",
+      "url": "/news/2026/11/16/former-tullahoma-elementary-school-pto-president--misappropriated-more-than--57-000.html",
+      "scope": "main"
+    },
+    {
+      "text": "Former Tennessee Tech Fraternity Alumni Treasurer Indicted After Misappropriating More Than $214,000",
+      "url": "/news/2026/9/29/former-tennessee-tech-fraternity-alumni-treasurer-indicted-after-misappropriating-more-than--214-000.html",
+      "scope": "main"
+    },
+    {
+      "text": "Former Siam Utility District Office Manager Indicted After Receiving Nearly $100,000 in Unauthorized and Questionable Compensation",
+      "url": "/news/2026/9/30/former-siam-utility-district-office-manager-indicted-after-receiving-nearly--100-000-in-unauthorized-and-questionable-compensation.html",
+      "scope": "main"
+    },
+    {
+      "text": "Comptroller Announces Inaugural Financial Excellence Award Winners",
+      "url": "/news/2026/9/30/comptroller-announces-inaugural-financial-excellence-award-winners.html",
+      "scope": "main"
+    },
+    {
+      "text": "View All News",
+      "url": "/news.html",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Comptroller of the Treasury Home",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Top Workplace in the USA",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Mapping Tennessee Comptroller Investigations",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Online Utility Training",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Christmas Eve",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Christmas Day",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "New Year's Eve",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "ec9e49b7fd909ff6f8fa23e9ae7fb94428fa23a9cd206ad8771e6acbddfcf2dc",
+  "response_snapshot": "evidence/raw/tn/20261221T124421-ec9e49b7.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:44:21Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/tn/20261221T124421-ec9e49b7.json"
+}

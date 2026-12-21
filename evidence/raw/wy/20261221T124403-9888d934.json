@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "wy",
+  "category": "business filing",
+  "requested_url": "https://sos.wyo.gov/Forms/Default.aspx?root=Business",
+  "final_url": "https://sos.wyo.gov/Forms/Default.aspx?root=Business",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Wyoming Secretary of State",
+  "h1": "",
+  "meta_description": "Wyoming Secretary of State",
+  "links": [
+    {
+      "text": "All Forms and Publications",
+      "url": "/forms/default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Elections Forms",
+      "url": "/forms/default.aspx?root=Elections",
+      "scope": "main"
+    },
+    {
+      "text": "Business Forms",
+      "url": "/forms/default.aspx?root=Business",
+      "scope": "main"
+    },
+    {
+      "text": "Notaries Public",
+      "url": "/forms/default.aspx?root=Notary&startwith=notary",
+      "scope": "main"
+    },
+    {
+      "text": "Authentication Services",
+      "url": "/forms/default.aspx?root=auth",
+      "scope": "main"
+    },
+    {
+      "text": "FAQs",
+      "url": "/faqs.aspx?root=PUB",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Frequently Requested Forms",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "9888d9342f8acf067b108ee4ee12f9edcffd0a3b507385586f69791e1fd9494f",
+  "response_snapshot": "evidence/raw/wy/20261221T124403-9888d934.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:44:03Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/wy/20261221T124403-9888d934.json"
+}

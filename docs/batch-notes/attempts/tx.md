@@ -1,4 +1,6 @@
-# TX: kept scaffold
+# TX attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, opened the Texas Comptroller taxes page. Only a tax entry is evidenced and service-list capture is incomplete. The required inventory breadth is not met, so TX remains scaffold. No local-layer or special-regime claim was made.
 
@@ -11,7 +13,7 @@ On 2026-12-15, opened the Texas Comptroller taxes page. Only a tax entry is evid
 
 ## Current capture records
 
-# TX current capture attempts
+# TX attempts
 
 This section is generated from `evidence/raw` records created by the capture utility. It records attempts and does not promote blocked or incomplete pages to verified inventory evidence.
 
@@ -26,7 +28,7 @@ Attempt records: 4; statuses: blocked=3, captured=1
 
 ## attempt-report.py output
 
-# Capture attempt report for TX
+# TX attempts
 
 Total captures: 4
 

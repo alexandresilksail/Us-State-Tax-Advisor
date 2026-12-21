@@ -1,0 +1,506 @@
+{
+  "jurisdiction": "fl",
+  "category": "tax",
+  "requested_url": "https://floridarevenue.com/Pages/info_business.aspx",
+  "final_url": "https://floridarevenue.com/Pages/info_business.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Florida Dept. of Revenue - Businesses and Employers",
+  "h1": "​​​​​​Information for Businesses and Employers",
+  "meta_description": "Florida Department of Revenue - The Florida Department of Revenue has three primary lines of business: (1) Administer tax law for 36 taxes and fees, processing nearly $37.5 billion and more than 10 million tax filings annually; (2) Enforce child support law on behalf of about 1,025,000 children with $1.26 billion collected in FY 06/07; (3) Oversee property tax administration involving 10.9 million parcels of property worth $2.4 trillion.",
+  "links": [
+    {
+      "text": "Turn on more accessible mode",
+      "url": "#",
+      "scope": "body"
+    },
+    {
+      "text": "Turn off more accessible mode",
+      "url": "#",
+      "scope": "body"
+    },
+    {
+      "text": "Skip to Main Content",
+      "url": "#content",
+      "scope": "body"
+    },
+    {
+      "text": "Home",
+      "url": "/",
+      "scope": "body"
+    },
+    {
+      "text": "Child Support",
+      "url": "/childsupport",
+      "scope": "body"
+    },
+    {
+      "text": "Property Tax",
+      "url": "/property",
+      "scope": "body"
+    },
+    {
+      "text": "General Tax",
+      "url": "/taxes",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Data",
+      "url": "/dataPortal",
+      "scope": "body"
+    },
+    {
+      "text": "Contact",
+      "url": "/Pages/contact.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Businesses and Employers",
+      "url": "/Pages/info_business.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Individuals and Families",
+      "url": "/Pages/info_individuals.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Industry Professionals",
+      "url": "/Pages/info_industrypro.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Local Government Officials",
+      "url": "/Pages/info_localgovt.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Employment Opportunities",
+      "url": "/sites/careers",
+      "scope": "body"
+    },
+    {
+      "text": "About Us",
+      "url": "/Pages/about_us.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Accessibility",
+      "url": "/Pages/communication_assistance.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Forms and Publications",
+      "url": "/Pages/forms_index.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/FAQ/Pages/FAQSearch.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Fuel Tax Temporary License",
+      "url": "/taxes/taxesfees/Pages/fuel.aspx#temp",
+      "scope": "body"
+    },
+    {
+      "text": "Media",
+      "url": "/Pages/media.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Open Government and Public Records Requests",
+      "url": "/opengovt",
+      "scope": "body"
+    },
+    {
+      "text": "Proposed Rules",
+      "url": "/rules",
+      "scope": "body"
+    },
+    {
+      "text": "Public Meetings",
+      "url": "/opengovt/Pages/meetings.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Regulatory Plans",
+      "url": "/Pages/regulatory_plans.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Law Library",
+      "url": "/taxlaw",
+      "scope": "body"
+    },
+    {
+      "text": "Surveys",
+      "url": "/Pages/survey.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Taxpayer’s Bill of Rights",
+      "url": "/Pages/taxpayers_bill_of_rights.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Data",
+      "url": "/dataportal",
+      "scope": "body"
+    },
+    {
+      "text": "Emergency and Disaster Information",
+      "url": "/emdisaster",
+      "scope": "body"
+    },
+    {
+      "text": "Florida Delinquent Taxpayers",
+      "url": "/taxes/compliance/Pages/delinquent_taxpayer.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Florida's Taxpayers' Rights Advocate",
+      "url": "/Pages/taxpayers_rights_advocate.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Report Tax Violations and Rewards Program",
+      "url": "/taxes/compliance/Pages/violations.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Incentives for Businesses",
+      "url": "/taxes/taxesfees/Pages/tax_incentives.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Verifying Department Contact",
+      "url": "/Pages/fraud.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Florida's Minimum Wage",
+      "url": "http://www.floridajobs.org/business-growth-and-partnerships/for-employers/display-posters-and-required-notices",
+      "scope": "body"
+    },
+    {
+      "text": "MyFlorida Agency Directory",
+      "url": "https://dos.myflorida.com/library-archives/research/florida-information/government/state-resources/state-agency-homepages/",
+      "scope": "body"
+    },
+    {
+      "text": "Internal Revenue Service",
+      "url": "https://www.irs.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "Child Support Services for Employers",
+      "url": "https://servicesforemployers.floridarevenue.com/Pages/home.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Learn how to report",
+      "url": "https://servicesforemployers.floridarevenue.com/Pages/how_to_report.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Alcoholic Beverage or Tobacco Products Reporting",
+      "url": "/taxes/compliance/Pages/wholesale_reporting.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Annual Resale Certificate for Sales Tax",
+      "url": "/taxes/taxesfees/Pages/annual_resale_certificate_sut.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Audits",
+      "url": "/taxes/compliance/Pages/audit.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Certificate of Compliance",
+      "url": "/taxes/compliance/Pages/tax_clearance.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Change Address or Account Status",
+      "url": "https://taxapp.floridarevenue.com/TaxInquiry/",
+      "scope": "body"
+    },
+    {
+      "text": "Considering Business Opportunities in Florida?",
+      "url": "/Forms_library/2023/gt800029.pdf",
+      "scope": "body"
+    },
+    {
+      "text": "Corporate Income Tax",
+      "url": "/taxes/taxesfees/Pages/corporate.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Disaster Planning for Tax Documents",
+      "url": "/taxes/businesses/Pages/disaster.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "e-Services Provided by Florida Dept. of Revenue",
+      "url": "/Pages/info_eservices.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Electronic Filing and Payment Requirements and Options",
+      "url": "/taxes/eservices",
+      "scope": "body"
+    },
+    {
+      "text": "Enroll for e-Services",
+      "url": "https://taxapps.floridarevenue.com/EEnrollment/",
+      "scope": "body"
+    },
+    {
+      "text": "File and pay Taxes Electronically",
+      "url": "/taxes/eservices/Pages/filepay.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Florida Businesses - Do you have out-of-state customers?",
+      "url": "/taxes/businesses/Pages/seata.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Florida Gold Seal Child Care Facilities",
+      "url": "/taxes/businesses/Pages/fl_gold_seal.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Local Option Taxes",
+      "url": "/taxes/taxesfees/Pages/local_option.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Look up Tax Rates by Address",
+      "url": "https://pointmatch.floridarevenue.com/Default.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Make a Bill Payment",
+      "url": "https://taxapps.floridarevenue.com/OnlineBillPayment/",
+      "scope": "body"
+    },
+    {
+      "text": "Make a Tax, Fee, or Other Remittance Payment",
+      "url": "/taxes/eservices/Pages/paymentonly.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Municipal Public Service Tax (MPST)",
+      "url": "/taxes/governments/Pages/mpst.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "New Business Start-up Kit",
+      "url": "/taxes/businesses/Pages/newbusiness_startup.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Nonprofit Organizations",
+      "url": "/taxes/businesses/Pages/nonprofit.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Out-of-State Businesses",
+      "url": "/taxes/businesses/Pages/outstate.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Pay Tax on Internet and Out-of-State Purchases",
+      "url": "/taxes/Pages/consumer.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Reemployment (Unemployment) Tax",
+      "url": "/taxes/taxesfees/Pages/reemployment.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Refunds",
+      "url": "/taxes/compliance/Pages/refunds.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Register to Collect and/or ​Report Taxes",
+      "url": "/taxes/eservices/Pages/registration.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Report Tax Violations-and-Rewards Program",
+      "url": "/taxes/compliance/Pages/violations.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Request for Copy of Tax Return",
+      "url": "/Forms_library/current/dr841_fillable.pdf",
+      "scope": "body"
+    },
+    {
+      "text": "Sales and Use Tax",
+      "url": "/taxes/taxesfees/Pages/sales_tax.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Sales Tax Information for School Associations and Organizations",
+      "url": "/taxes/businesses/Pages/sales_schools.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Subscribe to Our Publications",
+      "url": "/Pages/subscribe.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax and Interest Rates",
+      "url": "/taxes/taxesfees/Pages/tax_interest_rates.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Clearance Letters",
+      "url": "/taxes/compliance/Pages/tax_clearance.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Collection Process",
+      "url": "/taxes/compliance/Pages/tax_collection_process.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tax Information Publications",
+      "url": "/taxes/tips/Pages/default.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Taxes and Fees or Refunds",
+      "url": "/taxes/taxesfees/Pages/default.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Taxpayer Education",
+      "url": "/taxes/Pages/education.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Taxpayer's Bill of Rights",
+      "url": "/Pages/taxpayers_bill_of_rights.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Tutorials",
+      "url": "/taxes/Pages/education.aspx#tutorials",
+      "scope": "body"
+    },
+    {
+      "text": "Verify Resale and Exemption Certificates",
+      "url": "https://verify-taxcerts.floridarevenue.com/",
+      "scope": "body"
+    },
+    {
+      "text": "Verifying Business Account Status",
+      "url": "/taxes/compliance/Pages/tax_clearance.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Voluntary Disclosure of Tax Liabilities",
+      "url": "/taxes/compliance/Pages/voluntary_disclosure.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Property Tax Exemptions",
+      "url": "/property/Pages/Taxpayers_Exemptions.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Questions and Answers",
+      "url": "/FAQ",
+      "scope": "body"
+    },
+    {
+      "text": "Report Technical Problems",
+      "url": "/tech-problems",
+      "scope": "body"
+    },
+    {
+      "text": "Help with Downloading Files",
+      "url": "/Pages/viewers.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Browser Security",
+      "url": "/Pages/browser.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Privacy Notice",
+      "url": "/Pages/privacy.aspx",
+      "scope": "body"
+    },
+    {
+      "text": "Employment",
+      "url": "/sites/careers",
+      "scope": "body"
+    },
+    {
+      "text": "View Full Site",
+      "url": "#",
+      "scope": "body"
+    }
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Information for...",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Quick Links",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Resources",
+      "scope": "body"
+    },
+    {
+      "level": 1,
+      "text": "​​​​​​Information for Businesses and Employers",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Child Support Program",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "General Tax Administration",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Property Tax Oversight",
+      "scope": "body"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "2b49cc9169d5aed29c87d7685c7e1cf161cd75770fb2b8faba9bed9225d49675",
+  "response_snapshot": "evidence/raw/fl/20261221T123133-2b49cc91.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:33Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/fl/20261221T123133-2b49cc91.json"
+}

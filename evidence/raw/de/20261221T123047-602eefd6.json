@@ -1,0 +1,70 @@
+{
+  "jurisdiction": "de",
+  "category": "business filing",
+  "requested_url": "https://corp.delaware.gov/operations/",
+  "final_url": "https://corp.delaware.gov/operations/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Important Information Regarding Operations of the Division of Corporations - Division of Corporations - State of Delaware",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "here",
+      "url": "https://corp.delaware.gov/contact/",
+      "scope": "main"
+    },
+    {
+      "text": "Document Filing and Certificate Request Service",
+      "url": "https://corp.delaware.gov/document-upload-service-information/",
+      "scope": "main"
+    },
+    {
+      "text": "Franchise Tax/Annual Report",
+      "url": "https://corp.delaware.gov/paytaxes/",
+      "scope": "main"
+    },
+    {
+      "text": "LLC/LP/GP Taxes",
+      "url": "https://corp.delaware.gov/alt-entitytaxinstructions/",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate Information",
+      "url": "https://icis.corp.delaware.gov/Ecorp/EntitySearch/NameSearch.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Entity Status",
+      "url": "https://corp.delaware.gov/onlinestatus/",
+      "scope": "main"
+    },
+    {
+      "text": "Name Reservations",
+      "url": "https://icis.corp.delaware.gov/Ecorp/EntitySearch/NameSearch.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Corporate Certificate Validation",
+      "url": "https://corp.delaware.gov/authver/",
+      "scope": "main"
+    },
+    {
+      "text": "File a UCC",
+      "url": "https://icis.corp.delaware.gov/Ecorp/UCC.aspx",
+      "scope": "main"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "602eefd6407d344780c84891a6bd6493011517fcc541d247f4f59a9a0e861713",
+  "response_snapshot": "evidence/raw/de/20261221T123047-602eefd6.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:30:47Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261221T123047-602eefd6.json"
+}

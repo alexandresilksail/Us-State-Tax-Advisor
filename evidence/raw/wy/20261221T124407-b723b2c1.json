@@ -1,0 +1,60 @@
+{
+  "jurisdiction": "wy",
+  "category": "industry regulator",
+  "requested_url": "https://sos.wyo.gov/Investing/IndustryHome.aspx",
+  "final_url": "https://sos.wyo.gov/Investing/IndustryHome.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Wyoming Secretary of State",
+  "h1": "",
+  "meta_description": "Wyoming Secretary of State",
+  "links": [
+    {
+      "text": "Investing Home",
+      "url": "https://sos.wyo.gov/Investing/Default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Administration",
+      "url": "https://sos.wyo.gov/Investing/AdminHome.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Enforcement",
+      "url": "https://sos.wyo.gov/Investing/EnforcementHome.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://sos.wyo.gov/faqs.aspx?root=IBDA",
+      "scope": "main"
+    },
+    {
+      "text": "Industry Information",
+      "url": "https://sos.wyo.gov/Investing/IndustryHome.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Investor Education",
+      "url": "https://sos.wyo.gov/Investing/InvestorHome.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Media Releases",
+      "url": "https://sos.wyo.gov/Media/MediaReleases.aspx",
+      "scope": "main"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "b723b2c151b1f8c92488db15fc8662f9b66e16f7e75d228768f98c05315fb187",
+  "response_snapshot": "evidence/raw/wy/20261221T124407-b723b2c1.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:44:07Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/wy/20261221T124407-b723b2c1.json"
+}

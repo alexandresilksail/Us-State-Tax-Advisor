@@ -1,4 +1,6 @@
-# FL: kept scaffold
+# FL attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, opened the Florida Department of Revenue taxes page. Only a tax entry is evidenced and service-list capture is incomplete. The required inventory breadth is not met, so FL remains scaffold. No local-layer or special-regime claim was made.
 
@@ -11,7 +13,7 @@ On 2026-12-15, opened the Florida Department of Revenue taxes page. Only a tax e
 
 ## Current capture records
 
-# FL current capture attempts
+# FL attempts
 
 This section is generated from `evidence/raw` records created by the capture utility. It records attempts and does not promote blocked or incomplete pages to verified inventory evidence.
 
@@ -61,7 +63,7 @@ Attempt records: 39; statuses: blocked=8, captured=29, http-error=2
 
 ## attempt-report.py output
 
-# Capture attempt report for FL
+# FL attempts
 
 Total captures: 39
 

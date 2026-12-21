@@ -1,0 +1,142 @@
+{
+  "jurisdiction": "co",
+  "category": "business filing",
+  "requested_url": "https://www.sos.state.co.us/biz/",
+  "final_url": "https://www.sos.state.co.us/biz/Welcome.do",
+  "redirect_chain": [
+    {
+      "from": "https://www.sos.state.co.us/biz/",
+      "status": 302,
+      "to": "https://www.sos.state.co.us/biz/Welcome.do"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Colorado Secretary of State - Business Information",
+  "h1": "Business Information",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Skip to content",
+      "url": "#main",
+      "scope": "body"
+    },
+    {
+      "text": "About Secretary Griswold",
+      "url": "https://www.coloradosos.gov/pubs/info_center/biography.html",
+      "scope": "body"
+    },
+    {
+      "text": "Español",
+      "url": "https://www.coloradosos.gov/pubs/spanish/spanishHome.html",
+      "scope": "body"
+    },
+    {
+      "text": "Business Home",
+      "url": "https://www.coloradosos.gov/pubs/business/main.html",
+      "scope": "body"
+    },
+    {
+      "text": "Business Information",
+      "url": "BusinessFunctions.do",
+      "scope": "body"
+    },
+    {
+      "text": "Business Search",
+      "url": "BusinessEntityCriteriaExt.do?resetTransTyp=Y",
+      "scope": "body"
+    },
+    {
+      "text": "FAQs, Glossary and Information",
+      "url": "https://www.coloradosos.gov/pubs/business/faq_information.html",
+      "scope": "body"
+    },
+    {
+      "text": "Search the business database",
+      "url": "BusinessEntityCriteriaExt.do?resetTransTyp=Y",
+      "scope": "body"
+    },
+    {
+      "text": "Search name availability",
+      "url": "NameCriteria.do?resetTransTyp=Y",
+      "scope": "body"
+    },
+    {
+      "text": "File a form for an existing record",
+      "url": "FileDocSearchCriteria.do?quitButtonDestination=BusinessFunctions",
+      "scope": "body"
+    },
+    {
+      "text": "File a form to create a new record",
+      "url": "FileDoc.do",
+      "scope": "body"
+    },
+    {
+      "text": "Certificate of good standing",
+      "url": "BusinessEntityCriteriaExt.do?quitButtonFlg=Y",
+      "scope": "body"
+    },
+    {
+      "text": "Certificate of fact of trade name",
+      "url": "CertFactSearch.do?quitButtonFlg=Y",
+      "scope": "body"
+    },
+    {
+      "text": "Certificate of fact of existence",
+      "url": "CertFactSearch.do?quitButtonFlg=Y",
+      "scope": "body"
+    },
+    {
+      "text": "Certified copies of documents",
+      "url": "CertificationSearch.do?quitButtonFlg=Y",
+      "scope": "body"
+    },
+    {
+      "text": "Validate a certificate",
+      "url": "CertificateSearchCriteria.do",
+      "scope": "body"
+    },
+    {
+      "text": "Sign up for email notification or unsubscribe from email notification",
+      "url": "businessFunctionsEmailNotification.do",
+      "scope": "body"
+    },
+    {
+      "text": "Manage my Secured Business Filing account",
+      "url": "secure/accountLogin.do",
+      "scope": "body"
+    },
+    {
+      "text": "Terms & conditions",
+      "url": "https://www.coloradosos.gov/pubs/info_center/terms.html",
+      "scope": "body"
+    },
+    {
+      "text": "Accessibility statement",
+      "url": "https://coloradosos.gov/pubs/info_center/accessibility.html",
+      "scope": "body"
+    },
+    {
+      "text": "Browser compatibility",
+      "url": "https://www.coloradosos.gov/pubs/info_center/compatibility.html",
+      "scope": "body"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Business Information",
+      "scope": "body"
+    }
+  ],
+  "decoded_charset": "ISO-8859-1",
+  "block_signals": [],
+  "response_sha256": "910da560f29e0d57f9046f3fc795fa3ebd31642f64beba1055f01e017ca45716",
+  "response_snapshot": "evidence/raw/co/20261221T124547-910da560.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:45:47Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/co/20261221T124547-910da560.json"
+}

@@ -46,5 +46,6 @@
   "robots_status": "robots.txt permits this path",
   "tls_retry": "not-needed",
   "error": "",
-  "capture_id": "evidence/raw/fl/20261220T010753-f6fda4e0.json"
+  "capture_id": "evidence/raw/fl/20261220T010753-f6fda4e0.json",
+  "superseded_by": "evidence/raw/fl/20261221T123147-2bdace68.json"
 }

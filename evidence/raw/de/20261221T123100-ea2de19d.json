@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "de",
+  "category": "business portal",
+  "requested_url": "https://delaware.gov/topics/agencylist_alpha",
+  "final_url": "https://delaware.gov/state-directory",
+  "redirect_chain": [
+    {
+      "from": "https://delaware.gov/topics/agencylist_alpha",
+      "status": 301,
+      "to": "https://delaware.gov/state-directory"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "State Directory - State of Delaware",
+  "h1": "",
+  "meta_description": "View an alphabetical listing of Delaware State Agencies websites and social media accounts. Search and filter to find what you need.",
+  "links": [
+    {
+      "text": "Delaware.gov Home Delaware.gov",
+      "url": "/",
+      "scope": "nav"
+    },
+    {
+      "text": "Skip to Content",
+      "url": "#readSpeak_test",
+      "scope": "nav"
+    },
+    {
+      "text": "Skip to Footer",
+      "url": "#footer",
+      "scope": "nav"
+    },
+    {
+      "text": "Directory",
+      "url": "/state-directory",
+      "scope": "nav"
+    },
+    {
+      "text": "News",
+      "url": "https://news.delaware.gov",
+      "scope": "nav"
+    },
+    {
+      "text": "Guides",
+      "url": "https://delaware.gov/guides/",
+      "scope": "nav"
+    },
+    {
+      "text": "Contact",
+      "url": "https://delaware.gov/contact",
+      "scope": "nav"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "ea2de19d87c46147a40ba9bec8aa9649064e16bb79ea406515cda781aa8e9e69",
+  "response_snapshot": "evidence/raw/de/20261221T123100-ea2de19d.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:31:00Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261221T123100-ea2de19d.json"
+}

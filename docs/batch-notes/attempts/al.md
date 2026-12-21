@@ -1,4 +1,6 @@
 # AL attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 All access dates come from actual UTC capture timestamps. Candidate URLs were followed from the captured USA.gov state profile or the captured official state homepage.
 
@@ -19,7 +21,7 @@ All access dates come from actual UTC capture timestamps. Candidate URLs were fo
 
 ## attempt-report.py output
 
-# Capture attempt report for AL
+# AL attempts
 
 Total captures: 4
 

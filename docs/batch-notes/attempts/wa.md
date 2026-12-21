@@ -1,4 +1,6 @@
-# WA: kept scaffold
+# WA attempts
+Disposition: in-progress
+Next action: Complete the remaining official capture attempts and review routing evidence.
 
 On 2026-12-15, attempted the Washington Corporations and Charities Filing System. HTML was returned, but the command output did not provide a complete and reliable service inventory. WA remains scaffold.
 
@@ -8,7 +10,7 @@ No URL was carried forward from the repository's historical record for this juri
 
 ## Current capture records
 
-# WA current capture attempts
+# WA attempts
 
 This section is generated from `evidence/raw` records created by the capture utility. It records attempts and does not promote blocked or incomplete pages to verified inventory evidence.
 
@@ -21,7 +23,7 @@ Attempt records: 2; statuses: blocked=2
 
 ## attempt-report.py output
 
-# Capture attempt report for WA
+# WA attempts
 
 Total captures: 2
 

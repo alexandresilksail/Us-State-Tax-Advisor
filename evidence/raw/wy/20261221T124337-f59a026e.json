@@ -1,0 +1,60 @@
+{
+  "jurisdiction": "wy",
+  "category": "business portal",
+  "requested_url": "https://sos.wyo.gov/AboutUs/OtherWebsites.aspx",
+  "final_url": "https://sos.wyo.gov/AboutUs/OtherWebsites.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Wyoming Secretary of State",
+  "h1": "",
+  "meta_description": "Wyoming Secretary of State",
+  "links": [
+    {
+      "text": "About Us Home",
+      "url": "https://sos.wyo.gov/AboutUs/Default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Meet the Secretary",
+      "url": "https://sos.wyo.gov/AboutUs/AboutSecretary.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Duties of the Office",
+      "url": "https://sos.wyo.gov/AboutUs/DutiesoftheOffice.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Media Releases",
+      "url": "https://sos.wyo.gov/Media/MediaReleases.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Other Related Websites",
+      "url": "https://sos.wyo.gov/AboutUs/OtherWebsites.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "50 States' Information",
+      "url": "https://sos.wyo.gov/AboutUs/SOS50.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://sos.wyo.gov/faqs.aspx?root=GQ",
+      "scope": "main"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "f59a026e27aa81bedc8f3bfb51d304ea03e921a20c92214f464ee9c871aa4935",
+  "response_snapshot": "evidence/raw/wy/20261221T124337-f59a026e.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:43:37Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/wy/20261221T124337-f59a026e.json"
+}

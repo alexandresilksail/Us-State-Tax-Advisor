@@ -16,5 +16,6 @@
   "robots_status": "robots.txt permits this path",
   "tls_retry": "not-needed",
   "error": "anti-bot marker: imperva",
-  "capture_id": "evidence/raw/ca/20261219T151926-26b5e124.json"
+  "capture_id": "evidence/raw/ca/20261219T151926-26b5e124.json",
+  "superseded_by": "evidence/raw/ca/20261221T124544-84a62444.json"
 }

@@ -1,0 +1,337 @@
+{
+  "jurisdiction": "mi",
+  "category": "business filing",
+  "requested_url": "https://www.michigan.gov/corporations",
+  "final_url": "https://www.michigan.gov/lara/bureau-list/cscl/corps",
+  "redirect_chain": [
+    {
+      "from": "https://www.michigan.gov/corporations",
+      "status": 301,
+      "to": "https://www.michigan.gov/lara/bureau-list/cscl/corps"
+    }
+  ],
+  "http_status": 200,
+  "page_title": "Corporations Division",
+  "h1": "Corporations Division",
+  "meta_description": "Corporations Division",
+  "links": [
+    {
+      "text": "Google Chrome",
+      "url": "https://www.google.com/chrome/?brand=FHFK&gclid=Cj0KCQiAk53-BRD0ARIsAJuNhptcTc4l_Kn-u3t6asbRCm-d_Uk2smxuQk1Vt_2ZS6cGVaUNkX29yREaAu8xEALw_wcB&gclsrc=aw.ds",
+      "scope": "main"
+    },
+    {
+      "text": "Safari",
+      "url": "https://www.apple.com/safari/",
+      "scope": "main"
+    },
+    {
+      "text": "Microsoft Edge",
+      "url": "https://www.microsoft.com/en-us/edge",
+      "scope": "main"
+    },
+    {
+      "text": "Firefox",
+      "url": "https://www.mozilla.org/en-US/firefox/new/",
+      "scope": "main"
+    },
+    {
+      "text": "Bureaus",
+      "url": "/lara/bureau-list",
+      "scope": "nav"
+    },
+    {
+      "text": "Corporations, Securities & Commercial Licensing",
+      "url": "/lara/bureau-list/cscl",
+      "scope": "nav"
+    },
+    {
+      "text": "Corporations Division",
+      "url": "",
+      "scope": "nav"
+    },
+    {
+      "text": "mibusinessregistry.lara.state.mi.us",
+      "url": "http://mibusinessregistry.lara.state.mi.us",
+      "scope": "main"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "/lara/bureau-list/cscl/corps/frequently-asked-questions",
+      "scope": "main"
+    },
+    {
+      "text": "MiBusiness Registry Portal",
+      "url": "https://mibusinessregistry.lara.state.mi.us/",
+      "scope": "main"
+    },
+    {
+      "text": "HOW DO I...",
+      "url": "/lara/bureau-list/cscl/corps/how-do-i",
+      "scope": "main"
+    },
+    {
+      "text": "FORMS, PUBLICATIONS & STATUTES",
+      "url": "/lara/bureau-list/cscl/corps/forms",
+      "scope": "main"
+    },
+    {
+      "text": "New MiBusiness Registry Portal",
+      "url": "/lara/bureau-list/cscl/corps/mibrp",
+      "scope": "main"
+    },
+    {
+      "text": "Virtual Appointment",
+      "url": "https://outlook.office365.com/book/MichiganCorporationsDivisionVirtualAppointment@StateofMichigan.onmicrosoft.com/?ismsaljsauthenabled",
+      "scope": "main"
+    },
+    {
+      "text": "Michigan Business Roadmap",
+      "url": "/lara/bureau-list/cscl/corps/michigan-business-roadmap",
+      "scope": "main"
+    },
+    {
+      "text": "In-Person Document Payment Scheduling",
+      "url": "/lara/bureau-list/cscl/corps/news-and-annoucements/in-person-document-payment-scheduling",
+      "scope": "main"
+    },
+    {
+      "text": "Submit Online",
+      "url": "https://mibusinessregistry.lara.state.mi.us/",
+      "scope": "main"
+    },
+    {
+      "text": "Submit by Mail",
+      "url": "/lara/bureau-list/cscl/corps/submission-method_by-mail/submit-documents-by-mail",
+      "scope": "main"
+    },
+    {
+      "text": "Submit in Person",
+      "url": "/lara/bureau-list/cscl/corps/submission-method_in-person/submit-in-person",
+      "scope": "main"
+    },
+    {
+      "text": "Corporation",
+      "url": "/lara/bureau-list/cscl/corps/corporations",
+      "scope": "main"
+    },
+    {
+      "text": "Limited Liability Company",
+      "url": "/lara/bureau-list/cscl/corps/limited-liability-co",
+      "scope": "main"
+    },
+    {
+      "text": "Limited Partnership",
+      "url": "/lara/bureau-list/cscl/corps/limited-part",
+      "scope": "main"
+    },
+    {
+      "text": "Limited Liability Partnership",
+      "url": "/lara/bureau-list/cscl/corps/limited-liab-part",
+      "scope": "main"
+    },
+    {
+      "text": "Trademark, Service Mark & Insignia",
+      "url": "/lara/bureau-list/cscl/corps/marks",
+      "scope": "main"
+    },
+    {
+      "text": "Business Entity Search",
+      "url": "https://mibusinessregistry.lara.state.mi.us/search/business",
+      "scope": "main"
+    },
+    {
+      "text": "Mark & Insignia",
+      "url": "https://mibusinessregistry.lara.state.mi.us/search/trademark",
+      "scope": "main"
+    },
+    {
+      "text": "Historic Card File Search",
+      "url": "https://mibusinessregistry.lara.state.mi.us/search/business",
+      "scope": "main"
+    },
+    {
+      "text": "Certificate Verification Search",
+      "url": "https://mibusinessregistry.lara.state.mi.us/verifycertificate",
+      "scope": "main"
+    },
+    {
+      "text": "About",
+      "url": "/lara/bureau-list/cscl/corps/about",
+      "scope": "main"
+    },
+    {
+      "text": "Hours and Directions",
+      "url": "/lara/bureau-list/cscl/other/corporations-division-hours-and-directions",
+      "scope": "main"
+    },
+    {
+      "text": "Filing Fees",
+      "url": "/lara/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf?rev=13440b18f0e34dfc8e648602a4e58d3d&hash=FBEF0E98D837CA6DFC2503D2110DBEE1",
+      "scope": "main"
+    },
+    {
+      "text": "Official Holidays",
+      "url": "https://www.michigan.gov/som/government/state-holidays",
+      "scope": "main"
+    },
+    {
+      "text": "CSCL Customer Satisfaction Survey",
+      "url": "https://forms.office.com/g/574hsRuZBS",
+      "scope": "main"
+    },
+    {
+      "text": "Name Reservation",
+      "url": "/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/Name_Reservations.pdf?rev=a088324ddd9147dba8fd23667dd2e67c&hash=1B06DAC08B6A717B8111B93A81140F18",
+      "scope": "main"
+    },
+    {
+      "text": "Veteran Fee Waiver",
+      "url": "/lara/bureau-list/cscl/corps/how-do-i/services/waiver-of-fees-for-veterans",
+      "scope": "main"
+    },
+    {
+      "text": "Request Military Service Records",
+      "url": "/lara/about/veterans/dd-214",
+      "scope": "main"
+    },
+    {
+      "text": "Telephone Services",
+      "url": "/lara/bureau-list/cscl/corps/forms/quicklinks/telephone-services",
+      "scope": "main"
+    },
+    {
+      "text": "Statute",
+      "url": "/lara/bureau-list/cscl/corps/forms/corporations-division-related-statutes",
+      "scope": "main"
+    },
+    {
+      "text": "Links to Related Sites",
+      "url": "/lara/bureau-list/cscl/corps/corporations/quicklinks/links-to-related-sites",
+      "scope": "main"
+    },
+    {
+      "text": "Free Small Business Consulting (SBDC)",
+      "url": "https://michigansbdc.org/get-started/business-consulting/#03",
+      "scope": "main"
+    },
+    {
+      "text": "MI Department of Treasury",
+      "url": "https://www.michigan.gov//treasury",
+      "scope": "main"
+    },
+    {
+      "text": "Tax Clearance",
+      "url": "https://www.michigan.gov/taxes/business-taxes/clearance",
+      "scope": "main"
+    },
+    {
+      "text": "Internal Revenue Service",
+      "url": "https://www.irs.gov/",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Corporations Division",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "New MiBusiness Registry Portal Now Available mibusinessregistry.lara.state.mi.us",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Frequently Asked Questions",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Welcome to the Corporations Division",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "News and Announcements",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "New MiBusiness Registry Portal",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Virtual Appointment",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Michigan Business Roadmap",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "In-Person Document Payment Scheduling",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Frequently Asked Questions",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Corporations Division Links",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "SUBMISSION METHODS",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "ENTITY TYPES",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "SEARCH",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "GENERAL INFORMATION",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "CERTIFICATES & CERTIFIED COPIES",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "SERVICES OFFERED",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Quick Links",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "061f4e1b4745b6aa650f7a356c272e47fed7ede0f32c54872938f9fbd742255f",
+  "response_snapshot": "evidence/raw/mi/20261221T124449-061f4e1b.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:44:49Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt permits this path",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mi/20261221T124449-061f4e1b.json"
+}

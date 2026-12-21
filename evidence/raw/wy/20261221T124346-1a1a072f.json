@@ -1,0 +1,110 @@
+{
+  "jurisdiction": "wy",
+  "category": "business filing",
+  "requested_url": "https://sos.wyo.gov/Business/CRAHome.aspx",
+  "final_url": "https://sos.wyo.gov/Business/CRAHome.aspx",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Wyoming Secretary of State",
+  "h1": "",
+  "meta_description": "Wyoming Secretary of State",
+  "links": [
+    {
+      "text": "Business & UCC Home",
+      "url": "https://sos.wyo.gov/Business/Default.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Annual Report Online Filing",
+      "url": "https://wyobiz.wyo.gov/Business/AnnualReport.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://sos.wyo.gov/faqs.aspx?root=BUS",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Registered Agents",
+      "url": "https://sos.wyo.gov/Business/CRAHome.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "FinCEN / CTA Information",
+      "url": "https://sos.wyo.gov/FinCEN",
+      "scope": "main"
+    },
+    {
+      "text": "Forms",
+      "url": "https://sos.wyo.gov/Forms/Default.aspx?root=Business",
+      "scope": "main"
+    },
+    {
+      "text": "Good Standing Certificates Online",
+      "url": "https://wyobiz.wyo.gov/Business/ViewCertificate.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Maintaining Your Business",
+      "url": "https://sos.wyo.gov/Business/MaintainBusiness.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Media Releases",
+      "url": "https://sos.wyo.gov/Media/MediaReleases.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Online Business Services",
+      "url": "https://sos.wyo.gov/Business/OnlineBusinessServices.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Questions and Answers",
+      "url": "https://sos.wyo.gov/Business/QuestionsAndAnswers.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Reinstate Online",
+      "url": "https://wyobiz.wyo.gov/Business/Reinstatement.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Report Business Filing Fraud",
+      "url": "https://sos.wyo.gov/Business/ReportFraud",
+      "scope": "main"
+    },
+    {
+      "text": "Start a Business",
+      "url": "https://sos.wyo.gov/Business/StartABusiness.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Search for Business Names/Filings",
+      "url": "https://wyobiz.wyo.gov/Business/FilingSearch.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Statistics",
+      "url": "https://sos.wyo.gov/Business/Statistics.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "UCC / EFS / Buyers",
+      "url": "https://sos.wyo.gov/Business/UCCEFSBuyerHome.aspx",
+      "scope": "main"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "1a1a072f3d609dbf741a72faf0b55ab28dd74afa3dedd48c58c886ece2c72a94",
+  "response_snapshot": "evidence/raw/wy/20261221T124346-1a1a072f.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:43:46Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/wy/20261221T124346-1a1a072f.json"
+}

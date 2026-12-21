@@ -1,0 +1,181 @@
+{
+  "jurisdiction": "tn",
+  "category": "business filing",
+  "requested_url": "https://sos.tn.gov/businesses",
+  "final_url": "https://sos.tn.gov/businesses",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Businesses | Tennessee Secretary of State",
+  "h1": "Businesses",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Skip to main content",
+      "url": "#main-content",
+      "scope": "body"
+    },
+    {
+      "text": "TO FILE YOUR ANNUAL REPORT YOU MUST FIRST CREATE A NEW ACCOUNT IN TNCaB. CLICK HERE TO CREATE YOUR ACCOUNT",
+      "url": "https://tncab.tnsos.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "File Annual Reports",
+      "url": "https://tncab.tnsos.gov/portal",
+      "scope": "body"
+    },
+    {
+      "text": "File New Businesses Online",
+      "url": "https://tncab.tnsos.gov/portal",
+      "scope": "body"
+    },
+    {
+      "text": "Create Account in TNCaB",
+      "url": "https://tncab.tnsos.gov/",
+      "scope": "body"
+    },
+    {
+      "text": "File & Search UCCs",
+      "url": "https://tncab.tnsos.gov/portal",
+      "scope": "body"
+    },
+    {
+      "text": "Order Copies & Certificates",
+      "url": "/businesses/guides/order-copies-certificates",
+      "scope": "body"
+    },
+    {
+      "text": "Business Entity Search",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "scope": "body"
+    },
+    {
+      "text": "Apostille & Authentication Guide",
+      "url": "/businesses/guides/apostille-authentication-guide",
+      "scope": "body"
+    },
+    {
+      "text": "Apply for a Trademark",
+      "url": "/businesses/guides/apply-for-a-trademark",
+      "scope": "body"
+    },
+    {
+      "text": "How to become a Notary",
+      "url": "/businesses/guides/how-to-become-a-notary",
+      "scope": "body"
+    },
+    {
+      "text": "File a Motor Vehicle Temporary Lien",
+      "url": "/businesses/pages/file-a-motor-vehicle-temporary-lien",
+      "scope": "body"
+    },
+    {
+      "text": "Service of Summons",
+      "url": "/businesses/guides/service-of-summons",
+      "scope": "body"
+    },
+    {
+      "text": "Foreign Business Interest in Non-Agricultural Land",
+      "url": "/businesses/pages/foreign-business-interest-in-non-agricultural-land",
+      "scope": "body"
+    },
+    {
+      "text": "Contact Us",
+      "url": "/businesses/pages/contact-us",
+      "scope": "body"
+    },
+    {
+      "text": "Secretary of State Tre Hargett Gives Tips to Avoid Scams and Encourages Tennesseans to Give Wisely this ‘Giving Tuesday’",
+      "url": "/press-releases/secretary-of-state-tre-hargett-gives-tips-to-avoid-scams-and-encourages-tennesseans",
+      "scope": "body"
+    },
+    {
+      "text": "The Tennessee Secretary of State issued a warning to businesses about a deceptive email scam.",
+      "url": "/businesses/press-releases/the-tennessee-secretary-of-state-issued-a-warning-to-businesses-about-a",
+      "scope": "body"
+    },
+    {
+      "text": "Tennessee’s Business Growth Continues in 2024",
+      "url": "/press-releases/tennessees-business-growth-continues-in-2024",
+      "scope": "body"
+    },
+    {
+      "text": "Secretary of State Tre Hargett Issues New Warning About Third-Party Solicitors Targeting Business Renewals",
+      "url": "/press-releases/secretary-of-state-tre-hargett-issues-new-warning-about-third-party-solicitors",
+      "scope": "body"
+    },
+    {
+      "text": "Tennessee Secretary of State Announces New Records in Business Filings, While Population Growth Stays Strong",
+      "url": "/businesses/press-releases/tennessee-secretary-of-state-announces-new-records-in-business-filings",
+      "scope": "body"
+    },
+    {
+      "text": "Forms",
+      "url": "/node/2307",
+      "scope": "body"
+    },
+    {
+      "text": "Guides",
+      "url": "/businesses/guides",
+      "scope": "body"
+    },
+    {
+      "text": "FAQs",
+      "url": "/businesses/faqs",
+      "scope": "body"
+    },
+    {
+      "text": "Services",
+      "url": "/businesses/services",
+      "scope": "body"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Businesses",
+      "scope": "body"
+    },
+    {
+      "level": 2,
+      "text": "Businesses News",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Secretary of State Tre Hargett Gives Tips to Avoid Scams and Encourages Tennesseans to Give Wisely this ‘Giving Tuesday’",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "The Tennessee Secretary of State issued a warning to businesses about a deceptive email scam.",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Tennessee’s Business Growth Continues in 2024",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Secretary of State Tre Hargett Issues New Warning About Third-Party Solicitors Targeting Business Renewals",
+      "scope": "body"
+    },
+    {
+      "level": 3,
+      "text": "Tennessee Secretary of State Announces New Records in Business Filings, While Population Growth Stays Strong",
+      "scope": "body"
+    }
+  ],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "604c79b43265b6f21ba32df1b2751d2cd7ad733b402eeb37bc63e1554e0089f0",
+  "response_snapshot": "evidence/raw/tn/20261221T124333-604c79b4.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:43:33Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/tn/20261221T124333-604c79b4.json"
+}

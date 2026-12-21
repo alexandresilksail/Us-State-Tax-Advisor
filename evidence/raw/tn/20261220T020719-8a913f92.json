@@ -250,5 +250,6 @@
   "robots_status": "robots.txt permits this path",
   "tls_retry": "not-needed",
   "error": "",
-  "capture_id": "evidence/raw/tn/20261220T020719-8a913f92.json"
+  "capture_id": "evidence/raw/tn/20261220T020719-8a913f92.json",
+  "superseded_by": "evidence/raw/tn/20261221T124421-ec9e49b7.json"
 }

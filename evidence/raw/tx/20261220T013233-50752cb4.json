@@ -786,5 +786,6 @@
   "robots_status": "robots.txt permits this path",
   "tls_retry": "not-needed",
   "error": "",
-  "capture_id": "evidence/raw/tx/20261220T013233-50752cb4.json"
+  "capture_id": "evidence/raw/tx/20261220T013233-50752cb4.json",
+  "superseded_by": "evidence/raw/tx/20261221T123020-50752cb4.json"
 }

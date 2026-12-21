@@ -1,0 +1,596 @@
+{
+  "jurisdiction": "mi",
+  "category": "industry regulator",
+  "requested_url": "https://www.michigan.gov/lara/learn-about/license-permits",
+  "final_url": "https://www.michigan.gov/lara/learn-about/license-permits",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Licensing & Permits",
+  "h1": "Licensing & Permits",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Google Chrome",
+      "url": "https://www.google.com/chrome/?brand=FHFK&gclid=Cj0KCQiAk53-BRD0ARIsAJuNhptcTc4l_Kn-u3t6asbRCm-d_Uk2smxuQk1Vt_2ZS6cGVaUNkX29yREaAu8xEALw_wcB&gclsrc=aw.ds",
+      "scope": "main"
+    },
+    {
+      "text": "Safari",
+      "url": "https://www.apple.com/safari/",
+      "scope": "main"
+    },
+    {
+      "text": "Microsoft Edge",
+      "url": "https://www.microsoft.com/en-us/edge",
+      "scope": "main"
+    },
+    {
+      "text": "Firefox",
+      "url": "https://www.mozilla.org/en-US/firefox/new/",
+      "scope": "main"
+    },
+    {
+      "text": "Learn About...",
+      "url": "/lara/learn-about",
+      "scope": "nav"
+    },
+    {
+      "text": "Licensing & Permits",
+      "url": "",
+      "scope": "nav"
+    },
+    {
+      "text": "Adult & Child Care",
+      "url": "#Adult_&_Child_Care",
+      "scope": "main"
+    },
+    {
+      "text": "Health Professionals",
+      "url": "#Health_Professionals",
+      "scope": "main"
+    },
+    {
+      "text": "Occupational Professionals",
+      "url": "#Occupational_Professionals",
+      "scope": "main"
+    },
+    {
+      "text": "Commercial Licenses",
+      "url": "#Commercial_Licenses",
+      "scope": "main"
+    },
+    {
+      "text": "Cannabis Licenses",
+      "url": "#Cannabis_Licenses",
+      "scope": "main"
+    },
+    {
+      "text": "Skilled Trades",
+      "url": "#Skilled_Trades",
+      "scope": "main"
+    },
+    {
+      "text": "Fire Safety",
+      "url": "#Fire_Safety",
+      "scope": "main"
+    },
+    {
+      "text": "Unarmed Combat Professionals",
+      "url": "#Unarmed_Combat_Professionals",
+      "scope": "main"
+    },
+    {
+      "text": "Liquor Control",
+      "url": "#Liquor_Control",
+      "scope": "main"
+    },
+    {
+      "text": "Permits (All)",
+      "url": "#Permits_(All)",
+      "scope": "main"
+    },
+    {
+      "text": "Child Care Homes & Centers",
+      "url": "https://www.michigan.gov/mileap/early-childhood-education/cclb",
+      "scope": "main"
+    },
+    {
+      "text": "Adult Foster Care Homes",
+      "url": "/lara/bureau-list/bchs/adult",
+      "scope": "main"
+    },
+    {
+      "text": "Homes for the Aged",
+      "url": "/lara/bureau-list/bchs/adult",
+      "scope": "main"
+    },
+    {
+      "text": "Camps (Children's & Adult Foster Care)",
+      "url": "https://www.michigan.gov/mileap/education-partnerships/out-of-school-time-and-summer-learning/camps",
+      "scope": "main"
+    },
+    {
+      "text": "Qualified Interpreters",
+      "url": "/lara/bureau-list/bchs/qualified-interpreter",
+      "scope": "main"
+    },
+    {
+      "text": "Acupuncture",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/accupunc",
+      "scope": "main"
+    },
+    {
+      "text": "Athletic Trainer",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/athtrainer",
+      "scope": "main"
+    },
+    {
+      "text": "Audiology",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/audiologist",
+      "scope": "main"
+    },
+    {
+      "text": "Behavior Analysts",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/behavior-analyst",
+      "scope": "main"
+    },
+    {
+      "text": "Chiropractic",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/chiro",
+      "scope": "main"
+    },
+    {
+      "text": "Counseling",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/counseling",
+      "scope": "main"
+    },
+    {
+      "text": "Dentistry",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/dental",
+      "scope": "main"
+    },
+    {
+      "text": "Genetic Counseling",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/gen-couns",
+      "scope": "main"
+    },
+    {
+      "text": "Marriage & Family Therapy",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/marriage",
+      "scope": "main"
+    },
+    {
+      "text": "Massage Therapy",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/massage",
+      "scope": "main"
+    },
+    {
+      "text": "Medicine",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/medical",
+      "scope": "main"
+    },
+    {
+      "text": "Midwifery",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/midwifery",
+      "scope": "main"
+    },
+    {
+      "text": "Nursing",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/nursing",
+      "scope": "main"
+    },
+    {
+      "text": "Nursing Home Administrator",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/nuhomead",
+      "scope": "main"
+    },
+    {
+      "text": "Occupational Therapy",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/ot",
+      "scope": "main"
+    },
+    {
+      "text": "Optometry",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/optometry",
+      "scope": "main"
+    },
+    {
+      "text": "Osteopathic Medicine & Surgery",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/osteo",
+      "scope": "main"
+    },
+    {
+      "text": "Pharmacy",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/pharmacy",
+      "scope": "main"
+    },
+    {
+      "text": "Physical Therapy",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/pt",
+      "scope": "main"
+    },
+    {
+      "text": "Physician Assistant",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/pa",
+      "scope": "main"
+    },
+    {
+      "text": "Podiatric Medicine & Surgery",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/podiatry",
+      "scope": "main"
+    },
+    {
+      "text": "Psychology",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/psychology",
+      "scope": "main"
+    },
+    {
+      "text": "Respiratory Care",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/respther",
+      "scope": "main"
+    },
+    {
+      "text": "Sanitarian",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/sanitarian",
+      "scope": "main"
+    },
+    {
+      "text": "Social Worker",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/social",
+      "scope": "main"
+    },
+    {
+      "text": "Speech-Language Pathology",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/speechlanguage",
+      "scope": "main"
+    },
+    {
+      "text": "Veterinary Medicine",
+      "url": "/lara/bureau-list/bpl/health/hp-lic-health-prof/vet",
+      "scope": "main"
+    },
+    {
+      "text": "Accountancy",
+      "url": "/lara/bureau-list/bpl/occ/prof/accountancy",
+      "scope": "main"
+    },
+    {
+      "text": "Appraisal Management Company (AMCs)",
+      "url": "/lara/bureau-list/bpl/occ/prof/appr-management-co",
+      "scope": "main"
+    },
+    {
+      "text": "Appraisers, Real Estate",
+      "url": "/lara/bureau-list/bpl/occ/prof/appraisers",
+      "scope": "main"
+    },
+    {
+      "text": "Architects",
+      "url": "/lara/bureau-list/bpl/occ/prof/architects",
+      "scope": "main"
+    },
+    {
+      "text": "Barbers",
+      "url": "/lara/bureau-list/bpl/occ/prof/barbers",
+      "scope": "main"
+    },
+    {
+      "text": "Collection Agencies",
+      "url": "/lara/bureau-list/bpl/occ/prof/collection",
+      "scope": "main"
+    },
+    {
+      "text": "Cosmetology",
+      "url": "/lara/bureau-list/bpl/occ/prof/cosmetology",
+      "scope": "main"
+    },
+    {
+      "text": "Engineers, Professional",
+      "url": "/lara/bureau-list/bpl/occ/prof/engineers",
+      "scope": "main"
+    },
+    {
+      "text": "Hearing Aid Dealers",
+      "url": "/lara/bureau-list/bpl/occ/prof/hearing",
+      "scope": "main"
+    },
+    {
+      "text": "Landscape Architects",
+      "url": "/lara/bureau-list/bpl/occ/prof/landscape",
+      "scope": "main"
+    },
+    {
+      "text": "Personnel Agencies",
+      "url": "/lara/bureau-list/bpl/occ/prof/personnel",
+      "scope": "main"
+    },
+    {
+      "text": "Real Estate Broker/Salesperson",
+      "url": "/lara/bureau-list/bpl/occ/prof/real-estate",
+      "scope": "main"
+    },
+    {
+      "text": "Surveyors, Professional",
+      "url": "/lara/bureau-list/bpl/occ/prof/surveyors",
+      "scope": "main"
+    },
+    {
+      "text": "Cemetery",
+      "url": "/lara/bureau-list/cscl/licensing/prof/cemeteries---old",
+      "scope": "main"
+    },
+    {
+      "text": "Funeral & Cemetery Prepaid Contract Sellers/Providers",
+      "url": "/lara/bureau-list/cscl/licensing/prof/prepaid",
+      "scope": "main"
+    },
+    {
+      "text": "Funeral Directors (Mortuary Science)",
+      "url": "/lara/bureau-list/cscl/licensing/prof/mortuary",
+      "scope": "main"
+    },
+    {
+      "text": "Polygraph Examiners (Lie Detector Testing)",
+      "url": "/lara/bureau-list/cscl/licensing/prof/polygraph",
+      "scope": "main"
+    },
+    {
+      "text": "Professional Employer Organization",
+      "url": "/lara/bureau-list/cscl/licensing/prof/prof-empl-org",
+      "scope": "main"
+    },
+    {
+      "text": "Professional Investigator",
+      "url": "/lara/bureau-list/cscl/licensing/prof/detectives",
+      "scope": "main"
+    },
+    {
+      "text": "Securities Regulation",
+      "url": "/lara/bureau-list/cscl/securities",
+      "scope": "main"
+    },
+    {
+      "text": "Security Alarm Contractor",
+      "url": "/lara/bureau-list/cscl/licensing/prof/security-alarm-contractors",
+      "scope": "main"
+    },
+    {
+      "text": "Security Guard",
+      "url": "/lara/bureau-list/cscl/licensing/prof/guards",
+      "scope": "main"
+    },
+    {
+      "text": "Transportation Company",
+      "url": "/lara/bureau-list/cscl/licensing/prof/tnc",
+      "scope": "main"
+    },
+    {
+      "text": "Unarmed Combat Commission",
+      "url": "/lara/bureau-list/ucc",
+      "scope": "main"
+    },
+    {
+      "text": "Vehicle Protection Product Warrantors",
+      "url": "/lara/bureau-list/cscl/licensing/prof/vehicle-protection",
+      "scope": "main"
+    },
+    {
+      "text": "Medical Facility Licensing",
+      "url": "https://www.michigan.gov/cra/sections/mmfl",
+      "scope": "main"
+    },
+    {
+      "text": "Adult-Use Establishment Licensing",
+      "url": "https://www.michigan.gov/cra/sections/adult-use",
+      "scope": "main"
+    },
+    {
+      "text": "Hemp Processing",
+      "url": "https://www.michigan.gov/cra/sections/hemp-processing",
+      "scope": "main"
+    },
+    {
+      "text": "Electrician",
+      "url": "/lara/bureau-list/bcc/sections/licensing-section/exam-lic/electrical-examination-licensing-registration-application-information",
+      "scope": "main"
+    },
+    {
+      "text": "Mechanic",
+      "url": "/lara/bureau-list/bcc/sections/licensing-section/exam-lic/mechanical-examination-licensing-registration-application-information",
+      "scope": "main"
+    },
+    {
+      "text": "Plumber",
+      "url": "/lara/bureau-list/bcc/sections/licensing-section/exam-lic/plumbing-examination-licensing-registration-application-information",
+      "scope": "main"
+    },
+    {
+      "text": "Residential Builder",
+      "url": "/lara/bureau-list/bcc/sections/licensing-section/residential-builders",
+      "scope": "main"
+    },
+    {
+      "text": "Code Official Registration",
+      "url": "/lara/-/media/Project/Websites/lara/bcc-media/BCC-Forms/Code-Officials/BCC-320.pdf?rev=9cd57c03a2b94e57955a139cd264466b&hash=1B9F4CB011A828C5B9F7F7361F36D9E3",
+      "scope": "main"
+    },
+    {
+      "text": "Elevator",
+      "url": "/lara/bureau-list/bcc/sections/licensing-section/exam-lic/elevator-examination-licensing-registration-application-information",
+      "scope": "main"
+    },
+    {
+      "text": "Fireworks",
+      "url": "/lara/bureau-list/bfs/fireworks",
+      "scope": "main"
+    },
+    {
+      "text": "Storage Tanks",
+      "url": "/lara/bureau-list/bfs/storage-tanks",
+      "scope": "main"
+    },
+    {
+      "text": "Fire Fighter Training",
+      "url": "/lara/bureau-list/bfs/fire-fighter-training-div",
+      "scope": "main"
+    },
+    {
+      "text": "Boxer / Mixed Martial Artist",
+      "url": "/lara/bureau-list/ucc",
+      "scope": "main"
+    },
+    {
+      "text": "Kickboxing",
+      "url": "/lara/bureau-list/ucc#mtKbAlert",
+      "scope": "main"
+    },
+    {
+      "text": "Kickboxing / Muay Thai Judge, Referee, or Timekeeper",
+      "url": "/lara/bureau-list/ucc#mtKbAlert",
+      "scope": "main"
+    },
+    {
+      "text": "Muay Thai",
+      "url": "/lara/bureau-list/ucc#mtKbAlert",
+      "scope": "main"
+    },
+    {
+      "text": "Promoter",
+      "url": "/lara/bureau-list/ucc",
+      "scope": "main"
+    },
+    {
+      "text": "Referee",
+      "url": "/lara/bureau-list/ucc",
+      "scope": "main"
+    },
+    {
+      "text": "Michigan Liquor Control Commission Website",
+      "url": "/lara/bureau-list/lcc",
+      "scope": "main"
+    },
+    {
+      "text": "Boiler",
+      "url": "/lara/bureau-list/bcc/sections/permit-section/permits/boiler-permit-information",
+      "scope": "main"
+    },
+    {
+      "text": "Building",
+      "url": "/lara/bureau-list/bcc/sections/permit-section/permits/building-permit-information",
+      "scope": "main"
+    },
+    {
+      "text": "Electrical",
+      "url": "/lara/bureau-list/bcc/sections/permit-section/permits/electrical-permit-information",
+      "scope": "main"
+    },
+    {
+      "text": "Elevator",
+      "url": "/lara/bureau-list/bcc/sections/permit-section/permits/elevator-permit-information",
+      "scope": "main"
+    },
+    {
+      "text": "Mechanical",
+      "url": "/lara/bureau-list/bcc/sections/permit-section/permits/mechanical-permit-information",
+      "scope": "main"
+    },
+    {
+      "text": "Plumbing",
+      "url": "/lara/bureau-list/bcc/sections/permit-section/permits/plumbing-permit-information",
+      "scope": "main"
+    },
+    {
+      "text": "Ski/Amusement",
+      "url": "/lara/bureau-list/bcc/sections/ski-amusement-unit",
+      "scope": "main"
+    },
+    {
+      "text": "Michigan Liquor Control Website",
+      "url": "/lara/bureau-list/lcc",
+      "scope": "main"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Licensing & Permits",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "License / Permit Type:",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Adult & Child Care",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Health Professionals",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Occupational Professionals",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Commercial Licenses",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Cannabis Licenses",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Skilled Trades",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Fire Safety",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Unarmed Combat Professionals",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Liquor Control",
+      "scope": "main"
+    },
+    {
+      "level": 2,
+      "text": "Permits",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Construction Codes",
+      "scope": "main"
+    },
+    {
+      "level": 3,
+      "text": "Liquor Control",
+      "scope": "main"
+    }
+  ],
+  "decoded_charset": "utf-8",
+  "block_signals": [],
+  "response_sha256": "9e24c69aec8f6518ba87ec2734e0768e98d2ff00494de1b1a44369832c0dd52e",
+  "response_snapshot": "evidence/raw/mi/20261221T124509-9e24c69a.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:45:09Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/mi/20261221T124509-9e24c69a.json"
+}

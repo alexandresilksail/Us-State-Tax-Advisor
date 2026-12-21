@@ -1,0 +1,40 @@
+{
+  "jurisdiction": "de",
+  "category": "industry regulator",
+  "requested_url": "https://corp.delaware.gov/agency-regulations/",
+  "final_url": "https://corp.delaware.gov/agency-regulations/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "AGENCY REGULATIONS - Division of Corporations - State of Delaware",
+  "h1": "",
+  "meta_description": "",
+  "links": [
+    {
+      "text": "Registered Agent Customer Entity Verification Requirements",
+      "url": "https://corpfiles.delaware.gov/22DEReg.519.pdf",
+      "scope": "main"
+    },
+    {
+      "text": "More info",
+      "url": "https://corp.delaware.gov/reg519/",
+      "scope": "main"
+    },
+    {
+      "text": "Business Entity Name Standards and Process",
+      "url": "http://regulations.delaware.gov/register/october2019/final/23%20DE%20Reg%20323%2010-01-19.htm",
+      "scope": "main"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "b30c1caf01f4edefbf7fae6c93fc3555cbd161287ebf49bfad4bd21104a82d2d",
+  "response_snapshot": "evidence/raw/de/20261221T123031-b30c1caf.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:30:31Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261221T123031-b30c1caf.json"
+}

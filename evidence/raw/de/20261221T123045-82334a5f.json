@@ -1,0 +1,40 @@
+{
+  "jurisdiction": "de",
+  "category": "business filing",
+  "requested_url": "https://corp.delaware.gov/directweb/",
+  "final_url": "https://corp.delaware.gov/directweb/",
+  "redirect_chain": [],
+  "http_status": 200,
+  "page_title": "Accessing Corporate Information - Division of Corporations - State of Delaware",
+  "h1": "",
+  "meta_description": "The Division of Corporations has many venues for accessing corporate information. You may choose from the following options listed on this page.",
+  "links": [
+    {
+      "text": "Check for status on the web.",
+      "url": "https://icis.corp.delaware.gov/Ecorp/EntitySearch/NameSearch.aspx",
+      "scope": "main"
+    },
+    {
+      "text": "Document Filing and Certificate Request Service",
+      "url": "https://corp.delaware.gov/document-upload-service-information",
+      "scope": "main"
+    },
+    {
+      "text": "Certification Request Memo",
+      "url": "https://corpfiles.delaware.gov/updatedcertmemoandinstructionsOct717.pdf",
+      "scope": "main"
+    }
+  ],
+  "headings": [],
+  "decoded_charset": "UTF-8",
+  "block_signals": [],
+  "response_sha256": "82334a5f9353cd23e457a48f5fbb249274fcc542003658d28e52cad901ab8bcf",
+  "response_snapshot": "evidence/raw/de/20261221T123045-82334a5f.html.gz",
+  "snapshot_note": "",
+  "captured_at_utc": "2026-12-21T12:30:45Z",
+  "capture_status": "captured",
+  "robots_status": "robots.txt cached policy",
+  "tls_retry": "not-needed",
+  "error": "",
+  "capture_id": "evidence/raw/de/20261221T123045-82334a5f.json"
+}
